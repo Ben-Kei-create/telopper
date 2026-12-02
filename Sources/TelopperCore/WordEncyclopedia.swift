@@ -18,7 +18,7 @@ public struct WordEntry: Identifiable, Sendable {
         self.sessions = Self.uniqueSessions(sessions)
     }
 
-    fileprivate static func uniqueSessions(_ sessions: [RecordingSession]) -> [RecordingSession] {
+    static func uniqueSessions(_ sessions: [RecordingSession]) -> [RecordingSession] {
         var snapshots: [UUID: RecordingSession] = [:]
         for session in sessions {
             if let previous = snapshots[session.id] {

@@ -147,6 +147,43 @@ final class RecordingControllerTests: XCTestCase {
         for _ in 0..<100 where controller.state == .preparing { await Task.yield() }
         XCTAssertNotEqual(controller.state, .preparing)
     }
+
+    func testChangingHapticsDuringRecordingDoesNotRestartOrEndCapture() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety) { _ in true }
+        await waitForStart(controller)
+        let stopCount = speech.stopCount
+        controller.updateHapticsEnabled(true)
+        XCTAssertTrue(speech.hapticsEnabled)
+        controller.updateHapticsEnabled(false)
+        XCTAssertFalse(speech.hapticsEnabled)
+        XCTAssertEqual(controller.state, .recording)
+        XCTAssertEqual(speech.startCount, 1)
+        XCTAssertEqual(speech.stopCount, stopCount)
+        controller.stop()
+    }
+
+    func testTenMinuteLimitStopsAndSavesIndependentlyOfDisplayPreferences() async {
+        var uptime: TimeInterval = 100
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech, uptime: { uptime })
+        var saved: RecordingSession?
+        controller.start(style: .variety) { saved = $0; return true }
+        await waitForStart(controller)
+        XCTAssertEqual(controller.remainingSeconds, 600)
+        uptime += 599.8
+        speech.onUpdate?("サウナの話", false)
+        XCTAssertEqual(controller.remainingSeconds, 1)
+        XCTAssertEqual(controller.state, .recording)
+        uptime += 0.2
+        controller.tick()
+        XCTAssertEqual(controller.state, .finished)
+        XCTAssertEqual(controller.remainingSeconds, 0)
+        XCTAssertEqual(saved?.duration, 600)
+        XCTAssertEqual(saved?.segments.first?.text, "サウナの話")
+        XCTAssertTrue(controller.saved)
+    }
 }
 
 @MainActor

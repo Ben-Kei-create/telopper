@@ -40,7 +40,12 @@ final class SpeechTranscriber: SpeechTranscribing {
 
     var onUpdate: ((String, Bool) -> Void)?
     var onFailure: ((String) -> Void)?
-    var hapticsEnabled = false
+    var hapticsEnabled = false {
+        didSet {
+            guard engine != nil else { return }
+            try? AVAudioSession.sharedInstance().setAllowHapticsAndSystemSoundsDuringRecording(hapticsEnabled)
+        }
+    }
 
     private var engine: AVAudioEngine?
     private var request: SFSpeechAudioBufferRecognitionRequest?

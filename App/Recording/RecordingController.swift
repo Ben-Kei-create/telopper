@@ -23,11 +23,14 @@ final class RecordingController: ObservableObject {
 
     static let maximumDuration: TimeInterval = 600
 
+    var remainingSeconds: Int { max(0, Int(ceil(Self.maximumDuration - elapsed))) }
+
     var telopCount: Int {
         scheduler.events.count
     }
 
     private let speech: any SpeechTranscribing
+    private let uptime: () -> TimeInterval
     private var persist: ((RecordingSession) -> Bool)?
     private var scheduler = TelopScheduler()
     private var style: ProgramStyle = .information
@@ -50,8 +53,10 @@ final class RecordingController: ObservableObject {
         (15, "さっきの話が伏線だったんだ！")
     ]
 
-    init(speech: (any SpeechTranscribing)? = nil) {
+    init(speech: (any SpeechTranscribing)? = nil,
+         uptime: @escaping () -> TimeInterval = { ProcessInfo.processInfo.systemUptime }) {
         self.speech = speech ?? SpeechTranscriber()
+        self.uptime = uptime
         self.speech.onUpdate = { [weak self] text, isFinal in
             self?.receive(text: text, isFinal: isFinal)
         }
@@ -142,6 +147,10 @@ final class RecordingController: ObservableObject {
         saved = persist?(session) ?? false
     }
 
+    func updateHapticsEnabled(_ enabled: Bool) {
+        speech.hapticsEnabled = enabled
+    }
+
     private func reset(style: ProgramStyle, demo: Bool) {
         runID = UUID()
         startTask?.cancel()
@@ -169,7 +178,7 @@ final class RecordingController: ObservableObject {
 
     private func beginClock() {
         startedAt = Date()
-        startedUptime = ProcessInfo.processInfo.systemUptime
+        startedUptime = uptime()
         previousIdleTimerDisabled = UIApplication.shared.isIdleTimerDisabled
         UIApplication.shared.isIdleTimerDisabled = true
     }
@@ -185,10 +194,10 @@ final class RecordingController: ObservableObject {
 
     private func updateElapsed() {
         guard startedAt != nil else { return }
-        elapsed = min(Self.maximumDuration, max(0, ProcessInfo.processInfo.systemUptime - startedUptime))
+        elapsed = min(Self.maximumDuration, max(0, uptime() - startedUptime))
     }
 
-    private func tick() {
+    func tick() {
         guard state == .recording else { return }
         updateElapsed()
         if elapsed >= Self.maximumDuration {

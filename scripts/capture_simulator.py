@@ -68,7 +68,7 @@ def png_metadata(path: Path) -> dict:
     }
 
 
-def capture(app: Path, output: Path) -> None:
+def capture(app: Path, output: Path, requested_device: str | None = None) -> None:
     app = app.resolve()
     output = output.resolve()
     if not app.is_dir():
@@ -80,6 +80,11 @@ def capture(app: Path, output: Path) -> None:
 
     sdk_version = run('xcrun', '--sdk', 'iphonesimulator', '--show-sdk-version')
     inventory = json.loads(run('xcrun', 'simctl', 'list', 'devices', 'available', '-j'))
+    if requested_device:
+        inventory['devices'] = {
+            runtime: [device for device in devices if device['udid'] == requested_device]
+            for runtime, devices in inventory['devices'].items()
+        }
     runtime, device = choose_device(inventory['devices'], sdk_version)
     device_id = device['udid']
     was_booted = device['state'] == 'Booted'
@@ -108,6 +113,8 @@ def capture(app: Path, output: Path) -> None:
             ('05-word-detail.png', '-TELOPPER_WORD_DETAIL'),
             ('06-session-words.png', '-TELOPPER_SESSION_WORDS'),
             ('07-session-detail.png', '-TELOPPER_SESSION_DETAIL'),
+            ('08-home-data.png', '-TELOPPER_HOME_DATA'),
+            ('09-recording-options.png', '-TELOPPER_OPTIONS'),
         )
         for filename, route_argument in screens:
             arguments = ['xcrun', 'simctl', 'launch', '--terminate-running-process',
@@ -125,6 +132,7 @@ def capture(app: Path, output: Path) -> None:
             entry['usesSampleConversation'] = route_argument in {
                 '-TELOPPER_DEMO', '-TELOPPER_ENCYCLOPEDIA', '-TELOPPER_WORD_DETAIL',
                 '-TELOPPER_SESSION_WORDS', '-TELOPPER_SESSION_DETAIL',
+                '-TELOPPER_HOME_DATA',
             }
             screenshots.append(entry)
             print(f"Saved {filename}: {entry['width']} x {entry['height']}", flush=True)
@@ -158,9 +166,10 @@ if __name__ == '__main__':
     parser.add_argument('--app', type=Path,
                         default=Path('/tmp/telopper-derived/Build/Products/Debug-iphonesimulator/Telopper.app'))
     parser.add_argument('--output', type=Path, default=ROOT / 'artifacts/screenshots')
+    parser.add_argument('--device', help='Optional available iPhone simulator UDID.')
     options = parser.parse_args()
     try:
-        capture(options.app, options.output)
+        capture(options.app, options.output, options.device)
     except subprocess.CalledProcessError as error:
         print(error.stdout or '', flush=True)
         print(error.stderr or '', flush=True)

@@ -33,7 +33,7 @@ struct ConsentView: View {
                     .buttonStyle(PrimaryButtonStyle())
                     .disabled(!agreed)
                     .opacity(agreed ? 1 : 0.4)
-                    Text("端末内認識に対応するiPhone・iPadが必要です。別のアプリの通話音声は取り込めません。")
+                    Text("端末内認識に対応するiPhoneが必要です。別のアプリの通話音声は取り込めません。")
                         .font(TVTheme.font(12, relativeTo: .caption))
                         .foregroundStyle(TVTheme.secondary)
                 }

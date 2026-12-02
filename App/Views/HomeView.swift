@@ -3,22 +3,21 @@ import TelopperCore
 
 struct HomeView: View {
     @EnvironmentObject private var history: HistoryStore
-    @State private var style: ProgramStyle = .variety
     @State private var showingConsent = false
     @State private var consentCompleted = false
+    @State private var showingOptions = false
+    @State private var startAfterOptions = false
     @State private var recording: RecordingLaunch?
     @State private var previewPage: PreviewPage?
 
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 22) {
+                VStack(alignment: .leading, spacing: 24) {
                     HStack(alignment: .firstTextBaseline) {
                         Text("テロッパー")
-                            .font(.custom("DelaGothicOne-Regular", size: 34, relativeTo: .largeTitle))
-                            .foregroundStyle(TVTheme.pink)
-                            .shadow(color: TVTheme.ink, radius: 0, x: 1.5, y: 2)
-                            .rotationEffect(.degrees(-4))
+                            .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
+                            .rotationEffect(.degrees(-2))
                         Spacer(minLength: 8)
                         Text("日本語")
                             .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
@@ -26,65 +25,14 @@ struct HomeView: View {
                             .background(TVTheme.lime, in: Capsule())
                             .overlay(Capsule().stroke(TVTheme.ink, lineWidth: 2))
                     }
-                    VStack(alignment: .leading, spacing: 9) {
-                        Text("その会話、番組になる。")
-                            .font(TVTheme.displayFont(25, relativeTo: .title))
-                            .fixedSize(horizontal: false, vertical: true)
+                    if history.ignoredFileCount > 0 || history.errorMessage != nil {
+                        Text("一部の履歴を確認できません。ランキングと図鑑は読み込めた会話から集計しています。")
+                            .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
+                        Button("履歴を再読み込み") { history.reload() }
                     }
-                    VStack(alignment: .leading, spacing: 12) {
-                        Text("雰囲気")
-                            .font(TVTheme.displayFont(15, relativeTo: .headline))
-                        ForEach(ProgramStyle.allCases) { item in styleCard(item) }
-                    }
-                    TVPanel {
-                        VStack(alignment: .leading, spacing: 12) {
-                            Text("「最近、サウナにハマってて」")
-                                .font(TVTheme.font(14))
-                                .foregroundStyle(TVTheme.secondary)
-                            HStack {
-                                Text("サウナ")
-                                    .font(TVTheme.displayFont(25, relativeTo: .title2))
-                                    .padding(.horizontal, 14).padding(.vertical, 3)
-                                    .background(TVTheme.lime)
-                                Spacer()
-                                Text("辞書解説").font(TVTheme.font(10, relativeTo: .caption2))
-                            }
-                            Text("※ 高温の室内で体を温める温浴の一種。")
-                                .font(TVTheme.font(13))
-                        }
-                    }
-                    NavigationLink { WordEncyclopediaView() } label: {
-                        TVPanel {
-                            VStack(alignment: .leading, spacing: 14) {
-                                HStack {
-                                    Label("ことば図鑑", systemImage: "book.closed.fill")
-                                        .font(TVTheme.displayFont(20, relativeTo: .title2))
-                                    Spacer()
-                                    Image(systemName: "chevron.right").font(.headline)
-                                }
-                                HStack(alignment: .firstTextBaseline) {
-                                    Text("\(history.encyclopedia.completionPercentage)%")
-                                        .font(TVTheme.number(33, relativeTo: .largeTitle).weight(.bold))
-                                        .foregroundStyle(TVTheme.pink)
-                                    Spacer()
-                                    Text("使用済み \(history.encyclopedia.usedCount) / 登録\(history.encyclopedia.totalCount)語")
-                                        .font(TVTheme.font(12, relativeTo: .caption))
-                                }
-                                ProgressView(value: history.encyclopedia.completionFraction)
-                                    .tint(TVTheme.pink)
-                                Text("会話に出たことばと、そのときの会話。")
-                                    .font(TVTheme.font(12, relativeTo: .caption))
-                                    .foregroundStyle(TVTheme.secondary)
-                                if history.ignoredFileCount > 0 || history.errorMessage != nil {
-                                    Text("一部の履歴を確認できません。図鑑で詳細を確認してください。")
-                                        .font(TVTheme.font(11, relativeTo: .caption))
-                                        .foregroundStyle(TVTheme.pink)
-                                }
-                            }
-                        }
-                        .contentShape(RoundedRectangle(cornerRadius: 22))
-                    }
-                    .buttonStyle(.plain)
+                    previousConversation
+                    ranking
+                    stamp
                 }
                 .padding(22)
                 .frame(maxWidth: 680)
@@ -92,16 +40,17 @@ struct HomeView: View {
             }
             .background(PopBackdrop())
             .safeAreaInset(edge: .bottom, spacing: 0) {
-                VStack(spacing: 10) {
+                VStack(spacing: 8) {
                     Button { showingConsent = true } label: {
                         Label("収録スタート", systemImage: "mic.fill")
                     }
                     .buttonStyle(PrimaryButtonStyle())
-                    Button("デモを見る（マイク不要）") {
-                        recording = RecordingLaunch(style: style, isDemo: true)
+                    Button { showingOptions = true } label: {
+                        Label("収録オプション", systemImage: "slider.horizontal.3")
+                            .font(TVTheme.font(12).weight(.bold))
+                            .frame(minHeight: 44)
                     }
-                    .font(TVTheme.font(12))
-                    Text("音声保存なし · 端末内認識 · 1回10分まで")
+                    Text("1回の会話は10分まで · 音声保存なし")
                         .font(TVTheme.font(10, relativeTo: .caption2))
                         .foregroundStyle(TVTheme.secondary)
                 }
@@ -122,7 +71,7 @@ struct HomeView: View {
             .sheet(isPresented: $showingConsent, onDismiss: {
                 if consentCompleted {
                     consentCompleted = false
-                    recording = RecordingLaunch(style: style, isDemo: false)
+                    recording = RecordingLaunch(isDemo: false)
                 }
             }) {
                 ConsentView {
@@ -130,15 +79,21 @@ struct HomeView: View {
                     showingConsent = false
                 }
             }
+            .sheet(isPresented: $showingOptions, onDismiss: {
+                if startAfterOptions {
+                    startAfterOptions = false
+                    showingConsent = true
+                }
+            }) {
+                RecordingOptionsView {
+                    startAfterOptions = true
+                    showingOptions = false
+                }
+            }
             .sheet(item: $previewPage) { page in
                 NavigationStack {
                     previewDestination(page)
-                        .safeAreaInset(edge: .top) {
-                            Text("プレビュー用のサンプル履歴")
-                                .font(TVTheme.font(10, relativeTo: .caption2))
-                                .frame(maxWidth: .infinity).padding(6)
-                                .background(TVTheme.lime)
-                        }
+                        .safeAreaInset(edge: .top) { sampleBanner }
                         .toolbar {
                             ToolbarItem(placement: .confirmationAction) {
                                 Button("閉じる") { previewPage = nil }
@@ -147,16 +102,24 @@ struct HomeView: View {
                 }
             }
             .fullScreenCover(item: $recording) { launch in
-                StudioView(style: launch.style, isDemo: launch.isDemo)
+                StudioView(style: .variety, isDemo: launch.isDemo)
             }
+            .safeAreaInset(edge: .top) {
+                #if DEBUG
+                if ProcessInfo.processInfo.arguments.contains("-TELOPPER_HOME_DATA") { sampleBanner }
+                #endif
+            }
+            .onAppear { history.reload() }
             .task {
                 #if DEBUG
                 let arguments = ProcessInfo.processInfo.arguments
                 if arguments.contains("-SCREENSHOT_MODE") {
                     if arguments.contains("-TELOPPER_DEMO") {
-                        recording = RecordingLaunch(style: .variety, isDemo: true)
+                        recording = RecordingLaunch(isDemo: true)
                     } else if arguments.contains("-TELOPPER_CONSENT") {
                         showingConsent = true
+                    } else if arguments.contains("-TELOPPER_OPTIONS") {
+                        showingOptions = true
                     } else if arguments.contains("-TELOPPER_ENCYCLOPEDIA") {
                         previewPage = .encyclopedia
                     } else if arguments.contains("-TELOPPER_WORD_DETAIL") {
@@ -173,6 +136,131 @@ struct HomeView: View {
         .foregroundStyle(TVTheme.ink)
     }
 
+    private var previousConversation: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            sectionHeading("前回の会話", symbol: "clock.arrow.circlepath")
+            if let session = history.sessions.first {
+                NavigationLink { SessionDetailView(session: session) } label: {
+                    TVPanel {
+                        VStack(alignment: .leading, spacing: 10) {
+                            Text(session.startedAt.formatted(date: .abbreviated, time: .shortened))
+                                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                            Text(session.title)
+                                .font(TVTheme.font(18, relativeTo: .headline).weight(.bold))
+                                .lineLimit(2)
+                            HStack {
+                                Text("\(TVTheme.duration(session.duration)) · テロップ\(session.telops.count)枚")
+                                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                                Spacer()
+                                Image(systemName: "arrow.up.right")
+                            }
+                        }
+                        .frame(maxWidth: .infinity, alignment: .leading)
+                        .contentShape(Rectangle())
+                    }
+                }
+                .buttonStyle(.plain)
+            } else {
+                TVPanel {
+                    VStack(alignment: .leading, spacing: 10) {
+                        Text("まだ会話の履歴はありません")
+                            .font(TVTheme.font(16, relativeTo: .headline).weight(.bold))
+                        Text("収録した会話を、ここから振り返れます。")
+                            .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                    }
+                }
+            }
+        }
+    }
+
+    private var ranking: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            sectionHeading("よく出ることば TOP10", symbol: "chart.bar.fill")
+            TVPanel {
+                VStack(spacing: 0) {
+                    ForEach(0..<10) { index in
+                        if index < history.wordRanking.count {
+                            let word = history.wordRanking[index]
+                            NavigationLink { WordDetailView(term: word.term) } label: {
+                                rankingRow(index: index, word: word)
+                            }
+                            .buttonStyle(.plain)
+                        } else {
+                            rankingRow(index: index, word: nil)
+                        }
+                        if index < 9 { Divider().overlay(TVTheme.ink.opacity(0.08)) }
+                    }
+                }
+            }
+            Text("保存した会話全体の字幕に出た登録語を、登場回数で集計しています。")
+                .font(TVTheme.font(11, relativeTo: .caption))
+                .foregroundStyle(TVTheme.secondary)
+        }
+    }
+
+    private func rankingRow(index: Int, word: WordFrequency?) -> some View {
+        HStack(spacing: 14) {
+            Text("\(index + 1)")
+                .font(TVTheme.number(15, relativeTo: .headline).weight(.bold))
+                .frame(width: 32, height: 32)
+                .background(index < 3 ? TVTheme.lime : TVTheme.background, in: Circle())
+            Text(word?.term.term ?? "-")
+                .font(TVTheme.font(15).weight(.bold))
+                .frame(maxWidth: .infinity, alignment: .leading)
+            Text(word.map { "\($0.count)回" } ?? "-")
+                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+        }
+        .padding(.vertical, 10)
+        .contentShape(Rectangle())
+        .accessibilityElement(children: .combine)
+        .accessibilityLabel(word.map { "\(index + 1)位、\($0.term.term)、\($0.count)回" } ?? "\(index + 1)位、データなし")
+    }
+
+    private var stamp: some View {
+        let encyclopedia = history.encyclopedia
+        let current = VocabularyStamp(completionPercentage: encyclopedia.completionPercentage)
+        return VStack(alignment: .leading, spacing: 12) {
+            sectionHeading("語彙力スタンプ", symbol: "seal.fill")
+            NavigationLink { WordEncyclopediaView() } label: {
+                TVPanel {
+                    VStack(alignment: .leading, spacing: 16) {
+                        Image(systemName: current == .starting ? "seal" : "seal.fill")
+                            .font(.system(size: 54)).foregroundStyle(TVTheme.pink)
+                            .accessibilityHidden(true)
+                        Text(current.title)
+                            .font(TVTheme.displayFont(23, relativeTo: .title2))
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text("ことば図鑑 \(encyclopedia.completionPercentage)% · \(encyclopedia.usedCount) / \(encyclopedia.totalCount)語")
+                            .font(TVTheme.font(13).weight(.bold))
+                        ProgressView(value: encyclopedia.completionFraction).tint(TVTheme.pink)
+                        if let next = current.next {
+                            Text("次は「\(next.title)」 · 図鑑\(next.rawValue)%から")
+                                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                        }
+                        Label("ことば図鑑を見る", systemImage: "arrow.up.right")
+                            .font(TVTheme.font(13).weight(.bold))
+                    }
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .contentShape(Rectangle())
+                }
+            }
+            .buttonStyle(.plain)
+            Text("ことば図鑑の達成率で変わるスタンプです。")
+                .font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
+        }
+    }
+
+    private func sectionHeading(_ title: String, symbol: String) -> some View {
+        Label(title, systemImage: symbol)
+            .font(TVTheme.displayFont(17, relativeTo: .headline))
+    }
+
+    private var sampleBanner: some View {
+        Text("プレビュー用のサンプル履歴")
+            .font(TVTheme.font(10, relativeTo: .caption2))
+            .frame(maxWidth: .infinity).padding(6).background(TVTheme.lime)
+    }
+
     @ViewBuilder
     private func previewDestination(_ page: PreviewPage) -> some View {
         #if DEBUG
@@ -186,39 +274,10 @@ struct HomeView: View {
         EmptyView()
         #endif
     }
-
-    private func styleCard(_ item: ProgramStyle) -> some View {
-        Button { style = item } label: {
-            HStack(spacing: 14) {
-                Image(systemName: item == .variety ? "sparkles.tv" : "text.bubble")
-                    .font(.title2)
-                    .frame(width: 42, height: 44)
-                    .background(item == .variety ? TVTheme.lime : TVTheme.background,
-                                in: RoundedRectangle(cornerRadius: 12))
-                VStack(alignment: .leading, spacing: 4) {
-                    Text(item.title).font(TVTheme.displayFont(16, relativeTo: .headline))
-                    Text(item == .variety ? "大きな文字で、にぎやかに。" : "すっきり読める、落ち着いた解説。")
-                        .font(TVTheme.font(11, relativeTo: .caption))
-                        .foregroundStyle(TVTheme.secondary)
-                }
-                Spacer(minLength: 0)
-                Image(systemName: style == item ? "checkmark.circle.fill" : "circle")
-                    .foregroundStyle(style == item ? TVTheme.pink : TVTheme.secondary)
-            }
-            .padding(14)
-            .frame(maxWidth: .infinity, alignment: .leading)
-            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 18))
-            .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink, lineWidth: style == item ? 3 : 1.5))
-            .contentShape(RoundedRectangle(cornerRadius: 18))
-        }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(style == item ? .isSelected : [])
-    }
 }
 
 private struct RecordingLaunch: Identifiable {
     let id = UUID()
-    let style: ProgramStyle
     let isDemo: Bool
 }
 

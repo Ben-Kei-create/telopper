@@ -132,7 +132,7 @@ def validate():
     for filename in info.get('UIAppFonts', []):
         matches = list((ROOT / 'App').rglob(filename))
         require(len(matches) == 1, f'Font missing or ambiguous: {filename}')
-    require(set(info.get('UIAppFonts', [])) == {'NotoSansJP.ttf', 'NotoSansJPBlack.ttf', 'Inter.ttf', 'DelaGothicOne-Regular.ttf'},
+    require(set(info.get('UIAppFonts', [])) == {'NotoSansJP.ttf', 'NotoSansJPBlack.ttf', 'Inter.ttf'},
             'Expected bundled Japanese body/display and Latin fonts')
     for path in (ROOT / 'App/Assets.xcassets').rglob('Contents.json'):
         json.loads(path.read_text())

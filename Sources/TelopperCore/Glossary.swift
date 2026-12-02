@@ -32,7 +32,31 @@ public struct GlossaryCatalog: Sendable {
         }
     }
 
+    /// Count saved-caption mentions, merging overlapping aliases of the same word.
+    public func occurrenceCount(of term: GlossaryTerm, in text: String) -> Int {
+        let normalized = text.precomposedStringWithCompatibilityMapping.lowercased()
+        let ranges = ([term.term] + term.aliases).flatMap { spelling in
+            matchingRanges(spelling.precomposedStringWithCompatibilityMapping.lowercased(), in: normalized)
+        }.sorted {
+            if $0.lowerBound != $1.lowerBound { return $0.lowerBound < $1.lowerBound }
+            return $0.upperBound > $1.upperBound
+        }
+        var end = normalized.startIndex
+        var count = 0
+        for range in ranges where range.lowerBound >= end {
+            count += 1
+            end = range.upperBound
+        }
+        return count
+    }
+
     private func matches(_ needle: String, in text: String) -> Bool {
+        !matchingRanges(needle, in: text).isEmpty
+    }
+
+    private func matchingRanges(_ needle: String, in text: String) -> [Range<String.Index>] {
+        guard !needle.isEmpty else { return [] }
+        var ranges: [Range<String.Index>] = []
         var searchStart = text.startIndex
         while searchStart < text.endIndex,
               let range = text.range(of: needle, range: searchStart..<text.endIndex) {
@@ -46,11 +70,11 @@ public struct GlossaryCatalog: Sendable {
             if (!katakana || (!isKatakana(before) && !isKatakana(after))) &&
                 (!latin || (!isLatinWord(before) && !isLatinWord(after))) &&
                 (!singleKanji || (!isKanji(before) && !isKanji(after))) {
-                return true
+                ranges.append(range)
             }
             searchStart = range.upperBound
         }
-        return false
+        return ranges
     }
 
     private func isKatakana(_ character: Character?) -> Bool {

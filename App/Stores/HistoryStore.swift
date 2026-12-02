@@ -8,6 +8,7 @@ final class HistoryStore: ObservableObject {
     @Published var errorMessage: String?
     @Published private(set) var ignoredFileCount = 0
     @Published private(set) var encyclopedia = WordEncyclopedia(sessions: [])
+    @Published private(set) var wordRanking: [WordFrequency] = []
     private var repository: SessionRepository?
     private var isPreview = false
 
@@ -15,7 +16,7 @@ final class HistoryStore: ObservableObject {
         if let previewSessions {
             isPreview = true
             sessions = previewSessions.sorted { $0.startedAt > $1.startedAt }
-            encyclopedia = WordEncyclopedia(sessions: sessions)
+            updateInsights()
             return
         }
         do {
@@ -31,7 +32,7 @@ final class HistoryStore: ObservableObject {
     static func makeForLaunch() -> HistoryStore {
         #if DEBUG
         let arguments = ProcessInfo.processInfo.arguments
-        let previewRoutes = ["-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
+        let previewRoutes = ["-TELOPPER_HOME_DATA", "-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
                              "-TELOPPER_SESSION_WORDS", "-TELOPPER_SESSION_DETAIL"]
         if arguments.contains("-SCREENSHOT_MODE"), previewRoutes.contains(where: arguments.contains) {
             return HistoryStore(previewSessions: PreviewFixtures.sessions)
@@ -45,7 +46,7 @@ final class HistoryStore: ObservableObject {
         do {
             let result = try repository.list()
             sessions = result.sessions
-            encyclopedia = WordEncyclopedia(sessions: sessions)
+            updateInsights()
             ignoredFileCount = result.ignoredFileCount
             errorMessage = nil
         } catch {
@@ -59,7 +60,7 @@ final class HistoryStore: ObservableObject {
             sessions.removeAll { $0.id == session.id }
             sessions.append(session)
             sessions.sort { $0.startedAt > $1.startedAt }
-            encyclopedia = WordEncyclopedia(sessions: sessions)
+            updateInsights()
             return true
         }
         guard let repository else {
@@ -79,7 +80,7 @@ final class HistoryStore: ObservableObject {
     func delete(_ session: RecordingSession) {
         if isPreview {
             sessions.removeAll { $0.id == session.id }
-            encyclopedia = WordEncyclopedia(sessions: sessions)
+            updateInsights()
             return
         }
         guard let repository else { return }
@@ -90,4 +91,9 @@ final class HistoryStore: ObservableObject {
             errorMessage = "履歴を削除できませんでした。もう一度お試しください。"
         }
     }
+    private func updateInsights() {
+        encyclopedia = WordEncyclopedia(sessions: sessions)
+        wordRanking = WordFrequency.topTen(in: sessions)
+    }
+
 }

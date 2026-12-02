@@ -11,10 +11,12 @@ struct StudioView: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @EnvironmentObject private var history: HistoryStore
     @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
+    @AppStorage("showRemainingTime") private var showRemainingTime = true
     @StateObject private var controller = RecordingController()
     @State private var confirmingDiscard = false
     @State private var showingSavedSession = false
     @State private var showingEncyclopedia = false
+    @State private var showingOptions = false
 
     private var saved: Bool { controller.saved }
 
@@ -42,12 +44,19 @@ struct StudioView: View {
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { controller.stop() }
         }
+        .onChange(of: telopHapticsEnabled) { _, enabled in
+            controller.updateHapticsEnabled(enabled)
+        }
+        .onChange(of: controller.state) { _, state in
+            if state == .finished || state == .failed { showingOptions = false }
+        }
         .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
             guard telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
                   current.contains(where: { !previous.contains($0) }) else { return }
             UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
         .onDisappear { controller.stop() }
+        .sheet(isPresented: $showingOptions) { RecordingOptionsView() }
         .alert("保存せずに戻りますか？", isPresented: $confirmingDiscard) {
             Button("保存を再試行") { controller.retrySave() }
             Button("保存せずに戻る", role: .destructive) { dismiss() }
@@ -115,13 +124,15 @@ struct StudioView: View {
                         .fixedSize(horizontal: false, vertical: true)
                 }
                 Spacer(minLength: 0)
-                Image(systemName: "text.bubble.fill")
-                    .font(.system(size: 28, weight: .black))
-                    .padding(12)
-                    .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 17))
-                    .overlay(RoundedRectangle(cornerRadius: 17).stroke(TVTheme.ink, lineWidth: 3))
-                    .rotationEffect(.degrees(reduceMotion ? 0 : 6))
-                    .accessibilityHidden(true)
+                Button { showingOptions = true } label: {
+                    Image(systemName: "gearshape.fill")
+                        .font(.system(size: 24, weight: .bold))
+                        .frame(width: 48, height: 48)
+                        .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 15))
+                        .overlay(RoundedRectangle(cornerRadius: 15).stroke(TVTheme.ink, lineWidth: 2))
+                }
+                .buttonStyle(.plain)
+                .accessibilityLabel("収録オプションを開く")
             }
             ViewThatFits(in: .horizontal) {
                 HStack(spacing: 10) {
@@ -154,28 +165,27 @@ struct StudioView: View {
     }
 
     private var elapsedTime: some View {
-        Text(TVTheme.duration(controller.elapsed))
-            .font(TVTheme.number(18, relativeTo: .title3).weight(.bold))
+        HStack(spacing: 8) {
+            if showRemainingTime {
+                Text("残り \(TVTheme.duration(Double(controller.remainingSeconds)))")
+                    .font(TVTheme.number(16, relativeTo: .headline).weight(.bold))
+            }
+            Button { showRemainingTime.toggle() } label: {
+                Image(systemName: showRemainingTime ? "eye.slash" : "timer")
+                    .font(.system(size: 18, weight: .bold))
+                    .frame(width: 44, height: 44)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(showRemainingTime ? "残り時間を非表示にする" : "残り時間を表示する")
+        }
             .padding(.horizontal, 12)
-            .padding(.vertical, 7)
             .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 10))
             .overlay(RoundedRectangle(cornerRadius: 10).stroke(TVTheme.ink, lineWidth: 2))
-            .accessibilityLabel("経過時間 \(Int(controller.elapsed))秒")
     }
 
     private var telopContent: some View {
         VStack(alignment: .leading, spacing: 18) {
-            ViewThatFits(in: .horizontal) {
-                HStack(spacing: 8) {
-                    styleLabel
-                    Spacer(minLength: 0)
-                    dictionaryLabel
-                }
-                VStack(alignment: .leading, spacing: 8) {
-                    styleLabel
-                    dictionaryLabel
-                }
-            }
+            dictionaryLabel
             if controller.activeTelops.isEmpty {
                 waitingForSpeech
             } else {
@@ -197,15 +207,6 @@ struct StudioView: View {
         .frame(maxWidth: 760)
         .frame(maxWidth: .infinity)
         .animation(reduceMotion ? nil : .spring(response: 0.32, dampingFraction: 0.64), value: controller.activeTelops.map(\.id))
-    }
-
-    private var styleLabel: some View {
-        Text(style.title)
-            .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
-            .padding(.horizontal, 10)
-            .padding(.vertical, 6)
-            .background(TVTheme.panel, in: Capsule())
-            .overlay(Capsule().stroke(TVTheme.ink, lineWidth: 2))
     }
 
     private var dictionaryLabel: some View {
@@ -417,8 +418,6 @@ struct StudioView: View {
                 Link("端末の設定を開く", destination: URL(string: "app-settings:")!)
                     .font(TVTheme.font(15).weight(.bold))
                 Button("ホームに戻る") { returnHome() }.buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
-                Text("マイク不要のデモは、ホームから試せます。")
-                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
             }
             .padding(24).frame(maxWidth: 640).frame(maxWidth: .infinity)
         }
