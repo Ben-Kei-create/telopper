@@ -1,0 +1,52 @@
+import SwiftUI
+
+struct ConsentView: View {
+    @Environment(\.dismiss) private var dismiss
+    @State private var agreed = false
+    let onAgree: () -> Void
+
+    var body: some View {
+        NavigationStack {
+            ScrollView {
+                VStack(alignment: .leading, spacing: 24) {
+                    Image(systemName: "person.2.wave.2.fill")
+                        .font(.system(size: 42)).foregroundStyle(TVTheme.lime)
+                    Text("この画面を、\n全員に見せてください。")
+                        .font(TVTheme.font(27, relativeTo: .title).weight(.bold))
+                    Text("この会話に字幕と解説テロップをつけます。")
+                        .font(TVTheme.font(17, relativeTo: .headline))
+                    TVPanel {
+                        VStack(alignment: .leading, spacing: 18) {
+                            Label("音声は端末内で認識し、保存しません。", systemImage: "mic.badge.xmark")
+                            Label("字幕とテロップは、この端末の履歴に残ります。履歴はあとから削除できます。", systemImage: "text.book.closed")
+                            Label("周りの人の声も拾うことがあります。同意のない場所では始めないでください。", systemImage: "person.2")
+                        }
+                        .font(TVTheme.font(14))
+                        .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Toggle("参加者全員に説明し、同意を得ました", isOn: $agreed)
+                        .font(TVTheme.font(15))
+                    Button(action: onAgree) {
+                        Label("同意して収録を始める", systemImage: "mic.fill")
+                    }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .disabled(!agreed)
+                    .opacity(agreed ? 1 : 0.4)
+                    Text("端末内認識に対応するiPhone・iPadが必要です。別のアプリの通話音声は取り込めません。")
+                        .font(TVTheme.font(12, relativeTo: .caption))
+                        .foregroundStyle(TVTheme.secondary)
+                }
+                .padding(24)
+                .frame(maxWidth: 640)
+                .frame(maxWidth: .infinity)
+            }
+            .background(TVTheme.background)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("キャンセル") { dismiss() }
+                }
+            }
+        }
+        .interactiveDismissDisabled(agreed)
+    }
+}

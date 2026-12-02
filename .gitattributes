@@ -1,0 +1,2 @@
+# Preserve upstream font licenses byte-for-byte, including their original spacing.
+App/Resources/Licenses/* -whitespace

@@ -1,0 +1,28 @@
+# 個人情報・秘密情報は絶対にコミットしない(private/ は作業用の置き場。中身は追跡されない)
+private/*
+!private/*.example.md
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+AuthKey_*
+service-account*.json
+*service_account*.json
+*credentials*.json
+.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+
+# Telopper: Swift / Xcode local build artifacts
+.build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+*.xcarchive
+*.ipa

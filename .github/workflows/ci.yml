@@ -1,0 +1,26 @@
+name: Swift checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core-and-ios:
+    runs-on: macos-26
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show toolchain
+        run: xcodebuild -version && swift --version
+      - name: Validate project structure
+        run: python3 scripts/validate_project.py
+      - name: Test core logic
+        run: swift test
+      - name: Build iOS app for simulator
+        run: >-
+          xcodebuild -project Telopper.xcodeproj -scheme Telopper
+          -configuration Debug -destination 'generic/platform=iOS Simulator'
+          -derivedDataPath /tmp/telopper-derived CODE_SIGNING_ALLOWED=NO build

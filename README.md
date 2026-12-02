@@ -1,0 +1,52 @@
+# テロッパー / Telopper
+
+その会話、番組になる。日本語の会話を端末内で字幕にし、登録語の辞書解説をテレビ番組風に表示するiOS試作です。
+
+## 実装した範囲
+
+- 情報番組・バラエティの2スタイル、参加者全員への同意画面、収録中バッジ
+- 日本語の端末内音声認識。音声保存・外部送信なし。非対応端末では収録を開始しない
+- 46語の端末内辞書から即時解説。最大2枚、8秒表示、同じ語の再表示抑制、1回60枚上限
+- 字幕とテロップの時系列履歴、端末内保存、会話ごとの削除
+- マイク不要・履歴を残さないデモ。1回の実収録は最大10分
+
+生成AI、動画書き出し、話者識別、ランキング、単語帳、英語、課金はまだ実装していません。解説は「辞書解説」と表示します。他アプリの通話音声を取り込む機能もありません。
+
+## Mac / Xcodeで開く
+
+Xcode 26以上、iOS 17以上。日本語の端末内音声認識に対応する実機で収録を確認してください。シミュレータではまずデモを使えます。
+
+```sh
+git clone https://github.com/Ben-Kei-create/telopper.git
+cd telopper
+./scripts/install_hooks.sh
+open Telopper.xcodeproj
+```
+
+scheme `Telopper` を選びます。実機で動かすときはSigning & CapabilitiesのTeamとBundle Identifierを自分のものに変更してください（現在は仮の `com.example.telopper`）。別途Xcodeでフォルダやプロジェクトを新規作成する必要はありません。
+
+既存プロジェクトへ後から取り込む場合は [Xcode取り込み手順](docs/xcode_integration.md) を参照してください。設計の正本は [docs/design_brief.md](docs/design_brief.md) です。
+
+## 構成
+
+```text
+App/                     SwiftUI画面・音声認識・収録制御・フォント
+Sources/TelopperCore/     モデル・辞書・テロップ制御・JSON保存
+Tests/TelopperCoreTests/  共通処理のテスト
+Telopper.xcodeproj/       そのまま開けるiOSプロジェクト
+docs/                    仕様・調査・確認結果・引き継ぎ
+```
+
+## 確認
+
+```sh
+swift test
+python3 scripts/validate_project.py
+xcodebuild -project Telopper.xcodeproj -scheme Telopper \
+  -configuration Debug -destination 'generic/platform=iOS Simulator' \
+  CODE_SIGNING_ALLOWED=NO build
+```
+
+GitHub Actionsでも共通テストとiOSシミュレータ向けビルドを実行します。Linux環境では共通処理の21テストと構造・Swift構文を確認しています。実機マイク、画面表示、認識の遅延は未確認です。検証の区別と実機チェックリストは [docs/verification.md](docs/verification.md) に記録しています。
+
+開発規約は `dev_format` の `4feffccbcbd6cbace0a12c0e585b0ccf636b9512` をApple / SwiftUI向けに導入しました。取り込んだ規約の雛形にある将来の機能・公開作業は、このアプリの実装済み機能を示すものではありません。
