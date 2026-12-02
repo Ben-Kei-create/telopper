@@ -1,0 +1,141 @@
+{
+  "capturedAtUTC": "2026-12-02T17:33:51.223991+00:00",
+  "commit": "7d1ff9334e96dc692f4c8b43a67feb6119c95e45",
+  "repository": "Ben-Kei-create/telopper",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "sdkVersion": "27.2",
+  "device": {
+    "name": "iPhone 17e",
+    "udid": "8C6FB49A-DFE0-46FF-B9FA-7E8DC63E7E87",
+    "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2"
+  },
+  "bundleIdentifier": "com.example.telopper",
+  "nativeScreenshots": true,
+  "captureTool": "xcrun simctl io screenshot",
+  "imagesModified": false,
+  "microphoneUsed": false,
+  "audioRecognitionTested": false,
+  "note": "Debug build of the actual SwiftUI app. Demo and encyclopedia/history preview routes use clearly identified sample conversations in memory, without microphone or persisted history changes. These are implementation previews, not App Store submission images.",
+  "screenshots": [
+    {
+      "file": "01-home.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "d53f8f665b4e09da1b68fe6b80ea8c42023f4b86fdb8c13102eca3806f1095b0",
+      "launchArguments": [
+        "-SCREENSHOT_MODE"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "02-consent.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "7bc17e4dbb22e752477b0eb1fb681cebf9fc62361ef0770e2dab3578ee320032",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CONSENT"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "03-demo.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "ea128ca6825fa4c30a973e5241836118f97362308e32aff541e5ecb917429d92",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_DEMO"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "04-encyclopedia.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "805dea67ace861e6b0144ecff0ea20a4176b1d64d04c2c3b6808bd34da9aca6e",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_ENCYCLOPEDIA"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "05-word-detail.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "e46cddfc90303c89d9a146e3a5bbe57b67c739d30493a2e6261a2d7b889ba2ab",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_WORD_DETAIL"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "06-session-words.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "e97dd17000a135c832903dae64e434f4e97ec8f7dccfb6ac5bed790eef5e64a3",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_WORDS"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "07-session-detail.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "77379bddc2a8532ce7e1807707290d31cbc07466eaee09636609c871caed5f32",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_DETAIL"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "08-home-data.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "aed603144141b6e625ef064d8fe7bcd23c75f351711d4f4e5ca6ebc76af53e53",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_HOME_DATA"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "09-recording-options.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "34fc593fa56d73ee83820019c54c7e18f1e5466bc470f1e4d782c36d875fb8a9",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_OPTIONS"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "10-word-suggestion.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "a3f1a6085706f849dcd1730a0f7811925c82b827ce4774db9c65357f52259009",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SUGGESTION"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "11-challenge.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "bd75a578e3fc4ee6129c05fb9bd9255c80667fd7c0907e91f9055ccc422f7e87",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CHALLENGE_DEMO"
+      ],
+      "usesSampleConversation": true
+    }
+  ]
+}

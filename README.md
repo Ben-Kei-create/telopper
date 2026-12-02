@@ -26,9 +26,9 @@
 
 ## 実際の画面
 
-ホームを再構成したiPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
+チャレンジ・明るさ・単語提案を含むiPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
 
-[ホーム](docs/previews/2026-12-03-dashboard/01-home.png) · [同意画面](docs/previews/2026-12-03-dashboard/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03-dashboard/03-demo.png) · [データありのホーム](docs/previews/2026-12-03-dashboard/08-home-data.png) · [収録オプション](docs/previews/2026-12-03-dashboard/09-recording-options.png) · [図鑑](docs/previews/2026-12-03-dashboard/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03-dashboard/05-word-detail.png)
+[チャレンジ](docs/previews/2026-12-03-challenge/11-challenge.png) · [ことば提案](docs/previews/2026-12-03-challenge/10-word-suggestion.png) · [会話タイトル](docs/previews/2026-12-03-challenge/07-session-detail.png) · [ホーム](docs/previews/2026-12-03-challenge/01-home.png) · [同意画面](docs/previews/2026-12-03-challenge/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03-challenge/03-demo.png) · [データありのホーム](docs/previews/2026-12-03-challenge/08-home-data.png) · [収録オプション](docs/previews/2026-12-03-challenge/09-recording-options.png) · [図鑑](docs/previews/2026-12-03-challenge/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03-challenge/05-word-detail.png)
 
 デモはサンプルの文章を使用しています。実音声の認識精度は別途確認が必要です。[撮影条件と確認範囲](docs/previews/README.md)
 
