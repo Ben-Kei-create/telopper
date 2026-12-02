@@ -1,10 +1,13 @@
 import SwiftUI
 
 struct RecordingOptionsView: View {
+    var isRecording = false
     var onStart: (() -> Void)? = nil
     @Environment(\.dismiss) private var dismiss
     @AppStorage("telopHapticsEnabled") private var hapticsEnabled = false
     @AppStorage("showRemainingTime") private var showRemainingTime = true
+    @AppStorage("includeKnownWords") private var includeKnownWords = true
+    @AppStorage("challengeEnabled") private var challengeEnabled = false
 
     var body: some View {
         NavigationStack {
@@ -12,6 +15,21 @@ struct RecordingOptionsView: View {
                 VStack(alignment: .leading, spacing: 22) {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 20) {
+                            if !isRecording {
+                                Toggle("チャレンジモード", isOn: $challengeEnabled)
+                                Text("図鑑に未登場のことばを1語ずつお題に。会話で使うと解説と次のお題が出ます。1回最大15語です。")
+                                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                                Divider()
+                                Toggle("図鑑に登場済みのことばも表示", isOn: $includeKnownWords)
+                                    .disabled(challengeEnabled)
+                                Text("会話相手が変わるときも、同じことばの解説を楽しめます。オフにすると未登場のことばだけを表示します。")
+                                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                                if challengeEnabled {
+                                    Text("チャレンジ中は、未登場のことばだけが対象です。")
+                                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
+                                }
+                                Divider()
+                            }
                             Toggle("残り時間を表示", isOn: $showRemainingTime)
                             Divider()
                             Toggle("テロップが出たときに振動", isOn: $hapticsEnabled)

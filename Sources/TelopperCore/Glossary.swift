@@ -5,11 +5,17 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
     public var term: String
     public var explanation: String
     public var aliases: [String]
+    public var metadata: GlossaryMetadata?
 
-    public init(term: String, explanation: String, aliases: [String] = []) {
+    public var category: WordCategory { metadata?.category ?? .everyday }
+    public var tags: [WordTag] { metadata?.tags ?? [.standard] }
+    public var era: WordEra { metadata?.era ?? .unspecified }
+
+    public init(term: String, explanation: String, aliases: [String] = [], metadata: GlossaryMetadata? = nil) {
         self.term = term
         self.explanation = explanation
         self.aliases = aliases
+        self.metadata = metadata
     }
 }
 
@@ -97,7 +103,7 @@ public struct GlossaryCatalog: Sendable {
     }
 
     /// Original short descriptions, intentionally limited to non-person concepts.
-    public static let defaultTerms: [GlossaryTerm] = [
+    public static let defaultTerms: [GlossaryTerm] = ([
         .init(term: "サウナ", explanation: "高温の室内で体を温める温浴の一種。"),
         .init(term: "整う", explanation: "サウナなどの後に感じる心地よい状態。", aliases: ["整った", "ととのう", "ととのった"]),
         .init(term: "エモい", explanation: "懐かしさや感動で心が動くこと。", aliases: ["エモかった"]),
@@ -144,5 +150,5 @@ public struct GlossaryCatalog: Sendable {
         .init(term: "カフェイン", explanation: "コーヒーや茶などに含まれる成分の一つ。"),
         .init(term: "発酵", explanation: "微生物の働きを生かして物質を変化させること。"),
         .init(term: "うま味", explanation: "甘味などと並ぶ、基本的な味の一つ。", aliases: ["旨味", "旨み", "うまみ"])
-    ]
+    ] + expansion).map(categorized)
 }

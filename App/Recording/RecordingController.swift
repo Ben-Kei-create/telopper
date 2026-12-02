@@ -20,6 +20,7 @@ final class RecordingController: ObservableObject {
     @Published private(set) var segments: [TranscriptSegment] = []
     @Published private(set) var session: RecordingSession?
     @Published private(set) var saved = false
+    @Published private(set) var challenge: WordChallenge?
 
     static let maximumDuration: TimeInterval = 600
 
@@ -99,9 +100,15 @@ final class RecordingController: ObservableObject {
     }
 
     func start(style: ProgramStyle, hapticsEnabled: Bool = false,
+               includeKnownWords: Bool = true, knownTerms: Set<String> = [], challengeEnabled: Bool = false,
                persist: @escaping (RecordingSession) -> Bool) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: false)
+        scheduler = TelopScheduler(excludedTerms: includeKnownWords ? [] : knownTerms)
+        if challengeEnabled {
+            challenge = WordChallenge(terms: GlossaryCatalog.defaultTerms.shuffled(), knownTerms: knownTerms)
+            scheduler = TelopScheduler()
+        }
         self.persist = persist
         speech.hapticsEnabled = hapticsEnabled
         state = .preparing
@@ -123,9 +130,10 @@ final class RecordingController: ObservableObject {
     }
 
     /// Plays synthetic text through the exact same scheduler without accessing the microphone.
-    func startDemo(style: ProgramStyle) {
+    func startDemo(style: ProgramStyle, challengeEnabled: Bool = false) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: true)
+        if challengeEnabled { challenge = WordChallenge(terms: GlossaryCatalog.defaultTerms, knownTerms: []) }
         beginClock()
         state = .recording
         startTimer()
@@ -171,6 +179,7 @@ final class RecordingController: ObservableObject {
         activeTelops = []
         errorMessage = nil
         session = nil
+        challenge = nil
         saved = false
         persist = nil
         demoIndex = 0
@@ -225,7 +234,15 @@ final class RecordingController: ObservableObject {
         updateElapsed()
         partialText = text.trimmingCharacters(in: .whitespacesAndNewlines)
         liveCaption = partialText
-        _ = scheduler.process(text: partialText, at: elapsed)
+        if var challenge {
+            if let word = challenge.recognize(in: partialText) {
+                scheduler.clearDisplay()
+                _ = scheduler.process(text: word.term, at: elapsed)
+            }
+            self.challenge = challenge
+        } else {
+            _ = scheduler.process(text: partialText, at: elapsed)
+        }
         refreshTelops()
         if isFinal {
             commitPartial()
@@ -239,6 +256,7 @@ final class RecordingController: ObservableObject {
             segments.append(TranscriptSegment(text: text, startTime: segmentStart, endTime: elapsed))
         }
         partialText = ""
+        challenge?.beginNewHypothesis()
         segmentStart = elapsed
         // A finalized phrase is no longer the active recognition hypothesis.
         _ = scheduler.process(text: "", at: elapsed)

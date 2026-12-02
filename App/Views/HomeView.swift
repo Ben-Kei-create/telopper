@@ -93,7 +93,7 @@ struct HomeView: View {
             .sheet(item: $previewPage) { page in
                 NavigationStack {
                     previewDestination(page)
-                        .safeAreaInset(edge: .top) { sampleBanner }
+                        .safeAreaInset(edge: .top) { if page != .suggestion { sampleBanner } }
                         .toolbar {
                             ToolbarItem(placement: .confirmationAction) {
                                 Button("閉じる") { previewPage = nil }
@@ -114,12 +114,14 @@ struct HomeView: View {
                 #if DEBUG
                 let arguments = ProcessInfo.processInfo.arguments
                 if arguments.contains("-SCREENSHOT_MODE") {
-                    if arguments.contains("-TELOPPER_DEMO") {
+                    if arguments.contains("-TELOPPER_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_DEMO") {
                         recording = RecordingLaunch(isDemo: true)
                     } else if arguments.contains("-TELOPPER_CONSENT") {
                         showingConsent = true
                     } else if arguments.contains("-TELOPPER_OPTIONS") {
                         showingOptions = true
+                    } else if arguments.contains("-TELOPPER_SUGGESTION") {
+                        previewPage = .suggestion
                     } else if arguments.contains("-TELOPPER_ENCYCLOPEDIA") {
                         previewPage = .encyclopedia
                     } else if arguments.contains("-TELOPPER_WORD_DETAIL") {
@@ -269,6 +271,7 @@ struct HomeView: View {
         case .wordDetail: WordDetailView(term: GlossaryCatalog.defaultTerms[0])
         case .sessionWords: WordEncyclopediaView(session: PreviewFixtures.sessions[0])
         case .sessionDetail: SessionDetailView(session: PreviewFixtures.sessions[0])
+        case .suggestion: WordSuggestionView()
         }
         #else
         EmptyView()
@@ -282,6 +285,6 @@ private struct RecordingLaunch: Identifiable {
 }
 
 private enum PreviewPage: String, Identifiable {
-    case encyclopedia, wordDetail, sessionWords, sessionDetail
+    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion
     var id: String { rawValue }
 }

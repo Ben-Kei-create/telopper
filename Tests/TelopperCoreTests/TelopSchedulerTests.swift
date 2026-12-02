@@ -2,6 +2,14 @@ import XCTest
 @testable import TelopperCore
 
 final class TelopSchedulerTests: XCTestCase {
+    func testExcludedKnownWordsDoNotTakeSlotsAndAliasesStaySuppressed() {
+        var scheduler = TelopScheduler(excludedTerms: ["整う"])
+        XCTAssertEqual(scheduler.process(text: "整った。サウナ。", at: 0).map(\.term), ["サウナ"])
+        _ = scheduler.process(text: "", at: 50)
+        XCTAssertTrue(scheduler.process(text: "ととのった。サウナ。", at: 51).isEmpty)
+        var nextRecording = TelopScheduler()
+        XCTAssertEqual(nextRecording.process(text: "整った。サウナ。", at: 0).count, 2)
+    }
     private var catalog: GlossaryCatalog {
         GlossaryCatalog(terms: [
             .init(term: "第一", explanation: "ひとつ目の言葉。"),
@@ -21,7 +29,7 @@ final class TelopSchedulerTests: XCTestCase {
         XCTAssertEqual(scheduler.events.count, 3)
     }
 
-    func testPartialHypothesesDoNotDuplicateEvenAfterCooldown() {
+    func testPartialHypothesesDoNotDuplicateDuringTheRecording() {
         var scheduler = TelopScheduler()
         XCTAssertEqual(scheduler.process(text: "整った", at: 1).count, 1)
         XCTAssertTrue(scheduler.process(text: "整ったね", at: 2).isEmpty)
@@ -29,13 +37,15 @@ final class TelopSchedulerTests: XCTestCase {
         XCTAssertEqual(scheduler.events.count, 1)
     }
 
-    func testRecognitionRevisionHonorsCooldownThenAllowsNewMention() {
-        var scheduler = TelopScheduler(catalog: catalog, cooldown: 45)
+    func testOncePerRecordingAndNewRecordingCanShowTheSameWord() {
+        var scheduler = TelopScheduler(catalog: catalog)
         XCTAssertEqual(scheduler.process(text: "第一", at: 0).count, 1)
         _ = scheduler.process(text: "", at: 9)
         XCTAssertTrue(scheduler.process(text: "第一", at: 10).isEmpty)
         _ = scheduler.process(text: "別の話", at: 44)
-        XCTAssertEqual(scheduler.process(text: "第一", at: 45).count, 1)
+        XCTAssertTrue(scheduler.process(text: "第一", at: 45).isEmpty)
+        var nextRecording = TelopScheduler(catalog: catalog)
+        XCTAssertEqual(nextRecording.process(text: "第一", at: 0).count, 1)
     }
 
     func testRevisedHypothesisCanIntroduceANewWord() {
@@ -86,12 +96,12 @@ final class TelopSchedulerTests: XCTestCase {
         XCTAssertTrue(scheduler.process(text: "第一", at: 61).isEmpty)
     }
 
-    func testHidingTermRemovesEarlierAppearancesFromHistory() throws {
+    func testHiddenTermIsOmittedFromHistoryAndRemainsSuppressed() throws {
         var scheduler = TelopScheduler(catalog: catalog)
-        _ = scheduler.process(text: "第一", at: 0)
-        _ = scheduler.process(text: "", at: 45)
-        let latest = try XCTUnwrap(scheduler.process(text: "第一", at: 46).first)
+        let latest = try XCTUnwrap(scheduler.process(text: "第一", at: 0).first)
         scheduler.hideTerm(eventID: latest.id)
+        _ = scheduler.process(text: "", at: 45)
+        XCTAssertTrue(scheduler.process(text: "第一", at: 46).isEmpty)
         XCTAssertTrue(scheduler.events.isEmpty)
     }
 

@@ -12,7 +12,10 @@ struct StudioView: View {
     @EnvironmentObject private var history: HistoryStore
     @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
     @AppStorage("showRemainingTime") private var showRemainingTime = true
+    @AppStorage("includeKnownWords") private var includeKnownWords = true
+    @AppStorage("challengeEnabled") private var challengeEnabled = false
     @StateObject private var controller = RecordingController()
+    @StateObject private var brightness = ScreenBrightnessController()
     @State private var confirmingDiscard = false
     @State private var showingSavedSession = false
     @State private var showingEncyclopedia = false
@@ -34,29 +37,39 @@ struct StudioView: View {
         .foregroundStyle(TVTheme.ink)
         .background(TVTheme.background.ignoresSafeArea())
         .task {
-            if isDemo { controller.startDemo(style: style) }
+            if isDemo {
+                #if DEBUG
+                controller.startDemo(style: style, challengeEnabled: ProcessInfo.processInfo.arguments.contains("-TELOPPER_CHALLENGE_DEMO"))
+                #else
+                controller.startDemo(style: style)
+                #endif
+            }
             else {
-                controller.start(style: style, hapticsEnabled: telopHapticsEnabled) { [history] session in
+                controller.start(style: style, hapticsEnabled: telopHapticsEnabled,
+                    includeKnownWords: includeKnownWords,
+                    knownTerms: Set(history.encyclopedia.entries.filter(\.isUsed).map(\.id)),
+                    challengeEnabled: challengeEnabled) { [history] session in
                     history.save(session)
                 }
             }
         }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .background { controller.stop() }
+            if phase == .background { controller.stop(); brightness.restore() }
         }
         .onChange(of: telopHapticsEnabled) { _, enabled in
             controller.updateHapticsEnabled(enabled)
         }
         .onChange(of: controller.state) { _, state in
-            if state == .finished || state == .failed { showingOptions = false }
+            if state == .recording { brightness.begin() }
+            if state == .finished || state == .failed { showingOptions = false; brightness.restore() }
         }
         .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
             guard telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
                   current.contains(where: { !previous.contains($0) }) else { return }
             UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
-        .onDisappear { controller.stop() }
-        .sheet(isPresented: $showingOptions) { RecordingOptionsView() }
+        .onDisappear { controller.stop(); brightness.restore() }
+        .sheet(isPresented: $showingOptions) { RecordingOptionsView(isRecording: true) }
         .alert("保存せずに戻りますか？", isPresented: $confirmingDiscard) {
             Button("保存を再試行") { controller.retrySave() }
             Button("保存せずに戻る", role: .destructive) { dismiss() }
@@ -145,6 +158,7 @@ struct StudioView: View {
                     elapsedTime
                 }
             }
+            if let challenge = controller.challenge { challengePrompt(challenge) }
         }
         .padding(.horizontal, 22)
         .padding(.top, 14)
@@ -187,7 +201,13 @@ struct StudioView: View {
         VStack(alignment: .leading, spacing: 18) {
             dictionaryLabel
             if controller.activeTelops.isEmpty {
-                waitingForSpeech
+                if controller.challenge != nil {
+                    Text("使ったお題の解説がここに出ます。")
+                        .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
+                        .padding(.vertical, 12)
+                } else {
+                    waitingForSpeech
+                }
             } else {
                 ForEach(controller.activeTelops) { event in
                     telopCard(event)
@@ -207,6 +227,26 @@ struct StudioView: View {
         .frame(maxWidth: 760)
         .frame(maxWidth: .infinity)
         .animation(reduceMotion ? nil : .spring(response: 0.32, dampingFraction: 0.64), value: controller.activeTelops.map(\.id))
+    }
+
+    private func challengePrompt(_ challenge: WordChallenge) -> some View {
+        TVPanel {
+            VStack(alignment: .leading, spacing: 12) {
+                Label("チャレンジ \(challenge.completed.count) / \(challenge.targets.count)", systemImage: "flag.fill")
+                    .font(TVTheme.font(12).weight(.bold))
+                if let word = challenge.current {
+                    Text("次のことば").font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
+                    Text(word.term).font(TVTheme.displayFont(29, relativeTo: .title))
+                    Text("このことばを会話で使ってみよう。")
+                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                } else {
+                    Text(challenge.isComplete ? "お題をすべてクリア！" : "未登場のことばはありません")
+                        .font(TVTheme.displayFont(21, relativeTo: .title2))
+                    Text("このまま会話を続けられます。")
+                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                }
+            }
+        }
     }
 
     private var dictionaryLabel: some View {
@@ -241,6 +281,16 @@ struct StudioView: View {
 
     private var recordingFooter: some View {
         VStack(spacing: 14) {
+            HStack(spacing: 12) {
+                Image(systemName: "sun.min.fill").accessibilityHidden(true)
+                Slider(value: Binding(get: { brightness.value }, set: { brightness.set($0) }), in: 0...1)
+                    .tint(TVTheme.pink)
+                    .accessibilityLabel("画面の明るさ")
+                    .accessibilityValue("\(Int(brightness.value * 100))パーセント")
+                Image(systemName: "sun.max.fill").accessibilityHidden(true)
+            }
+            .frame(minHeight: 44)
+            .disabled(controller.state != .recording)
             VStack(alignment: .leading, spacing: 9) {
                 Label(isDemo ? "サンプル字幕" : "ただいまの字幕", systemImage: "quote.bubble.fill")
                     .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
@@ -346,6 +396,7 @@ struct StudioView: View {
                     Text("今回はサンプル会話です。ホームの「収録スタート」から、実際の会話で試せます。デモは履歴に残りません。")
                         .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
                 } else if let session = controller.session {
+                    ConversationSummaryCard(session: session)
                     Text(saved ? "字幕とテロップを端末内の履歴に保存しました。" : "履歴をまだ保存できていません。この画面を閉じる前に再試行してください。")
                         .font(TVTheme.font(14)).foregroundStyle(saved ? TVTheme.secondary : TVTheme.ink)
                     if saved {
@@ -386,6 +437,13 @@ struct StudioView: View {
 
     @ViewBuilder
     private var summaryStatistics: some View {
+        if let challenge = controller.challenge {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("チャレンジ").font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
+                Text("\(challenge.completed.count) / \(challenge.targets.count)語")
+                    .font(TVTheme.font(25, relativeTo: .title2).weight(.black))
+            }
+        }
         VStack(alignment: .leading, spacing: 8) {
             Text("収録時間").font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
             Text(TVTheme.duration(controller.elapsed)).font(TVTheme.number(30, relativeTo: .title).weight(.bold))

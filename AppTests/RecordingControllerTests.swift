@@ -184,6 +184,48 @@ final class RecordingControllerTests: XCTestCase {
         XCTAssertEqual(saved?.segments.first?.text, "サウナの話")
         XCTAssertTrue(controller.saved)
     }
+
+    func testKnownWordOptionIsPerRecordingAndSavedTelopsNeverRepeat() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety, includeKnownWords: false, knownTerms: ["サウナ"]) { _ in true }
+        await waitForStart(controller)
+        speech.onUpdate?("サウナで整った。", false)
+        XCTAssertEqual(controller.activeTelops.map(\.term), ["整う"])
+        controller.stop()
+        controller.start(style: .variety, knownTerms: ["サウナ", "整う"]) { _ in true }
+        await waitForStart(controller)
+        speech.onUpdate?("サウナで整った。", true)
+        for _ in 0..<10 { await Task.yield() }
+        speech.onUpdate?("またサウナで整う。", false)
+        controller.stop()
+        XCTAssertEqual(Set(controller.session?.telops.map(\.term) ?? []), ["サウナ", "整う"])
+        XCTAssertEqual(controller.session?.telops.count, 2)
+    }
+
+    func testChallengeShowsOnlyPromptedDefinitionsAndStopsAtFifteen() async throws {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety, knownTerms: ["サウナ"], challengeEnabled: true) { _ in true }
+        await waitForStart(controller)
+        XCTAssertFalse(controller.challenge?.targets.contains { $0.id == "サウナ" } ?? true)
+        speech.onUpdate?("サウナ", false)
+        XCTAssertTrue(controller.activeTelops.isEmpty)
+        for _ in 0..<15 {
+            let target = try XCTUnwrap(controller.challenge?.current)
+            speech.onUpdate?(target.term, true)
+            for _ in 0..<5 { await Task.yield() }
+            XCTAssertEqual(controller.activeTelops.count, 1)
+            XCTAssertEqual(controller.activeTelops.first?.term, target.term)
+        }
+        XCTAssertEqual(controller.challenge?.completed.count, 15)
+        XCTAssertNil(controller.challenge?.current)
+        speech.onUpdate?("サウナ", true)
+        controller.stop()
+        XCTAssertEqual(controller.session?.telops.count, 15)
+        XCTAssertEqual(Set(controller.session?.telops.map(\.term) ?? []).count, 15)
+        XCTAssertEqual(controller.state, .finished)
+    }
 }
 
 @MainActor

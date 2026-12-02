@@ -98,6 +98,7 @@ struct SessionDetailView: View {
                 Text(session.title).font(TVTheme.font(26, relativeTo: .title).weight(.bold))
                 Text("\(session.style.title) / \(TVTheme.duration(session.duration)) / テロップ\(session.telops.count)枚")
                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.accent(for: session.style))
+                ConversationSummaryCard(session: session)
                 TVPanel {
                     VStack(alignment: .leading, spacing: 14) {
                         HStack {

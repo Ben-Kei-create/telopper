@@ -3,25 +3,26 @@ import Foundation
 public struct TelopScheduler: Sendable {
     public private(set) var events: [TelopEvent] = []
     public let displayDuration: TimeInterval
-    public let cooldown: TimeInterval
     public let maxEvents: Int
     private let catalog: GlossaryCatalog
-    private var lastEmitted: [String: TimeInterval] = [:]
+    private var emittedTerms: Set<String> = []
+    private let excludedTerms: Set<String>
     private var previouslyRecognized: Set<String> = []
     private var lastTimestamp: TimeInterval = 0
     private var hiddenTerms: Set<String> = []
     private var emittedCount = 0
+    private var dismissedIDs: Set<UUID> = []
 
-    public init(catalog: GlossaryCatalog = .init(), cooldown: TimeInterval = 45,
+    public init(catalog: GlossaryCatalog = .init(), excludedTerms: Set<String> = [],
                 displayDuration: TimeInterval = 8, maxEvents: Int = 60) {
         self.catalog = catalog
-        self.cooldown = max(0, cooldown.isFinite ? cooldown : 45)
+        self.excludedTerms = excludedTerms
         self.displayDuration = max(0.1, displayDuration.isFinite ? displayDuration : 8)
         self.maxEvents = max(0, maxEvents)
     }
 
     /// Pass the current recognizer hypothesis, rather than concatenating every partial result.
-    /// Terms remaining in a partial hypothesis do not reappear when their cooldown expires.
+    /// Each canonical term is emitted at most once during this recording.
     public mutating func process(text: String, at elapsed: TimeInterval) -> [TelopEvent] {
         guard elapsed.isFinite, elapsed >= lastTimestamp, elapsed >= 0 else { return [] }
         lastTimestamp = elapsed
@@ -34,13 +35,13 @@ public struct TelopScheduler: Sendable {
             guard slots > 0, emittedCount < maxEvents else { break }
             guard !hiddenTerms.contains(candidate.term) else { continue }
             guard !previouslyRecognized.contains(candidate.term) else { continue }
-            if let previous = lastEmitted[candidate.term], elapsed - previous < cooldown { continue }
+            guard !emittedTerms.contains(candidate.term), !excludedTerms.contains(candidate.term) else { continue }
             let event = TelopEvent(term: candidate.term, explanation: candidate.explanation,
                                    startTime: elapsed)
             events.append(event)
             emittedCount += 1
             added.append(event)
-            lastEmitted[candidate.term] = elapsed
+            emittedTerms.insert(candidate.term)
             slots -= 1
         }
         return added
@@ -48,9 +49,12 @@ public struct TelopScheduler: Sendable {
 
     public func activeEvents(at elapsed: TimeInterval) -> [TelopEvent] {
         guard elapsed.isFinite, elapsed >= 0 else { return [] }
-        return events.filter { $0.startTime <= elapsed && elapsed - $0.startTime < displayDuration }
+        return events.filter { !dismissedIDs.contains($0.id) && $0.startTime <= elapsed && elapsed - $0.startTime < displayDuration }
             .suffix(2).map { $0 }
     }
+
+    /// A challenge keeps its latest explanation visible, preserving earlier cards in history.
+    public mutating func clearDisplay() { dismissedIDs.formUnion(events.map(\.id)) }
 
     /// Frees the display slot and omits this term from the session's telop history.
     /// Already emitted cards still count toward the session limit.

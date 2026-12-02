@@ -8,6 +8,9 @@ struct WordEncyclopediaView: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var search = ""
     @State private var filter: WordUsageFilter = .all
+    @State private var category: WordCategory?
+    @State private var wordTag: WordTag?
+    @State private var era: WordEra?
 
     private var globalEncyclopedia: WordEncyclopedia {
         history.encyclopedia
@@ -32,9 +35,12 @@ struct WordEncyclopediaView: View {
         return entries.filter { entry in
             let matchesUsage = filter == .all || (filter == .used ? entry.isUsed : !entry.isUsed)
             let matchesSearch = query.isEmpty ||
-                ([entry.term.term, entry.term.explanation] + entry.term.aliases)
+                ([entry.term.term, entry.term.explanation, entry.term.metadata?.reading ?? ""] + entry.term.aliases)
                     .contains { $0.localizedStandardContains(query) }
-            return matchesUsage && matchesSearch
+            return matchesUsage && matchesSearch &&
+                (category == nil || entry.term.category == category) &&
+                (wordTag.map { entry.term.tags.contains($0) } ?? true) &&
+                (era == nil || entry.term.era == era)
         }
     }
 
@@ -70,6 +76,7 @@ struct WordEncyclopediaView: View {
                     contextCard(session, totalCount: entries.count, usedCount: usedCount)
                 }
                 searchField
+                metadataFilters
                 filterBar(totalCount: entries.count, usedCount: usedCount)
                 HStack {
                     Text(session == nil ? "登録されていることば" : "この会話での使用状況")
@@ -104,6 +111,31 @@ struct WordEncyclopediaView: View {
         .foregroundStyle(TVTheme.ink)
         .navigationTitle(session == nil ? "ことば図鑑" : "この会話のことば")
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                NavigationLink { WordSuggestionView(term: search) } label: {
+                    Label("ことばを提案", systemImage: "plus.bubble")
+                }
+            }
+        }
+    }
+
+    private var metadataFilters: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Picker("分野", selection: $category) {
+                Text("すべての分野").tag(Optional<WordCategory>.none)
+                ForEach(WordCategory.allCases) { Text($0.title).tag(Optional($0)) }
+            }
+            Picker("表現", selection: $wordTag) {
+                Text("すべての表現").tag(Optional<WordTag>.none)
+                ForEach(WordTag.allCases) { Text($0.title).tag(Optional($0)) }
+            }
+            Picker("年代", selection: $era) {
+                Text("すべての年代").tag(Optional<WordEra>.none)
+                ForEach(WordEra.allCases) { Text($0.title).tag(Optional($0)) }
+            }
+        }
+        .pickerStyle(.menu).font(TVTheme.font(13))
     }
 
     private var heading: some View {
@@ -320,6 +352,10 @@ struct WordEncyclopediaView: View {
                 Text(search.isEmpty ? "保存された字幕から、自動で判定します。" : "検索する文字や表示条件を変えてください。")
                     .font(TVTheme.font(13))
                     .foregroundStyle(TVTheme.secondary)
+                NavigationLink { WordSuggestionView(term: search) } label: {
+                    Label("ことばの追加を提案", systemImage: "plus.bubble")
+                        .font(TVTheme.font(14).weight(.bold))
+                }
             }
         }
     }
@@ -347,6 +383,12 @@ struct WordDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 definitionCard
+                NavigationLink {
+                    WordSuggestionView(term: term.term, explanation: term.explanation)
+                } label: {
+                    Label("このことばの解説を改善する", systemImage: "square.and.pencil")
+                        .font(TVTheme.font(13).weight(.bold))
+                }
                 usageCard
                 VStack(alignment: .leading, spacing: 14) {
                     Text("このことばが出た会話")
@@ -404,6 +446,17 @@ struct WordDetailView: View {
                     .foregroundStyle(TVTheme.cyan)
                     .padding(.horizontal, 12).padding(.vertical, 7)
                     .background(TVTheme.cyan.opacity(0.08), in: Capsule())
+                Text(([term.category.title, term.era.title] + term.tags.map(\.title)).joined(separator: " · "))
+                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                if let metadata = term.metadata {
+                    if !metadata.reading.isEmpty {
+                        Text("読み：\(metadata.reading)").font(TVTheme.font(13))
+                    }
+                    ForEach(Array(metadata.sources.enumerated()), id: \.offset) { index, url in
+                        Link("事実確認の出典 \(index + 1)", destination: url)
+                            .font(TVTheme.font(12))
+                    }
+                }
                 if !term.aliases.isEmpty {
                     Divider().overlay(TVTheme.ink.opacity(0.1))
                     Text("同じことばとして扱う表現")
