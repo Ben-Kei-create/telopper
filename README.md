@@ -20,9 +20,9 @@
 
 ## 実際の画面
 
-以下は、図鑑とポップな画面を追加する前のシミュレータ画像です。
+最新のポップな画面・図鑑を含む、横向きシミュレータ画像です（2026-12-03）。
 
-[ホーム](docs/previews/01-home.png) · [同意画面](docs/previews/02-consent.png) · [テロップ表示のデモ](docs/previews/03-demo.png)
+[ホーム](docs/previews/2026-12-03/01-home.png) · [同意画面](docs/previews/2026-12-03/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03/03-demo.png) · [図鑑](docs/previews/2026-12-03/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03/05-word-detail.png)
 
 デモはサンプルの文章を使用しています。実音声の認識精度は別途確認が必要です。[撮影条件と確認範囲](docs/previews/README.md)
 

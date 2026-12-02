@@ -1,0 +1,97 @@
+{
+  "capturedAtUTC": "2026-12-02T16:19:10.549849+00:00",
+  "commit": "693c0fae90dc4ab9fd2e1c068387fa5eea840b49",
+  "repository": "Ben-Kei-create/telopper",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "sdkVersion": "27.2",
+  "device": {
+    "name": "iPhone 18 Pro Max",
+    "udid": "5D9DE413-29C0-4AB2-A26D-7F89D7F1603A",
+    "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2"
+  },
+  "bundleIdentifier": "com.example.telopper",
+  "nativeScreenshots": true,
+  "captureTool": "xcrun simctl io screenshot",
+  "imagesModified": false,
+  "microphoneUsed": false,
+  "audioRecognitionTested": false,
+  "note": "Debug build of the actual SwiftUI app. Demo and encyclopedia/history preview routes use clearly identified sample conversations in memory, without microphone or persisted history changes. These are implementation previews, not App Store submission images.",
+  "screenshots": [
+    {
+      "file": "01-home.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "c23edefdca7e22a29280b10f22e0636955c16d77c6d3f0b528d58a8b3bae74ad",
+      "launchArguments": [
+        "-SCREENSHOT_MODE"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "02-consent.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "6427fb743e3ee2795e78da18484a671dbae857a59b25c3e1be8ba3ea3557c2c6",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CONSENT"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "03-demo.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "cb117759d4e937bc7472d21bf012634bb31e36b68539ce9df0783f29520b3e7f",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_DEMO"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "04-encyclopedia.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "9ae9b94faf34eb19eccd4ffb80bc7919920485487e85b90d4fae664c2b16831a",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_ENCYCLOPEDIA"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "05-word-detail.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "aaea3ad435f53d48705266d2ac130d5a430086efa414aedf5ed9bcce66a4e11e",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_WORD_DETAIL"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "06-session-words.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "73a56c727bc8f5a726fb34bebc1de676389da9bde77983b3fdb2440e67ff0ea2",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_WORDS"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "07-session-detail.png",
+      "width": 2868,
+      "height": 1320,
+      "sha256": "f2fe55581b63d08369e16642ad53fa96ba2835fe75bf58e4a02f9d3b0baf544e",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_DETAIL"
+      ],
+      "usesSampleConversation": true
+    }
+  ]
+}
