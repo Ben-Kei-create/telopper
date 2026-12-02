@@ -39,9 +39,12 @@ struct TVPanel<Content: View>: View {
         content
             .padding(20)
             .frame(maxWidth: .infinity, alignment: .leading)
-            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 22))
+            .background {
+                RoundedRectangle(cornerRadius: 22)
+                    .fill(TVTheme.panel)
+                    .shadow(color: TVTheme.ink.opacity(0.18), radius: 0, x: 3, y: 4)
+            }
             .overlay(RoundedRectangle(cornerRadius: 22).stroke(TVTheme.ink, lineWidth: 2))
-            .shadow(color: TVTheme.ink.opacity(0.18), radius: 0, x: 3, y: 4)
     }
 }
 
@@ -55,9 +58,12 @@ struct PrimaryButtonStyle: ButtonStyle {
             .frame(maxWidth: .infinity, minHeight: 56)
             .padding(.horizontal, 16)
             .foregroundStyle(textColor)
-            .background(color, in: RoundedRectangle(cornerRadius: 17))
+            .background {
+                RoundedRectangle(cornerRadius: 17)
+                    .fill(color)
+                    .shadow(color: TVTheme.ink.opacity(0.25), radius: 0, x: 2, y: 4)
+            }
             .overlay(RoundedRectangle(cornerRadius: 17).stroke(TVTheme.ink, lineWidth: 2))
-            .shadow(color: TVTheme.ink.opacity(0.25), radius: 0, x: 2, y: 4)
             .opacity(configuration.isPressed ? 0.7 : 1)
     }
 }
