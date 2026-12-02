@@ -9,11 +9,12 @@
 - `scripts/validate_project.py`、Info.plist・schemeのXML読み取り、OpenStep形式projectファイル解析。
 - Swift frontendによるAppソースの構文解析。iOS SDKによる型検査やシミュレータ実行とは別。
 
-GitHubへのpushは接続のリポジトリアクセス設定でHTTP 403となったため、GitHub ActionsのiOSビルドは未実行。ローカルcommitは完了。アクセス設定後にpushしてCIを確認する。CIも実機の認識・UIテストは代替しない。
+GitHub接続のアクセス設定後、mainへのpush成功。GitHub ActionsのMac環境で共通テスト21件とiOSシミュレータ向けDebugビルドが成功した。対象commitは4de4804、実行結果は https://github.com/Ben-Kei-create/telopper/actions/runs/46845472200 。CIも実機の認識・UIテストは代替しない。
 
 ## Mac / 実機で残っている確認
 
-- [ ] Xcode 26以上でscheme Telopperをビルド。フォント・OFLライセンスがアプリ内で読める。
+- [x] GitHubのMac環境でscheme Telopperをシミュレータ向けにビルド。
+- [ ] Macで開いて操作。フォント・OFLライセンスがアプリ内で読める。
 - [ ] iPhone最小画面、iPad、横向き、最大文字サイズ、VoiceOver、視差効果を減らす設定で終了操作まで到達する。
 - [ ] 同意前にはマイクの権限も取得しない。全員同意をOFFのまま開始できない。
 - [ ] 初回許可・拒否・設定から再許可。日本語端末内認識非対応時の説明。
@@ -34,3 +35,11 @@ GitHubへのpushは接続のリポジトリアクセス設定でHTTP 403とな�
 画像生成は、この段階では画面素材が不要なため実行していない。アイコン用プロンプトは `docs/icon_prompts.md` に用意した。外部レビュー用の入力は `docs/design_brief.md` と本記録を使用し、未確認を完了扱いしない。
 
 フォントのPostScript名を実ファイルから確認し、Noto Sans JPはweight400の静的インスタンス化でNotoSansJP-Regularに統一した。Appと共通処理に含まれる日本語のグリフが存在することをfontToolsで確認。低い画面とアクセシビリティ文字サイズでは収録画面全体をスクロールできるようにした（実機表示は未確認）。
+
+## シミュレータでの実画面確認（2026-12-02）
+
+Xcode 26.3 / iPhone 17 Pro Max / iOS 26.2で、ホーム・同意・辞書デモを起動し、実際の画面を撮影した。共通テスト21件・ビルド・撮影の全工程が成功。対象ソースe07a1e4、実行結果: https://github.com/Ben-Kei-create/telopper/actions/runs/46846524635 。
+
+画像はdocs/previews/に元のPNGのまま保存。原本のSHA256と一致することを確認した。主な表示に重大な重なりなし。ホームの下端のデモ案内はスクロールで表示する。小画面・横向き・文字拡大・VoiceOver・実音声は未確認。デモではマイクを使っていない。
+
+撮影ジョブはmacos-26の実行環境が確保されなかったため中止し、Xcode 26.3を明示指定したmacos-15で完了した。以後もソース変更時はテスト・ビルド・実画面撮影を行い、文書のみの変更では再実行しない。

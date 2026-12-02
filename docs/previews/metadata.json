@@ -1,0 +1,53 @@
+{
+  "capturedAtUTC": "2026-12-02T09:07:54.375659+00:00",
+  "commit": "e07a1e464a9405542bcd364cebeac12268066c3f",
+  "repository": "Ben-Kei-create/telopper",
+  "xcode": "Xcode 26.3\nBuild version 17C529",
+  "sdkVersion": "26.2",
+  "device": {
+    "name": "iPhone 17 Pro Max",
+    "udid": "85B533C6-5D15-486A-BF97-1163A179744D",
+    "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-26-2"
+  },
+  "bundleIdentifier": "com.example.telopper",
+  "nativeScreenshots": true,
+  "captureTool": "xcrun simctl io screenshot",
+  "imagesModified": false,
+  "microphoneUsed": false,
+  "audioRecognitionTested": false,
+  "note": "Debug build of the actual SwiftUI app. Demo uses its built-in sample text, without microphone or history storage. These are implementation previews, not App Store submission images.",
+  "screenshots": [
+    {
+      "file": "01-home.png",
+      "width": 1320,
+      "height": 2868,
+      "sha256": "f21724a27c8e793c4ea822189b0470daa7fc4daf399a6ac1e79f901b5d76e11c",
+      "launchArguments": [
+        "-SCREENSHOT_MODE"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "02-consent.png",
+      "width": 1320,
+      "height": 2868,
+      "sha256": "4eeebd474c56f8ad39d15a8c7680e6874d12e55b3d61cd16978b1c49e405c0ce",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CONSENT"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "03-demo.png",
+      "width": 1320,
+      "height": 2868,
+      "sha256": "ad5662ea472309d94c15dd785b1e5deb1951bb44e031353c94a5b8d123f26bda",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_DEMO"
+      ],
+      "usesSampleConversation": true
+    }
+  ]
+}

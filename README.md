@@ -12,6 +12,14 @@
 
 生成AI、動画書き出し、話者識別、ランキング、単語帳、英語、課金はまだ実装していません。解説は「辞書解説」と表示します。他アプリの通話音声を取り込む機能もありません。
 
+## 実際の画面
+
+GitHubのMac環境でアプリを起動し、iPhone 17 Pro Max / iOS 26.2の画面を取得しました。
+
+[ホーム](docs/previews/01-home.png) · [同意画面](docs/previews/02-consent.png) · [テロップ表示のデモ](docs/previews/03-demo.png)
+
+デモはサンプルの文章を使用しています。実音声の認識精度は別途確認が必要です。[撮影条件と確認範囲](docs/previews/README.md)
+
 ## Mac / Xcodeで開く
 
 Xcode 26以上、iOS 17以上。日本語の端末内音声認識に対応する実機で収録を確認してください。シミュレータではまずデモを使えます。
@@ -47,6 +55,6 @@ xcodebuild -project Telopper.xcodeproj -scheme Telopper \
   CODE_SIGNING_ALLOWED=NO build
 ```
 
-GitHub Actionsでも共通テストとiOSシミュレータ向けビルドを実行します。Linux環境では共通処理の21テストと構造・Swift構文を確認しています。実機マイク、画面表示、認識の遅延は未確認です。検証の区別と実機チェックリストは [docs/verification.md](docs/verification.md) に記録しています。
+GitHub Actionsでも共通テストとiOSシミュレータ向けビルドを実行します。Linux環境で共通処理の21テストと構造・Swift構文を確認し、GitHubのMac環境でも21テストとiOSシミュレータ向けビルドが成功しています。実機マイクと認識の遅延は未確認です。検証の区別と実機チェックリストは [docs/verification.md](docs/verification.md) に記録しています。
 
 開発規約は `dev_format` の `4feffccbcbd6cbace0a12c0e585b0ccf636b9512` をApple / SwiftUI向けに導入しました。取り込んだ規約の雛形にある将来の機能・公開作業は、このアプリの実装済み機能を示すものではありません。
