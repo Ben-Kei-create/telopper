@@ -199,7 +199,7 @@ struct StudioView: View {
 
     private var telopContent: some View {
         VStack(alignment: .leading, spacing: 18) {
-            dictionaryLabel
+            if controller.challenge == nil { dictionaryLabel }
             if controller.activeTelops.isEmpty {
                 if controller.challenge != nil {
                     Text("使ったお題の解説がここに出ます。")
@@ -230,23 +230,27 @@ struct StudioView: View {
     }
 
     private func challengePrompt(_ challenge: WordChallenge) -> some View {
-        TVPanel {
-            VStack(alignment: .leading, spacing: 12) {
-                Label("チャレンジ \(challenge.completed.count) / \(challenge.targets.count)", systemImage: "flag.fill")
-                    .font(TVTheme.font(12).weight(.bold))
-                if let word = challenge.current {
-                    Text("次のことば").font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
-                    Text(word.term).font(TVTheme.displayFont(29, relativeTo: .title))
-                    Text("このことばを会話で使ってみよう。")
-                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                } else {
-                    Text(challenge.isComplete ? "お題をすべてクリア！" : "未登場のことばはありません")
-                        .font(TVTheme.displayFont(21, relativeTo: .title2))
-                    Text("このまま会話を続けられます。")
-                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                }
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Label(challenge.current == nil ? "チャレンジ" : "次のお題", systemImage: "flag.fill")
+                Spacer(minLength: 8)
+                Text("\(challenge.completed.count) / \(challenge.targets.count)語")
+            }
+            .font(TVTheme.font(11).weight(.bold))
+            if let word = challenge.current {
+                Text(word.term)
+                    .font(TVTheme.displayFont(24, relativeTo: .title2))
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Text(challenge.isComplete ? "お題をすべてクリア！" : "未登場のことばはありません")
+                    .font(TVTheme.displayFont(18, relativeTo: .headline))
             }
         }
+        .padding(.horizontal, 16).padding(.vertical, 12)
+        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 14))
+        .overlay(RoundedRectangle(cornerRadius: 14).stroke(TVTheme.ink, lineWidth: 2))
+        .accessibilityElement(children: .combine)
+        .accessibilityHint("お題のことばを会話で使うと、解説と次のお題が出ます")
     }
 
     private var dictionaryLabel: some View {
