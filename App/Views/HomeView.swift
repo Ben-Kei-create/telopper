@@ -41,15 +41,10 @@ struct HomeView: View {
             .background(PopBackdrop())
             .safeAreaInset(edge: .bottom, spacing: 0) {
                 VStack(spacing: 8) {
-                    Button { showingConsent = true } label: {
+                    Button { showingOptions = true } label: {
                         Label("収録スタート", systemImage: "mic.fill")
                     }
                     .buttonStyle(PrimaryButtonStyle())
-                    Button { showingOptions = true } label: {
-                        Label("収録オプション", systemImage: "slider.horizontal.3")
-                            .font(TVTheme.font(12).weight(.bold))
-                            .frame(minHeight: 44)
-                    }
                     Text("1回の会話は10分まで · 音声保存なし")
                         .font(TVTheme.font(10, relativeTo: .caption2))
                         .foregroundStyle(TVTheme.secondary)
@@ -247,8 +242,6 @@ struct HomeView: View {
                 }
             }
             .buttonStyle(.plain)
-            Text("ことば図鑑の達成率で変わるスタンプです。")
-                .font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
         }
     }
 

@@ -42,7 +42,7 @@ struct RecordingOptionsView: View {
                         .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
                     if let onStart {
                         Button(action: onStart) {
-                            Label("この設定で収録スタート", systemImage: "mic.fill")
+                            Label("同意画面へ", systemImage: "arrow.right")
                         }
                         .buttonStyle(PrimaryButtonStyle())
                     }
