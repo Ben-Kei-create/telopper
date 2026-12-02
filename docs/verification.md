@@ -1,5 +1,17 @@
 # 検証の記録
 
+## ローカルMacでの収録中断・非表示の回帰検証（2026-12-03）
+
+- Xcode 27.2 / Swift 6.4.2 / iOS 27.2シミュレータ（iPhone 18 Pro Max）。
+- `swift test`: 共通処理37件成功。非表示カードの表示枠解放、再表示抑制、過去の同語カードの除去、非表示でも発行上限を維持することを追加確認。
+- `xcodebuild ... build`: iOSシミュレータ向けDebugビルド成功。
+- `xcodebuild ... test`: `TelopperAppTests` の収録制御8件成功。模擬音声サービスを注入し、認識エラーと音声割込み時の保存、背景移行時の保存、保存失敗後の同一内容での再試行、権限拒否とマイク起動失敗時の履歴非作成、権限待ちキャンセル後の収録非開始、通常収録からデモへ切り替えた際の保存処理分離、非表示語の字幕・図鑑への反映維持を確認。
+- `python3 scripts/validate_project.py`: アプリ・テストtarget、共有scheme、フォント・権限の構造検証成功。CIにもiOS収録制御のテストを追加。
+
+これは実マイクの音声認識、実際の電話・Bluetooth通知、端末ロック中のファイル保護、容量不足を再現した試験ではない。OSにプロセスを強制終了された場合の途中復旧は未実装。
+
+今回の変更は既存画面と動作の修正のため、画像生成は不要。レビューでは `App/Recording/RecordingController.swift`、`Sources/TelopperCore/TelopScheduler.swift`、`App/Views/StudioView.swift` を対象に、中断時の保存・デモの保存抑止・非表示と60枚上限の整合性を確認する。
+
 ## この環境で確認したこと（2026-12-02）
 
 - Linux / Swift 6.0.3: `swift test`、34件成功（図鑑13件＋既存21件）。

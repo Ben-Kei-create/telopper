@@ -74,4 +74,35 @@ final class TelopSchedulerTests: XCTestCase {
         XCTAssertEqual(scheduler.events.first?.startTime, event.startTime)
         XCTAssertEqual(scheduler.events.count, 1)
     }
+
+    func testHiddenCardFreesSlotImmediatelyAndDoesNotReturnAfterCooldown() throws {
+        var scheduler = TelopScheduler(catalog: catalog)
+        let first = try XCTUnwrap(scheduler.process(text: "第一と第二", at: 0).first)
+        scheduler.hideTerm(eventID: first.id)
+        XCTAssertEqual(scheduler.activeEvents(at: 1).map(\.term), ["第二"])
+        XCTAssertEqual(scheduler.process(text: "第一と第二と第三", at: 1).map(\.term), ["第三"])
+        XCTAssertEqual(scheduler.events.map(\.term), ["第二", "第三"])
+        _ = scheduler.process(text: "", at: 60)
+        XCTAssertTrue(scheduler.process(text: "第一", at: 61).isEmpty)
+    }
+
+    func testHidingTermRemovesEarlierAppearancesFromHistory() throws {
+        var scheduler = TelopScheduler(catalog: catalog)
+        _ = scheduler.process(text: "第一", at: 0)
+        _ = scheduler.process(text: "", at: 45)
+        let latest = try XCTUnwrap(scheduler.process(text: "第一", at: 46).first)
+        scheduler.hideTerm(eventID: latest.id)
+        XCTAssertTrue(scheduler.events.isEmpty)
+    }
+
+    func testHidingDoesNotResetEmissionLimitAndUnknownIDDoesNothing() throws {
+        var scheduler = TelopScheduler(catalog: catalog, maxEvents: 2)
+        let first = try XCTUnwrap(scheduler.process(text: "第一と第二", at: 0).first)
+        scheduler.hideTerm(eventID: UUID())
+        XCTAssertEqual(scheduler.events.count, 2)
+        scheduler.hideTerm(eventID: first.id)
+        XCTAssertTrue(scheduler.process(text: "第三", at: 1).isEmpty)
+        XCTAssertTrue(scheduler.process(text: "第三", at: 60).isEmpty)
+        XCTAssertEqual(scheduler.events.count, 1)
+    }
 }

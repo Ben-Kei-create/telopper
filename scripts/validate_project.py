@@ -134,9 +134,15 @@ def validate():
     for path in (ROOT / 'App/Assets.xcassets').rglob('Contents.json'):
         json.loads(path.read_text())
     scheme = ET.parse(ROOT / 'Telopper.xcodeproj/xcshareddata/xcschemes/Telopper.xcscheme')
+    test_targets = {key for key, value in objects.items()
+                    if value.get('productType') == 'com.apple.product-type.bundle.unit-test'}
     for ref in scheme.findall('.//BuildableReference'):
-        require(ref.attrib['BlueprintIdentifier'] == target_id, 'Scheme points to an unknown target')
+        require(ref.attrib['BlueprintIdentifier'] in {target_id} | test_targets,
+                'Scheme points to an unknown target')
         require(ref.attrib['ReferencedContainer'] == 'container:Telopper.xcodeproj', 'Scheme points to wrong project')
+    require(any(ref.attrib['BlueprintIdentifier'] in test_targets
+                for ref in scheme.findall('.//Testables//BuildableReference')),
+            'Scheme must run the native recording regression tests')
     require(scheme.find('.//LaunchAction/BuildableProductRunnable') is not None, 'Scheme has no runnable app')
     print(f'Project structure OK: {len(objects)} objects, {len(app_sources)} Swift app files, bundled fonts, permissions and shared scheme.')
 

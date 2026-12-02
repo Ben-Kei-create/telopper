@@ -12,10 +12,11 @@ struct StudioView: View {
     @EnvironmentObject private var history: HistoryStore
     @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
     @StateObject private var controller = RecordingController()
-    @State private var saved = false
-    @State private var attemptedSave = false
+    @State private var confirmingDiscard = false
     @State private var showingSavedSession = false
     @State private var showingEncyclopedia = false
+
+    private var saved: Bool { controller.saved }
 
     var body: some View {
         Group {
@@ -32,10 +33,11 @@ struct StudioView: View {
         .background(TVTheme.background.ignoresSafeArea())
         .task {
             if isDemo { controller.startDemo(style: style) }
-            else { controller.start(style: style, hapticsEnabled: telopHapticsEnabled) }
-        }
-        .onChange(of: controller.state) { _, state in
-            if state == .finished { saveIfNeeded() }
+            else {
+                controller.start(style: style, hapticsEnabled: telopHapticsEnabled) { [history] session in
+                    history.save(session)
+                }
+            }
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { controller.stop() }
@@ -46,6 +48,13 @@ struct StudioView: View {
             UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
         .onDisappear { controller.stop() }
+        .alert("保存せずに戻りますか？", isPresented: $confirmingDiscard) {
+            Button("保存を再試行") { controller.retrySave() }
+            Button("保存せずに戻る", role: .destructive) { dismiss() }
+            Button("キャンセル", role: .cancel) { }
+        } message: {
+            Text("今回の字幕とテロップはまだ保存できていません。戻ると、この会話の記録は失われます。")
+        }
         .sheet(isPresented: Binding(
             get: { showingSavedSession || showingEncyclopedia },
             set: { if !$0 { closeSessionSheet() } }
@@ -358,14 +367,14 @@ struct StudioView: View {
                         .frame(maxWidth: .infinity, minHeight: 50)
                         .contentShape(Rectangle())
                     } else {
-                        Button("保存を再試行") { saved = history.save(session) }
+                        Button("保存を再試行") { controller.retrySave() }
                             .buttonStyle(PrimaryButtonStyle())
                         if let error = history.errorMessage {
                             Text(error).font(TVTheme.font(12)).foregroundStyle(TVTheme.ink)
                         }
                     }
                 }
-                Button("ホームに戻る") { dismiss() }
+                Button("ホームに戻る") { returnHome() }
                     .buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
             }
             .padding(24)
@@ -395,16 +404,19 @@ struct StudioView: View {
                 Text(controller.errorMessage ?? "マイクと音声認識の設定を確認してください。")
                     .font(TVTheme.font(15))
                 if controller.session != nil {
-                    Text(saved ? "ここまでの字幕を履歴に保存しました。" : "ここまでの字幕を保存できます。")
+                    Text(saved ? "ここまでの字幕を履歴に保存しました。" : "ここまでの字幕をまだ保存できていません。")
                         .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
-                    if !saved, let session = controller.session {
-                        Button("ここまでの字幕を保存") { saved = history.save(session) }
+                    if !saved {
+                        Button("保存を再試行") { controller.retrySave() }
                             .buttonStyle(PrimaryButtonStyle())
+                        if let error = history.errorMessage {
+                            Text(error).font(TVTheme.font(12)).foregroundStyle(TVTheme.ink)
+                        }
                     }
                 }
                 Link("端末の設定を開く", destination: URL(string: "app-settings:")!)
                     .font(TVTheme.font(15).weight(.bold))
-                Button("ホームに戻る") { dismiss() }.buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
+                Button("ホームに戻る") { returnHome() }.buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
                 Text("マイク不要のデモは、ホームから試せます。")
                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
             }
@@ -417,10 +429,9 @@ struct StudioView: View {
         showingEncyclopedia = false
     }
 
-    private func saveIfNeeded() {
-        guard !attemptedSave, !isDemo, let session = controller.session else { return }
-        attemptedSave = true
-        saved = history.save(session)
+    private func returnHome() {
+        if controller.session != nil && !saved { confirmingDiscard = true }
+        else { dismiss() }
     }
 }
 

@@ -42,7 +42,8 @@ def choose_device(devices: dict, sdk_version: str) -> tuple[str, dict]:
     for runtime, entries in devices.items():
         if '.iOS-' not in runtime:
             continue
-        runtime_version = version_numbers(runtime.rsplit('.iOS-', 1)[1])
+        # Device-specific runtime suffixes are not newer iOS releases.
+        runtime_version = version_numbers(runtime.rsplit('.iOS-', 1)[1])[:2]
         if runtime_version[:2] > supported_version:
             continue
         for device in entries:

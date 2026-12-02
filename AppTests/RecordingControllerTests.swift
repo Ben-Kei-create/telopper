@@ -1,0 +1,177 @@
+import AVFoundation
+import TelopperCore
+import UIKit
+import XCTest
+@testable import Telopper
+
+@MainActor
+final class RecordingControllerTests: XCTestCase {
+    func testRecognitionFailureSavesLatestCaptionBeforePublishingFailure() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var writes: [RecordingSession] = []
+        controller.start(style: .variety) { [weak controller] session in
+            XCTAssertEqual(controller?.state, .recording)
+            writes.append(session)
+            return true
+        }
+        await waitForStart(controller)
+        speech.onUpdate?("サウナで整う", false)
+        speech.onFailure?("認識が中断されました")
+        XCTAssertEqual(controller.state, .failed)
+        XCTAssertTrue(controller.saved)
+        XCTAssertEqual(writes.count, 1)
+        XCTAssertEqual(writes.first?.segments.map(\.text), ["サウナで整う"])
+        XCTAssertEqual(controller.session, writes.first)
+        controller.stop()
+        controller.retrySave()
+        XCTAssertEqual(writes.count, 1)
+    }
+
+    func testFailedSaveCanRetryTheSameSessionWithoutDuplicatingCaptions() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var writes: [RecordingSession] = []
+        controller.start(style: .information) { session in
+            writes.append(session)
+            return writes.count > 1
+        }
+        await waitForStart(controller)
+        speech.onUpdate?("エモいね", false)
+        controller.stop()
+        XCTAssertEqual(controller.state, .finished)
+        XCTAssertFalse(controller.saved)
+        controller.retrySave()
+        XCTAssertTrue(controller.saved)
+        XCTAssertEqual(writes.count, 2)
+        XCTAssertEqual(writes.first, writes.last)
+        XCTAssertEqual(writes.last?.segments.count, 1)
+    }
+
+    func testBackgroundStopsAndSavesWithoutAViewObservingState() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var writes: [RecordingSession] = []
+        controller.start(style: .variety) { writes.append($0); return true }
+        await waitForStart(controller)
+        speech.onUpdate?("タイパがいい", false)
+        NotificationCenter.default.post(name: UIApplication.didEnterBackgroundNotification, object: nil)
+        for _ in 0..<100 where controller.state == .recording { await Task.yield() }
+        XCTAssertEqual(controller.state, .finished)
+        XCTAssertEqual(writes.first?.segments.first?.text, "タイパがいい")
+        XCTAssertTrue(controller.saved)
+    }
+
+    func testAudioInterruptionSavesAndStopsCapture() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var writes = 0
+        controller.start(style: .variety) { _ in writes += 1; return true }
+        await waitForStart(controller)
+        speech.onUpdate?("伏線だった", false)
+        let stopsBeforeInterruption = speech.stopCount
+        NotificationCenter.default.post(name: AVAudioSession.interruptionNotification, object: nil,
+            userInfo: [AVAudioSessionInterruptionTypeKey: AVAudioSession.InterruptionType.began.rawValue])
+        for _ in 0..<100 where controller.state == .recording { await Task.yield() }
+        XCTAssertEqual(controller.state, .failed)
+        XCTAssertEqual(writes, 1)
+        XCTAssertGreaterThan(speech.stopCount, stopsBeforeInterruption)
+    }
+
+    func testPermissionOrMicrophoneFailureDoesNotSaveAnEmptyRecording() async {
+        for failAtPermission in [true, false] {
+            let speech = SpeechStub()
+            speech.failAtPermission = failAtPermission
+            speech.failAtStart = !failAtPermission
+            let controller = RecordingController(speech: speech)
+            var writes = 0
+            controller.start(style: .variety) { _ in writes += 1; return true }
+            await waitForStart(controller)
+            XCTAssertEqual(controller.state, .failed)
+            XCTAssertNil(controller.session)
+            XCTAssertEqual(writes, 0)
+        }
+    }
+
+    func testCancelledPermissionRequestCannotStartCaptureLater() async {
+        let speech = SpeechStub()
+        speech.suspendPermissions = true
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety) { _ in XCTFail("Cancelled preparation must not save"); return true }
+        for _ in 0..<100 where speech.permissionContinuation == nil { await Task.yield() }
+        XCTAssertNotNil(speech.permissionContinuation)
+        controller.stop()
+        speech.permissionContinuation?.resume()
+        speech.permissionContinuation = nil
+        for _ in 0..<10 { await Task.yield() }
+        XCTAssertEqual(controller.state, .finished)
+        XCTAssertEqual(speech.startCount, 0)
+        XCTAssertNil(controller.session)
+    }
+
+    func testDemoAfterRealRecordingDoesNotReuseItsSaveHandler() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var writes = 0
+        controller.start(style: .variety) { _ in writes += 1; return true }
+        await waitForStart(controller)
+        controller.stop()
+        XCTAssertEqual(writes, 1)
+        controller.startDemo(style: .information)
+        speech.onUpdate?("サンプル", true)
+        controller.stop()
+        XCTAssertEqual(writes, 1)
+        XCTAssertNil(controller.session)
+        XCTAssertFalse(controller.saved)
+        XCTAssertEqual(speech.startCount, 1)
+    }
+
+    func testHiddenTelopIsOmittedFromSavedCardsButCaptionStillUpdatesEncyclopedia() async throws {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var savedSession: RecordingSession?
+        controller.start(style: .variety) { savedSession = $0; return true }
+        await waitForStart(controller)
+        speech.onUpdate?("サウナ", false)
+        let card = try XCTUnwrap(controller.activeTelops.first)
+        controller.reportTelop(id: card.id)
+        XCTAssertTrue(controller.activeTelops.isEmpty)
+        controller.stop()
+        let session = try XCTUnwrap(savedSession)
+        XCTAssertTrue(session.telops.isEmpty)
+        XCTAssertEqual(session.segments.map(\.text), ["サウナ"])
+        XCTAssertEqual(WordEncyclopedia.usedTerms(in: session).map(\.term), ["サウナ"])
+    }
+
+    private func waitForStart(_ controller: RecordingController) async {
+        for _ in 0..<100 where controller.state == .preparing { await Task.yield() }
+        XCTAssertNotEqual(controller.state, .preparing)
+    }
+}
+
+@MainActor
+private final class SpeechStub: SpeechTranscribing {
+    var onUpdate: ((String, Bool) -> Void)?
+    var onFailure: ((String) -> Void)?
+    var hapticsEnabled = false
+    var failAtPermission = false
+    var failAtStart = false
+    var suspendPermissions = false
+    var permissionContinuation: CheckedContinuation<Void, Never>?
+    var startCount = 0
+    var stopCount = 0
+
+    func requestPermissions() async throws {
+        if suspendPermissions {
+            await withCheckedContinuation { permissionContinuation = $0 }
+        }
+        if failAtPermission { throw SpeechTranscriber.Failure.speechPermission }
+    }
+
+    func start() throws {
+        if failAtStart { throw SpeechTranscriber.Failure.microphoneUnavailable }
+        startCount += 1
+    }
+
+    func stop() { stopCount += 1 }
+}

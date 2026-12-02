@@ -39,6 +39,14 @@ jobs:
       - name: Capture real iOS simulator screens
         timeout-minutes: 13
         run: python3 scripts/capture_simulator.py
+      - name: Test recording lifecycle on iOS simulator
+        timeout-minutes: 5
+        run: |
+          device_id=$(python3 -c 'import json; print(json.load(open("artifacts/screenshots/metadata.json"))["device"]["udid"])')
+          xcodebuild -project Telopper.xcodeproj -scheme Telopper \
+            -configuration Debug -destination "platform=iOS Simulator,id=$device_id" \
+            -derivedDataPath /tmp/telopper-derived CODE_SIGNING_ALLOWED=NO \
+            -parallel-testing-enabled NO test
       - name: Upload simulator screenshots
         uses: actions/upload-artifact@v4
         with:

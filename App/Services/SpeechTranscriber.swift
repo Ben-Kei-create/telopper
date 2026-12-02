@@ -4,7 +4,17 @@ import Foundation
 
 /// Captures Japanese speech in memory. It never writes audio or permits server recognition.
 @MainActor
-final class SpeechTranscriber {
+protocol SpeechTranscribing: AnyObject {
+    var onUpdate: ((String, Bool) -> Void)? { get set }
+    var onFailure: ((String) -> Void)? { get set }
+    var hapticsEnabled: Bool { get set }
+    func requestPermissions() async throws
+    func start() throws
+    func stop()
+}
+
+@MainActor
+final class SpeechTranscriber: SpeechTranscribing {
     enum Failure: LocalizedError {
         case speechPermission
         case microphonePermission

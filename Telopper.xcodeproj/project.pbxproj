@@ -44,12 +44,12 @@
 /* Begin PBXGroup section */
 		A10000000000000000000008 = {
 			isa = PBXGroup;
-			children = (A10000000000000000000006 /* App */, A10000000000000000000009 /* Products */,);
+			children = (B10000000000000000000002 /* AppTests */, A10000000000000000000006 /* App */, A10000000000000000000009 /* Products */,);
 			sourceTree = "<group>";
 		};
 		A10000000000000000000009 /* Products */ = {
 			isa = PBXGroup;
-			children = (A10000000000000000000003 /* Telopper.app */,);
+			children = (B10000000000000000000001 /* TelopperAppTests.xctest */, A10000000000000000000003 /* Telopper.app */,);
 			name = Products;
 			sourceTree = "<group>";
 		};
@@ -91,7 +91,7 @@
 			productRefGroup = A10000000000000000000009 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
-			targets = (A10000000000000000000005 /* Telopper */,);
+			targets = (A10000000000000000000005 /* Telopper */, B10000000000000000000003 /* TelopperAppTests */,);
 		};
 /* End PBXProject section */
 
@@ -208,6 +208,51 @@
 /* Begin XCSwiftPackageProductDependency section */
 		A10000000000000000000002 /* TelopperCore */ = {isa = XCSwiftPackageProductDependency; package = A10000000000000000000015 /* XCLocalSwiftPackageReference "." */; productName = TelopperCore; };
 /* End XCSwiftPackageProductDependency section */
+/* Native recording regression tests, hosted by the Debug app. */
+        B10000000000000000000001 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = TelopperAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+        B10000000000000000000002 = {isa = PBXFileSystemSynchronizedRootGroup; path = AppTests; sourceTree = "<group>"; };
+        B10000000000000000000003 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = B10000000000000000000004;
+            buildPhases = (B10000000000000000000005, B10000000000000000000006,);
+            buildRules = ();
+            dependencies = (B10000000000000000000007,);
+            fileSystemSynchronizedGroups = (B10000000000000000000002,);
+            name = TelopperAppTests;
+            productName = TelopperAppTests;
+            productReference = B10000000000000000000001;
+            productType = "com.apple.product-type.bundle.unit-test";
+        };
+        B10000000000000000000004 = {isa = XCConfigurationList; buildConfigurations = (B10000000000000000000008, B10000000000000000000009,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        B10000000000000000000005 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        B10000000000000000000006 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        B10000000000000000000007 = {isa = PBXTargetDependency; target = A10000000000000000000005; targetProxy = B10000000000000000000010; };
+        B10000000000000000000010 = {isa = PBXContainerItemProxy; containerPortal = A10000000000000000000013; proxyType = 1; remoteGlobalIDString = A10000000000000000000005; remoteInfo = Telopper; };
+        B10000000000000000000008 = {isa = XCBuildConfiguration; buildSettings = {
+                BUNDLE_LOADER = "$(TEST_HOST)";
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = YES;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks",);
+                PRODUCT_BUNDLE_IDENTIFIER = com.example.telopper.tests;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Telopper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Telopper";
+ }; name = Debug; };
+        B10000000000000000000009 = {isa = XCBuildConfiguration; buildSettings = {
+                BUNDLE_LOADER = "$(TEST_HOST)";
+                CODE_SIGN_STYLE = Automatic;
+                GENERATE_INFOPLIST_FILE = YES;
+                LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", "@loader_path/Frameworks",);
+                PRODUCT_BUNDLE_IDENTIFIER = com.example.telopper.tests;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+                TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Telopper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Telopper";
+ }; name = Release; };
+
 	};
 	rootObject = A10000000000000000000013 /* Project object */;
 }

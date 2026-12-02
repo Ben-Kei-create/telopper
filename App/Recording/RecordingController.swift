@@ -19,21 +19,22 @@ final class RecordingController: ObservableObject {
     @Published private(set) var isDemo = false
     @Published private(set) var segments: [TranscriptSegment] = []
     @Published private(set) var session: RecordingSession?
+    @Published private(set) var saved = false
 
     static let maximumDuration: TimeInterval = 600
 
     var telopCount: Int {
-        scheduler.events.filter { !reportedTerms.contains($0.term) }.count
+        scheduler.events.count
     }
 
-    private let speech = SpeechTranscriber()
+    private let speech: any SpeechTranscribing
+    private var persist: ((RecordingSession) -> Bool)?
     private var scheduler = TelopScheduler()
     private var style: ProgramStyle = .information
     private var startedAt: Date?
     private var startedUptime: TimeInterval = 0
     private var segmentStart: TimeInterval = 0
     private var partialText = ""
-    private var reportedTerms: Set<String> = []
     private var timer: Timer?
     private var startTask: Task<Void, Never>?
     private var restartTask: Task<Void, Never>?
@@ -49,11 +50,12 @@ final class RecordingController: ObservableObject {
         (15, "さっきの話が伏線だったんだ！")
     ]
 
-    init() {
-        speech.onUpdate = { [weak self] text, isFinal in
+    init(speech: (any SpeechTranscribing)? = nil) {
+        self.speech = speech ?? SpeechTranscriber()
+        self.speech.onUpdate = { [weak self] text, isFinal in
             self?.receive(text: text, isFinal: isFinal)
         }
-        speech.onFailure = { [weak self] message in
+        self.speech.onFailure = { [weak self] message in
             self?.fail(message)
         }
         let center = NotificationCenter.default
@@ -91,9 +93,11 @@ final class RecordingController: ObservableObject {
         for observer in observers { NotificationCenter.default.removeObserver(observer) }
     }
 
-    func start(style: ProgramStyle, hapticsEnabled: Bool = false) {
+    func start(style: ProgramStyle, hapticsEnabled: Bool = false,
+               persist: @escaping (RecordingSession) -> Bool) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: false)
+        self.persist = persist
         speech.hapticsEnabled = hapticsEnabled
         state = .preparing
         let currentRun = runID
@@ -102,8 +106,8 @@ final class RecordingController: ObservableObject {
             do {
                 try await self.speech.requestPermissions()
                 guard !Task.isCancelled, self.runID == currentRun, self.state == .preparing else { return }
-                self.beginClock()
                 try self.speech.start()
+                self.beginClock()
                 self.state = .recording
                 self.startTimer()
             } catch {
@@ -129,9 +133,13 @@ final class RecordingController: ObservableObject {
 
     /// A local hide action, not a report sent to a server. Hide the term for this session.
     func reportTelop(id: UUID) {
-        guard let event = scheduler.events.first(where: { $0.id == id }) else { return }
-        reportedTerms.insert(event.term)
+        scheduler.hideTerm(eventID: id)
         refreshTelops()
+    }
+
+    func retrySave() {
+        guard state == .finished || state == .failed, !saved, let session else { return }
+        saved = persist?(session) ?? false
     }
 
     private func reset(style: ProgramStyle, demo: Bool) {
@@ -153,8 +161,9 @@ final class RecordingController: ObservableObject {
         segments = []
         activeTelops = []
         errorMessage = nil
-        reportedTerms = []
         session = nil
+        saved = false
+        persist = nil
         demoIndex = 0
     }
 
@@ -243,7 +252,7 @@ final class RecordingController: ObservableObject {
     }
 
     private func refreshTelops() {
-        activeTelops = scheduler.activeEvents(at: elapsed).filter { !reportedTerms.contains($0.term) }
+        activeTelops = scheduler.activeEvents(at: elapsed)
     }
 
     private func fail(_ message: String) {
@@ -274,8 +283,11 @@ final class RecordingController: ObservableObject {
                 endedAt: startedAt.addingTimeInterval(elapsed),
                 style: style,
                 segments: segments,
-                telops: scheduler.events.filter { !reportedTerms.contains($0.term) }
+                telops: scheduler.events
             )
+            // Persist before returning from interruption/background handling. Saving
+            // must not depend on SwiftUI rendering the terminal state first.
+            if let session { saved = persist?(session) ?? false }
         }
         state = finalState
     }
