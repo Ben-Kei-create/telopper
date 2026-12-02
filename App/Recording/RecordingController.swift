@@ -91,9 +91,10 @@ final class RecordingController: ObservableObject {
         for observer in observers { NotificationCenter.default.removeObserver(observer) }
     }
 
-    func start(style: ProgramStyle) {
+    func start(style: ProgramStyle, hapticsEnabled: Bool = false) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: false)
+        speech.hapticsEnabled = hapticsEnabled
         state = .preparing
         let currentRun = runID
         startTask = Task { [weak self] in

@@ -115,7 +115,7 @@ struct HomeView: View {
                         Label("履歴", systemImage: "clock.arrow.circlepath")
                     }
                     NavigationLink { AboutView() } label: {
-                        Label("使い方とプライバシー", systemImage: "info.circle")
+                        Label("設定と使い方", systemImage: "gearshape")
                     }
                 }
             }

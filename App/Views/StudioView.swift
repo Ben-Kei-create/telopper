@@ -1,5 +1,6 @@
 import SwiftUI
 import TelopperCore
+import UIKit
 
 struct StudioView: View {
     let style: ProgramStyle
@@ -9,6 +10,7 @@ struct StudioView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @EnvironmentObject private var history: HistoryStore
+    @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
     @StateObject private var controller = RecordingController()
     @State private var saved = false
     @State private var attemptedSave = false
@@ -30,13 +32,18 @@ struct StudioView: View {
         .background(TVTheme.background.ignoresSafeArea())
         .task {
             if isDemo { controller.startDemo(style: style) }
-            else { controller.start(style: style) }
+            else { controller.start(style: style, hapticsEnabled: telopHapticsEnabled) }
         }
         .onChange(of: controller.state) { _, state in
             if state == .finished { saveIfNeeded() }
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .background { controller.stop() }
+        }
+        .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
+            guard telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
+                  current.contains(where: { !previous.contains($0) }) else { return }
+            UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
         .onDisappear { controller.stop() }
         .sheet(isPresented: Binding(
@@ -165,7 +172,13 @@ struct StudioView: View {
             } else {
                 ForEach(controller.activeTelops) { event in
                     telopCard(event)
-                        .transition(reduceMotion ? .opacity : .move(edge: .top).combined(with: .opacity))
+                        .overlay(alignment: .topLeading) {
+                            if !reduceMotion { TelopSparkle() }
+                        }
+                        .transition(reduceMotion ? .identity : .asymmetric(
+                            insertion: .scale(scale: 0.9, anchor: .top).combined(with: .opacity),
+                            removal: .opacity
+                        ))
                 }
             }
         }
@@ -174,7 +187,7 @@ struct StudioView: View {
         .padding(.bottom, 24)
         .frame(maxWidth: 760)
         .frame(maxWidth: .infinity)
-        .animation(reduceMotion ? nil : .spring(response: 0.35, dampingFraction: 0.75), value: controller.activeTelops.map(\.id))
+        .animation(reduceMotion ? nil : .spring(response: 0.32, dampingFraction: 0.64), value: controller.activeTelops.map(\.id))
     }
 
     private var styleLabel: some View {
@@ -408,5 +421,33 @@ struct StudioView: View {
         guard !attemptedSave, !isDemo, let session = controller.session else { return }
         attemptedSave = true
         saved = history.save(session)
+    }
+}
+
+private struct TelopSparkle: View {
+    @State private var hasFaded = false
+
+    var body: some View {
+        Image(systemName: "sparkles")
+            .font(.system(size: 23, weight: .bold))
+            .foregroundStyle(TVTheme.lime)
+            .padding(6)
+            .background(TVTheme.ink, in: Circle())
+            .rotationEffect(.degrees(hasFaded ? 12 : -12))
+            .scaleEffect(hasFaded ? 1.15 : 0.85)
+            .offset(x: 14, y: hasFaded ? -24 : -12)
+            .opacity(hasFaded ? 0 : 1)
+            .allowsHitTesting(false)
+            .accessibilityHidden(true)
+            .task {
+                do {
+                    try await Task.sleep(for: .milliseconds(140))
+                } catch {
+                    return
+                }
+                withAnimation(.easeOut(duration: 0.28)) {
+                    hasFaded = true
+                }
+            }
     }
 }

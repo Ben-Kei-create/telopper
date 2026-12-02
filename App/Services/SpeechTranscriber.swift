@@ -30,6 +30,7 @@ final class SpeechTranscriber {
 
     var onUpdate: ((String, Bool) -> Void)?
     var onFailure: ((String) -> Void)?
+    var hapticsEnabled = false
 
     private var engine: AVAudioEngine?
     private var request: SFSpeechAudioBufferRecognitionRequest?
@@ -78,6 +79,8 @@ final class SpeechTranscriber {
         let audioSession = AVAudioSession.sharedInstance()
         do {
             try audioSession.setCategory(.record, mode: .measurement, options: [])
+            // Keep recognition available even if the device cannot allow haptics during capture.
+            try? audioSession.setAllowHapticsAndSystemSoundsDuringRecording(hapticsEnabled)
             try audioSession.setActive(true)
 
             let audioEngine = AVAudioEngine()

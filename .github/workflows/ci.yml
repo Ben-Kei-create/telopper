@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   core-and-ios:
-    runs-on: macos-15-intel
+    runs-on: macos-15
     env:
       DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
     timeout-minutes: 25
@@ -37,7 +37,7 @@ jobs:
           -configuration Debug -destination 'generic/platform=iOS Simulator'
           -derivedDataPath /tmp/telopper-derived CODE_SIGNING_ALLOWED=NO build
       - name: Capture real iOS simulator screens
-        timeout-minutes: 8
+        timeout-minutes: 13
         run: python3 scripts/capture_simulator.py
       - name: Upload simulator screenshots
         uses: actions/upload-artifact@v4

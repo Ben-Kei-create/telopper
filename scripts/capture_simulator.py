@@ -89,7 +89,8 @@ def capture(app: Path, output: Path) -> None:
     try:
         if not was_booted:
             run('xcrun', 'simctl', 'boot', device_id)
-        run('xcrun', 'simctl', 'bootstatus', device_id, '-b', timeout=180)
+        print(f'Waiting for simulator {device_id} to finish booting', flush=True)
+        subprocess.run(['xcrun', 'simctl', 'bootstatus', device_id, '-b'], check=True, timeout=420)
         # The initial SpringBoard startup can finish after bootstatus reports ready.
         time.sleep(20)
         run('xcrun', 'simctl', 'ui', device_id, 'appearance', 'light')
