@@ -74,7 +74,7 @@ struct HistoryView: View {
             }
             Button("キャンセル", role: .cancel) { deleting = nil }
         } message: {
-            Text("字幕とテロップが削除されます。この操作は取り消せません。")
+            Text("字幕とテロップを削除し、図鑑の使用状況も更新します。この操作は取り消せません。")
         }
         .onAppear { history.reload() }
     }
