@@ -106,6 +106,18 @@ struct HomeView: View {
             .fullScreenCover(item: $recording) { launch in
                 StudioView(style: launch.style, isDemo: launch.isDemo)
             }
+            .task {
+                #if DEBUG
+                let arguments = ProcessInfo.processInfo.arguments
+                if arguments.contains("-SCREENSHOT_MODE") {
+                    if arguments.contains("-TELOPPER_DEMO") {
+                        recording = RecordingLaunch(style: .variety, isDemo: true)
+                    } else if arguments.contains("-TELOPPER_CONSENT") {
+                        showingConsent = true
+                    }
+                }
+                #endif
+            }
         }
     }
 
