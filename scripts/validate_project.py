@@ -129,7 +129,8 @@ def validate():
     for filename in info.get('UIAppFonts', []):
         matches = list((ROOT / 'App').rglob(filename))
         require(len(matches) == 1, f'Font missing or ambiguous: {filename}')
-    require(len(info.get('UIAppFonts', [])) == 2, 'Expected bundled Japanese and Latin fonts')
+    require(set(info.get('UIAppFonts', [])) == {'NotoSansJP.ttf', 'NotoSansJPBlack.ttf', 'Inter.ttf'},
+            'Expected bundled Japanese body/display and Latin fonts')
     for path in (ROOT / 'App/Assets.xcassets').rglob('Contents.json'):
         json.loads(path.read_text())
     scheme = ET.parse(ROOT / 'Telopper.xcodeproj/xcshareddata/xcschemes/Telopper.xcscheme')

@@ -12,18 +12,22 @@ struct HistoryView: View {
                     .font(TVTheme.font(24, relativeTo: .title2).weight(.bold))
                 Text("音声は残さず、字幕とテロップだけ。")
                     .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
+                NavigationLink { WordEncyclopediaView() } label: {
+                    Label("ことば図鑑を見る", systemImage: "book.closed.fill")
+                        .font(TVTheme.displayFont(14, relativeTo: .headline))
+                }
                 if history.ignoredFileCount > 0 {
                     Text("読み込めない履歴が\(history.ignoredFileCount)件あります。他の履歴は表示できます。")
-                        .font(TVTheme.font(12)).foregroundStyle(.orange)
+                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
                 }
                 if let error = history.errorMessage {
-                    Text(error).font(TVTheme.font(13)).foregroundStyle(.orange)
+                    Text(error).font(TVTheme.font(13)).foregroundStyle(TVTheme.pink)
                     Button("もう一度読み込む") { history.reload() }
                 }
                 if history.sessions.isEmpty {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 12) {
-                            Image(systemName: "text.bubble").font(.largeTitle).foregroundStyle(TVTheme.lime)
+                            Image(systemName: "text.bubble").font(.largeTitle).foregroundStyle(TVTheme.ink)
                             Text("まだ収録がありません")
                                 .font(TVTheme.font(18, relativeTo: .headline).weight(.bold))
                             Text("ホームで番組の雰囲気を選び、会話を始めてみましょう。")
@@ -40,7 +44,7 @@ struct HistoryView: View {
                                         Text(session.startedAt.formatted(date: .abbreviated, time: .shortened))
                                             .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
                                         Spacer()
-                                        Image(systemName: "chevron.right").foregroundStyle(TVTheme.lime)
+                                        Image(systemName: "chevron.right").foregroundStyle(TVTheme.ink)
                                     }
                                     Text(session.title).font(TVTheme.font(18, relativeTo: .headline).weight(.bold)).lineLimit(2)
                                     Text("\(session.style.title) · \(TVTheme.duration(session.duration)) · \(session.telops.count)枚")
@@ -86,6 +90,7 @@ struct SessionDetailView: View {
     }
 
     var body: some View {
+        let words = WordEncyclopedia.usedTerms(in: session)
         ScrollView {
             VStack(alignment: .leading, spacing: 20) {
                 Text(session.startedAt.formatted(date: .long, time: .shortened))
@@ -93,6 +98,39 @@ struct SessionDetailView: View {
                 Text(session.title).font(TVTheme.font(26, relativeTo: .title).weight(.bold))
                 Text("\(session.style.title) / \(TVTheme.duration(session.duration)) / テロップ\(session.telops.count)枚")
                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.accent(for: session.style))
+                TVPanel {
+                    VStack(alignment: .leading, spacing: 14) {
+                        HStack {
+                            Text("この会話のことば")
+                                .font(TVTheme.displayFont(17, relativeTo: .headline))
+                            Spacer()
+                            Text("\(words.count)語")
+                                .font(TVTheme.number(18, relativeTo: .headline).weight(.bold))
+                        }
+                        if words.isEmpty {
+                            Text("登録語は見つかりませんでした。")
+                                .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
+                        } else {
+                            LazyVGrid(columns: [GridItem(.adaptive(minimum: 110), alignment: .leading)], alignment: .leading, spacing: 10) {
+                                ForEach(words) { term in
+                                    NavigationLink { WordDetailView(term: term) } label: {
+                                        Label(term.term, systemImage: "checkmark.circle.fill")
+                                            .font(TVTheme.font(12).weight(.bold))
+                                            .padding(.horizontal, 10).padding(.vertical, 8)
+                                            .frame(maxWidth: .infinity, alignment: .leading)
+                                            .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 10))
+                                    }
+                                    .buttonStyle(.plain)
+                                    .accessibilityLabel("\(term.term)、この会話で使用。詳細を開く")
+                                }
+                            }
+                        }
+                        NavigationLink { WordEncyclopediaView(session: session) } label: {
+                            Label("この会話を図鑑で見る", systemImage: "book.closed")
+                                .font(TVTheme.font(13).weight(.bold))
+                        }
+                    }
+                }
                 if timeline.isEmpty {
                     Text("字幕は記録されませんでした。")
                         .font(TVTheme.font(15)).foregroundStyle(TVTheme.secondary)
@@ -128,6 +166,7 @@ struct SessionDetailView: View {
             .padding(24).frame(maxWidth: 760).frame(maxWidth: .infinity)
         }
         .background(TVTheme.background)
+        .foregroundStyle(TVTheme.ink)
         .navigationTitle("字幕とテロップ")
         .navigationBarTitleDisplayMode(.inline)
     }

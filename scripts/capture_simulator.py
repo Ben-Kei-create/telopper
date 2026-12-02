@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(*arguments: str, timeout: int = 60) -> str:
+    print("Running: " + " ".join(arguments), flush=True)
     result = subprocess.run(
         arguments, cwd=ROOT, check=True, text=True,
         stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=timeout,
@@ -91,7 +92,7 @@ def capture(app: Path, output: Path) -> None:
         run('xcrun', 'simctl', 'bootstatus', device_id, '-b', timeout=180)
         # The initial SpringBoard startup can finish after bootstatus reports ready.
         time.sleep(20)
-        run('xcrun', 'simctl', 'ui', device_id, 'appearance', 'dark')
+        run('xcrun', 'simctl', 'ui', device_id, 'appearance', 'light')
         run('xcrun', 'simctl', 'status_bar', device_id, 'override',
             '--time', '9:41', '--batteryState', 'charged', '--batteryLevel', '100',
             '--wifiMode', 'active', '--wifiBars', '3')
@@ -101,6 +102,10 @@ def capture(app: Path, output: Path) -> None:
             ('01-home.png', None),
             ('02-consent.png', '-TELOPPER_CONSENT'),
             ('03-demo.png', '-TELOPPER_DEMO'),
+            ('04-encyclopedia.png', '-TELOPPER_ENCYCLOPEDIA'),
+            ('05-word-detail.png', '-TELOPPER_WORD_DETAIL'),
+            ('06-session-words.png', '-TELOPPER_SESSION_WORDS'),
+            ('07-session-detail.png', '-TELOPPER_SESSION_DETAIL'),
         )
         for filename, route_argument in screens:
             arguments = ['xcrun', 'simctl', 'launch', '--terminate-running-process',
@@ -115,7 +120,10 @@ def capture(app: Path, output: Path) -> None:
             run('xcrun', 'simctl', 'io', device_id, 'screenshot', '--type=png', str(screenshot))
             entry = png_metadata(screenshot)
             entry['launchArguments'] = ['-SCREENSHOT_MODE'] + ([route_argument] if route_argument else [])
-            entry['usesSampleConversation'] = route_argument == '-TELOPPER_DEMO'
+            entry['usesSampleConversation'] = route_argument in {
+                '-TELOPPER_DEMO', '-TELOPPER_ENCYCLOPEDIA', '-TELOPPER_WORD_DETAIL',
+                '-TELOPPER_SESSION_WORDS', '-TELOPPER_SESSION_DETAIL',
+            }
             screenshots.append(entry)
             print(f"Saved {filename}: {entry['width']} x {entry['height']}", flush=True)
 
@@ -132,7 +140,7 @@ def capture(app: Path, output: Path) -> None:
             'imagesModified': False,
             'microphoneUsed': False,
             'audioRecognitionTested': False,
-            'note': 'Debug build of the actual SwiftUI app. Demo uses its built-in sample text, without microphone or history storage. These are implementation previews, not App Store submission images.',
+            'note': 'Debug build of the actual SwiftUI app. Demo and encyclopedia/history preview routes use clearly identified sample conversations in memory, without microphone or persisted history changes. These are implementation previews, not App Store submission images.',
             'screenshots': screenshots,
         }
         (output / 'metadata.json').write_text(json.dumps(metadata, ensure_ascii=False, indent=2) + '\n')

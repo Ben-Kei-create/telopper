@@ -13,6 +13,7 @@ struct StudioView: View {
     @State private var saved = false
     @State private var attemptedSave = false
     @State private var showingSavedSession = false
+    @State private var showingEncyclopedia = false
 
     var body: some View {
         Group {
@@ -25,6 +26,7 @@ struct StudioView: View {
                 liveStudio
             }
         }
+        .foregroundStyle(TVTheme.ink)
         .background(TVTheme.background.ignoresSafeArea())
         .task {
             if isDemo { controller.startDemo(style: style) }
@@ -37,15 +39,24 @@ struct StudioView: View {
             if phase == .background { controller.stop() }
         }
         .onDisappear { controller.stop() }
-        .sheet(isPresented: $showingSavedSession) {
+        .sheet(isPresented: Binding(
+            get: { showingSavedSession || showingEncyclopedia },
+            set: { if !$0 { closeSessionSheet() } }
+        )) {
             if let session = controller.session {
                 NavigationStack {
-                    SessionDetailView(session: session)
-                        .toolbar {
-                            ToolbarItem(placement: .confirmationAction) {
-                                Button("閉じる") { showingSavedSession = false }
-                            }
+                    Group {
+                        if showingEncyclopedia {
+                            WordEncyclopediaView(session: session)
+                        } else {
+                            SessionDetailView(session: session)
                         }
+                    }
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("閉じる") { closeSessionSheet() }
+                        }
+                    }
                 }
             }
         }
@@ -54,8 +65,8 @@ struct StudioView: View {
     private var liveStudio: some View {
         GeometryReader { geometry in
             if geometry.size.height < 560 || dynamicTypeSize.isAccessibilitySize {
-                // Short screens and accessibility text need one scrolling surface so
-                // the end button remains reachable without squeezing the captions.
+                // Short screens and accessibility text share one scrolling surface,
+                // so captions and the end control remain reachable.
                 ScrollView {
                     VStack(spacing: 0) {
                         recordingHeader
@@ -77,79 +88,80 @@ struct StudioView: View {
     }
 
     private var recordingHeader: some View {
-        ViewThatFits(in: .horizontal) {
-            HStack {
-                recordingBadge.fixedSize()
-                Spacer(minLength: 8)
-                elapsedTime.fixedSize()
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .center, spacing: 12) {
+                VStack(alignment: .leading, spacing: 0) {
+                    Text("TELOPPER")
+                        .font(TVTheme.number(10, relativeTo: .caption2).weight(.black))
+                        .tracking(3)
+                    Text("テロッパー")
+                        .font(TVTheme.displayFont(30, relativeTo: .largeTitle))
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                Image(systemName: "text.bubble.fill")
+                    .font(.system(size: 28, weight: .black))
+                    .padding(12)
+                    .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 17))
+                    .overlay(RoundedRectangle(cornerRadius: 17).stroke(TVTheme.ink, lineWidth: 3))
+                    .rotationEffect(.degrees(reduceMotion ? 0 : 6))
+                    .accessibilityHidden(true)
             }
-            VStack(alignment: .leading, spacing: 12) {
-                recordingBadge
-                elapsedTime
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 10) {
+                    recordingBadge.fixedSize()
+                    Spacer(minLength: 0)
+                    elapsedTime.fixedSize()
+                }
+                VStack(alignment: .leading, spacing: 10) {
+                    recordingBadge
+                    elapsedTime
+                }
             }
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(20)
+        .padding(.horizontal, 22)
+        .padding(.top, 14)
+        .padding(.bottom, 12)
     }
 
     private var recordingBadge: some View {
         HStack(spacing: 8) {
-            Circle().fill(isDemo ? TVTheme.cyan : .red).frame(width: 8, height: 8)
-            Text(isDemo ? "デモ再生中" : (controller.state == .recording ? "テロッパー収録中" : "収録の準備中"))
-                .font(TVTheme.font(12, relativeTo: .caption).weight(.bold))
+            Circle().fill(isDemo ? TVTheme.cyan : TVTheme.pink).frame(width: 9, height: 9)
+            Text(isDemo ? "DEMO / サンプル会話" : (controller.state == .recording ? "テロッパー収録中" : "収録の準備中"))
+                .font(TVTheme.font(11, relativeTo: .caption).weight(.black))
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .padding(.horizontal, 12).padding(.vertical, 9)
-        .background(.white.opacity(0.06), in: Capsule())
+        .padding(.horizontal, 12)
+        .padding(.vertical, 8)
+        .background(TVTheme.panel, in: Capsule())
+        .overlay(Capsule().stroke(TVTheme.ink, lineWidth: 2))
     }
 
     private var elapsedTime: some View {
         Text(TVTheme.duration(controller.elapsed))
-            .font(TVTheme.number(20, relativeTo: .title3).weight(.semibold))
+            .font(TVTheme.number(18, relativeTo: .title3).weight(.bold))
+            .padding(.horizontal, 12)
+            .padding(.vertical, 7)
+            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 10))
+            .overlay(RoundedRectangle(cornerRadius: 10).stroke(TVTheme.ink, lineWidth: 2))
             .accessibilityLabel("経過時間 \(Int(controller.elapsed))秒")
     }
 
     private var telopContent: some View {
-        VStack(spacing: 20) {
+        VStack(alignment: .leading, spacing: 18) {
             ViewThatFits(in: .horizontal) {
-                HStack {
-                    Text(style.title)
-                        .font(TVTheme.font(11, relativeTo: .caption))
-                        .foregroundStyle(TVTheme.accent(for: style))
-                        .fixedSize()
-                    Spacer(minLength: 8)
-                    Text("辞書のことばを、すぐ解説")
-                        .font(TVTheme.font(10, relativeTo: .caption2))
-                        .foregroundStyle(TVTheme.secondary)
-                        .fixedSize()
+                HStack(spacing: 8) {
+                    styleLabel
+                    Spacer(minLength: 0)
+                    dictionaryLabel
                 }
                 VStack(alignment: .leading, spacing: 8) {
-                    Text(style.title)
-                        .font(TVTheme.font(11, relativeTo: .caption))
-                        .foregroundStyle(TVTheme.accent(for: style))
-                    Text("辞書のことばを、すぐ解説")
-                        .font(TVTheme.font(10, relativeTo: .caption2))
-                        .foregroundStyle(TVTheme.secondary)
+                    styleLabel
+                    dictionaryLabel
                 }
-                .frame(maxWidth: .infinity, alignment: .leading)
             }
             if controller.activeTelops.isEmpty {
-                VStack(spacing: 20) {
-                    Image(systemName: controller.state == .preparing ? "mic" : "waveform")
-                        .font(.system(size: 48, weight: .light))
-                        .foregroundStyle(TVTheme.accent(for: style))
-                    Text(controller.state == .preparing ? "マイクの準備をしています" : "いつもの会話を、どうぞ。")
-                        .font(TVTheme.font(19, relativeTo: .title3).weight(.bold))
-                        .fixedSize(horizontal: false, vertical: true)
-                    Text("「サウナ」「コスパ」などの言葉を\n見つけると、解説が現れます。")
-                        .font(TVTheme.font(13))
-                        .foregroundStyle(TVTheme.secondary)
-                        .multilineTextAlignment(.center)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
-                .frame(maxWidth: .infinity)
-                .padding(.vertical, 56)
-                .accessibilityElement(children: .combine)
+                waitingForSpeech
             } else {
                 ForEach(controller.activeTelops) { event in
                     telopCard(event)
@@ -157,93 +169,154 @@ struct StudioView: View {
                 }
             }
         }
-        .padding(.horizontal, 24)
-        .padding(.vertical, 20)
+        .padding(.horizontal, 22)
+        .padding(.top, 12)
+        .padding(.bottom, 24)
         .frame(maxWidth: 760)
         .frame(maxWidth: .infinity)
-        .animation(reduceMotion ? nil : .spring(response: 0.35, dampingFraction: 0.8), value: controller.activeTelops.map(\.id))
+        .animation(reduceMotion ? nil : .spring(response: 0.35, dampingFraction: 0.75), value: controller.activeTelops.map(\.id))
+    }
+
+    private var styleLabel: some View {
+        Text(style.title)
+            .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
+            .padding(.horizontal, 10)
+            .padding(.vertical, 6)
+            .background(TVTheme.panel, in: Capsule())
+            .overlay(Capsule().stroke(TVTheme.ink, lineWidth: 2))
+    }
+
+    private var dictionaryLabel: some View {
+        Label("辞書から、すぐ解説", systemImage: "bolt.fill")
+            .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
+            .fixedSize(horizontal: false, vertical: true)
+    }
+
+    private var waitingForSpeech: some View {
+        VStack(spacing: 16) {
+            Image(systemName: controller.state == .preparing ? "mic.fill" : "waveform")
+                .font(.system(size: 36, weight: .bold))
+                .frame(width: 82, height: 82)
+                .background(TVTheme.lime, in: Circle())
+                .overlay(Circle().stroke(TVTheme.ink, lineWidth: 3))
+            Text(controller.state == .preparing ? "マイクの準備をしています" : "いつもの会話を、どうぞ。")
+                .font(TVTheme.displayFont(20, relativeTo: .title3))
+                .fixedSize(horizontal: false, vertical: true)
+            Text(isDemo ? "サンプルのことばを、テロップで解説。" : "聞こえたことばを、字幕とテロップに。")
+                .font(TVTheme.font(13))
+                .foregroundStyle(TVTheme.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+        }
+        .multilineTextAlignment(.center)
+        .frame(maxWidth: .infinity)
+        .padding(.horizontal, 16)
+        .padding(.vertical, 30)
+        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 22))
+        .overlay(RoundedRectangle(cornerRadius: 22).stroke(TVTheme.ink, lineWidth: 3))
+        .accessibilityElement(children: .combine)
     }
 
     private var recordingFooter: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Text("字幕")
-                .font(TVTheme.font(10, relativeTo: .caption2))
-                .foregroundStyle(TVTheme.secondary)
-            Text(controller.liveCaption.isEmpty ? "声を待っています…" : String(controller.liveCaption.suffix(100)))
-                .font(TVTheme.font(20, relativeTo: .title3).weight(.bold))
-                .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
-                .fixedSize(horizontal: false, vertical: true)
-                .frame(maxWidth: .infinity, minHeight: 64, alignment: .leading)
-                .accessibilityLabel(controller.liveCaption.isEmpty ? "声を待っています" : controller.liveCaption)
+        VStack(spacing: 14) {
+            VStack(alignment: .leading, spacing: 9) {
+                Label(isDemo ? "サンプル字幕" : "ただいまの字幕", systemImage: "quote.bubble.fill")
+                    .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
+                Text(controller.liveCaption.isEmpty ? "声を待っています…" : String(controller.liveCaption.suffix(100)))
+                    .font(TVTheme.font(20, relativeTo: .title3).weight(.bold))
+                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, minHeight: 58, alignment: .leading)
+                    .accessibilityLabel(controller.liveCaption.isEmpty ? "声を待っています" : controller.liveCaption)
+            }
+            .foregroundStyle(.white)
+            .padding(18)
+            .background(TVTheme.ink, in: RoundedRectangle(cornerRadius: 18))
+
             Button { controller.stop() } label: {
                 Label(isDemo ? "デモを終了" : "収録を終了", systemImage: "stop.fill")
+                    .font(TVTheme.font(19, relativeTo: .headline).weight(.black))
+                    .frame(maxWidth: .infinity, minHeight: 56)
+                    .foregroundStyle(.white)
+                    .background(TVTheme.pink, in: RoundedRectangle(cornerRadius: 16))
+                    .overlay(RoundedRectangle(cornerRadius: 16).stroke(TVTheme.ink, lineWidth: 3))
+                    .background(RoundedRectangle(cornerRadius: 16).fill(TVTheme.ink).offset(x: 3, y: 4))
+                    .padding(.bottom, 4)
             }
-            .buttonStyle(PrimaryButtonStyle(color: .white))
-            Text(isDemo ? "サンプル会話です。音声認識・履歴保存は行いません。" : "音声保存なし · 10分で自動終了 · 離れると終了")
+            .buttonStyle(.plain)
+
+            Text(isDemo ? "マイク不要のサンプルです。履歴には残りません。" : "音声保存なし · 10分で自動終了 · 離れると終了")
                 .font(TVTheme.font(10, relativeTo: .caption2))
                 .foregroundStyle(TVTheme.secondary)
                 .frame(maxWidth: .infinity)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
         }
-        .padding(24)
-        .background(TVTheme.panel)
+        .padding(.horizontal, 22)
+        .padding(.top, 18)
+        .padding(.bottom, 16)
+        .background(TVTheme.panel.ignoresSafeArea(edges: .bottom))
+        .overlay(alignment: .top) { Rectangle().fill(TVTheme.ink).frame(height: 3) }
     }
 
     private func telopCard(_ event: TelopEvent) -> some View {
-        VStack(alignment: .leading, spacing: 12) {
-            HStack(alignment: .top) {
+        let headerColor = controller.activeTelops.first?.id == event.id ? TVTheme.lime : TVTheme.pink
+        return VStack(alignment: .leading, spacing: 0) {
+            HStack(alignment: .center, spacing: 8) {
+                Text("※")
+                    .font(TVTheme.font(21, relativeTo: .title2).weight(.black))
                 Text(event.term)
-                    .font(TVTheme.font(style == .variety ? 34 : 27, relativeTo: .title).weight(.black))
-                    .foregroundStyle(TVTheme.accent(for: style))
+                    .font(TVTheme.displayFont(style == .variety ? 31 : 27, relativeTo: .title))
                     .fixedSize(horizontal: false, vertical: true)
-                Spacer(minLength: 4)
+                Spacer(minLength: 0)
                 Menu {
                     Button(role: .destructive) { controller.reportTelop(id: event.id) } label: {
                         Label("この解説を非表示にする", systemImage: "eye.slash")
                     }
                 } label: {
                     Image(systemName: "ellipsis")
+                        .font(.headline.weight(.black))
                         .frame(width: 44, height: 44)
                         .contentShape(Rectangle())
                 }
                 .accessibilityLabel("\(event.term)の解説メニュー")
             }
-            Text("※ \(event.explanation)")
-                .font(TVTheme.font(18, relativeTo: .headline).weight(style == .variety ? .bold : .regular))
-                .fixedSize(horizontal: false, vertical: true)
-            Text(event.origin == .dictionary ? "辞書解説" : "AI解説")
-                .font(TVTheme.font(10, relativeTo: .caption2))
-                .foregroundStyle(TVTheme.secondary)
+            .padding(.leading, 16)
+            .padding(.trailing, 8)
+            .padding(.vertical, 7)
+            .background(headerColor)
+            .foregroundStyle(controller.activeTelops.first?.id == event.id ? TVTheme.ink : .white)
+            Rectangle().fill(TVTheme.ink).frame(height: 3)
+            VStack(alignment: .leading, spacing: 10) {
+                Text(event.explanation)
+                    .font(TVTheme.font(18, relativeTo: .headline).weight(.bold))
+                    .fixedSize(horizontal: false, vertical: true)
+                Text(event.origin == .dictionary ? "辞書解説" : "AI解説")
+                    .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
+                    .foregroundStyle(TVTheme.secondary)
+            }
+            .padding(18)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(TVTheme.panel)
         }
-        .padding(22)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: style == .variety ? 12 : 20))
-        .overlay(alignment: .leading) {
-            RoundedRectangle(cornerRadius: 2)
-                .fill(TVTheme.accent(for: style))
-                .frame(width: style == .variety ? 6 : 3)
-                .padding(.vertical, 16)
-        }
+        .foregroundStyle(TVTheme.ink)
+        .clipShape(RoundedRectangle(cornerRadius: 18))
+        .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink, lineWidth: 3))
+        .background(RoundedRectangle(cornerRadius: 18).fill(TVTheme.ink).offset(x: 5, y: 5))
+        .padding(.trailing, 5)
+        .padding(.bottom, 5)
     }
 
     private var summary: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                Label(isDemo ? "デモ、おつかれさまでした。" : "収録、おつかれさまでした。", systemImage: "checkmark.circle")
-                    .font(TVTheme.font(14)).foregroundStyle(TVTheme.lime)
+                Label(isDemo ? "デモ、おつかれさまでした。" : "収録、おつかれさまでした。", systemImage: "checkmark.circle.fill")
+                    .font(TVTheme.font(14).weight(.bold))
                 Text("いい会話に、\nいいテロップを。")
-                    .font(TVTheme.font(32, relativeTo: .largeTitle).weight(.black))
+                    .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
                 TVPanel {
-                    HStack(spacing: 30) {
-                        VStack(alignment: .leading, spacing: 8) {
-                            Text("収録時間").font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
-                            Text(TVTheme.duration(controller.elapsed)).font(TVTheme.number(30, relativeTo: .title))
-                        }
-                        VStack(alignment: .leading, spacing: 8) {
-                            Text("テロップ").font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
-                            Text("\(controller.telopCount) 枚").font(TVTheme.font(30, relativeTo: .title))
-                        }
+                    ViewThatFits(in: .horizontal) {
+                        HStack(spacing: 30) { summaryStatistics }
+                        VStack(alignment: .leading, spacing: 22) { summaryStatistics }
                     }
                 }
                 if isDemo {
@@ -251,25 +324,36 @@ struct StudioView: View {
                         .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
                 } else if let session = controller.session {
                     Text(saved ? "字幕とテロップを端末内の履歴に保存しました。" : "履歴をまだ保存できていません。この画面を閉じる前に再試行してください。")
-                        .font(TVTheme.font(14)).foregroundStyle(saved ? TVTheme.secondary : .orange)
+                        .font(TVTheme.font(14)).foregroundStyle(saved ? TVTheme.secondary : TVTheme.ink)
                     if saved {
+                        TVPanel {
+                            VStack(alignment: .leading, spacing: 14) {
+                                Label("出てきたことば \(WordEncyclopedia.usedTerms(in: session).count)語", systemImage: "book.closed.fill")
+                                    .font(TVTheme.font(17, relativeTo: .headline).weight(.black))
+                                Button("ことば図鑑を見る") {
+                                    showingSavedSession = false
+                                    showingEncyclopedia = true
+                                }
+                                .buttonStyle(PrimaryButtonStyle())
+                            }
+                        }
                         Button("今回の字幕とテロップを見る") {
+                            showingEncyclopedia = false
                             showingSavedSession = true
                         }
-                        .font(TVTheme.font(15))
+                        .font(TVTheme.font(15).weight(.bold))
                         .frame(maxWidth: .infinity, minHeight: 50)
+                        .contentShape(Rectangle())
                     } else {
                         Button("保存を再試行") { saved = history.save(session) }
                             .buttonStyle(PrimaryButtonStyle())
                         if let error = history.errorMessage {
-                            Text(error).font(TVTheme.font(12)).foregroundStyle(.orange)
+                            Text(error).font(TVTheme.font(12)).foregroundStyle(TVTheme.ink)
                         }
                     }
                 }
                 Button("ホームに戻る") { dismiss() }
-                    .buttonStyle(PrimaryButtonStyle())
-                Text("クリップ書き出し・パワーワードは、今後の対応予定です。")
-                    .font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
+                    .buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
             }
             .padding(24)
             .frame(maxWidth: 640)
@@ -277,12 +361,24 @@ struct StudioView: View {
         }
     }
 
+    @ViewBuilder
+    private var summaryStatistics: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("収録時間").font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
+            Text(TVTheme.duration(controller.elapsed)).font(TVTheme.number(30, relativeTo: .title).weight(.bold))
+        }
+        VStack(alignment: .leading, spacing: 8) {
+            Text("テロップ").font(TVTheme.font(11, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
+            Text("\(controller.telopCount) 枚").font(TVTheme.font(30, relativeTo: .title).weight(.black))
+        }
+    }
+
     private var failure: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                Image(systemName: "mic.slash").font(.largeTitle).foregroundStyle(TVTheme.lime)
+                Image(systemName: "mic.slash").font(.largeTitle).foregroundStyle(TVTheme.ink)
                 Text("収録を続けられませんでした")
-                    .font(TVTheme.font(25, relativeTo: .title).weight(.bold))
+                    .font(TVTheme.displayFont(25, relativeTo: .title))
                 Text(controller.errorMessage ?? "マイクと音声認識の設定を確認してください。")
                     .font(TVTheme.font(15))
                 if controller.session != nil {
@@ -294,13 +390,18 @@ struct StudioView: View {
                     }
                 }
                 Link("端末の設定を開く", destination: URL(string: "app-settings:")!)
-                    .font(TVTheme.font(15))
-                Button("ホームに戻る") { dismiss() }.buttonStyle(PrimaryButtonStyle())
+                    .font(TVTheme.font(15).weight(.bold))
+                Button("ホームに戻る") { dismiss() }.buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
                 Text("マイク不要のデモは、ホームから試せます。")
                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
             }
             .padding(24).frame(maxWidth: 640).frame(maxWidth: .infinity)
         }
+    }
+
+    private func closeSessionSheet() {
+        showingSavedSession = false
+        showingEncyclopedia = false
     }
 
     private func saveIfNeeded() {

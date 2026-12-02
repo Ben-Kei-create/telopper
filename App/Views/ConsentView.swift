@@ -10,9 +10,9 @@ struct ConsentView: View {
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
                     Image(systemName: "person.2.wave.2.fill")
-                        .font(.system(size: 42)).foregroundStyle(TVTheme.lime)
+                        .font(.system(size: 42)).foregroundStyle(TVTheme.ink)
                     Text("この画面を、\n全員に見せてください。")
-                        .font(TVTheme.font(27, relativeTo: .title).weight(.bold))
+                        .font(TVTheme.displayFont(27, relativeTo: .title))
                     Text("この会話に字幕と解説テロップをつけます。")
                         .font(TVTheme.font(17, relativeTo: .headline))
                     TVPanel {
@@ -26,6 +26,7 @@ struct ConsentView: View {
                     }
                     Toggle("参加者全員に説明し、同意を得ました", isOn: $agreed)
                         .font(TVTheme.font(15))
+                        .tint(TVTheme.pink)
                     Button(action: onAgree) {
                         Label("同意して収録を始める", systemImage: "mic.fill")
                     }
@@ -41,6 +42,7 @@ struct ConsentView: View {
                 .frame(maxWidth: .infinity)
             }
             .background(TVTheme.background)
+            .foregroundStyle(TVTheme.ink)
             .toolbar {
                 ToolbarItem(placement: .cancellationAction) {
                     Button("キャンセル") { dismiss() }

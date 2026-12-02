@@ -7,9 +7,17 @@ final class HistoryStore: ObservableObject {
     @Published private(set) var sessions: [RecordingSession] = []
     @Published var errorMessage: String?
     @Published private(set) var ignoredFileCount = 0
+    @Published private(set) var encyclopedia = WordEncyclopedia(sessions: [])
     private var repository: SessionRepository?
+    private var isPreview = false
 
-    init() {
+    init(previewSessions: [RecordingSession]? = nil) {
+        if let previewSessions {
+            isPreview = true
+            sessions = previewSessions.sorted { $0.startedAt > $1.startedAt }
+            encyclopedia = WordEncyclopedia(sessions: sessions)
+            return
+        }
         do {
             let base = try FileManager.default.url(for: .applicationSupportDirectory,
                                                   in: .userDomainMask, appropriateFor: nil, create: true)
@@ -20,11 +28,24 @@ final class HistoryStore: ObservableObject {
         }
     }
 
+    static func makeForLaunch() -> HistoryStore {
+        #if DEBUG
+        let arguments = ProcessInfo.processInfo.arguments
+        let previewRoutes = ["-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
+                             "-TELOPPER_SESSION_WORDS", "-TELOPPER_SESSION_DETAIL"]
+        if arguments.contains("-SCREENSHOT_MODE"), previewRoutes.contains(where: arguments.contains) {
+            return HistoryStore(previewSessions: PreviewFixtures.sessions)
+        }
+        #endif
+        return HistoryStore()
+    }
+
     func reload() {
         guard let repository else { return }
         do {
             let result = try repository.list()
             sessions = result.sessions
+            encyclopedia = WordEncyclopedia(sessions: sessions)
             ignoredFileCount = result.ignoredFileCount
             errorMessage = nil
         } catch {
@@ -34,6 +55,13 @@ final class HistoryStore: ObservableObject {
 
     @discardableResult
     func save(_ session: RecordingSession) -> Bool {
+        if isPreview {
+            sessions.removeAll { $0.id == session.id }
+            sessions.append(session)
+            sessions.sort { $0.startedAt > $1.startedAt }
+            encyclopedia = WordEncyclopedia(sessions: sessions)
+            return true
+        }
         guard let repository else {
             errorMessage = "保存先を利用できません。アプリを開き直してください。"
             return false
@@ -49,6 +77,11 @@ final class HistoryStore: ObservableObject {
     }
 
     func delete(_ session: RecordingSession) {
+        if isPreview {
+            sessions.removeAll { $0.id == session.id }
+            encyclopedia = WordEncyclopedia(sessions: sessions)
+            return
+        }
         guard let repository else { return }
         do {
             try repository.delete(id: session.id)
