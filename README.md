@@ -21,9 +21,9 @@
 
 ## 実際の画面
 
-最新のポップな画面・図鑑を含む、横向きシミュレータ画像です（2026-12-03）。
+ホームを再構成したiPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
 
-[ホーム](docs/previews/2026-12-03/01-home.png) · [同意画面](docs/previews/2026-12-03/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03/03-demo.png) · [図鑑](docs/previews/2026-12-03/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03/05-word-detail.png)
+[ホーム](docs/previews/2026-12-03-dashboard/01-home.png) · [同意画面](docs/previews/2026-12-03-dashboard/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03-dashboard/03-demo.png) · [データありのホーム](docs/previews/2026-12-03-dashboard/08-home-data.png) · [収録オプション](docs/previews/2026-12-03-dashboard/09-recording-options.png) · [図鑑](docs/previews/2026-12-03-dashboard/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03-dashboard/05-word-detail.png)
 
 デモはサンプルの文章を使用しています。実音声の認識精度は別途確認が必要です。[撮影条件と確認範囲](docs/previews/README.md)
 
