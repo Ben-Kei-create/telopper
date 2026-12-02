@@ -119,7 +119,10 @@ def validate():
     for ref in config_list['buildConfigurations']:
         settings = objects[ref]['buildSettings']
         require(settings['INFOPLIST_FILE'] == 'App/Info.plist', 'Wrong Info.plist build setting')
-        require(settings['TARGETED_DEVICE_FAMILY'] == '1,2', 'Expected iPhone and iPad support')
+        require(settings['TARGETED_DEVICE_FAMILY'] == '1', 'Expected iPhone-only support')
+        for key in ('SUPPORTS_MACCATALYST', 'SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD',
+                    'SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD'):
+            require(settings.get(key) == 'NO', f'Unexpected non-iPhone support: {key}')
 
     info = plistlib.loads((ROOT / 'App/Info.plist').read_bytes())
     for key in ('NSMicrophoneUsageDescription', 'NSSpeechRecognitionUsageDescription'):

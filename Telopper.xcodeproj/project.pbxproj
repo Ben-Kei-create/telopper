@@ -164,10 +164,12 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_STRICT_CONCURRENCY = targeted;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
 		};
@@ -187,10 +189,12 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_STRICT_CONCURRENCY = targeted;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
+				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -237,7 +241,7 @@
                 PRODUCT_NAME = "$(TARGET_NAME)";
                 SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
                 SWIFT_VERSION = 5.0;
-                TARGETED_DEVICE_FAMILY = "1,2";
+                TARGETED_DEVICE_FAMILY = 1;
                 TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Telopper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Telopper";
  }; name = Debug; };
         B10000000000000000000009 = {isa = XCBuildConfiguration; buildSettings = {
@@ -249,7 +253,7 @@
                 PRODUCT_NAME = "$(TARGET_NAME)";
                 SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
                 SWIFT_VERSION = 5.0;
-                TARGETED_DEVICE_FAMILY = "1,2";
+                TARGETED_DEVICE_FAMILY = 1;
                 TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Telopper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Telopper";
  }; name = Release; };
 
