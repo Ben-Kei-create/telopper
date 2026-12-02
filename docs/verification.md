@@ -9,7 +9,7 @@
 - `scripts/validate_project.py`、Info.plist・schemeのXML読み取り、OpenStep形式projectファイル解析。
 - Swift frontendによるAppソースの構文解析。iOS SDKによる型検査やシミュレータ実行とは別。
 
-GitHub ActionsのiOSビルド結果はpush後に確認する。これは実機の認識・UIテストを代替しない。
+GitHubへのpushは接続のリポジトリアクセス設定でHTTP 403となったため、GitHub ActionsのiOSビルドは未実行。ローカルcommitは完了。アクセス設定後にpushしてCIを確認する。CIも実機の認識・UIテストは代替しない。
 
 ## Mac / 実機で残っている確認
 
@@ -32,3 +32,5 @@ GitHub ActionsのiOSビルド結果はpush後に確認する。これは実機�
 別担当が共通モデル、音声制御、プロジェクト、UI接続を確認。`Combine` import不足、終了後の詳細画面が高さ56に制限される問題、デモ統計が0になる問題を発見して修正した。自動テスト・静的レビュー・iOS実機確認を分けて扱う。
 
 画像生成は、この段階では画面素材が不要なため実行していない。アイコン用プロンプトは `docs/icon_prompts.md` に用意した。外部レビュー用の入力は `docs/design_brief.md` と本記録を使用し、未確認を完了扱いしない。
+
+フォントのPostScript名を実ファイルから確認し、Noto Sans JPはweight400の静的インスタンス化でNotoSansJP-Regularに統一した。Appと共通処理に含まれる日本語のグリフが存在することをfontToolsで確認。低い画面とアクセシビリティ文字サイズでは収録画面全体をスクロールできるようにした（実機表示は未確認）。
