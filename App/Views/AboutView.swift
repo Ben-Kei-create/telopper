@@ -54,11 +54,11 @@ private struct FontLicenseView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                Text("Noto Sans JP / Inter")
+                Text("Noto Sans JP / Inter / Dela Gothic One")
                     .font(TVTheme.font(21, relativeTo: .title2).weight(.bold))
                 Text("SIL Open Font License 1.1")
                     .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
-                ForEach(["NotoSansJP-OFL", "Inter-OFL"], id: \.self) { name in
+                ForEach(["NotoSansJP-OFL", "Inter-OFL", "DelaGothicOne-OFL"], id: \.self) { name in
                     Text(license(name)).font(TVTheme.font(12, relativeTo: .caption)).textSelection(.enabled)
                 }
             }

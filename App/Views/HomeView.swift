@@ -15,8 +15,10 @@ struct HomeView: View {
                 VStack(alignment: .leading, spacing: 22) {
                     HStack(alignment: .firstTextBaseline) {
                         Text("テロッパー")
-                            .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
-                            .rotationEffect(.degrees(-2))
+                            .font(.custom("DelaGothicOne-Regular", size: 34, relativeTo: .largeTitle))
+                            .foregroundStyle(TVTheme.pink)
+                            .shadow(color: TVTheme.ink, radius: 0, x: 1.5, y: 2)
+                            .rotationEffect(.degrees(-4))
                         Spacer(minLength: 8)
                         Text("日本語")
                             .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
@@ -28,11 +30,9 @@ struct HomeView: View {
                         Text("その会話、番組になる。")
                             .font(TVTheme.displayFont(25, relativeTo: .title))
                             .fixedSize(horizontal: false, vertical: true)
-                        Text("しゃべるだけで、字幕とひとこと解説。")
-                            .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
                     }
                     VStack(alignment: .leading, spacing: 12) {
-                        Text("番組の雰囲気")
+                        Text("雰囲気")
                             .font(TVTheme.displayFont(15, relativeTo: .headline))
                         ForEach(ProgramStyle.allCases) { item in styleCard(item) }
                     }

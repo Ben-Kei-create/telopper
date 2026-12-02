@@ -46,6 +46,7 @@
 	</array>
 	<key>UIAppFonts</key>
 	<array>
+		<string>DelaGothicOne-Regular.ttf</string>
 		<string>NotoSansJP.ttf</string>
 		<string>NotoSansJPBlack.ttf</string>
 		<string>Inter.ttf</string>
