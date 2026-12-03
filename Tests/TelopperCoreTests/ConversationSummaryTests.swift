@@ -39,6 +39,25 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertEqual(summary?.title, ConversationSummary.make(for: session("サウナで整う。"))?.title)
     }
 
+    func testTimeAxisUsesRecordingDurationWithoutChangingWordTraits() throws {
+        var recording = session("発酵とうま味。")
+        let short = try XCTUnwrap(ConversationSummary.make(for: recording))
+        XCTAssertEqual(short.duration, 30)
+        XCTAssertEqual(short.durationFraction, 0.05)
+
+        recording.endedAt = recording.startedAt.addingTimeInterval(300)
+        let longer = try XCTUnwrap(ConversationSummary.make(for: recording))
+        XCTAssertEqual(longer.duration, 300)
+        XCTAssertEqual(longer.durationFraction, 0.5)
+        XCTAssertEqual(longer.tagCounts, short.tagCounts)
+        XCTAssertEqual(longer.title, short.title)
+
+        recording.endedAt = recording.startedAt.addingTimeInterval(900)
+        let legacy = try XCTUnwrap(ConversationSummary.make(for: recording))
+        XCTAssertEqual(legacy.duration, 900)
+        XCTAssertEqual(legacy.durationFraction, 1)
+    }
+
     func testEachBuiltInWordHasMultipleDistinctConversationTags() {
         XCTAssertEqual(ConversationAxis.allCases.count, 8)
         for word in GlossaryCatalog.defaultTerms {

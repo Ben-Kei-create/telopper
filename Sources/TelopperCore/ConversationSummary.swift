@@ -24,6 +24,11 @@ public struct ConversationSummary: Equatable, Sendable {
     public let title: String
     public let words: [String]
     public let tagCounts: [ConversationAxis: Int]
+    public let duration: TimeInterval
+
+    public var durationFraction: Double {
+        min(1, duration / RecordingSession.maximumDuration)
+    }
 
     /// Each axis measures the share of distinct tagged words that carry that tag.
     public func fraction(for axis: ConversationAxis) -> Double {
@@ -57,6 +62,6 @@ public struct ConversationSummary: Equatable, Sendable {
             .map(\.element)
         let words = terms.map(\.term)
         guard let title = ConversationScenes.title(for: Set(strongest), words: words) else { return nil }
-        return Self(title: title, words: words, tagCounts: tagCounts)
+        return Self(title: title, words: words, tagCounts: tagCounts, duration: session.duration)
     }
 }

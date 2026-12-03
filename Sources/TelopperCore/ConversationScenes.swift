@@ -17,7 +17,7 @@ enum ConversationScenes {
 
     static let scenesByAxis: [Set<ConversationAxis>: [String]] = [
         [.expertise, .analysis]: [
-            "閉館前の科学館", "研究室の白板",
+            "科学館の質問タイム", "研究室の白板",
             "スープの味くらべ", "修理屋の謎解き"
         ],
         [.expertise, .ideas]: [

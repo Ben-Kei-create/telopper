@@ -64,6 +64,7 @@ public struct TelopEvent: Identifiable, Codable, Equatable, Sendable {
 
 /// Audio is deliberately absent: only recognized text and displayed telops are persisted.
 public struct RecordingSession: Identifiable, Codable, Equatable, Sendable {
+    public static let maximumDuration: TimeInterval = 600
     public var id: UUID
     public var startedAt: Date
     public var endedAt: Date

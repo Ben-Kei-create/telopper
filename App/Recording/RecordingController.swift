@@ -22,7 +22,7 @@ final class RecordingController: ObservableObject {
     @Published private(set) var saved = false
     @Published private(set) var challenge: WordChallenge?
 
-    static let maximumDuration: TimeInterval = 600
+    static let maximumDuration = RecordingSession.maximumDuration
 
     var remainingSeconds: Int { max(0, Int(ceil(Self.maximumDuration - elapsed))) }
 
