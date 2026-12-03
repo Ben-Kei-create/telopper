@@ -1,12 +1,14 @@
 # テロッパー辞書の編集・提案方針
 
-更新日：2026-12-03。最終目標は日常会話・専門語・新語・流行語・俗語・古語・人物・歴史を広く扱うこと。現時点は独自の60語で、網羅済みではない。まず300〜500語の編集済み辞書を目指し、利用中に不足する語を追加する。
+更新日：2026-12-03。最終目標は日常会話・専門語・新語・流行語・俗語・古語・人物・歴史を広く扱うこと。現時点は独自の150語で、網羅済みではない。まず300〜500語の編集済み辞書を目指し、利用中に不足する語を追加する。
 
 ## 掲載するデータ
 
 分野、一般語／専門語／新語／流行語／俗語／古語・古典の表現、関係する年代、読み、別名、短い解説、事実確認の出典を持つ。分野・表現・年代は別の軸で絞り込む。年代は活動・題材・流行の時期などの関係年代であり、語の誕生年や使用する人の年齢を断定するものではない。不明な年代を推測で埋めない。
 
-新しく14語を追加した。人物・歴史・文化の事実確認は、[漱石山房記念館](https://soseki-museum.jp/soseki-natsume/work-introduction/)、[森鴎外記念館](https://moriogai-kinenkan.jp/modules/contents/index.php?content_id=11)、[文化庁](https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_149.html)、[京都市の歴史](https://www.city.kyoto.lg.jp/sogo/page/0000015599.html)・[こども情報館](https://www.city.kyoto.lg.jp/sogo/page/0000097185.html?furigana=on)を参照。専門語は[IBMのAPI解説](https://www.ibm.com/jp-ja/think/topics/api)・[生成AI解説](https://www.ibm.com/jp-ja/think/topics/generative-ai)などで確認。タイパの新語・流行語としての分類は[三省堂「今年の新語2022」](https://dictionary.sanseido-publ.co.jp/shingo/2022/)の選出事実を確認し、辞書の語釈は転載せず従来の独自文を維持した。
+60語版で14語を追加した際の出典は以下。人物・歴史・文化の事実確認は、[漱石山房記念館](https://soseki-museum.jp/soseki-natsume/work-introduction/)、[森鴎外記念館](https://moriogai-kinenkan.jp/modules/contents/index.php?content_id=11)、[文化庁](https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_149.html)、[京都市の歴史](https://www.city.kyoto.lg.jp/sogo/page/0000015599.html)・[こども情報館](https://www.city.kyoto.lg.jp/sogo/page/0000097185.html?furigana=on)を参照。専門語は[IBMのAPI解説](https://www.ibm.com/jp-ja/think/topics/api)・[生成AI解説](https://www.ibm.com/jp-ja/think/topics/generative-ai)などで確認。タイパの新語・流行語としての分類は[三省堂「今年の新語2022」](https://dictionary.sanseido-publ.co.jp/shingo/2022/)の選出事実を確認し、辞書の語釈は転載せず従来の独自文を維持した。
+
+150語版では、雑談で出やすい語を90語追加した。一般的な語義を独自の短文で書き、読み・分野・会話の特徴タグを付けた。話し言葉の表記揺れは意味が同じものに限って別名へ登録した。
 
 ## 掲載対象外
 

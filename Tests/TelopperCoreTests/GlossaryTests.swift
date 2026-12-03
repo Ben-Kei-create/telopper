@@ -39,6 +39,16 @@ final class GlossaryTests: XCTestCase {
         XCTAssertTrue(GlossaryCatalog().candidates(in: "").isEmpty)
     }
 
+    func testEverydayVocabularyRecognizesNaturalSentencesAndAlternateSpellings() {
+        let catalog = GlossaryCatalog()
+        let caption = "待ち合せの前に寄り道して、ひと息つこう。夕飯は下ごしらえだけ済ませた。"
+        XCTAssertEqual(Set(catalog.candidates(in: caption).map(\.term)),
+                       ["待ち合わせ", "寄り道", "ひと息", "下ごしらえ"])
+        let deadline = catalog.candidates(in: "締切りを確認した。").first { $0.id == "締め切り" }
+        XCTAssertEqual(deadline.map { catalog.occurrenceCount(of: $0, in: "締切りと締め切りを確認した") }, 2)
+        XCTAssertTrue(catalog.candidates(in: "機材の故障で拡張機能が止まった。").isEmpty)
+    }
+
     func testDefaultDictionaryHasUniqueIdentifiersAndShortDescriptions() {
         let terms = GlossaryCatalog.defaultTerms
         XCTAssertEqual(Set(terms.map(\.id)).count, terms.count)
