@@ -61,7 +61,16 @@ public struct ConversationSummary: Equatable, Sendable {
             .prefix(2)
             .map(\.element)
         let words = terms.map(\.term)
-        guard let title = session.conversationScene ?? ConversationScenes.title(for: Set(strongest), words: words) else { return nil }
+        let title: String
+        if let saved = session.conversationScene {
+            title = saved
+        } else if let setting = ConversationSetting.strongest(in: terms), let axis = strongest.first {
+            title = setting.recap(for: axis)
+        } else if let generic = ConversationScenes.title(for: Set(strongest), words: words) {
+            title = generic
+        } else {
+            return nil
+        }
         return Self(title: title, words: words, tagCounts: tagCounts, duration: session.duration)
     }
 }

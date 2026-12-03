@@ -58,6 +58,32 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertEqual(legacy.durationFraction, 1)
     }
 
+    func testSchoolSettingNeedsIndependentWordsRatherThanAMatchingSubstring() {
+        let catalog = GlossaryCatalog()
+        XCTAssertEqual(catalog.candidates(in: "黒板消しと黒板けし").map(\.id), ["黒板消し"])
+        let board = catalog.candidates(in: "黒板を拭いた").first { $0.id == "黒板" }
+        XCTAssertEqual(board.map { catalog.occurrenceCount(of: $0, in: "黒板と黒板消し") }, 1)
+
+        let school = ConversationSummary.make(for: session("黒板と黒板消しを使った。"))
+        XCTAssertEqual(school?.title, "学校での理科の質問タイム")
+        XCTAssertEqual(school?.fraction(for: .expertise), 1)
+        let single = ConversationSummary.make(for: session("黒板消し、黒板消し。コスパの話。"))
+        XCTAssertFalse(single?.title.hasPrefix("学校での") ?? true)
+    }
+
+    func testSettingDoesNotOverrideMoreVariedOrTiedConversationsAndKeepsSavedTitle() {
+        let mixed = ConversationSummary.make(for: session("黒板、時間割、味見、隠し味。"))
+        XCTAssertFalse(mixed?.title.hasPrefix("学校での") ?? true)
+        XCTAssertFalse(mixed?.title.hasPrefix("台所での") ?? true)
+
+        let incidental = ConversationSummary.make(for: session("黒板と時間割、待ち合わせ、夜更かし、コスパ、相棒、気まずい。"))
+        XCTAssertFalse(incidental?.title.hasPrefix("学校での") ?? true)
+
+        var saved = session("黒板と時間割。")
+        saved.conversationScene = "保存済みの作戦会議"
+        XCTAssertEqual(ConversationSummary.make(for: saved)?.title, "保存済みの作戦会議")
+    }
+
     func testEachBuiltInWordHasMultipleDistinctConversationTags() {
         XCTAssertEqual(ConversationAxis.allCases.count, 8)
         for word in GlossaryCatalog.defaultTerms {

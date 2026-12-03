@@ -7,19 +7,26 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
     public var aliases: [String]
     public var metadata: GlossaryMetadata?
     public var conversationTags: [ConversationAxis]?
+    public var settingTag: ConversationSetting?
+    private let excludedSuffixes: [String]?
 
     public var category: WordCategory { metadata?.category ?? .everyday }
     public var tags: [WordTag] { metadata?.tags ?? [.standard] }
     public var era: WordEra { metadata?.era ?? .unspecified }
 
     public init(term: String, conversationTags: [ConversationAxis]? = nil, explanation: String,
-                aliases: [String] = [], metadata: GlossaryMetadata? = nil) {
+                aliases: [String] = [], metadata: GlossaryMetadata? = nil,
+                settingTag: ConversationSetting? = nil, excludedSuffixes: [String]? = nil) {
         self.term = term
         self.conversationTags = conversationTags
         self.explanation = explanation
         self.aliases = aliases
         self.metadata = metadata
+        self.settingTag = settingTag
+        self.excludedSuffixes = excludedSuffixes
     }
+
+    fileprivate var blockedSuffixes: [String] { excludedSuffixes ?? [] }
 }
 
 /// A curated allowlist. Arbitrary names and unrecognized words are never sent to AI.
@@ -36,7 +43,7 @@ public struct GlossaryCatalog: Sendable {
             ([entry.term] + entry.aliases).contains { spelling in
                 let needle = spelling.precomposedStringWithCompatibilityMapping.lowercased()
                 guard !needle.isEmpty else { return false }
-                return matches(needle, in: normalized)
+                return !matchingRanges(needle, in: normalized, excluding: entry.blockedSuffixes).isEmpty
             }
         }
     }
@@ -45,7 +52,8 @@ public struct GlossaryCatalog: Sendable {
     public func occurrenceCount(of term: GlossaryTerm, in text: String) -> Int {
         let normalized = text.precomposedStringWithCompatibilityMapping.lowercased()
         let ranges = ([term.term] + term.aliases).flatMap { spelling in
-            matchingRanges(spelling.precomposedStringWithCompatibilityMapping.lowercased(), in: normalized)
+            matchingRanges(spelling.precomposedStringWithCompatibilityMapping.lowercased(), in: normalized,
+                           excluding: term.blockedSuffixes)
         }.sorted {
             if $0.lowerBound != $1.lowerBound { return $0.lowerBound < $1.lowerBound }
             return $0.upperBound > $1.upperBound
@@ -59,11 +67,7 @@ public struct GlossaryCatalog: Sendable {
         return count
     }
 
-    private func matches(_ needle: String, in text: String) -> Bool {
-        !matchingRanges(needle, in: text).isEmpty
-    }
-
-    private func matchingRanges(_ needle: String, in text: String) -> [Range<String.Index>] {
+    private func matchingRanges(_ needle: String, in text: String, excluding suffixes: [String]) -> [Range<String.Index>] {
         guard !needle.isEmpty else { return [] }
         var ranges: [Range<String.Index>] = []
         var searchStart = text.startIndex
@@ -78,7 +82,8 @@ public struct GlossaryCatalog: Sendable {
             let singleKanji = needle.count == 1 && needle.allSatisfy { isKanji($0) }
             if (!katakana || (!isKatakana(before) && !isKatakana(after))) &&
                 (!latin || (!isLatinWord(before) && !isLatinWord(after))) &&
-                (!singleKanji || (!isKanji(before) && !isKanji(after))) {
+                (!singleKanji || (!isKanji(before) && !isKanji(after))) &&
+                !suffixes.contains(where: { text[range.upperBound...].hasPrefix($0) }) {
                 ranges.append(range)
             }
             searchStart = range.upperBound
@@ -153,5 +158,5 @@ public struct GlossaryCatalog: Sendable {
         .init(term: "カフェイン", conversationTags: [.expertise, .analysis, .curiosity], explanation: "コーヒーや茶などに含まれる成分の一つ。"),
         .init(term: "発酵", conversationTags: [.expertise, .analysis, .curiosity], explanation: "微生物の働きを生かして物質を変化させること。"),
         .init(term: "うま味", conversationTags: [.expertise, .analysis, .curiosity, .relaxation], explanation: "甘味などと並ぶ、基本的な味の一つ。", aliases: ["旨味", "旨み", "うまみ"])
-    ] + expansion + everydayVocabulary).map(categorized)
+    ] + expansion + everydayVocabulary + schoolVocabulary).map(categorized)
 }

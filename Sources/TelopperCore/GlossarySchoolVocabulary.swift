@@ -1,0 +1,32 @@
+extension GlossaryCatalog {
+    static let schoolVocabulary: [GlossaryTerm] = [
+        .init(term: "黒板", conversationTags: [.expertise, .ideas],
+              explanation: "チョークで文字や絵を書き、消して使える板。",
+              metadata: .init(reading: "こくばん"), settingTag: .school,
+              excludedSuffixes: ["消し", "けし"]),
+        .init(term: "黒板消し", conversationTags: [.expertise, .planning],
+              explanation: "黒板にチョークで書いた文字などを消す道具。",
+              aliases: ["黒板けし"], metadata: .init(reading: "こくばんけし"), settingTag: .school),
+        .init(term: "時間割", conversationTags: [.planning, .analysis],
+              explanation: "授業などの内容を曜日や時限ごとに示した表。",
+              aliases: ["時間割り"], metadata: .init(reading: "じかんわり"), settingTag: .school),
+        .init(term: "給食", conversationTags: [.relaxation, .empathy],
+              explanation: "学校などが、利用者にまとめて用意する食事。",
+              metadata: .init(reading: "きゅうしょく"), settingTag: .school),
+        .init(term: "ランドセル", conversationTags: [.planning, .relaxation],
+              explanation: "主に小学生が教科書などを入れて背負うかばん。",
+              metadata: .init(reading: "らんどせる"), settingTag: .school),
+        .init(term: "体育館", conversationTags: [.planning, .humor],
+              explanation: "運動や集会などを屋内で行うための施設。",
+              metadata: .init(reading: "たいいくかん"), settingTag: .school),
+        .init(term: "学級会", conversationTags: [.planning, .empathy],
+              explanation: "学級の活動や身近な課題を、クラスで話し合う会。",
+              metadata: .init(reading: "がっきゅうかい"), settingTag: .school),
+        .init(term: "職員室", conversationTags: [.planning, .expertise],
+              explanation: "学校の教職員が、仕事や打ち合わせに使う部屋。",
+              metadata: .init(reading: "しょくいんしつ"), settingTag: .school),
+        .init(term: "保健室", conversationTags: [.empathy, .relaxation],
+              explanation: "学校で健康相談や手当て、休養などを行う部屋。",
+              metadata: .init(reading: "ほけんしつ"), settingTag: .school)
+    ]
+}

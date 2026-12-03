@@ -454,6 +454,11 @@ struct WordDetailView: View {
                         .foregroundStyle(TVTheme.pink)
                         .accessibilityLabel("会話の特徴：\(traits.map(\.title).joined(separator: "、"))")
                 }
+                if let setting = term.settingTag {
+                    Label("場面：\(setting.title)", systemImage: "mappin")
+                        .font(TVTheme.font(12).weight(.bold))
+                        .foregroundStyle(TVTheme.cyan)
+                }
                 if let metadata = term.metadata {
                     if !metadata.reading.isEmpty {
                         Text("読み：\(metadata.reading)").font(TVTheme.font(13))
