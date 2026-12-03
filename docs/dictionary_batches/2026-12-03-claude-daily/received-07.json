@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-daily-002",
+  "producer": "Claude",
+  "scope": "暮らし・食事・日常会話／天気予報の時間表現、防災・熱中症情報、和食の献立、季節の気象用語",
+  "candidates": [
+    {
+      "entry": {"term": "未明", "explanation": "天気予報では、午前0時から午前3時ごろまでの時間帯。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "みめい", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html", "supports": "気象庁「時に関する用語」で、未明が午前0時から午前3時頃までと定められていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["地震は未明に起きたそうだ。", "未明まで雨が続くらしい。"], "negativeExamples": ["明け方に目が覚めた。", "未来の話をした。"], "notes": "辞書的な意味（日の出前の暗い時間）とは範囲が異なるため、解説は「天気予報では」と限定した。"}
+    },
+    {
+      "entry": {"term": "明け方", "explanation": "天気予報では、午前3時ごろから6時ごろまでの時間帯。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "あけがた", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html", "supports": "『明け方』欄で、午前3時頃から午前6時頃までと定められ、夜が明ける頃を指す語だが予報用語としてはこの意味で用いるとの備考を確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["明け方に雨が上がった。", "明け方まで起きていた。"], "negativeExamples": ["夜明けの空がきれいだった。", "朝方は肌寒い。"], "notes": "一般の会話では範囲がずれる場合があるため「天気予報では」と限定。取り込み時に採否を判断してほしい。"}
+    },
+    {
+      "entry": {"term": "ハザードマップ", "explanation": "自然災害で想定される被害を、地図に書き込んだもの。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["standard"], "era": "unspecified", "reading": "はざーどまっぷ", "sources": ["https://www.gov-online.go.jp/article/202607/entry-11422.html"]}, "conversationTags": ["planning"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.gov-online.go.jp/article/202607/entry-11422.html", "supports": "政府広報オンライン（内閣府政府広報室、気象庁取材協力）の記事で、市区町村が作成し、過去の被害を基に想定される被害を地図に書き込んだものと説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["家のハザードマップを確認した。", "ハザードマップで避難場所を調べよう。"], "negativeExamples": ["マップアプリで道を調べた。", "ハザードランプを点けた。"], "notes": "出典は政府広報オンライン。"}
+    },
+    {
+      "entry": {"term": "キキクル", "explanation": "災害の危険度の分布を確認できる、気象庁のウェブサイト。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["technical"], "era": "unspecified", "reading": "ききくる", "sources": ["https://www.gov-online.go.jp/article/202607/entry-11422.html"]}, "conversationTags": ["planning", "expertise"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.gov-online.go.jp/article/202607/entry-11422.html", "supports": "政府広報オンラインの記事で、大雨などによる災害の危険度の分布をリアルタイムで確認できる気象庁のウェブサイト「キキクル」と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["大雨のときはキキクルを見ておこう。", "キキクルで危険度を確認した。"], "negativeExamples": ["雨雲レーダーを見た。", "気象庁の天気予報を見た。"], "notes": "気象庁の公式ページそのものは開いていない。政府広報の記事のみを根拠にしている。"}
+    },
+    {
+      "entry": {"term": "熱中症警戒アラート", "explanation": "熱中症の危険性が高い日に、気象庁と環境省が共同で出す情報。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["standard"], "era": "unspecified", "reading": "ねっちゅうしょうけいかいあらーと", "sources": ["https://www.jma.go.jp/jma/kishou/know/bosai/heat_alert.html"]}, "conversationTags": ["planning"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/bosai/heat_alert.html", "supports": "気象庁のページで、熱中症の危険性への「気づき」を促すため気象庁と環境省が共同で発表する情報で、日最高暑さ指数が33以上と予測される場合に発表されることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["熱中症警戒アラートが出ているよ。", "熱中症警戒アラートが前日の夕方に出た。"], "negativeExamples": ["熱中症に気をつけよう。", "地震のアラートが鳴った。"], "notes": "医療上の助言は含めず、情報の発表主体の説明にとどめた。"}
+    },
+    {
+      "entry": {"term": "暑さ指数", "explanation": "気温、湿度、日射などから求める、熱中症予防のための指標。", "aliases": ["WBGT"], "metadata": {"category": "lifestyle", "tags": ["technical"], "era": "unspecified", "reading": "あつさしすう", "sources": ["https://www.jma.go.jp/jma/kishou/know/bosai/heat_alert.html"]}, "conversationTags": ["planning", "expertise"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/bosai/heat_alert.html", "supports": "気象庁のページで、暑さ指数（WBGT）が気温、湿度、日射量などをもとに算出する熱中症予防の指数と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["今日の暑さ指数を確認した。", "暑さ指数が高いから運動は中止だ。"], "negativeExamples": ["暑さが厳しい一日だった。", "指数関数を習った。"], "notes": "WBGTは同ページ表記の略称。別名として妥当か取り込み時に確認してほしい。"}
+    },
+    {
+      "entry": {"term": "一汁三菜", "explanation": "ご飯と汁物に、おかず三品を組み合わせる和食の基本的な献立。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["standard"], "era": "unspecified", "reading": "いちじゅうさんさい", "sources": ["https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"]}, "conversationTags": ["planning"], "settingTag": "kitchen", "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/", "supports": "農林水産省「おいしい和食のはなし」で、ご飯と汁物のほかに菜（おかず）を3つで一汁三菜と説明され、和食の「型」とされていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["今夜は一汁三菜を意識して作った。", "一汁三菜を毎日は大変だね。"], "negativeExamples": ["一汁二菜で十分だよ。", "三菜という言葉は初めて聞いた。"], "notes": "settingTag の kitchen は基準に照らして不要なら null に戻してほしい。"}
+    },
+    {
+      "entry": {"term": "一汁二菜", "explanation": "ご飯と汁物に、主菜と副菜を一品ずつ添える献立の形。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["standard"], "era": "unspecified", "reading": "いちじゅうにさい", "sources": ["https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"]}, "conversationTags": ["planning"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/", "supports": "同ページで、日常では一汁二菜でもよく、主食に主菜と副菜、味噌汁などの汁物を組み合わせると説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["忙しい日は一汁二菜で済ませる。", "一汁二菜でも栄養は取れる。"], "negativeExamples": ["一汁三菜を目指している。", "汁物を一品足した。"], "notes": "「栄養が取れる」は例文上の表現で、出典の記述（栄養バランスの取れた献立になる）に沿っている。"}
+    },
+    {
+      "entry": {"term": "主菜", "explanation": "肉、魚、卵、大豆などを使った、食事の中心となるおかず。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["standard"], "era": "unspecified", "reading": "しゅさい", "sources": ["https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"]}, "conversationTags": ["planning"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/", "supports": "同ページで、主菜が肉、魚、卵、大豆などを使ったメインの料理と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["今日の主菜は焼き魚にしよう。", "主菜をどうするか迷っている。"], "negativeExamples": ["主食はごはんにした。", "副菜を一品足した。"], "notes": "「主菜」は一般語として広く使われる。出典は農林水産省の食文化ページ。"}
+    },
+    {
+      "entry": {"term": "副菜", "explanation": "野菜やきのこ、海藻などを使い、主菜を支えるおかずのこと。", "aliases": [], "metadata": {"category": "lifestyle", "tags": ["standard"], "era": "unspecified", "reading": "ふくさい", "sources": ["https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"]}, "conversationTags": ["planning"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/", "supports": "同ページで、副菜がビタミンやミネラルを多く含む野菜、きのこ類、海草などを使った料理で、主食や主菜の栄養素の働きを助けると説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["副菜にほうれん草のおひたしを作った。", "副菜がもう一品ほしいね。"], "negativeExamples": ["副業を始めた。", "主菜は魚にした。"], "notes": "「副」で始まる他の語（副業など）との混同を否定例にした。"}
+    },
+    {
+      "entry": {"term": "寒波", "explanation": "強い寒気が広い範囲に入り、数日以上気温が大きく下がること。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "かんぱ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html", "supports": "『寒波』欄で、主に冬期に広い地域に2〜3日またはそれ以上、顕著な気温の低下をもたらす寒気が到来することと説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["強い寒波が来るそうだ。", "寒波で水道管が凍った。"], "negativeExamples": ["寒気が入ってきた。", "寒い日が続く。"], "notes": "「寒気」とは別の項目。"}
+    },
+    {
+      "entry": {"term": "寒冬", "explanation": "冬の平均気温が平年より低めになった冬のこと。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "かんとう", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html", "supports": "『寒冬』欄（解説用語）で、冬（12〜2月）の平均気温が3階級表現で「低い」冬と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["今年は寒冬になりそうだ。", "寒冬でも雪が少ない地域もある。"], "negativeExamples": ["寒い冬の朝だった。", "暖冬だった去年とは違う。"], "notes": "batch 001 の「暖冬」と対になる語。"}
+    },
+    {
+      "entry": {"term": "暑夏", "explanation": "夏の平均気温が平年より高めになった夏のこと。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "しょか", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html", "supports": "『暑夏』欄（解説用語）で、夏（6〜8月）の平均気温が3階級表現で「高い」夏と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["今年は暑夏になりそうだ。", "暑夏の予報が出ている。"], "negativeExamples": ["暑い夏の思い出を話した。", "冷夏だった年もある。"], "notes": "日常会話での出現頻度は高くない。採否は取り込み側で判断してほしい。"}
+    },
+    {
+      "entry": {"term": "小雨", "explanation": "数時間降り続いても、雨量が1ミリに届かないほどの弱い雨。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "こさめ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html", "supports": "『小雨』欄で、数時間続いても雨量が1mmに達しないくらいの雨と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["小雨なら傘はいらない。", "朝から小雨が降っている。"], "negativeExamples": ["雨が強くなってきた。", "小さな雨粒が窓を打つ。"], "notes": "人名や地名としての「小雨」との混同は低いと判断した。"}
+    },
+    {
+      "entry": {"term": "ホワイトアウト", "explanation": "吹雪などで視界が真っ白になり、方向が分からなくなる現象。", "aliases": [], "metadata": {"category": "nature", "tags": ["technical"], "era": "unspecified", "reading": "ほわいとあうと", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]}, "conversationTags": ["expertise", "curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html", "supports": "『ホワイトアウト』欄で、視界が白一色になる現象で、吹雪や降雪時に雪以外に識別できる地物がない状況、方向感覚がなくなると説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["吹雪でホワイトアウトになった。", "ホワイトアウトで道が分からない。"], "negativeExamples": ["白いシャツを着た。", "雪が降っている。"], "notes": "作品名や映画名と同じ表記の可能性があるため、取り込み時に要確認。"}
+    },
+    {
+      "entry": {"term": "雪崩", "explanation": "山の斜面に積もった雪が、重力で崩れ落ちる現象のこと。", "aliases": [], "metadata": {"category": "nature", "tags": ["standard"], "era": "unspecified", "reading": "なだれ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html", "supports": "『なだれ』欄で、山などの斜面に積もった雪が重力により崩れ落ちる現象と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["雪崩に注意の看板があった。", "春は雪崩が起きやすい。"], "negativeExamples": ["雪が解けてきた。", "なだれ込むように入場した。"], "notes": "「雪崩を打つ」など比喩表現にも一致する。気象庁の表記は「なだれ」。ひらがな別名は短いため追加していない。"}
+    },
+    {
+      "entry": {"term": "突風", "explanation": "急に吹く、継続時間の短い強い風のこと。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "とっぷう", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html", "supports": "「いろいろな風に関する用語」で、突風が急に吹く強い風で継続時間の短いものと説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["突風で傘が壊れた。", "突風に注意してください。"], "negativeExamples": ["強い風が吹いている。", "風が穏やかだ。"], "notes": "解説文は出典に近い意味だが独自の語順で書いた。"}
+    },
+    {
+      "entry": {"term": "竜巻", "explanation": "積雲や積乱雲に伴って発生する、激しい渦巻きのこと。", "aliases": [], "metadata": {"category": "nature", "tags": ["standard"], "era": "unspecified", "reading": "たつまき", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html", "supports": "『竜巻』欄で、積雲や積乱雲に伴って発生する鉛直軸を持つ激しい渦巻で、漏斗状または柱状の雲を伴うことがあると説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["竜巻の被害が報じられた。", "竜巻注意情報が出ている。"], "negativeExamples": ["龍の絵を描いた。", "巻き寿司を作った。"], "notes": "異体字の「龍巻」は出典で確認できなかったため別名にしていない。"}
+    },
+    {
+      "entry": {"term": "季節風", "explanation": "季節ごとに決まった向きに吹く、大規模な風のこと。", "aliases": [], "metadata": {"category": "nature", "tags": ["standard"], "era": "unspecified", "reading": "きせつふう", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html", "supports": "『季節風』欄で、季節によって特有の風向を持つ風で、一般には大循環規模など空間スケールの大きなものをいうと説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["冬は北西の季節風が強い。", "季節風が吹き始めた。"], "negativeExamples": ["季節の変わり目だね。", "風が強い日だ。"], "notes": "「季節風邪」のような語は想定しにくいが、取り込み時に確認してほしい。"}
+    },
+    {
+      "entry": {"term": "夕なぎ", "explanation": "夕方ごろに海と陸の風が弱まり、沿岸でほとんど風がやむこと。", "aliases": ["夕凪"], "metadata": {"category": "nature", "tags": ["standard"], "era": "unspecified", "reading": "ゆうなぎ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"]}, "conversationTags": ["curiosity", "relaxation"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html", "supports": "『朝（夕）なぎ』欄で、海陸風の弱まる朝夕に沿岸でほとんど風が吹かなくなることと説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["夕なぎの海は静かだった。", "夕なぎのころに釣りをした。"], "negativeExamples": ["夕方に散歩した。", "朝なぎの時間に起きた。"], "notes": "別名「夕凪」は気象庁ページでは確認していない一般的な漢字表記。作品名との同表記の可能性があるため、不要なら削除してほしい。"}
+    },
+    {
+      "entry": {"term": "空梅雨", "explanation": "梅雨の期間に雨の日が少なく、降水量も少ない場合のこと。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "からつゆ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html", "supports": "『空梅雨』欄（解説用語）で、梅雨期間に雨の日が非常に少なく降水量も少ない場合と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["今年は空梅雨で水不足が心配だ。", "空梅雨のまま夏になった。"], "negativeExamples": ["梅雨入りしたね。", "空が青い。"], "notes": "batch 001 の「梅雨」に部分一致する。長い語を優先する照合が必要。"}
+    },
+    {
+      "entry": {"term": "菜種梅雨", "explanation": "菜の花が咲くころに降る長雨のこと。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "なたねづゆ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html", "supports": "『菜種梅雨』欄（解説用語）で、菜の花の咲く頃の長雨と説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["菜種梅雨で桜の開花が遅れた。", "菜種梅雨の長雨が続く。"], "negativeExamples": ["菜種油を買った。", "梅雨明けが待ち遠しい。"], "notes": "「梅雨」に部分一致する。長い語を優先する照合が必要。"}
+    },
+    {
+      "entry": {"term": "秋雨", "explanation": "秋に降る雨のこと。長雨になりやすい。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "あきさめ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html", "supports": "『秋雨』欄で、秋に降る雨で長雨になりやすいこと、おおむね8月後半から10月にかけての現象だが地域差があるとの備考を確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["秋雨で気温が下がった。", "秋雨が続いて洗濯物が乾かない。"], "negativeExamples": ["秋晴れの空が広がる。", "雨が降っている。"], "notes": "「秋雨前線」にも一致するが意味は同じ文脈。"}
+    },
+    {
+      "entry": {"term": "初冠雪", "explanation": "その季節に初めて、山の頂上付近に雪が積もること。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "はつかんせつ", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html", "supports": "『初冠雪』欄で、8月1日から翌年7月31日までに初めて山頂付近に雪が積もることと説明されていることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["富士山で初冠雪が観測された。", "初冠雪のニュースを見た。"], "negativeExamples": ["初雪が降った。", "山に雪が積もった。"], "notes": "batch 001 の「初雪」とは別の項目。"}
+    },
+    {
+      "entry": {"term": "根雪", "explanation": "冬の間に積もった雪が、長い期間消えずに残っている状態。", "aliases": [], "metadata": {"category": "everyday", "tags": ["standard"], "era": "unspecified", "reading": "ねゆき", "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]}, "conversationTags": ["curiosity"], "settingTag": null, "periodTag": null, "excludedSuffixes": []},
+      "review": {"status": "needsReview", "sourceChecks": [{"url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html", "supports": "『根雪』欄（解説用語）で、冬の期間中に積もった雪が長期間消えずに残っている状態と説明され、積雪の継続期間は30日以上との備考があることを確認。", "checkedAt": "2026-12-03"}], "positiveExamples": ["根雪になる前に雪かきをした。", "根雪が解けるのは春だ。"], "negativeExamples": ["雪が降ってきた。", "雪解けを待っている。"], "notes": "「30日以上」は気象庁の備考で、解説には含めていない。"}
+    }
+  ],
+  "unverified": [
+    {"term": "昼前・昼過ぎ・夜遅く", "reason": "気象庁「時に関する用語」で定義（昼前は9〜12時ごろ、昼過ぎは12〜15時ごろ、夜遅くは21〜24時ごろ）は確認できたが、日常会話では意味の幅が広い一般語。「天気予報では」と限定しても、テロップが誤解を招くおそれがあるため保留。"},
+    {"term": "朝晩・朝夕", "reason": "気象庁ページでは時間帯が日常の感覚と大きく異なる定義（朝晩は午前0〜9時と18〜24時など）になっており、会話にそのまま当てはめると誤解を招くため保留。"},
+    {"term": "警戒レベル", "reason": "政府広報オンラインの記事によると、令和8年5月から気象の警報等にレベルが付記される形に見直されている。自治体の避難情報としての警戒レベルとの関係を正確に1文で示せず、最新の整理が必要なため保留。"},
+    {"term": "日本型食生活", "reason": "農林水産省の食育白書のページ（ごはんを中心に多様な副食を組み合わせた食生活）と、実践食育ナビのページ（昭和50年代ごろの食生活）で説明が異なり、1つの主な意味に絞れないため保留。"},
+    {"term": "雷雨", "reason": "気象庁「降水」ページで「雷をともなう雨」と確認できたが、独立した解説が短く、日常会話では解説テロップの価値が低いと判断して保留。"},
+    {"term": "ひょう", "reason": "気象庁ページの表記がひらがなで、他の語（豹など）との照合上の混同が避けられないため保留。漢字の「雹」は気象庁ページでは確認していない。"}
+  ]
+}

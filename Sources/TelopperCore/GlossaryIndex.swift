@@ -21,6 +21,7 @@ struct GlossaryIndex: Sendable {
         let latin: Bool
         let singleKanji: Bool
         let blockedSuffixes: [[Character]]
+        let blockedPrefixes: [[Character]]
 
         func permits(in characters: [Character], range: Range<Int>) -> Bool {
             let before = range.lowerBound > 0 ? characters[range.lowerBound - 1] : nil
@@ -28,6 +29,7 @@ struct GlossaryIndex: Sendable {
             if katakana && (GlossaryIndex.isKatakana(before) || GlossaryIndex.isKatakana(after)) { return false }
             if latin && (GlossaryIndex.isLatinWord(before) || GlossaryIndex.isLatinWord(after)) { return false }
             if singleKanji && (GlossaryIndex.isKanji(before) || GlossaryIndex.isKanji(after)) { return false }
+            if blockedPrefixes.contains(where: { characters[..<range.lowerBound].suffix($0.count).elementsEqual($0) }) { return false }
             return !blockedSuffixes.contains { characters[range.upperBound...].starts(with: $0) }
         }
     }
@@ -48,6 +50,7 @@ struct GlossaryIndex: Sendable {
                 canonicalIndices.append(termIndex)
             }
             let suffixes = term.blockedSuffixes.map { Array(Self.normalized($0)) }
+            let prefixes = term.blockedPrefixes.map { Array(Self.normalized($0)) }
             var seenSpellings: Set<String> = []
             for rawSpelling in [term.term] + term.aliases {
                 let spelling = Self.normalized(rawSpelling)
@@ -68,7 +71,7 @@ struct GlossaryIndex: Sendable {
                                         katakana: spelling.allSatisfy { Self.isKatakana($0) },
                                         latin: spelling.allSatisfy { $0.isASCII && ($0.isLetter || $0.isNumber || $0 == " ") },
                                         singleKanji: spelling.count == 1 && Self.isKanji(spelling.first),
-                                        blockedSuffixes: suffixes))
+                                        blockedSuffixes: suffixes, blockedPrefixes: prefixes))
             }
         }
 

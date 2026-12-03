@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-daily-003",
+  "producer": "Claude",
+  "scope": "暮らし・食事・趣味・日常会話（年中行事・国民の祝日・伝統的な趣味）",
+  "candidates": [
+    {
+      "entry": {
+        "term": "十五夜",
+        "explanation": "旧暦八月十五日の満月を指し、月見団子を供えて月を愛でる夜。",
+        "aliases": ["中秋の名月"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "じゅうごや",
+          "sources": [
+            "https://www.maff.go.jp/kyusyu/syokuryou/syokubunka/attach/pdf/net-33.pdf",
+            "https://www.maff.go.jp/tokai/keiei/shokuhin/bunka/attach/pdf/kaihou-80.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/kyusyu/syokuryou/syokubunka/attach/pdf/net-33.pdf",
+            "supports": "農林水産省九州農政局の行事食資料で、旧暦8月15日の満月を「中秋の名月」または「十五夜」と呼び、団子を供えてお月見をすると説明されている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.maff.go.jp/tokai/keiei/shokuhin/bunka/attach/pdf/kaihou-80.pdf",
+            "supports": "農林水産省東海農政局のメールマガジンで、旧暦8月15日の月を鑑賞しつつ秋の実りに感謝するのがお月見で、平安時代に貴族の間で行われていたと説明されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今夜は十五夜だから、縁側でお団子を食べながら月を見よう。",
+          "十五夜の月がすごくきれいで、思わず写真を撮ったよ。"
+        ],
+        "negativeExamples": [
+          "夜遅くまで友人と電話で話し込んでしまった。",
+          "満員電車に揺られて、くたくたになって帰宅した。"
+        ],
+        "notes": "出典が両方とも農林水産省系の資料。別名の「中秋の名月」は、出典で同じものとして並べて紹介されている。新暦の日付は毎年変わるため解説には書いていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "年越しそば",
+        "explanation": "大みそかの夜に、長寿や厄落としを願って食べるそば。",
+        "aliases": ["年越し蕎麦"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "としこしそば",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2212/spe12_02.html"
+          ]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2212/spe12_02.html",
+            "supports": "農林水産省のページで、年越しそばは江戸時代に始まった習慣で、細く長いそばにあやかって長寿を祈り、切れやすいことから苦労や厄災を断ち切る意味もあると説明されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "毎年、家族で年越しそばを食べてから初詣に行くんだ。",
+          "年越しそばは、年が変わる前に食べ終わらないとね。"
+        ],
+        "negativeExamples": [
+          "大みそかは早めに寝て、のんびり過ごした。",
+          "ざるそばの薬味にはネギとわさびがおすすめだ。"
+        ],
+        "notes": "由来には諸説ある。解説は「長寿や厄落としを願う」という出典の範囲にとどめた。「年越し」単独や「そば」単独は照合対象にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "盆栽",
+        "explanation": "鉢の樹木を自然の景色に見立て、手を入れて育てて楽しむもの。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ぼんさい",
+          "sources": ["https://www.maff.go.jp/j/pr/aff/1702/spe2_01.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/1702/spe2_01.html",
+            "supports": "農林水産省の広報誌affの特集で、鉢に植えた樹木や花を自然の景色に見立てて楽しむのが盆栽で、芽を切ったり針金で枝を曲げたりして時間をかけて造形するとされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "祖父は盆栽が趣味で、毎朝水やりを欠かさないんだ。",
+          "盆栽の松を眺めていると、なんだか心が落ち着くね。"
+        ],
+        "negativeExamples": [
+          "お盆休みに実家へ帰省して、親戚と食事をした。",
+          "ベランダの植木鉢に水をやるのを忘れていた。"
+        ],
+        "notes": "出典は2017年2月号の特集記事。起源の時代などは出典ごとに説明が違うため、解説には入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "春分の日",
+        "explanation": "春分にあたる祝日で、自然をたたえ生き物をいつくしむ日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しゅんぶんのひ",
+          "sources": [
+            "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou/kaku.html"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、春分の日は春分日にあたり、趣旨は「自然をたたえ、生物をいつくしむ」とされている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou/kaku.html",
+            "supports": "内閣府の各祝日の解説ページで、春分の日は昭和23年の祝日法制定時の祝日の一つで、具体的な日付は国立天文台が公表する暦要項で確定すると説明されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "春分の日は連休になるから、旅行に行こうと思ってる。",
+          "春分の日に、家族でお墓参りへ出かけたよ。"
+        ],
+        "negativeExamples": [
+          "春の陽気に誘われて、公園まで散歩に出かけた。",
+          "日曜日は一日中、家でのんびり過ごした。"
+        ],
+        "notes": "日付は毎年変わるため解説には書いていない。「彼岸」などの関連語は別語として扱い、別名には入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "秋分の日",
+        "explanation": "秋分にあたる祝日で、祖先を敬い亡くなった人をしのぶ日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しゅうぶんのひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、秋分の日は秋分日にあたり、趣旨は「祖先をうやまい、なくなった人々をしのぶ」とされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "秋分の日は祝日だから、日帰りで温泉に行きたいな。",
+          "秋分の日にお墓参りへ行くのが、うちの恒例なんだ。"
+        ],
+        "negativeExamples": [
+          "秋の夜長に、ゆっくり読書を楽しんでいる。",
+          "祖母の昔話を、縁側でのんびり聞いていた。"
+        ],
+        "notes": "日付は国立天文台の暦要項で毎年決まる。解説には日付を入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "敬老の日",
+        "explanation": "九月の第三月曜日に、お年寄りを敬い長寿を祝う祝日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "けいろうのひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、敬老の日は9月の第3月曜日で、趣旨は多年にわたり社会につくしてきた老人を敬愛し長寿を祝うこととされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "敬老の日に、おばあちゃんへ花束を贈ろうと思うの。",
+          "もうすぐ敬老の日だね、何をプレゼントしようか。"
+        ],
+        "negativeExamples": [
+          "お年寄りに席を譲る青年を、電車の中で見かけた。",
+          "老舗の和菓子屋で、季節の団子を買って帰った。"
+        ],
+        "notes": "祝日の趣旨は内閣府の表記を言い換えている。年齢の目安などは出典で確認していないため書いていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "勤労感謝の日",
+        "explanation": "十一月二十三日の祝日で、働くことを尊び、互いに感謝する日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "きんろうかんしゃのひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、勤労感謝の日は11月23日で、趣旨は勤労をたっとび、生産を祝い、国民たがいに感謝しあうこととされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "勤労感謝の日は、家族にご飯をごちそうするつもりだよ。",
+          "勤労感謝の日が土曜日で、少し損した気分だなあ。"
+        ],
+        "negativeExamples": [
+          "毎日の勤務で、さすがに疲れがたまってきた。",
+          "感謝の気持ちを、手紙にしたためて送った。"
+        ],
+        "notes": "日付は内閣府ページの表記どおり。"
+      }
+    },
+    {
+      "entry": {
+        "term": "みどりの日",
+        "explanation": "五月四日の祝日で、自然に親しみ、その恩恵に感謝する日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "みどりのひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、みどりの日は5月4日で、趣旨は自然に親しむとともにその恩恵に感謝し、豊かな心をはぐくむこととされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "みどりの日に、家族で近くの森までハイキングに行ったよ。",
+          "ゴールデンウィークの中でも、みどりの日は特に好きだな。"
+        ],
+        "negativeExamples": [
+          "緑の多い公園で、のんびりお弁当を食べた。",
+          "信号が青に変わるのを待ってから渡った。"
+        ],
+        "notes": "ひらがな表記の見出しのみ。「緑の日」などの別表記は出典で確認できなかったため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "こどもの日",
+        "explanation": "五月五日の祝日で、こどもの幸福をはかり、母に感謝する日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "こどものひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、こどもの日は5月5日で、趣旨はこどもの人格を重んじ幸福をはかるとともに母に感謝することとされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "こどもの日に、家族でお出かけする約束をしているんだ。",
+          "もうすぐこどもの日だから、柏餅を買っておこうかな。"
+        ],
+        "negativeExamples": [
+          "こどもたちが公園で元気いっぱいに遊んでいた。",
+          "端午の節句には、ちまきを食べる家庭もあるそうだ。"
+        ],
+        "notes": "内閣府の表記（ひらがな）に合わせた。「子供の日」「子どもの日」は出典で確認していないため別名にしていない。柏餅や端午の節句は別語として扱い、解説に含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "文化の日",
+        "explanation": "十一月三日の祝日で、自由と平和を愛し、文化を進める日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ぶんかのひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、文化の日は11月3日で、趣旨は自由と平和を愛し、文化をすすめることとされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "文化の日は、近くの美術館に行ってみようと思ってる。",
+          "文化の日って、毎年だいたい晴れる印象があるよね。"
+        ],
+        "negativeExamples": [
+          "文化祭の準備で、放課後も学校に残っていた。",
+          "日本の食文化について、図書館で調べている。"
+        ],
+        "notes": "解説は内閣府の趣旨の言い換え。文化勲章などの関連事項は出典で確認していないため入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "スポーツの日",
+        "explanation": "十月の第二月曜日で、スポーツを楽しみ健康な社会を願う祝日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "すぽーつのひ",
+          "sources": ["https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html",
+            "supports": "内閣府の「国民の祝日」ページで、スポーツの日は10月の第2月曜日で、趣旨はスポーツを楽しみ他者を尊重する精神を培い、健康で活力ある社会の実現を願うこととされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "スポーツの日に、地域の運動会へ参加する予定だよ。",
+          "三連休だから、スポーツの日はみんなで公園に行こう。"
+        ],
+        "negativeExamples": [
+          "スポーツジムで、一時間ほど汗を流してきた。",
+          "週末は友人とテニスをして、一日を過ごした。"
+        ],
+        "notes": "読みは「スポーツ」の外来語のため、ひらがな表記にしている。旧称の「体育の日」は別の名称として扱い、別名には入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "成人の日",
+        "explanation": "一月の第二月曜日で、成人を自覚する青年を祝いはげます祝日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "せいじんのひ",
+          "sources": ["https://www.moj.go.jp/content/001256641.pdf"]
+        },
+        "conversationTags": ["curiosity", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.moj.go.jp/content/001256641.pdf",
+            "supports": "内閣府大臣官房総務課の「成人の日について」（平成30年4月）で、国民の祝日に関する法律の抄録として、成人の日は一月の第二月曜日で、おとなになったことを自覚し、みずから生き抜こうとする青年を祝いはげます日とされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "成人の日に、振り袖を着て友人と写真を撮る予定だよ。",
+          "来年の成人の日は、久しぶりに同級生と会えそうだな。"
+        ],
+        "negativeExamples": [
+          "成人式の会場は、市の体育館になるそうだ。",
+          "大人っぽい服を選んで、鏡の前で着てみた。"
+        ],
+        "notes": "出典は平成30年（2018年）時点の資料。成人年齢の引き下げなど、その後の変更の有無は確認していない。現行の内閣府ページでも再確認してほしい。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "お盆",
+      "reason": "農林水産省のaff連載に「お盆と精進料理」があることは確認したが、本文は開けなかった。他は民間サイトのみで、一次資料を確認できなかったため保留。"
+    },
+    {
+      "term": "山の日",
+      "reason": "内閣府の資料で趣旨は確認できたが、「富士山の日差し」など他の語の一部と重なりやすく、照合方法を決めてから再提出したい。"
+    },
+    {
+      "term": "海の日",
+      "reason": "内閣府の資料で趣旨は確認できたが、「夏の海の日差し」など他の語の一部と重なりやすく、照合方法を決めてから再提出したい。"
+    }
+  ]
+}

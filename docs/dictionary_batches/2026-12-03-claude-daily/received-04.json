@@ -1,0 +1,2242 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-daily-001",
+  "producer": "Claude",
+  "scope": "暮らし・食事・趣味・日常会話／季節と行事・食生活・生活習慣",
+  "candidates": [
+    {
+      "entry": {
+        "term": "真夏日",
+        "explanation": "最高気温が30度以上になった日を指す気象用語。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "まなつび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁予報用語：日最高気温が30度以上の日",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日も真夏日だって、外に出たくないね。",
+          "真夏日が一週間続いてエアコンが手放せない。"
+        ],
+        "negativeExamples": [
+          "夏日くらいならまだ過ごしやすいよ。",
+          "海辺で過ごした夏の日が懐かしい。"
+        ],
+        "notes": "「夏日」は25度以上の別用語で、真夏日に部分一致するため本バッチでは見出しにしていない。否定例は夏日との混同確認用。"
+      }
+    },
+    {
+      "entry": {
+        "term": "猛暑日",
+        "explanation": "最高気温が35度以上になった日を指す気象用語。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "もうしょび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁予報用語：日最高気温が35度以上の日",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "明日は猛暑日予想だから水筒を持っていこう。",
+          "今年は猛暑日の数が多かったね。"
+        ],
+        "negativeExamples": [
+          "今日は真夏日で暑かったね。",
+          "週末は少し涼しくなるらしいよ。"
+        ],
+        "notes": "否定例は見出し語を含まない近い話題の文。見出しを含む別語は見当たらないため。"
+      }
+    },
+    {
+      "entry": {
+        "term": "熱帯夜",
+        "explanation": "夜の最低気温が25度以上の、寝苦しい夜のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ねったいや",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁予報用語：夜間の最低気温が25度以上のこと",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "熱帯夜でぜんぜん眠れなかったよ。",
+          "今週は熱帯夜が続くみたいだね。"
+        ],
+        "negativeExamples": [
+          "熱帯魚の水槽を掃除しないと。",
+          "昨夜は涼しくてよく眠れた。"
+        ],
+        "notes": "「寝苦しい」は気象庁定義外の補足で、生活上の一般的な受け止めとして記述。否定例1は「熱帯」を共有する別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真冬日",
+        "explanation": "一日の最高気温が0度に届かない、とても寒い日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "まふゆび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁予報用語：日最高気温が0度未満の日",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "札幌は今日も真冬日らしいよ。",
+          "真冬日が続くと道が凍って大変だね。"
+        ],
+        "negativeExamples": [
+          "冬日は最低気温の話だよ。",
+          "真冬の海はさすがに寒そう。"
+        ],
+        "notes": "「冬日」（最低気温0度未満）は真冬日に部分一致するため本バッチでは見出しにしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "小春日和",
+        "explanation": "晩秋から初冬にかけての、穏やかで暖かい晴天。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こはるびより",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語（季節現象）：晩秋から初冬にかけての暖かく穏やかな晴天",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "十一月なのに今日は小春日和だね。",
+          "小春日和だから散歩に行こうよ。"
+        ],
+        "negativeExamples": [
+          "春の陽気で桜が咲きそうだね。",
+          "小春ちゃんは元気にしてる？"
+        ],
+        "notes": "春の季語と誤解されやすい語。否定例は「春」「小春」を共有する文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "梅雨入り",
+        "explanation": "雨や曇りの多い梅雨の期間に入ること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "つゆいり",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：梅雨入りは梅雨の期間に入ること。入梅は梅雨入りの意。「宣言」は使わない",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "関東もそろそろ梅雨入りかな。",
+          "梅雨入りしたから傘が手放せない。"
+        ],
+        "negativeExamples": [
+          "梅雨明けしたら海に行こう。",
+          "今日はよく晴れて気持ちいいね。"
+        ],
+        "notes": "気象庁は「梅雨入りの宣言」という表現を使わない点に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "梅雨の中休み",
+        "explanation": "梅雨の期間中に数日ほど晴れ間が続くこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "つゆのなかやすみ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：梅雨期間の中で現れる数日以上の晴れ、または曇りで日が射す期間",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "梅雨の中休みのうちに洗濯しちゃおう。",
+          "今週末は梅雨の中休みで晴れるらしいよ。"
+        ],
+        "negativeExamples": [
+          "仕事の中休みにコーヒーを飲もう。",
+          "梅雨の時期は髪がまとまらない。"
+        ],
+        "notes": "否定例1は「中休み」単独の一般用法。"
+      }
+    },
+    {
+      "entry": {
+        "term": "空梅雨",
+        "explanation": "梅雨の期間なのに雨がとても少ないこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "からつゆ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：梅雨期間に雨の日が非常に少なく降水量も少ない場合",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今年は空梅雨で水不足が心配だね。",
+          "空梅雨だったから野菜が高いらしい。"
+        ],
+        "negativeExamples": [
+          "梅雨なのに雨ばっかりで困るね。",
+          "空っぽの梅干しの瓶を片付けた。"
+        ],
+        "notes": "否定例は近い話題・近い文字列の文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "菜種梅雨",
+        "explanation": "菜の花が咲く春先に続く、しとしとした長雨。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "なたねづゆ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：菜の花の咲く頃の長雨",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "最近ずっと雨で、菜種梅雨って感じだね。",
+          "菜種梅雨が明けたら花見に行こう。"
+        ],
+        "negativeExamples": [
+          "菜種油で天ぷらを揚げた。",
+          "梅雨入りはまだ先だよ。"
+        ],
+        "notes": "否定例1は「菜種」を共有する別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "秋晴れ",
+        "explanation": "秋に空が澄んでよく晴れた天気のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "あきばれ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：秋のよく晴れた天気",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "運動会は秋晴れで最高だったね。",
+          "秋晴れの日はどこかに出かけたくなる。"
+        ],
+        "negativeExamples": [
+          "秋の夜長に本を読もう。",
+          "晴れた日は布団を干したい。"
+        ],
+        "notes": "否定例は見出しを含む別語が見当たらないため近い話題の文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "初雪",
+        "explanation": "その冬になって初めて降る雪のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "はつゆき",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：寒候年（8月1日〜翌年7月31日）に初めて降る雪。みぞれでもよい",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "東京で初雪が観測されたって。",
+          "初雪が降ったらスタッドレスに替えよう。"
+        ],
+        "negativeExamples": [
+          "富士山で初冠雪だってニュースで見た。",
+          "雪だるまを作ったのは久しぶり。"
+        ],
+        "notes": "気象庁は寒候年で数える。否定例1は別用語「初冠雪」（初雪を含まない）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "初冠雪",
+        "explanation": "その季節に初めて山頂付近に雪が積もること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "はつかんせつ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：8月1日から翌年7月31日までに初めて山頂付近に雪が積もること",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "富士山の初冠雪が発表されたね。",
+          "初冠雪のニュースを見ると冬が来たと感じる。"
+        ],
+        "negativeExamples": [
+          "今朝は街に初雪が降ったよ。",
+          "山頂からの景色がきれいだった。"
+        ],
+        "notes": "否定例1は混同しやすい別用語「初雪」。"
+      }
+    },
+    {
+      "entry": {
+        "term": "秋の長雨",
+        "explanation": "9月ごろに続く、ぐずついた長い雨のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "あきのながあめ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "気象庁予報用語：9月頃に現れる長雨（曇りの日があってもよい）",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "秋の長雨で洗濯物が乾かない。",
+          "秋の長雨が終わったら紅葉狩りに行こう。"
+        ],
+        "negativeExamples": [
+          "春の長雨で桜が散っちゃった。",
+          "秋の夜長はつい夜ふかししちゃう。"
+        ],
+        "notes": "否定例は構造の似た別表現。"
+      }
+    },
+    {
+      "entry": {
+        "term": "二十四節気",
+        "explanation": "一年を二十四に分けて季節の目印にした暦の区分。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "にじゅうしせっき",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：冬至・夏至等をより細分化した二十四個の目印。瞬間も期間も指す",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "二十四節気だと今日から大寒なんだって。",
+          "二十四節気を知ると季節の話題が増えるね。"
+        ],
+        "negativeExamples": [
+          "二十四時間営業のお店が近くにある。",
+          "一年は二十四時間じゃなくて三百六十五日だ。"
+        ],
+        "notes": "否定例1は「二十四」を共有する別表現。"
+      }
+    },
+    {
+      "entry": {
+        "term": "立春",
+        "explanation": "暦の上で春が始まるとされる、二十四節気の一つ。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "りっしゅん",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：こよみの上では春といえば立春。立春は冬至と春分の中間",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "立春なのにまだまだ寒いね。",
+          "立春を過ぎたら余寒見舞いに切り替えよう。"
+        ],
+        "negativeExamples": [
+          "新会社の設立春ごろになりそうです。",
+          "春分の日はお墓参りに行こう。"
+        ],
+        "notes": "否定例1は「設立」＋「春」で部分一致する照合上の混同例。"
+      }
+    },
+    {
+      "entry": {
+        "term": "冬至",
+        "explanation": "一年で昼が最も短く、夜が最も長い日。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "とうじ",
+          "sources": [
+            "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+            "supports": "農林水産省北陸農政局ポスター：1年で一番昼が短く夜が長い日。「ん」のつくものを食べる習慣",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：冬至・夏至・春分・秋分を二至二分という",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "冬至だからゆず湯に入ろう。",
+          "冬至にはかぼちゃを食べる家が多いよね。"
+        ],
+        "negativeExamples": [
+          "夏至は一年で昼がいちばん長いよ。",
+          "冬になると日が暮れるのが早いね。"
+        ],
+        "notes": "北半球の日本での説明。否定例は対になる語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "寒中見舞い",
+        "explanation": "寒さの厳しい時期に相手の様子を気づかう便り。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "かんちゅうみまい",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：小寒・大寒の寒中見舞いから、立春を境に余寒見舞いへ変わる",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "喪中の方には寒中見舞いを出そう。",
+          "寒中見舞いのはがきを買っておかないと。"
+        ],
+        "negativeExamples": [
+          "暑中見舞いのはがきが届いたよ。",
+          "寒い中、来てくれてありがとう。"
+        ],
+        "notes": "出典は時期の切り替えを示す。喪中時の用法は一般的慣習で出典外のため解説に含めない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "余寒見舞い",
+        "explanation": "立春を過ぎても残る寒さの中で相手を気づかう便り。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "よかんみまい",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：立春を境に寒中見舞いから余寒見舞いへ変わる",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "立春を過ぎたから余寒見舞いにしよう。",
+          "余寒見舞いって初めて聞いたよ。"
+        ],
+        "negativeExamples": [
+          "寒中見舞いは立春前に出すんだね。",
+          "お見舞いの花を選びに行こう。"
+        ],
+        "notes": "否定例1は対になる語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "暑中見舞い",
+        "explanation": "夏の暑い時期に相手の様子を気づかう便り。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょちゅうみまい",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：小暑・大暑の暑中見舞いから、立秋を境に残暑見舞いへ変わる",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "暑中見舞いのはがきを書かなきゃ。",
+          "先生に暑中見舞いを送ったよ。"
+        ],
+        "negativeExamples": [
+          "残暑見舞いは立秋を過ぎてからだよ。",
+          "暑い中お疲れさまでした。"
+        ],
+        "notes": "否定例1は対になる語（文字列上は含まない）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "残暑見舞い",
+        "explanation": "立秋を過ぎても続く暑さの中で相手を気づかう便り。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ざんしょみまい",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：立秋を境に暑中見舞いから残暑見舞いへ変わる",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "もう立秋だから残暑見舞いだね。",
+          "残暑見舞いの文例を探してる。"
+        ],
+        "negativeExamples": [
+          "暑中見舞いは立秋の前までだよ。",
+          "残業が続いて体がもたない。"
+        ],
+        "notes": "否定例2は「残」で始まる無関係な文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "彼岸",
+        "explanation": "春分・秋分を中日とする前後3日を含む7日間。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ひがん",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": [
+          "花"
+        ]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki（雑節）：春分または秋分の前3日から後3日までの計7日間",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "お彼岸にはお墓参りに行こう。",
+          "彼岸の入りにおはぎを買ってきた。"
+        ],
+        "negativeExamples": [
+          "川沿いに彼岸花が咲いていたよ。",
+          "悟りの境地という意味の彼岸もあるよ。"
+        ],
+        "notes": "仏教語として悟りの世界を指す意味もあり、否定例2はその用法。会話で判別しにくい場合がある。excludedSuffixesで「花」を除外（彼岸花は別の植物名）。肯定例は「花」が続かないため影響なし。"
+      }
+    },
+    {
+      "entry": {
+        "term": "八十八夜",
+        "explanation": "立春から数えて88日目、5月2日ごろの雑節。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "はちじゅうはちや",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki（雑節）：立春から数えて88日目、5月2日ごろ。晩霜への注意を促す",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "八十八夜に摘んだお茶はおいしいらしい。",
+          "もうすぐ八十八夜だね。"
+        ],
+        "negativeExamples": [
+          "夜八時に集合しよう。",
+          "八十八か所めぐりに挑戦したい。"
+        ],
+        "notes": "否定例2は「八十八」を共有する別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "土用",
+        "explanation": "立春・立夏・立秋・立冬の前にある季節の変わり目の時期。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "どよう",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki（雑節）：各季節の終わりの1/5を集めた土の季節。土用の入りは太陽黄経297°・27°・117°・207°の日",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "土用の丑の日にうなぎを食べよう。",
+          "夏の土用は暑さがいちばん厳しいね。"
+        ],
+        "negativeExamples": [
+          "土曜日は空いてる？",
+          "土を用意して植木を植え替えた。"
+        ],
+        "notes": "「土用の丑の日」の由来は一次資料で未確認のため解説に含めない。否定例1は音の近い「土曜」。"
+      }
+    },
+    {
+      "entry": {
+        "term": "節分",
+        "explanation": "季節の分かれ目、特に立春の前日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "せつぶん",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2602/event05.html",
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "humor"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2602/event05.html",
+            "supports": "農林水産省aff：節分は季節の分かれ目を意味し、特に立春の前日を指す",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki：本来は四立の前日、現在は立春の前日だけが残る",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "節分だから豆まきしよう。",
+          "節分には恵方巻を食べる派？"
+        ],
+        "negativeExamples": [
+          "季節分の服を出しておいた。",
+          "豆腐を半分に分けておいて。"
+        ],
+        "notes": "否定例1は「季節分」が部分一致する照合上の混同例。humorは豆まき等の行事の遊び心に基づく。"
+      }
+    },
+    {
+      "entry": {
+        "term": "消費期限",
+        "explanation": "表示どおり保存すれば安全に食べられる期限。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょうひきげん",
+          "sources": [
+            "https://www.cao.go.jp/consumer/history/01/kabusoshiki/syokuhinhyouji/doc/110516_sankou2-2.pdf"
+          ]
+        },
+        "conversationTags": [
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.cao.go.jp/consumer/history/01/kabusoshiki/syokuhinhyouji/doc/110516_sankou2-2.pdf",
+            "supports": "消費者庁Q&A：安全性を欠くおそれがないと認められる期限。過ぎた食品は食べないように",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "このお弁当、消費期限が今日までだよ。",
+          "消費期限を過ぎたものは捨てようね。"
+        ],
+        "negativeExamples": [
+          "賞味期限ならちょっと過ぎても大丈夫かな。",
+          "電気の消費量が増えてきた。"
+        ],
+        "notes": "未開封で表示の方法により保存した場合の期限。医療的助言は含めない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "賞味期限",
+        "explanation": "表示どおり保存すれば品質が保たれる期限。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょうみきげん",
+          "sources": [
+            "https://www.cao.go.jp/consumer/history/01/kabusoshiki/syokuhinhyouji/doc/110516_sankou2-2.pdf"
+          ]
+        },
+        "conversationTags": [
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.cao.go.jp/consumer/history/01/kabusoshiki/syokuhinhyouji/doc/110516_sankou2-2.pdf",
+            "supports": "消費者庁Q&A：期待されるすべての品質の保持が十分に可能と認められる期限。超えても品質が保持されていることがある",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "このお菓子、賞味期限が来月までだね。",
+          "賞味期限が近いものから使おう。"
+        ],
+        "negativeExamples": [
+          "消費期限が切れたお弁当は食べないで。",
+          "ゲームの期限付きイベントが終わった。"
+        ],
+        "notes": "「おいしく食べられる期限」と言い換えられることが多い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "一汁三菜",
+        "explanation": "ご飯に汁物一品とおかず三品を合わせた和食の献立。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いちじゅうさんさい",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/ich/",
+            "https://www.maff.go.jp/j/pr/aff/1811/characterinformation.html"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/ich/",
+            "supports": "農林水産省：一汁三菜を基本とする日本の食事スタイルは理想的な栄養バランスと言われる",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/1811/characterinformation.html",
+            "supports": "農林水産省aff：和食の基本形である汁物1品、おかず料理3品の献立",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日は一汁三菜でちゃんと作ってみた。",
+          "毎日一汁三菜は正直むずかしいよね。"
+        ],
+        "negativeExamples": [
+          "一汁一菜でも十分だと思う。",
+          "汁物をもう一品足そうか。"
+        ],
+        "notes": "否定例1は近い別語「一汁一菜」。"
+      }
+    },
+    {
+      "entry": {
+        "term": "和食",
+        "explanation": "日本の風土の中で育まれてきた伝統的な食や料理。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "わしょく",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/ich/"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": [
+          "器"
+        ]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/ich/",
+            "supports": "農林水産省：「和食;日本人の伝統的な食文化」が平成25年12月ユネスコ無形文化遺産に登録。4つの特徴",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今夜は和食がいいな。",
+          "海外の友達に和食を作ってあげた。"
+        ],
+        "negativeExamples": [
+          "駅前の平和食堂でランチしよう。",
+          "この和食器、すごく素敵だね。"
+        ],
+        "notes": "否定例1「平和食堂」は照合上の部分一致。否定例2の「和食器」は食器を指すためexcludedSuffixesに「器」を提案。肯定例は影響なし。"
+      }
+    },
+    {
+      "entry": {
+        "term": "地産地消",
+        "explanation": "地域でとれた農林水産物を、その地域で消費すること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ちさんちしょう",
+          "sources": [
+            "https://www.maff.go.jp/j/nousin/inobe/chisan_chisyo/index.html"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/nousin/inobe/chisan_chisyo/index.html",
+            "supports": "農林水産省：国内の地域で生産された農林水産物をその地域内で消費すること等",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "この店は地産地消にこだわってるんだって。",
+          "直売所で地産地消の野菜を買ってきた。"
+        ],
+        "negativeExamples": [
+          "地元の産業について調べている。",
+          "産地直送のみかんが届いたよ。"
+        ],
+        "notes": "否定例は近い話題で見出しを含まない文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "食品ロス",
+        "explanation": "まだ食べられるのに捨てられてしまう食品のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょくひんろす",
+          "sources": [
+            "https://www.caa.go.jp/policies/policy/consumer_policy/information/food_loss/education/index.html"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.caa.go.jp/policies/policy/consumer_policy/information/food_loss/education/index.html",
+            "supports": "消費者庁：食品ロスとは、まだ食べられるのに廃棄される食品のこと",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "作りすぎると食品ロスになっちゃうよ。",
+          "食品ロスを減らすために買いすぎないようにしてる。"
+        ],
+        "negativeExamples": [
+          "食品の値段が上がって困る。",
+          "ロスタイムで逆転されたよ。"
+        ],
+        "notes": "否定例は語の一部を共有する別文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "共食",
+        "explanation": "家族や仲間と食卓を囲み、一緒に食事をすること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "きょうしょく",
+          "sources": [
+            "https://www.maff.go.jp/j/syokuiku/plan/4_plan/togo/html/part2.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": [
+          "い"
+        ]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/syokuiku/plan/4_plan/togo/html/part2.html",
+            "supports": "農林水産省：みんなで一緒に食卓を囲んで共に食べることを「共食（きょうしょく）」という",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "週末だけでも家族で共食したいね。",
+          "地域の共食の場が増えているらしい。"
+        ],
+        "negativeExamples": [
+          "カマキリは共食いすることがあるらしい。",
+          "食事の時間がばらばらで寂しい。"
+        ],
+        "notes": "否定例1の「共食い」は別の意味（同種の動物を食べること）。excludedSuffixesに「い」を提案。肯定例は影響なし。"
+      }
+    },
+    {
+      "entry": {
+        "term": "孤食",
+        "explanation": "家族と別々に、ひとりきりで食事をとること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こしょく",
+          "sources": [
+            "https://www.maff.go.jp/j/syokuiku/plan/4_plan/togo/html/part2.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/syokuiku/plan/4_plan/togo/html/part2.html",
+            "supports": "農林水産省：一人で食事をする「孤食」。同じ食卓で別々のものを食べる「個食」と区別",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "ひとり暮らしだと孤食になりがちだよね。",
+          "孤食が続くと食事が適当になる。"
+        ],
+        "negativeExamples": [
+          "家族それぞれ別メニューの個食が増えてる。",
+          "ひとりで映画を見るのが好き。"
+        ],
+        "notes": "音声認識では同音の「個食」（同じ食卓で別々のものを食べる）と取り違える可能性あり。"
+      }
+    },
+    {
+      "entry": {
+        "term": "郷土料理",
+        "explanation": "その土地の産物と気候風土に合った方法で作られてきた料理。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "きょうどりょうり",
+          "sources": [
+            "https://www.maff.go.jp/hokuriku/food/attach/pdf/wasyoku-75.pdf"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/hokuriku/food/attach/pdf/wasyoku-75.pdf",
+            "supports": "農林水産省北陸農政局：地域で昔から採れる旬の産物を使い、気候風土に適した調理法で作られ食べられてきたもの",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "旅行先ではその土地の郷土料理を食べたい。",
+          "群馬の郷土料理っていえばおっきりこみだね。"
+        ],
+        "negativeExamples": [
+          "郷土史の本を図書館で借りた。",
+          "料理教室に通い始めたよ。"
+        ],
+        "notes": "否定例1は「郷土」を共有する別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "行事食",
+        "explanation": "季節の行事や祝いの日に食べる伝統的な料理。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ぎょうじしょく",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2112/spe4_03.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2112/spe4_03.html",
+            "supports": "農林水産省（Let's和ごはん）：季節ごとに行事を催し、行事食が継承されてきた。お雑煮の例",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "おせちもひな祭りのちらし寿司も行事食だね。",
+          "子どもに行事食を伝えていきたい。"
+        ],
+        "negativeExamples": [
+          "学校行事の準備で忙しい。",
+          "食事の時間を決めておこう。"
+        ],
+        "notes": "出典は定義文ではなく用例中心。定義の厳密性はレビューで要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "食育",
+        "explanation": "食の知識と選ぶ力を身につけ、健全な食生活を育てること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょくいく",
+          "sources": [
+            "https://www.maff.go.jp/j/syokuiku/wpaper/r05_minna/html/part1.html"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/syokuiku/wpaper/r05_minna/html/part1.html",
+            "supports": "農林水産省：様々な経験を通じて「食」に関する知識と選択する力を習得し、健全な食生活を実践できる人間を育てるもの",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "保育園で食育の一環として野菜を育ててる。",
+          "食育って大人にも必要だと思う。"
+        ],
+        "negativeExamples": [
+          "食後に育児の話をしよう。",
+          "給食当番が回ってきた。"
+        ],
+        "notes": "否定例1は文字列上「食育」を含まない近い文。見出しを含む別語は見当たらない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ローリングストック",
+        "explanation": "普段の食品を多めに買い、使った分を買い足して備える方法。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ろーりんぐすとっく",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2603/spe1_01.html"
+          ]
+        },
+        "conversationTags": [
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2603/spe1_01.html",
+            "supports": "農林水産省aff：普段の食品を少し多めに買い置き、期限の近いものから消費し、消費した分を買い足して一定量を備蓄する方法",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "うちはローリングストックで水を備えてる。",
+          "ローリングストックなら非常食を無駄にしないね。"
+        ],
+        "negativeExamples": [
+          "ストック写真を探している。",
+          "ローリングして受け身をとった。"
+        ],
+        "notes": "否定例は語の一部を共有する別文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "年越しそば",
+        "explanation": "大みそかに食べる、長寿や厄落としを願うそば。",
+        "aliases": [
+          "年越し蕎麦"
+        ],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "としこしそば",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2512/event04.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2512/event04.html",
+            "supports": "農林水産省aff：江戸時代に庶民に広まった。細く長い形に長寿・家運の願い、切れやすさに厄災を断ち切る意味。地域差あり",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "そろそろ年越しそばの準備しようか。",
+          "年越しそばは天ぷらをのせる派？"
+        ],
+        "negativeExamples": [
+          "年越しは実家で過ごす予定。",
+          "お昼はざるそばにしよう。"
+        ],
+        "notes": "別名は同じ意味の漢字表記違い。地域により元旦に食べる地方もある。"
+      }
+    },
+    {
+      "entry": {
+        "term": "十五夜",
+        "explanation": "旧暦8月15日の満月を眺めて楽しむ秋の行事。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "じゅうごや",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2510/event03.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2510/event03.html",
+            "supports": "農林水産省aff：十五夜は本来旧暦の毎月15日の夜。旧暦8月15日の満月を愛でる行事で新暦9月中旬〜10月上旬",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今夜は十五夜だから月がきれいだよ。",
+          "十五夜にすすきを飾ろう。"
+        ],
+        "negativeExamples": [
+          "十五日の夜に会おう。",
+          "満月の写真を撮りに行こう。"
+        ],
+        "notes": "本来は毎月15日の夜も指すが、会話では中秋の名月の意が主。"
+      }
+    },
+    {
+      "entry": {
+        "term": "月見団子",
+        "explanation": "お月見のときに収穫への感謝を込めて供える団子。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "つきみだんご",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2510/event03.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2510/event03.html",
+            "supports": "農林水産省aff：お月見団子は江戸時代から。収穫への感謝と翌年の豊作を祈る供え物。地域により形が異なる",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "お月見団子をピラミッドみたいに積んだよ。",
+          "スーパーで月見団子を買ってきた。"
+        ],
+        "negativeExamples": [
+          "月見バーガーの季節だね。",
+          "みたらし団子が食べたい。"
+        ],
+        "notes": "出典の表記は「お月見団子」で、「月見団子」を含むため別名は不要。"
+      }
+    },
+    {
+      "entry": {
+        "term": "精進料理",
+        "explanation": "仏教の考えに基づき、肉や魚を使わずに作る料理。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょうじんりょうり",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2508/event02.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2508/event02.html",
+            "supports": "農林水産省aff：仏教の不殺生に基づく、肉や魚を使わない料理",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "お寺で精進料理をいただいたよ。",
+          "精進料理って野菜だけでも満足感あるね。"
+        ],
+        "negativeExamples": [
+          "日々精進して練習します。",
+          "料理の腕が上がってきた。"
+        ],
+        "notes": "否定例1は「精進」単独の別の意味（努力）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "桜餅",
+        "explanation": "塩漬けの桜の葉で包んだ、春の和菓子。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "さくらもち",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2604/event06.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2604/event06.html",
+            "supports": "農林水産省aff：関東風・関西風（道明寺粉）があり、どちらも塩漬けの桜の葉で包む",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "花見のお供に桜餅を買っていこう。",
+          "関西の桜餅はつぶつぶしてるよね。"
+        ],
+        "negativeExamples": [
+          "桜の写真を撮ってきた。",
+          "お餅を焼いて食べよう。"
+        ],
+        "notes": "関東風と関西風で生地が異なる。"
+      }
+    },
+    {
+      "entry": {
+        "term": "花見",
+        "explanation": "桜の花を眺めながら春のひとときを楽しむ行事。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "はなみ",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2604/event06.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2604/event06.html",
+            "supports": "農林水産省aff：桜の咲く3月下旬〜4月下旬頃の行事。平安時代に桜が愛でられ、江戸時代に庶民へ広まった",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "週末みんなで花見に行こうよ。",
+          "花見の場所取りは誰がする？"
+        ],
+        "negativeExamples": [
+          "きれいな花見たいなあ。",
+          "千葉の花見川区に住んでいます。"
+        ],
+        "notes": "否定例は「花見たい」（花を見たい）と地名「花見川区」の部分一致。"
+      }
+    },
+    {
+      "entry": {
+        "term": "七草がゆ",
+        "explanation": "1月7日に七種の若菜を入れて食べるおかゆ。",
+        "aliases": [
+          "七草粥"
+        ],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ななくさがゆ",
+          "sources": [
+            "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+            "supports": "農林水産省北陸農政局ポスター：1月7日、人日の節句。セリ・ナズナなど七種の若菜で無病息災を願う",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "お正月明けは七草がゆで胃を休めよう。",
+          "七草がゆのセットがスーパーに並んでた。"
+        ],
+        "negativeExamples": [
+          "秋の七草って言える？",
+          "おかゆに梅干しをのせよう。"
+        ],
+        "notes": "別名は同じ意味の漢字表記違い。否定例1は「七草」のみで別の意味。「胃を休める」は一般的な表現で医療的助言ではない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ふるさと納税",
+        "explanation": "自治体への寄附で、一部が税から控除される制度。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ふるさとのうぜい",
+          "sources": [
+            "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/080430_3_kojin.html"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/080430_3_kojin.html",
+            "supports": "総務省：都道府県・市区町村への寄附金のうち2,000円を超える部分が一定限度額まで控除される",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "年末だからふるさと納税しなきゃ。",
+          "ふるさと納税の返礼品でお米を選んだ。"
+        ],
+        "negativeExamples": [
+          "納税の期限を確認しておいて。",
+          "ふるさとに帰るのは久しぶり。"
+        ],
+        "notes": "投資・税務の助言をしない。控除には限度額と手続きがある点は解説に含めない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "置き配",
+        "explanation": "不在でも玄関先など指定の場所に荷物を置く配達方法。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "おきはい",
+          "sources": [
+            "https://www.mlit.go.jp/hakusyo/mlit/r06/hakusho/r07/html/n1213c09.html"
+          ]
+        },
+        "conversationTags": [
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mlit.go.jp/hakusyo/mlit/r06/hakusho/r07/html/n1213c09.html",
+            "supports": "国土交通白書2025：不在時にも荷物を玄関先など指定された場所に置くことで再配達を削減できる取組",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日は留守だから置き配にしておいた。",
+          "置き配だと再配達を頼まなくていいね。"
+        ],
+        "negativeExamples": [
+          "荷物を置いたまま配達員が帰った。",
+          "机の配置を変えてみた。"
+        ],
+        "notes": "否定例は語の一部を共有する別文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "盆栽",
+        "explanation": "鉢に植えた木を自然の景色に見立てて楽しむ趣味。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ぼんさい",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/1702/spe2_01.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/1702/spe2_01.html",
+            "supports": "農林水産省aff：鉢に植えた樹木や花を自然の景色に見立てて楽しむのが盆栽。時間をかけて造形を追求する",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "定年したら盆栽を始めたいんだって。",
+          "盆栽って海外でも人気らしいよ。"
+        ],
+        "negativeExamples": [
+          "お盆休みはどこに行く？",
+          "観葉植物を育て始めた。"
+        ],
+        "notes": "否定例1は「盆」を共有する別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ソロキャンプ",
+        "explanation": "ひとりで出かけて楽しむキャンプのこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "trending"
+          ],
+          "era": "reiwa",
+          "reading": "そろきゃんぷ",
+          "sources": [
+            "https://travel.watch.impress.co.jp/docs/news/1292438.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://travel.watch.impress.co.jp/docs/news/1292438.html",
+            "supports": "トラベルWatch：2020年12月1日発表のユーキャン新語・流行語大賞（第37回）トップテンに「ソロキャンプ」が選出",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "週末はソロキャンプでのんびりしてくる。",
+          "ソロキャンプ用の小さいテントを買った。"
+        ],
+        "negativeExamples": [
+          "ソロで歌うのは緊張する。",
+          "家族でキャンプに行ってきた。"
+        ],
+        "notes": "出典は報道記事（二次資料）。主催者発表の一次資料は未確認のため要確認。2020年のトップテン選出であり、現在の使用率は断定しない。eraは流行年（令和2年）に基づく。"
+      }
+    },
+    {
+      "entry": {
+        "term": "銭湯",
+        "explanation": "地域の人が日常的に利用する公衆浴場。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "せんとう",
+          "sources": [
+            "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/04.html"
+          ]
+        },
+        "conversationTags": [
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/04.html",
+            "supports": "厚生労働省 公衆浴場法概要：一般公衆浴場は地域住民の日常生活において保健衛生上必要な施設で、入浴料金が統制されているいわゆる銭湯",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "帰りに銭湯に寄っていこうよ。",
+          "銭湯の大きいお風呂って気持ちいいね。"
+        ],
+        "negativeExamples": [
+          "スーパー銭湯に行ってきたよ。",
+          "先頭に並んでチケットを買った。"
+        ],
+        "notes": "否定例1の「スーパー銭湯」は法令上一般公衆浴場とは別区分の施設。否定例2は同音の「先頭」で、音声認識での取り違え確認用。"
+      }
+    },
+    {
+      "entry": {
+        "term": "二百十日",
+        "explanation": "立春から数えて210日目、台風に用心する時期。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "にひゃくとおか",
+          "sources": [
+            "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html",
+            "supports": "国立天文台暦Wiki（雑節）：立春から数えて210日目、9月1日ごろ。台風の近づく季節",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "二百十日だから台風に気をつけよう。",
+          "昔の人は二百十日を警戒してたんだね。"
+        ],
+        "negativeExamples": [
+          "二百十円のお釣りです。",
+          "十日後に会おう。"
+        ],
+        "notes": "否定例1は数字の部分一致に近い例。"
+      }
+    },
+    {
+      "entry": {
+        "term": "柊鰯",
+        "explanation": "柊の枝にいわしの頭を刺した、節分の魔よけ飾り。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ひいらぎいわし",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2602/event05.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2602/event05.html",
+            "supports": "農林水産省aff：尖った柊の枝にいわしの頭を刺した柊鰯を玄関に飾る風習",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "おばあちゃんの家には柊鰯が飾ってあった。",
+          "節分に柊鰯を飾る地域もあるんだって。"
+        ],
+        "negativeExamples": [
+          "今夜はいわしの塩焼きにしよう。",
+          "庭の柊が大きくなった。"
+        ],
+        "notes": "会話頻度はやや低いが行事の会話で登場する。ひらがな表記「ひいらぎいわし」は未確認のため別名にしない。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "中食",
+      "reason": "農林水産省affで意味（惣菜等を持ち帰って食べる食事）は確認済み。ただし「授業中食べた」など「〜中＋食べる」に頻繁に部分一致し誤反応が多いと判断し保留。照合条件の設計が必要。"
+    },
+    {
+      "term": "旬",
+      "reason": "1文字で「上旬・中旬・下旬」に部分一致するため保留。語義の出典確認は未実施。"
+    },
+    {
+      "term": "個食",
+      "reason": "農林水産省で「同じ食卓で家族が別々のものを食べる」意味を確認。ただし「個食パック」など一人分包装の意味でも使われ、会話から判別しにくいため保留。"
+    },
+    {
+      "term": "夏日",
+      "reason": "気象庁で定義（最高25度以上）を確認済みだが、「真夏日」に部分一致するため保留。既存方針との調整が必要。"
+    },
+    {
+      "term": "冬日",
+      "reason": "気象庁で定義（最低0度未満）を確認済みだが、「真冬日」に部分一致するため保留。"
+    },
+    {
+      "term": "春一番",
+      "reason": "気象庁の季節用語ページ本文で確認できなかったため保留（別ページ掲載の可能性あり、未確認）。"
+    },
+    {
+      "term": "木枯らし1号",
+      "reason": "一次資料の本文を確認できなかったため保留。"
+    },
+    {
+      "term": "土用の丑の日",
+      "reason": "うなぎを食べる風習の由来は一次資料で未確認。雑節「土用」として候補に入れた。"
+    }
+  ]
+}

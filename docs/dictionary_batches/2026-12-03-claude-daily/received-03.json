@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-daily-002",
+  "producer": "Claude",
+  "scope": "暮らし・食事・趣味・日常会話（季節の気象用語・年中行事・行事食・伝統遊び）",
+  "candidates": [
+    {
+      "entry": {
+        "term": "猛暑日",
+        "explanation": "一日の最高気温が三十五度以上になる、とても暑い日。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "もうしょび",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の気温に関する用語ページで、猛暑日を日最高気温が35度以上の日と定義している。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日は猛暑日になるらしいから、水筒を多めに持って行こう。",
+          "猛暑日が続いて、エアコンなしでは眠れないよ。"
+        ],
+        "negativeExamples": [
+          "暑さ対策に帽子をかぶって散歩へ出かけた。",
+          "猛烈な勢いで宿題を終わらせてしまった。"
+        ],
+        "notes": "「猛暑」単体は別語として扱い、別名にしていない。「酷暑日」は2026年に予報用語になったとする記事を見たが、気象庁の一次資料を未確認のため出していない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真夏日",
+        "explanation": "一日の最高気温が三十度以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "まなつび",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の気温に関する用語ページで、真夏日を日最高気温が30度以上の日と定義している。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "五月なのに真夏日になって、半袖で過ごしたよ。",
+          "今年は真夏日が十月まで続いたね。"
+        ],
+        "negativeExamples": [
+          "真夏の夜の花火大会を楽しみにしている。",
+          "夏休みの宿題を早めに終わらせておいた。"
+        ],
+        "notes": "「真夏」だけの会話は照合しない。「夏日」（25度以上）は「真夏日」の一部と重なるため、別項目にせず保留にした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "熱帯夜",
+        "explanation": "夜間の最低気温が二十五度以上になる、暑さの残る夜。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ねったいや",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の用語ページに「熱帯夜」が載り、夜間の最低気温が25度以上のことと説明されている。備考に、気象庁の統計種目にはないとも書かれている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "昨日も熱帯夜で、なかなか寝つけなかったよ。",
+          "熱帯夜が続くと、さすがに体がだるいね。"
+        ],
+        "negativeExamples": [
+          "南国の熱帯魚を水族館で眺めてきた。",
+          "夜は涼しくなってきて過ごしやすい。"
+        ],
+        "notes": "気象庁の統計種目にはない、と出典に明記されている。統計値と混同しないよう、解説は「夜間の最低気温」の目安にとどめた。"
+      }
+    },
+    {
+      "entry": {
+        "term": "三寒四温",
+        "explanation": "寒い日が数日続くと暖かい日が続く、冬に見られる気温の変化。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "さんかんしおん",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の用語ページで、冬期に3日間くらい寒い日が続き、次の4日間くらい暖かい日が続くことの繰り返しと説明され、中国北部や朝鮮半島で顕著な現象とされている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "三寒四温で、服選びが難しい時期になったね。",
+          "最近は三寒四温だから、上着を一枚持っていこう。"
+        ],
+        "negativeExamples": [
+          "寒い日が続いて、暖房の設定温度を上げた。",
+          "四季折々の景色を写真に収めている。"
+        ],
+        "notes": "気象庁の定義は冬期の現象。会話では春先に使われることも多いが、出典にない時期は解説に入れていない。用語ページの△印の意味は確認していない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "春一番",
+        "explanation": "冬から春へ変わる頃、その年に初めて吹く暖かい南寄りの強風。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "はるいちばん",
+          "sources": [
+            "https://www.data.jma.go.jp/tokyo/shosai/news/pdf/2021/haruichiban2021.pdf",
+            "https://www.data.jma.go.jp/matsuyama/publication/tenko/tenko202302.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.data.jma.go.jp/tokyo/shosai/news/pdf/2021/haruichiban2021.pdf",
+            "supports": "気象庁天気相談所のお知らせで、関東地方の春一番の判断基準（立春から春分の間、日本海に低気圧、おおむね風速8m/s以上の南寄りの風で気温が上がること）が確認できる。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.data.jma.go.jp/matsuyama/publication/tenko/tenko202302.pdf",
+            "supports": "松山地方気象台の資料で、立春から春分までの期間に広い範囲で初めて吹く暖かい南寄りの強い風を春一番として発表すると説明されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日は春一番が吹いたらしくて、風がすごかったよ。",
+          "春一番のせいで、帽子が飛ばされそうだった。"
+        ],
+        "negativeExamples": [
+          "一番星が見える頃に家へ帰ってきた。",
+          "春の陽気が気持ちよくて、公園まで歩いた。"
+        ],
+        "notes": "同じ表記の楽曲や催しの名前があり、会話だけでは区別できない場合がある。ここでは気象用語の意味のみ。地域によって発表基準が違う。"
+      }
+    },
+    {
+      "entry": {
+        "term": "節分",
+        "explanation": "立春の前日に豆をまいて鬼を払い、一年の幸せを願う行事。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "せつぶん",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/120/",
+            "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_04.html"
+          ]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/120/",
+            "supports": "農林水産省の記事で、節分は季節を分ける節目の意味で、翌日の立春から春が始まること、年に4回あるが旧暦の新年前日の2月の節分が最も重要とされることが説明されている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_04.html",
+            "supports": "農林水産省のページで、節分の夜に「福は内、鬼は外」と豆をまく風習が紹介されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "節分の夜に、子どもと一緒に豆まきをしたよ。",
+          "もうすぐ節分だね、スーパーに豆が並んでる。"
+        ],
+        "negativeExamples": [
+          "節約のために、今月は外食を控えている。",
+          "季節の変わり目で、少し体調を崩していた。"
+        ],
+        "notes": "出典では年4回の節分があるが、会話で普通に指す春の節分に絞った。節分に関連する恵方巻は別項目。"
+      }
+    },
+    {
+      "entry": {
+        "term": "恵方巻",
+        "explanation": "節分にその年の恵方を向き、無言で太巻きを食べる風習。",
+        "aliases": ["恵方巻き"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "えほうまき",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_04.html",
+            "https://www.maff.go.jp/tokai/keiei/shokuhin/bunka/attach/pdf/kaihou-64.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity", "humor"],
+        "settingTag": "kitchen",
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_04.html",
+            "supports": "農林水産省のページで、節分にその年の恵方を向き、願い事を思い浮かべながら無言で太巻きを丸かじりするのが恵方巻きと説明され、起源には諸説あるとされている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.maff.go.jp/tokai/keiei/shokuhin/bunka/attach/pdf/kaihou-64.pdf",
+            "supports": "農林水産省東海農政局のメールマガジンでも、同じ内容の恵方巻の説明が確認できる。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今年の恵方巻は、家族で手作りしてみようと思う。",
+          "恵方巻きを無言で食べるの、意外と難しいね。"
+        ],
+        "negativeExamples": [
+          "太巻きのお寿司を、お弁当に入れてもらった。",
+          "恵まれた環境で育ったと感謝している。"
+        ],
+        "notes": "起源は諸説あるため、解説は風習の説明にとどめた。settingTagは、料理を作る・食べる台所の文脈を想定して設定したが、不要ならnullで構わない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "おせち",
+        "explanation": "お正月に食べる、縁起のよい食材を取り合わせた祝いの料理。",
+        "aliases": ["おせち料理"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "おせち",
+          "sources": [
+            "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2212/spe12_03.html",
+            "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/82/"
+          ]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2212/spe12_03.html",
+            "supports": "農林水産省のページで、おせち料理を正月料理とし、黒豆・田作り・数の子を新年の縁起物の祝い肴として紹介し、「ん」のつく食材を使う煮しめも定番としている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/82/",
+            "supports": "農林水産省の記事で、お正月を歳神様を迎える年中行事とし、おせち料理の意味を説明する節がある。ただし取得した範囲では、その節の本文までは確認できなかった。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今年のおせちは、家族みんなで少しずつ作ったよ。",
+          "おせち料理の中だと、黒豆が一番好きかな。"
+        ],
+        "negativeExamples": [
+          "おせっかいな友人が、何かと世話を焼いてくれた。",
+          "お正月はゆっくり寝て、一日中のんびり過ごした。"
+        ],
+        "notes": "重箱の意味などは、一次資料で確認できなかったため解説に入れていない。2つ目の出典は、おせちの意味を扱う節の本文を確認できていない。取り込み前にCodex側で確認してほしい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "行事食",
+        "explanation": "季節の行事や祝い事の日に、願いを込めて食べる特別な料理。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ぎょうじしょく",
+          "sources": ["https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/event.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/event.html",
+            "supports": "農林水産省の子ども向け食育ページで、季節ごとの行事やお祝いの日に食べる特別の料理を行事食といい、家族の幸せや健康を願う意味が込められていると説明している。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "冬至のかぼちゃも、行事食の一つなんだよね。",
+          "行事食を調べて、家でも作ってみたいな。"
+        ],
+        "negativeExamples": [
+          "行事の準備で、朝から体育館に集まっていた。",
+          "食事の時間を決めて、規則正しく過ごしている。"
+        ],
+        "notes": "前回提出済みの「冬至」「七草がゆ」「土用の丑の日」などを具体例として含む上位概念。既存語・前回候補との重複はない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "折り紙",
+        "explanation": "紙を折って鶴などの形を作る、日本の伝統的な遊び。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "おりがみ",
+          "sources": ["https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202112/202112_01_jp.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202112/202112_01_jp.html",
+            "supports": "政府広報オンラインの記事で、紙を折って様々な形を作る折り紙を日本の伝統文化の一つとし、折り鶴が現在も最も一般的な折り紙作品であると説明している。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "子どもと折り紙で鶴を折って遊んだよ。",
+          "久しぶりに折り紙をしたら、つい夢中になった。"
+        ],
+        "negativeExamples": [
+          "折り畳み傘をバッグに入れて出かけた。",
+          "先生からお墨付きをもらって安心した。"
+        ],
+        "notes": "起源には諸説あるため、解説は遊びの説明にとどめた。「折紙」などの別表記は、出典で確認できなかったため別名にしていない。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "夏日",
+      "reason": "気象庁の用語ページで日最高気温25度以上の日と確認できたが、「真夏日」に文字列が含まれ、部分一致で誤反応する。照合方法を決めてから再提出したい。"
+    },
+    {
+      "term": "年越しそば",
+      "reason": "農林水産省の連載（大晦日と年越しそば）が存在することは確認したが、本文は開けていないため意味や由来は未確認。"
+    },
+    {
+      "term": "十五夜",
+      "reason": "農林水産省の連載（十五夜とお月見団子）が存在することは確認したが、本文は開けていないため意味や日付は未確認。"
+    }
+  ]
+}

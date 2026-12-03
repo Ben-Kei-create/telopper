@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-03",
-  "count": 173,
+  "asOf": "2026-12-04",
+  "count": 301,
   "terms": [
     {
       "term": "サウナ",
@@ -803,6 +803,541 @@
       "term": "VHS",
       "aliases": [
         "ブイエイチエス"
+      ]
+    },
+    {
+      "term": "梅雨",
+      "aliases": []
+    },
+    {
+      "term": "木枯らし1号",
+      "aliases": [
+        "木枯らし一号",
+        "木枯らし１号"
+      ]
+    },
+    {
+      "term": "冬至",
+      "aliases": []
+    },
+    {
+      "term": "七草がゆ",
+      "aliases": [
+        "七草粥"
+      ]
+    },
+    {
+      "term": "土用の丑の日",
+      "aliases": []
+    },
+    {
+      "term": "けん玉",
+      "aliases": []
+    },
+    {
+      "term": "にわか雨",
+      "aliases": []
+    },
+    {
+      "term": "霧雨",
+      "aliases": []
+    },
+    {
+      "term": "長雨",
+      "aliases": []
+    },
+    {
+      "term": "みぞれ",
+      "aliases": []
+    },
+    {
+      "term": "吹雪",
+      "aliases": []
+    },
+    {
+      "term": "局地的大雨",
+      "aliases": []
+    },
+    {
+      "term": "集中豪雨",
+      "aliases": []
+    },
+    {
+      "term": "線状降水帯",
+      "aliases": []
+    },
+    {
+      "term": "木枯らし",
+      "aliases": []
+    },
+    {
+      "term": "空っ風",
+      "aliases": []
+    },
+    {
+      "term": "梅雨入り",
+      "aliases": []
+    },
+    {
+      "term": "梅雨明け",
+      "aliases": []
+    },
+    {
+      "term": "秋晴れ",
+      "aliases": []
+    },
+    {
+      "term": "小春日和",
+      "aliases": []
+    },
+    {
+      "term": "夏日",
+      "aliases": []
+    },
+    {
+      "term": "真夏日",
+      "aliases": []
+    },
+    {
+      "term": "猛暑日",
+      "aliases": []
+    },
+    {
+      "term": "酷暑日",
+      "aliases": []
+    },
+    {
+      "term": "熱帯夜",
+      "aliases": []
+    },
+    {
+      "term": "冬日",
+      "aliases": []
+    },
+    {
+      "term": "真冬日",
+      "aliases": []
+    },
+    {
+      "term": "寒の戻り",
+      "aliases": []
+    },
+    {
+      "term": "三寒四温",
+      "aliases": []
+    },
+    {
+      "term": "残暑",
+      "aliases": []
+    },
+    {
+      "term": "蒸し暑い",
+      "aliases": [
+        "むし暑い",
+        "蒸し暑かった",
+        "むし暑かった"
+      ]
+    },
+    {
+      "term": "放射冷却",
+      "aliases": []
+    },
+    {
+      "term": "ヒートアイランド現象",
+      "aliases": []
+    },
+    {
+      "term": "フェーン現象",
+      "aliases": []
+    },
+    {
+      "term": "暖冬",
+      "aliases": []
+    },
+    {
+      "term": "冷夏",
+      "aliases": []
+    },
+    {
+      "term": "賞味期限",
+      "aliases": []
+    },
+    {
+      "term": "消費期限",
+      "aliases": []
+    },
+    {
+      "term": "地産地消",
+      "aliases": []
+    },
+    {
+      "term": "食品ロス",
+      "aliases": []
+    },
+    {
+      "term": "ローリングストック",
+      "aliases": []
+    },
+    {
+      "term": "初雪",
+      "aliases": []
+    },
+    {
+      "term": "春一番",
+      "aliases": []
+    },
+    {
+      "term": "節分",
+      "aliases": []
+    },
+    {
+      "term": "恵方巻",
+      "aliases": [
+        "恵方巻き"
+      ]
+    },
+    {
+      "term": "おせち",
+      "aliases": [
+        "おせち料理"
+      ]
+    },
+    {
+      "term": "行事食",
+      "aliases": []
+    },
+    {
+      "term": "折り紙",
+      "aliases": []
+    },
+    {
+      "term": "梅雨の中休み",
+      "aliases": []
+    },
+    {
+      "term": "空梅雨",
+      "aliases": []
+    },
+    {
+      "term": "菜種梅雨",
+      "aliases": []
+    },
+    {
+      "term": "初冠雪",
+      "aliases": []
+    },
+    {
+      "term": "秋の長雨",
+      "aliases": []
+    },
+    {
+      "term": "二十四節気",
+      "aliases": []
+    },
+    {
+      "term": "立春",
+      "aliases": []
+    },
+    {
+      "term": "寒中見舞い",
+      "aliases": []
+    },
+    {
+      "term": "余寒見舞い",
+      "aliases": []
+    },
+    {
+      "term": "暑中見舞い",
+      "aliases": []
+    },
+    {
+      "term": "残暑見舞い",
+      "aliases": []
+    },
+    {
+      "term": "彼岸",
+      "aliases": []
+    },
+    {
+      "term": "八十八夜",
+      "aliases": []
+    },
+    {
+      "term": "土用",
+      "aliases": []
+    },
+    {
+      "term": "一汁三菜",
+      "aliases": []
+    },
+    {
+      "term": "和食",
+      "aliases": []
+    },
+    {
+      "term": "共食",
+      "aliases": []
+    },
+    {
+      "term": "孤食",
+      "aliases": []
+    },
+    {
+      "term": "郷土料理",
+      "aliases": []
+    },
+    {
+      "term": "食育",
+      "aliases": []
+    },
+    {
+      "term": "年越しそば",
+      "aliases": [
+        "年越し蕎麦"
+      ]
+    },
+    {
+      "term": "十五夜",
+      "aliases": []
+    },
+    {
+      "term": "月見団子",
+      "aliases": []
+    },
+    {
+      "term": "精進料理",
+      "aliases": []
+    },
+    {
+      "term": "桜餅",
+      "aliases": []
+    },
+    {
+      "term": "花見",
+      "aliases": []
+    },
+    {
+      "term": "ふるさと納税",
+      "aliases": []
+    },
+    {
+      "term": "置き配",
+      "aliases": []
+    },
+    {
+      "term": "盆栽",
+      "aliases": []
+    },
+    {
+      "term": "ソロキャンプ",
+      "aliases": []
+    },
+    {
+      "term": "銭湯",
+      "aliases": []
+    },
+    {
+      "term": "二百十日",
+      "aliases": []
+    },
+    {
+      "term": "柊鰯",
+      "aliases": []
+    },
+    {
+      "term": "夏至",
+      "aliases": []
+    },
+    {
+      "term": "半夏生",
+      "aliases": []
+    },
+    {
+      "term": "雑節",
+      "aliases": []
+    },
+    {
+      "term": "七夕",
+      "aliases": []
+    },
+    {
+      "term": "五節句",
+      "aliases": []
+    },
+    {
+      "term": "中秋の名月",
+      "aliases": []
+    },
+    {
+      "term": "十三夜",
+      "aliases": []
+    },
+    {
+      "term": "十六夜",
+      "aliases": []
+    },
+    {
+      "term": "初霜",
+      "aliases": []
+    },
+    {
+      "term": "初氷",
+      "aliases": []
+    },
+    {
+      "term": "端午の節句",
+      "aliases": []
+    },
+    {
+      "term": "千歳飴",
+      "aliases": []
+    },
+    {
+      "term": "福豆",
+      "aliases": []
+    },
+    {
+      "term": "雑煮",
+      "aliases": [
+        "お雑煮"
+      ]
+    },
+    {
+      "term": "一汁二菜",
+      "aliases": []
+    },
+    {
+      "term": "香の物",
+      "aliases": []
+    },
+    {
+      "term": "主菜",
+      "aliases": []
+    },
+    {
+      "term": "副菜",
+      "aliases": []
+    },
+    {
+      "term": "食事バランスガイド",
+      "aliases": []
+    },
+    {
+      "term": "春分の日",
+      "aliases": []
+    },
+    {
+      "term": "秋分の日",
+      "aliases": []
+    },
+    {
+      "term": "敬老の日",
+      "aliases": []
+    },
+    {
+      "term": "勤労感謝の日",
+      "aliases": []
+    },
+    {
+      "term": "みどりの日",
+      "aliases": []
+    },
+    {
+      "term": "こどもの日",
+      "aliases": []
+    },
+    {
+      "term": "文化の日",
+      "aliases": []
+    },
+    {
+      "term": "スポーツの日",
+      "aliases": []
+    },
+    {
+      "term": "成人の日",
+      "aliases": []
+    },
+    {
+      "term": "未明",
+      "aliases": []
+    },
+    {
+      "term": "明け方",
+      "aliases": []
+    },
+    {
+      "term": "ハザードマップ",
+      "aliases": []
+    },
+    {
+      "term": "キキクル",
+      "aliases": []
+    },
+    {
+      "term": "熱中症警戒アラート",
+      "aliases": []
+    },
+    {
+      "term": "暑さ指数",
+      "aliases": [
+        "WBGT"
+      ]
+    },
+    {
+      "term": "寒波",
+      "aliases": []
+    },
+    {
+      "term": "寒冬",
+      "aliases": []
+    },
+    {
+      "term": "暑夏",
+      "aliases": []
+    },
+    {
+      "term": "小雨",
+      "aliases": []
+    },
+    {
+      "term": "ホワイトアウト",
+      "aliases": []
+    },
+    {
+      "term": "雪崩",
+      "aliases": []
+    },
+    {
+      "term": "突風",
+      "aliases": []
+    },
+    {
+      "term": "竜巻",
+      "aliases": []
+    },
+    {
+      "term": "季節風",
+      "aliases": []
+    },
+    {
+      "term": "夕なぎ",
+      "aliases": []
+    },
+    {
+      "term": "秋雨",
+      "aliases": []
+    },
+    {
+      "term": "根雪",
+      "aliases": []
+    },
+    {
+      "term": "だし汁",
+      "aliases": [
+        "だしじる",
+        "出し汁",
+        "出汁"
       ]
     }
   ]

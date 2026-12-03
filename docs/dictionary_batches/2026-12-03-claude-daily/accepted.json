@@ -1,0 +1,3027 @@
+{
+  "reviewedAt": "2026-12-04",
+  "entries": [
+    {
+      "term": "梅雨",
+      "explanation": "晩春から夏にかけて、雨や曇りの日が多く続く時期のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つゆ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "入り",
+        "明け",
+        "の中休み"
+      ],
+      "excludedPrefixes": [
+        "空",
+        "菜種"
+      ]
+    },
+    {
+      "term": "木枯らし1号",
+      "explanation": "秋から冬へ移る頃、その年初めて吹く強い北寄りの風。",
+      "aliases": [
+        "木枯らし一号",
+        "木枯らし１号"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こがらしいちごう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kids/kids/faq/a3_31.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "冬至",
+      "explanation": "北半球で一年の昼が最も短い日で、かぼちゃを食べる風習もある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうじ",
+        "sources": [
+          "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "七草がゆ",
+      "explanation": "一年の健康を願い、一月七日に七種の若菜を入れて食べる粥。",
+      "aliases": [
+        "七草粥"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ななくさがゆ",
+        "sources": [
+          "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "土用の丑の日",
+      "explanation": "土用の期間中の丑の日で、夏にはうなぎを食べる習慣がある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どようのうしのひ",
+        "sources": [
+          "https://www.stat.go.jp/data/kakei/topics/topics04.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "けん玉",
+      "explanation": "十字形のけんと穴のあいた玉でできた、技を楽しむ玩具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんだま",
+        "sources": [
+          "https://www.pref.kanagawa.jp/documents/46123/11spin.pdf"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "humor",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "にわか雨",
+      "explanation": "急に降り始め、短時間でやむ一時的な雨のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にわかあめ",
+        "sources": [
+          "https://agri.mine.utsunomiya-u.ac.jp/hpj/deptj/plaj/Labo/comparative/shower.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "霧雨",
+      "explanation": "霧のように細かい粒で降る、弱い雨のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きりさめ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "長雨",
+      "explanation": "数日以上にわたって降り続く雨の天気のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ながあめ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "秋の"
+      ]
+    },
+    {
+      "term": "みぞれ",
+      "explanation": "雨と雪がまざって降る、冬に見られる降水のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みぞれ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "鍋",
+        "煮",
+        "和え",
+        "汁",
+        "あん",
+        "うどん",
+        "そば",
+        "かき氷",
+        "アイス"
+      ]
+    },
+    {
+      "term": "吹雪",
+      "explanation": "雪をともなう風が吹いて視界が悪くなる状態のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぶき",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "花",
+        "桜",
+        "紙"
+      ]
+    },
+    {
+      "term": "局地的大雨",
+      "explanation": "数十分ほどの短時間に狭い範囲へ急に強く降る雨のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょくちてきおおあめ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "集中豪雨",
+      "explanation": "同じような場所で数時間強く降り、大量の雨になること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうちゅうごうう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "線状降水帯",
+      "explanation": "発達した雨雲が列をなし、同じ場所に強い雨を降らせる雨域。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんじょうこうすいたい",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/kishojoho_senjoukousuitai.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "木枯らし",
+      "explanation": "晩秋から初冬にかけて吹く、北寄りのやや強い風。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こがらし",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "1号",
+        "一号",
+        "１号"
+      ]
+    },
+    {
+      "term": "空っ風",
+      "explanation": "山を越えて吹く、乾燥した冷たい強めの風のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からっかぜ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "梅雨入り",
+      "explanation": "梅雨の時期に入ったと判断されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つゆいり",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "梅雨明け",
+      "explanation": "梅雨の時期が終わったと判断されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つゆあけ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "秋晴れ",
+      "explanation": "秋の空がよく晴れわたった、穏やかな天気のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あきばれ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "小春日和",
+      "explanation": "晩秋から初冬にかけての、暖かく穏やかな晴れの日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こはるびより",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "夏日",
+      "explanation": "一日の最高気温が25度以上になった日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なつび",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "真"
+      ]
+    },
+    {
+      "term": "真夏日",
+      "explanation": "一日の最高気温が30度以上になった日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まなつび",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "猛暑日",
+      "explanation": "一日の最高気温が35度以上になった日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もうしょび",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "酷暑日",
+      "explanation": "一日の最高気温が40度以上になった日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "newWord"
+        ],
+        "era": "reiwa",
+        "reading": "こくしょび",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "熱帯夜",
+      "explanation": "夜間の最低気温が25度以上と、高いままの夜のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねったいや",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "冬日",
+      "explanation": "一日の最低気温が0度未満になった日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふゆび",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "真"
+      ]
+    },
+    {
+      "term": "真冬日",
+      "explanation": "一日の最高気温が0度未満にとどまった日のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まふゆび",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "寒の戻り",
+      "explanation": "3月から4月ごろ、暖かくなった後にまた寒くなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんのもどり",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "三寒四温",
+      "explanation": "冬に寒い日が三日ほど、暖かい日が四日ほど続く繰り返し。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんかんしおん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "残暑",
+      "explanation": "立秋から秋分ごろにかけて続く、夏の名残の暑さ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざんしょ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "見舞い",
+        "お見舞い"
+      ]
+    },
+    {
+      "term": "蒸し暑い",
+      "explanation": "風が弱く湿度が高くて、じっとりと暑いこと。",
+      "aliases": [
+        "むし暑い",
+        "蒸し暑かった",
+        "むし暑かった"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むしあつい",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "放射冷却",
+      "explanation": "地表の熱が空へ逃げて、地面付近の気温が下がること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうしゃれいきゃく",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ヒートアイランド現象",
+      "explanation": "都市部の気温が周囲より高くなる現象のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひーとあいらんどげんしょう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "フェーン現象",
+      "explanation": "山を越えて吹き下りた空気が、乾燥して高温になる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇーんげんしょう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "暖冬",
+      "explanation": "冬の平均気温が、平年より高いと分類される冬のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんとう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "冷夏",
+      "explanation": "夏の平均気温が、平年より低いと分類される夏のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいか",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "賞味期限",
+      "explanation": "未開封で表示の保存方法を守ると、おいしく食べられる期限。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうみきげん",
+        "sources": [
+          "https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "消費期限",
+      "explanation": "未開封で表示の方法を守り、安全に食べられるとされる期限。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうひきげん",
+        "sources": [
+          "https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "地産地消",
+      "explanation": "地元で作られた食べ物を、その地域で消費すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちさんちしょう",
+        "sources": [
+          "https://www.maff.go.jp/j/nousin/inobe/chisan_chisyo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "食品ロス",
+      "explanation": "まだ食べられるのに、捨てられてしまう食品のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくひんろす",
+        "sources": [
+          "https://www.maff.go.jp/j/shokusan/recycle/syoku_loss/index.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ローリングストック",
+      "explanation": "普段の食品を多めに買い、古い物から食べて買い足す備蓄法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーりんぐすとっく",
+        "sources": [
+          "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_6-13.pdf"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "初雪",
+      "explanation": "その季節に初めて降る雪で、みぞれも含まれる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつゆき",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "春一番",
+      "explanation": "冬から春へ変わる頃、その年に初めて吹く暖かい南寄りの強風。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はるいちばん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "節分",
+      "explanation": "季節の分かれ目で、特に豆まきなどを行う立春の前日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せつぶん",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_04.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "恵方巻",
+      "explanation": "節分に恵方を向き、願いを込めて丸かじりする太巻き寿司。",
+      "aliases": [
+        "恵方巻き"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えほうまき",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2301/spe13_04.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "おせち",
+      "explanation": "お正月に食べる、縁起のよい食材を取り合わせた祝いの料理。",
+      "aliases": [
+        "おせち料理"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おせち",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2212/spe12_03.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "行事食",
+      "explanation": "季節の行事や祝い事の日に、願いを込めて食べる特別な料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょうじしょく",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/event.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "折り紙",
+      "explanation": "紙を折り、鶴などさまざまな形を作って楽しむ遊び。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりがみ",
+        "sources": [
+          "https://mitani.cs.tsukuba.ac.jp/origami/main.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "付き",
+        "つき"
+      ]
+    },
+    {
+      "term": "梅雨の中休み",
+      "explanation": "梅雨の期間中に現れる、数日以上の晴れや薄日の差す時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つゆのなかやすみ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "空梅雨",
+      "explanation": "梅雨の期間なのに雨がとても少ないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からつゆ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "菜種梅雨",
+      "explanation": "菜の花が咲く春先に続く、しとしとした長雨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なたねづゆ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "初冠雪",
+      "explanation": "その季節に初めて山頂付近に雪が積もること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつかんせつ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "秋の長雨",
+      "explanation": "9月ごろに続く、ぐずついた長い雨のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あきのながあめ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "二十四節気",
+      "explanation": "一年を二十四に分けて季節の目印にした暦の区分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にじゅうしせっき",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "立春",
+      "explanation": "暦の上で春が始まるとされる、二十四節気の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りっしゅん",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "設"
+      ]
+    },
+    {
+      "term": "寒中見舞い",
+      "explanation": "寒さの厳しい時期に相手の様子を気づかう便り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんちゅうみまい",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "余寒見舞い",
+      "explanation": "立春を過ぎても残る寒さの中で相手を気づかう便り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よかんみまい",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "暑中見舞い",
+      "explanation": "夏の暑い時期に相手の様子を気づかう便り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょちゅうみまい",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "残暑見舞い",
+      "explanation": "立秋を過ぎても続く暑さの中で相手を気づかう便り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざんしょみまい",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FC6F3BDBDBBCDC0E1B5A4A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "彼岸",
+      "explanation": "暦では、春分・秋分の前後三日ずつを含む七日間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひがん",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "花"
+      ]
+    },
+    {
+      "term": "八十八夜",
+      "explanation": "立春から数えて88日目、5月2日ごろの雑節。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はちじゅうはちや",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "土用",
+      "explanation": "立春・立夏・立秋・立冬の前、それぞれ約十八日間のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どよう",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "の丑の日"
+      ]
+    },
+    {
+      "term": "一汁三菜",
+      "explanation": "ご飯に汁物一品とおかず三品を合わせた和食の献立。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちじゅうさんさい",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "和食",
+      "explanation": "日本の風土の中で育まれてきた伝統的な食や料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わしょく",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/ich/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "器"
+      ],
+      "excludedPrefixes": [
+        "平"
+      ]
+    },
+    {
+      "term": "共食",
+      "explanation": "家族や仲間と食卓を囲み、一緒に食事をすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうしょく",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/plan/4_plan/togo/html/part2.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "い"
+      ]
+    },
+    {
+      "term": "孤食",
+      "explanation": "家族や仲間と食卓を囲まず、一人で食事をとること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こしょく",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/plan/4_plan/togo/html/part2.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "郷土料理",
+      "explanation": "その土地の産物と気候風土に合った方法で作られてきた料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうどりょうり",
+        "sources": [
+          "https://www.maff.go.jp/hokuriku/food/attach/pdf/wasyoku-75.pdf"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "食育",
+      "explanation": "食の知識と選ぶ力を身につけ、健全な食生活を育てること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくいく",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/wpaper/r05_minna/html/part1.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "年越しそば",
+      "explanation": "大みそかに食べる、長寿や厄落としを願うそば。",
+      "aliases": [
+        "年越し蕎麦"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "としこしそば",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2512/event04.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "十五夜",
+      "explanation": "旧暦の十五日の夜で、特に八月十五日の月見を指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうごや",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2510/event03.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "月見団子",
+      "explanation": "お月見のときに収穫への感謝を込めて供える団子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つきみだんご",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2510/event03.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "精進料理",
+      "explanation": "仏教の考えに基づき、肉や魚を使わずに作る料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうじんりょうり",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2508/event02.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "桜餅",
+      "explanation": "塩漬けの桜の葉で包んだ、春の和菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さくらもち",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2604/event06.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "花見",
+      "explanation": "桜などの花を眺め、春のひとときを楽しむこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はなみ",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2604/event06.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "た",
+        "川"
+      ]
+    },
+    {
+      "term": "ふるさと納税",
+      "explanation": "自治体への寄附で、条件や上限の範囲で税の控除を受ける制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふるさとのうぜい",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1155.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "置き配",
+      "explanation": "不在でも玄関先など指定の場所に荷物を置く配達方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おきはい",
+        "sources": [
+          "https://www.mlit.go.jp/hakusyo/mlit/r06/hakusho/r07/html/n1213c09.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "盆栽",
+      "explanation": "鉢に植えた木を自然の景色に見立てて楽しむ趣味。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼんさい",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/1702/spe2_01.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ソロキャンプ",
+      "explanation": "ひとりで出かけて楽しむキャンプのこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "そろきゃんぷ",
+        "sources": [
+          "https://www.jeed.go.jp/location/shibu/kochi/abilympics/q2k4vk000004wes1-att/q2k4vk000004wevt.pdf"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "銭湯",
+      "explanation": "地域の人が日常的に利用する公衆浴場。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんとう",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/seikatsu-eisei/seikatsu-eisei04/04.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "スーパー"
+      ]
+    },
+    {
+      "term": "二百十日",
+      "explanation": "立春から数えて210日目、台風に用心する時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にひゃくとおか",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "柊鰯",
+      "explanation": "柊の枝にいわしの頭を刺した、節分の魔よけ飾り。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひいらぎいわし",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2602/event05.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "夏至",
+      "explanation": "二十四節気の一つで、新暦の六月二十一日ごろ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げし",
+        "sources": [
+          "https://www.ndl.go.jp/koyomi/chapter3/s7.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "半夏生",
+      "explanation": "暦では、夏至から約十日後にあたる雑節の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はんげしょう",
+        "sources": [
+          "https://www.ndl.go.jp/koyomi/chapter3/s7.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "雑節",
+      "explanation": "二十四節気のほかに、節分や彼岸など季節を示す暦の目印。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ざっせつ",
+        "sources": [
+          "https://www.ndl.go.jp/koyomi/chapter3/s7.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "七夕",
+      "explanation": "もとは旧暦七月七日に行う、五節句の一つの行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たなばた",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/BCB7CDBC.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "五節句",
+      "explanation": "人日・上巳・端午・七夕・重陽の五つの節句のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごせっく",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2212/spe12_03.html",
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/BCB7CDBC.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "中秋の名月",
+      "explanation": "旧暦八月十五日の夜に眺める月で、満月とは限らない。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうしゅうのめいげつ",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/C3E6BDA9A4CECCBEB7EEA4C8A4CF.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "十三夜",
+      "explanation": "旧暦九月十三日に行われる、中秋の名月に並ぶ月見。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうさんや",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/C3E6BDA9A4CECCBEB7EEA4C8A4CF2FBDBDBBB0CCEB.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "十六夜",
+      "explanation": "旧暦の十六日の夜、または十五夜の翌夜の月のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いざよい",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/wiki/C3E6BDA9A4CECCBEB7EEA4C8A4CF2FB7EEC2D4A4C1A4CFBDA9A4CBB8C2A4EB.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "初霜",
+      "explanation": "秋から冬にかけて、初めておりる霜のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつしも",
+        "sources": [
+          "https://www.jma-net.go.jp/mito/knowledge/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "初氷",
+      "explanation": "秋から冬にかけて、初めて張る氷のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつごおり",
+        "sources": [
+          "https://www.jma-net.go.jp/mito/knowledge/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "端午の節句",
+      "explanation": "五月五日の節句。かしわもちを食べる習わしがある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんごのせっく",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/event.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "千歳飴",
+      "explanation": "七五三の行事食として食べられるあめのこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちとせあめ",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/event.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "福豆",
+      "explanation": "節分の日に行事食として食べる、縁起を担いだ豆。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふくまめ",
+        "sources": [
+          "https://www.maff.go.jp/j/syokuiku/kodomo_navi/learn/event.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "雑煮",
+      "explanation": "正月に食べる餅入りの汁物で、具や味つけは地域で異なる。",
+      "aliases": [
+        "お雑煮"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうに",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/culture/wagohan/articles/2112/spe4_03.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "一汁二菜",
+      "explanation": "ご飯などの主食に、汁物と二品のおかずを合わせた献立。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちじゅうにさい",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "香の物",
+      "explanation": "漬物の別名で、和食の献立ではご飯に添えられるもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうのもの",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/103/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "主菜",
+      "explanation": "肉や魚、卵、大豆製品などを使う、食事の中心のおかず。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅさい",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "副菜",
+      "explanation": "野菜やきのこ、海藻などを使い、主菜に添えるおかず。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふくさい",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/oishiiwashoku/article/16/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "食事バランスガイド",
+      "explanation": "一日の食事の望ましい組み合わせと量を示すガイド。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくじばらんすがいど",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2006/spe1_01.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "春分の日",
+      "explanation": "春分にあたる祝日で、自然をたたえ生き物をいつくしむ日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅんぶんのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "秋分の日",
+      "explanation": "秋分にあたる祝日で、祖先を敬い亡くなった人をしのぶ日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうぶんのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "敬老の日",
+      "explanation": "九月の第三月曜日に、お年寄りを敬い長寿を祝う祝日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいろうのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "勤労感謝の日",
+      "explanation": "十一月二十三日、働くことを尊び互いに感謝する祝日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんろうかんしゃのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "みどりの日",
+      "explanation": "五月四日の祝日で、自然に親しみ、その恩恵に感謝する日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みどりのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "こどもの日",
+      "explanation": "五月五日の祝日で、こどもの幸福をはかり、母に感謝する日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こどものひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "文化の日",
+      "explanation": "十一月三日の祝日で、自由と平和を愛し、文化を進める日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "スポーツの日",
+      "explanation": "十月の第二月曜日で、スポーツを楽しみ健康な社会を願う祝日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぽーつのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "成人の日",
+      "explanation": "一月の第二月曜日で、成人を自覚する青年を祝いはげます祝日。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいじんのひ",
+        "sources": [
+          "https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "未明",
+      "explanation": "天気予報では、午前0時から午前3時ごろまでの時間帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みめい",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "明け方",
+      "explanation": "天気予報では、午前3時ごろから6時ごろまでの時間帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あけがた",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/toki.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ハザードマップ",
+      "explanation": "洪水や土砂災害などのリスクを、地図上に示したもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はざーどまっぷ",
+        "sources": [
+          "https://disaportal.gsi.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "キキクル",
+      "explanation": "大雨による土砂災害や浸水などの危険度を示す、気象庁の地図。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ききくる",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/riskmap.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "熱中症警戒アラート",
+      "explanation": "熱中症の危険性が高いと予測し、気象庁と環境省が出す情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねっちゅうしょうけいかいあらーと",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/heat_alert.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "暑さ指数",
+      "explanation": "気温や湿度、日射などを基に、暑さの厳しさを示す指標。",
+      "aliases": [
+        "WBGT"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あつさしすう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/heat_alert.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "寒波",
+      "explanation": "広い範囲に強い寒気が入り、数日にわたり気温が下がる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんぱ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "寒冬",
+      "explanation": "冬の平均気温が、平年より低いと分類される冬のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんとう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "暑夏",
+      "explanation": "夏の平均気温が、平年より高いと分類される夏のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょか",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "小雨",
+      "explanation": "数時間降っても雨量が一ミリに届かないほどの弱い雨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こさめ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ホワイトアウト",
+      "explanation": "吹雪などで視界が真っ白になり、方向が分からなくなる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほわいとあうと",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "雪崩",
+      "explanation": "山の斜面に積もった雪が、重力で崩れ落ちる現象のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なだれ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "れ込",
+        "を打つ",
+        "を打って",
+        "を打った"
+      ]
+    },
+    {
+      "term": "突風",
+      "explanation": "短い間だけ突然吹く、勢いの強い風のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とっぷう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "竜巻",
+      "explanation": "積雲や積乱雲に伴って発生する、激しい渦巻きのこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たつまき",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "季節風",
+      "explanation": "季節ごとに決まった向きに吹く、大規模な風のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きせつふう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "夕なぎ",
+      "explanation": "夕方に海陸風が弱まり、海辺でほとんど風がやむこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうなぎ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kaze.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "秋雨",
+      "explanation": "秋に降る雨で、長い期間降り続くことも多い。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あきさめ",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "根雪",
+      "explanation": "冬に積もった後、長い間解けずに残り続ける雪の状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねゆき",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "だし汁",
+      "explanation": "昆布やかつお節などから、うま味を水や湯に引き出した汁。",
+      "aliases": [
+        "だしじる",
+        "出し汁",
+        "出汁"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だしじる",
+        "sources": [
+          "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    }
+  ],
+  "receipts": [
+    {
+      "file": "received-01.json",
+      "sha256": "60d4ff81dafafcabf7bf72624df440ca64757e7b069f652620d15b7b864a25e2",
+      "batchId": "claude-daily-001",
+      "candidateCount": 7
+    },
+    {
+      "file": "received-02.json",
+      "sha256": "76c34f832d55aeb699f02a46b2b1d549c844f35bc8cdebb5b79c471a037c02fe",
+      "batchId": "claude-daily-001",
+      "candidateCount": 37
+    },
+    {
+      "file": "received-03.json",
+      "sha256": "2760b9e214c75a232e7c65c5d5d26a85a538be8a341331ee60ae673ba6e23bb0",
+      "batchId": "claude-daily-002",
+      "candidateCount": 10
+    },
+    {
+      "file": "received-04.json",
+      "sha256": "f30cb7b1179bc6ab1f825211a69f1cf13ffecd99706c3c182e71e2ad832c1e1e",
+      "batchId": "claude-daily-001",
+      "candidateCount": 50
+    },
+    {
+      "file": "received-05.json",
+      "sha256": "11a619943c885c866aa0cb0be0ae05d9bc9199706416ef94bd6c25f6589b9081",
+      "batchId": "claude-daily-001",
+      "candidateCount": 39
+    },
+    {
+      "file": "received-06.json",
+      "sha256": "ccb58ad757040b4e956f68390342f6e613be775f2f7a8104ff5509d5780b4581",
+      "batchId": "claude-daily-003",
+      "candidateCount": 12
+    },
+    {
+      "file": "received-07.json",
+      "sha256": "7b951de91d907efc71236bc87075dc21ba75ca53991f579ff5e14fb6784f47f2",
+      "batchId": "claude-daily-002",
+      "candidateCount": 25
+    }
+  ],
+  "held": [],
+  "mergedSpellings": [
+    {
+      "term": "おせち料理",
+      "canonical": "おせち"
+    }
+  ],
+  "renamed": [
+    {
+      "submitted": "だし",
+      "canonical": "だし汁",
+      "reason": "ユーザー指定。「だし」単独を検索対象にせず、料理の長い表記で接続助詞との誤反応を防ぐ。"
+    }
+  ]
+}

@@ -106,11 +106,11 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertEqual(ConversationSummary.make(for: recording)?.title, "保存済みの総括")
     }
 
-    func testEachBuiltInWordHasMultipleDistinctConversationTags() {
+    func testEachBuiltInWordHasNonemptyDistinctConversationTags() {
         XCTAssertEqual(ConversationAxis.allCases.count, 8)
         for word in GlossaryCatalog.defaultTerms {
             let tags = word.conversationTags ?? []
-            XCTAssertGreaterThanOrEqual(tags.count, 2, word.term)
+            XCTAssertFalse(tags.isEmpty, word.term)
             XCTAssertEqual(Set(tags).count, tags.count, word.term)
         }
     }

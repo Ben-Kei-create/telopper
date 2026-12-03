@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-daily-001",
+  "producer": "Claude",
+  "scope": "暮らし・食事・趣味・日常会話",
+  "candidates": [
+    {
+      "entry": {
+        "term": "だし",
+        "explanation": "昆布やかつお節のうま味を煮出した、和食の味の基本となる汁。",
+        "aliases": ["出汁"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "だし",
+          "sources": [
+            "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html",
+            "https://www.maff.go.jp/j/yusyutu_kokusai/washoku-world-challenge/learning_03.html"
+          ]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["ぬけ"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/pr/aff/2611/spe1_01.html",
+            "supports": "農林水産省のページで、だしを和食の味わいの基本とし、昆布やかつお節を中心とすると説明している。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.maff.go.jp/j/yusyutu_kokusai/washoku-world-challenge/learning_03.html",
+            "supports": "日本料理の味わいの基本はうま味にあると説明している。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日はちゃんとだしを取って味噌汁を作ったよ。",
+          "このうどん、だしがよく効いていておいしいね。"
+        ],
+        "negativeExamples": [
+          "だしぬけに雨が降り出して、洗濯物が濡れた。",
+          "山車が商店街をゆっくり進んでいった。"
+        ],
+        "notes": "2文字の語なので、「だしぬけ」を避けるexcludedSuffixes「ぬけ」を提案。「だし巻き」などの正しい用例は除外していない。別名「出汁」は表記違いのみ。既存語「うま味」とは別項目。"
+      }
+    },
+    {
+      "entry": {
+        "term": "梅雨",
+        "explanation": "春から夏へ移る頃、雨や曇りの日が多くなる季節。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "つゆ",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/faq/faq33.html"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq33.html",
+            "supports": "気象庁が梅雨を、晩春から夏にかけて雨や曇りの日が多く現れる現象またはその期間と定義している。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "梅雨に入ってから洗濯物が乾かなくて困るね。",
+          "今年は梅雨が長引いて、ずっと傘を持ち歩いてるよ。"
+        ],
+        "negativeExamples": [
+          "梅干しを入れたおにぎりを昼ごはんに食べた。",
+          "雨の日は電車が混むから早めに家を出よう。"
+        ],
+        "notes": "読みは「つゆ」と「ばいう」がある。同じ意味なので1項目にまとめ、読みは「つゆ」とした。「梅雨入り」「梅雨明け」は別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "木枯らし1号",
+        "explanation": "秋から冬へ移る頃、その年初めて吹く強い北寄りの風。",
+        "aliases": ["木枯らし一号", "木枯らし１号"],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "こがらしいちごう",
+          "sources": [
+            "https://www.jma.go.jp/jma/kids/kids/faq/a3_31.html",
+            "https://www.data.jma.go.jp/tokyo/shosai/news/pdf/2020/20201104kogarasi_oshirase.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kids/kids/faq/a3_31.html",
+            "supports": "気象庁の子ども向けFAQで、晩秋から初冬の間に初めて吹く毎秒8メートル以上の北寄りの風とされ、気象庁は東京地方と近畿地方で発表すると書かれている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.data.jma.go.jp/tokyo/shosai/news/pdf/2020/20201104kogarasi_oshirase.pdf",
+            "supports": "気象庁天気相談所のお知らせで、東京地方の発表基準（期間、西高東低の冬型、風向、最大風速）が確認できる。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今日、東京で木枯らし1号が吹いたらしいよ。",
+          "木枯らし1号が来たから、そろそろコートを出さなきゃ。"
+        ],
+        "negativeExamples": [
+          "木枯らしが吹く寒い夜に、温かいお茶を飲んだ。",
+          "落ち葉がたくさん散って、道が黄色くなっていた。"
+        ],
+        "notes": "気象庁が発表するのは東京地方と近畿地方のみ。「木枯らし」単体は別項目の候補としてあえて見出しにしていない。別名は数字の表記違いのみ。"
+      }
+    },
+    {
+      "entry": {
+        "term": "冬至",
+        "explanation": "昼が一年で最も短くなる日で、かぼちゃを食べる習慣がある。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "とうじ",
+          "sources": [
+            "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+            "supports": "農林水産省北陸農政局のポスターで、冬至は12月後半の一年で昼が最も短い日とされ、かぼちゃなど「ん」のつく食べ物を食べる習慣が紹介されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "冬至だから、今夜はかぼちゃを煮ようと思ってるんだ。",
+          "もうすぐ冬至だね、日が暮れるのが本当に早い。"
+        ],
+        "negativeExamples": [
+          "夏至の日は昼がとても長くて、夜の八時でも明るい。",
+          "冬の寒さが厳しくなってきたので、湯たんぽを出した。"
+        ],
+        "notes": "ゆず湯の習慣は出典で確認できた範囲外のため解説には入れていない。「冬至」を含む別の語（冬至粥など）はないが、複合語が増える場合は再確認が必要。"
+      }
+    },
+    {
+      "entry": {
+        "term": "七草がゆ",
+        "explanation": "一月七日の朝に食べる、七種の菜を入れた無病息災のおかゆ。",
+        "aliases": ["七草粥"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ななくさがゆ",
+          "sources": [
+            "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+            "https://www2.u-gakugei.ac.jp/~hokekan/2026年1月　七草.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/hokuriku/safe/shokuiku/attach/pdf/poster_7-20.pdf",
+            "supports": "農林水産省北陸農政局のポスターで、七草がゆは1月7日の人日の節句の食事として、七種の草を使うものと紹介されている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www2.u-gakugei.ac.jp/~hokekan/2026年1月　七草.pdf",
+            "supports": "東京学芸大学の保健管理センターの便りで、1月7日の人日の節句に七草がゆを食べる習慣があり、無病息災を願う意味があると説明している。URLのスペースは全角。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "お正月明けは七草がゆで胃を休めようかな。",
+          "七草粥のパックがスーパーに並んでたよ。"
+        ],
+        "negativeExamples": [
+          "春の七草の名前を図鑑で調べてみた。",
+          "お粥よりも白いご飯のほうが食べたい気分だ。"
+        ],
+        "notes": "別名「七草粥」は同じ意味の表記違い。「春の七草」は別の語として扱い、別名には入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "土用の丑の日",
+        "explanation": "夏の土用にある丑の日で、うなぎを食べる習慣がある。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "どようのうしのひ",
+          "sources": [
+            "https://www.maff.go.jp/chushi/chisanchisyo/attach/pdf/210511-57.pdf",
+            "https://www.stat.go.jp/data/kakei/topics/topics04.html"
+          ]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/chushi/chisanchisyo/attach/pdf/210511-57.pdf",
+            "supports": "農林水産省中国四国農政局のメールマガジンで、土用の丑の日に栄養のあるうなぎを食べる江戸時代からの習慣と、「う」のつくものを食べる習慣が紹介されている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://www.stat.go.jp/data/kakei/topics/topics04.html",
+            "supports": "総務省統計局のページで、土用は普通には夏の土用を指し、夏の土用の丑の日にうなぎの蒲焼を食べるという辞書の定義が引用されている。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "今年の土用の丑の日は、奮発してうなぎを食べるよ。",
+          "土用の丑の日が近いから、スーパーがうなぎだらけだね。"
+        ],
+        "negativeExamples": [
+          "丑年生まれの友人が、今年は年男だと言っていた。",
+          "夏の暑さで食欲がなくて、冷たいそうめんばかり食べてる。"
+        ],
+        "notes": "由来には諸説あるため、解説は習慣の説明にとどめ、由来は断定していない。春・秋・冬の土用もあるが、会話では夏の土用の丑の日を指すのが一般的。"
+      }
+    },
+    {
+      "entry": {
+        "term": "けん玉",
+        "explanation": "十字形のけんと穴のあいた玉でできた、技を楽しむ玩具。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "けんだま",
+          "sources": [
+            "https://www.pref.kanagawa.jp/documents/46123/11spin.pdf",
+            "https://kendama.or.jp/wp-content/uploads/2019/09/f1a67030e4f0167d14488f72596fe8bd.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity", "humor", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.pref.kanagawa.jp/documents/46123/11spin.pdf",
+            "supports": "神奈川県の資料で、けん玉は十字状のけんと穴の空いた玉で構成される玩具で、世界各国で遊ばれ、技の種類が多いと説明されている。",
+            "checkedAt": "2026-12-03"
+          },
+          {
+            "url": "https://kendama.or.jp/wp-content/uploads/2019/09/f1a67030e4f0167d14488f72596fe8bd.pdf",
+            "supports": "公益社団法人日本けん玉協会の級・段位認定のルール資料で、玉を皿にのせる技やけん先が穴に入る技などの区分が確認できる。",
+            "checkedAt": "2026-12-03"
+          }
+        ],
+        "positiveExamples": [
+          "休み時間にけん玉の練習をしていたら、大皿が決まったよ。",
+          "実家で昔のけん玉を見つけて、つい夢中になった。"
+        ],
+        "negativeExamples": [
+          "剣道の稽古があるので、今日は早めに帰るね。",
+          "玉ねぎを細かく刻んで、カレーの下準備をした。"
+        ],
+        "notes": "「剣玉」などの別表記は出典で確認できなかったため別名にしていない。humorは遊び心を示す語としてのみ付与。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "衣替え",
+      "reason": "平安時代の宮中行事「更衣」が起源で、6月1日と10月1日が目安という説明は複数の記事で見たが、公的機関や大学などの一次資料を確認できなかった。確認できたのは個人運営の記事や学校だよりだけのため保留。"
+    },
+    {
+      "term": "旬",
+      "reason": "農林水産省の資料で、最も味が良く出盛りの時期という意味は確認できた。ただし1文字の語で、「上旬」「中旬」「下旬」のように十日間を指す語と表記が重なる。接尾文字列の除外では防げないため、照合方法を決めてから再提出したい。"
+    }
+  ]
+}

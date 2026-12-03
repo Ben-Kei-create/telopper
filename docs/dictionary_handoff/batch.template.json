@@ -25,7 +25,8 @@
         ],
         "settingTag": null,
         "periodTag": null,
-        "excludedSuffixes": []
+        "excludedSuffixes": [],
+        "excludedPrefixes": []
       },
       "review": {
         "status": "needsReview",
