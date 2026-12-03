@@ -14,12 +14,36 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertNil(ConversationSummary.make(for: session("こんにちは。いい天気。")))
     }
 
-    func testScienceAndLiteratureTitlesUseEvidenceFromSavedCaptions() {
+    func testDifferentWordsAndGenresWithSameTagsProduceSameShapeAndTitle() {
         let science = ConversationSummary.make(for: session("発酵とうま味、カフェインの話。"))
-        XCTAssertEqual(science?.title, "生物学者の会話")
+        XCTAssertEqual(science?.title, "研究室の雑談みたいな会話")
         XCTAssertEqual(Set(science?.words ?? []), ["発酵", "うま味", "カフェイン"])
-        XCTAssertEqual(ConversationSummary.make(for: session("森鴎外と夏目漱石。"))?.title, "文豪たちの談話室")
-        XCTAssertEqual(ConversationSummary.make(for: session("サウナで整った。"))?.title, "サウナ部の作戦会議")
+        XCTAssertEqual(science?.fraction(for: .expertise), 1)
+        XCTAssertEqual(science?.fraction(for: .relaxation), 1.0 / 3)
+        XCTAssertEqual(science?.fraction(for: .humor), 0)
+
+        let catalog = GlossaryCatalog(terms: [
+            .init(term: "科学", conversationTags: [.expertise, .analysis], explanation: "", metadata: .init(category: .nature)),
+            .init(term: "会議", conversationTags: [.expertise, .analysis], explanation: "", metadata: .init(category: .everyday))
+        ])
+        XCTAssertEqual(ConversationSummary.make(for: session("科学と会議。"), catalog: catalog)?.title, science?.title)
+    }
+
+    func testTagsAndRepeatedAliasesDoNotInflateAxisShares() {
+        let summary = ConversationSummary.make(for: session("整った。サウナ。ととのった。サウナ。"))
+        XCTAssertEqual(summary?.words.count, 2)
+        XCTAssertEqual(summary?.tagCounts[.relaxation], 2)
+        XCTAssertEqual(summary?.fraction(for: .curiosity), 0.5)
+        XCTAssertEqual(summary?.title, "ソファでくつろぐお茶会みたいな会話")
+    }
+
+    func testEachBuiltInWordHasMultipleDistinctConversationTags() {
+        XCTAssertEqual(ConversationAxis.allCases.count, 8)
+        for word in GlossaryCatalog.defaultTerms {
+            let tags = word.conversationTags ?? []
+            XCTAssertGreaterThanOrEqual(tags.count, 2, word.term)
+            XCTAssertEqual(Set(tags).count, tags.count, word.term)
+        }
     }
 
     func testStaleTelopsNeverAddEvidenceAndOutputIsDeterministic() {

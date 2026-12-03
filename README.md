@@ -14,7 +14,7 @@
 - チャレンジモード：未登場の語を1語ずつ出し、使うと解説と次のお題へ。1収録最大15語
 - 同じことばの解説は1収録につき1回。次の収録では再表示が標準。開始前に登場済みの語を除外できる
 - 収録画面のつまみで実際の画面の明るさを調整。終了・背景移行で元へ戻す
-- 登場語の特徴があると18種の遊びの会話タイトルから選んで終了後・履歴に表示
+- ことばの特徴を8軸のレーダーチャートにし、組み合わせから付けた会話タイトルを終了後と履歴に表示
 - 「設定と使い方」でテロップの振動をオンにできる（初期設定オフ）。効果音なし
 - 分野・表現・年代の図鑑フィルターと、開発者への単語・解説提案（GitHubの公開投稿・要アカウント）
 - 前回の会話、登録語の登場回数TOP10（空き順位は「-」）、図鑑の達成率に応じた語彙力スタンプ
@@ -26,7 +26,7 @@
 
 ## 実際の画面
 
-チャレンジ・明るさ・単語提案を含むiPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
+8軸チャートを追加する前の、iPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
 
 [チャレンジ](docs/previews/2026-12-03-challenge/11-challenge.png) · [ことば提案](docs/previews/2026-12-03-challenge/10-word-suggestion.png) · [会話タイトル](docs/previews/2026-12-03-challenge/07-session-detail.png) · [ホーム](docs/previews/2026-12-03-challenge/01-home.png) · [同意画面](docs/previews/2026-12-03-challenge/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03-challenge/03-demo.png) · [データありのホーム](docs/previews/2026-12-03-challenge/08-home-data.png) · [収録オプション](docs/previews/2026-12-03-challenge/09-recording-options.png) · [図鑑](docs/previews/2026-12-03-challenge/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03-challenge/05-word-detail.png)
 

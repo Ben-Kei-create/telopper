@@ -448,6 +448,12 @@ struct WordDetailView: View {
                     .background(TVTheme.cyan.opacity(0.08), in: Capsule())
                 Text(([term.category.title, term.era.title] + term.tags.map(\.title)).joined(separator: " · "))
                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                if let traits = term.conversationTags, !traits.isEmpty {
+                    Label(traits.map(\.title).joined(separator: " · "), systemImage: "pentagon")
+                        .font(TVTheme.font(12).weight(.bold))
+                        .foregroundStyle(TVTheme.pink)
+                        .accessibilityLabel("会話の特徴：\(traits.map(\.title).joined(separator: "、"))")
+                }
                 if let metadata = term.metadata {
                     if !metadata.reading.isEmpty {
                         Text("読み：\(metadata.reading)").font(TVTheme.font(13))
