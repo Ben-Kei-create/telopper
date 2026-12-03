@@ -117,6 +117,9 @@ def capture(app: Path, output: Path, requested_device: str | None = None) -> Non
             ('09-recording-options.png', '-TELOPPER_OPTIONS'),
             ('10-word-suggestion.png', '-TELOPPER_SUGGESTION'),
             ('11-challenge.png', '-TELOPPER_CHALLENGE_DEMO'),
+            ('12-conversation-scenes.png', '-TELOPPER_SCENES'),
+            ('13-period-recap.png', '-TELOPPER_PERIOD_RECAP'),
+            ('14-recording-results.png', '-TELOPPER_RESULTS'),
         )
         for filename, route_argument in screens:
             arguments = ['xcrun', 'simctl', 'launch', '--terminate-running-process',
@@ -136,6 +139,8 @@ def capture(app: Path, output: Path, requested_device: str | None = None) -> Non
                 '-TELOPPER_SESSION_WORDS', '-TELOPPER_SESSION_DETAIL',
                 '-TELOPPER_HOME_DATA',
                 '-TELOPPER_CHALLENGE_DEMO',
+                '-TELOPPER_SCENES', '-TELOPPER_PERIOD_RECAP',
+                '-TELOPPER_RESULTS',
             }
             screenshots.append(entry)
             print(f"Saved {filename}: {entry['width']} x {entry['height']}", flush=True)

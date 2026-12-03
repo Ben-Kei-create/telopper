@@ -31,6 +31,14 @@ public enum VocabularyStamp: Int, CaseIterable, Sendable {
         self = Self.allCases.last { $0.rawValue <= completionPercentage } ?? .starting
     }
 
+    /// The first discovered word earns the first stamp even below one percent of a large catalog.
+    public init(usedCount: Int, totalCount: Int) {
+        guard usedCount > 0, totalCount > 0 else { self = .starting; return }
+        guard usedCount < totalCount else { self = .ogai; return }
+        let percentage = Int(Double(usedCount) / Double(totalCount) * 100)
+        self.init(completionPercentage: min(99, max(1, percentage)))
+    }
+
     public var title: String {
         switch self {
         case .starting: return "最初の一語から"

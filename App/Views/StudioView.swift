@@ -375,63 +375,72 @@ struct StudioView: View {
     }
 
     private var summary: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
-                Label(isDemo ? "デモ、おつかれさまでした。" : "収録、おつかれさまでした。", systemImage: "checkmark.circle.fill")
-                    .font(TVTheme.font(14).weight(.bold))
-                Text("いい会話に、\nいいテロップを。")
-                    .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
-                TVPanel {
-                    ViewThatFits(in: .horizontal) {
-                        HStack(spacing: 30) { summaryStatistics }
-                        VStack(alignment: .leading, spacing: 22) { summaryStatistics }
-                    }
-                }
-                if isDemo {
-                    Text("今回はサンプル会話です。ホームの「収録スタート」から、実際の会話で試せます。デモは履歴に残りません。")
-                        .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
-                } else if let session = controller.session {
-                    ConversationSummaryCard(session: session)
-                    Text(saved ? "字幕とテロップを端末内の履歴に保存しました。" : "履歴をまだ保存できていません。この画面を閉じる前に再試行してください。")
-                        .font(TVTheme.font(14)).foregroundStyle(saved ? TVTheme.secondary : TVTheme.ink)
-                    if saved {
+        ScrollViewReader { proxy in
+            ScrollView {
+                VStack(alignment: .leading, spacing: 24) {
+                    Label(isDemo ? "デモ、おつかれさまでした。" : "収録、おつかれさまでした。", systemImage: "checkmark.circle.fill")
+                        .font(TVTheme.font(14).weight(.bold))
+                    if isDemo {
                         TVPanel {
-                            VStack(alignment: .leading, spacing: 14) {
-                                Label("出てきたことば \(WordEncyclopedia.usedTerms(in: session).count)語", systemImage: "book.closed.fill")
-                                    .font(TVTheme.font(17, relativeTo: .headline).weight(.black))
-                                Button("ことば図鑑を見る") {
-                                    reviewPage = .words
-                                }
-                                .buttonStyle(PrimaryButtonStyle())
+                            ViewThatFits(in: .horizontal) {
+                                HStack(spacing: 30) { summaryStatistics }
+                                VStack(alignment: .leading, spacing: 22) { summaryStatistics }
                             }
                         }
-                        Button {
-                            reviewPage = .scenes
-                        } label: {
-                            Label("会話図鑑を見る", systemImage: "sparkles")
-                                .font(TVTheme.font(15).weight(.bold))
-                                .frame(maxWidth: .infinity, minHeight: 44)
+                    }
+                    if isDemo {
+                        Text("今回はサンプル会話です。ホームの「収録スタート」から、実際の会話で試せます。デモは履歴に残りません。")
+                            .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
+                    } else if let session = controller.session {
+                        RecordingResultsView(session: session, knownTerms: controller.knownTermsAtStart,
+                                             isSaved: saved, challenge: controller.challenge) { section in
+                            guard !reduceMotion, !UIAccessibility.isVoiceOverRunning else { return }
+                            withAnimation(.easeInOut(duration: 0.25)) {
+                                proxy.scrollTo(section, anchor: section == .growth ? .center : .top)
+                            }
                         }
-                        Button("今回の字幕とテロップを見る") {
-                            reviewPage = .session
-                        }
-                        .font(TVTheme.font(15).weight(.bold))
-                        .frame(maxWidth: .infinity, minHeight: 50)
-                        .contentShape(Rectangle())
-                    } else {
-                        Button("保存を再試行") { controller.retrySave() }
-                            .buttonStyle(PrimaryButtonStyle())
-                        if let error = history.errorMessage {
-                            Text(error).font(TVTheme.font(12)).foregroundStyle(TVTheme.ink)
+                            .id(session.id)
+                        Text(saved ? "字幕とテロップを端末内の履歴に保存しました。" : "履歴をまだ保存できていません。この画面を閉じる前に再試行してください。")
+                            .font(TVTheme.font(14)).foregroundStyle(saved ? TVTheme.secondary : TVTheme.ink)
+                        if saved {
+                            TVPanel {
+                                VStack(alignment: .leading, spacing: 14) {
+                                    Label("出てきたことば \(WordEncyclopedia.usedTerms(in: session).count)語", systemImage: "book.closed.fill")
+                                        .font(TVTheme.font(17, relativeTo: .headline).weight(.black))
+                                    Button("ことば図鑑を見る") {
+                                        reviewPage = .words
+                                    }
+                                    .buttonStyle(PrimaryButtonStyle())
+                                }
+                            }
+                            Button {
+                                reviewPage = .scenes
+                            } label: {
+                                Label("会話図鑑を見る", systemImage: "sparkles")
+                                    .font(TVTheme.font(15).weight(.bold))
+                                    .frame(maxWidth: .infinity, minHeight: 44)
+                            }
+                            Button("今回の字幕とテロップを見る") {
+                                reviewPage = .session
+                            }
+                            .font(TVTheme.font(15).weight(.bold))
+                            .frame(maxWidth: .infinity, minHeight: 50)
+                            .contentShape(Rectangle())
+                        } else {
+                            Button("保存を再試行") { controller.retrySave() }
+                                .buttonStyle(PrimaryButtonStyle())
+                            if let error = history.errorMessage {
+                                Text(error).font(TVTheme.font(12)).foregroundStyle(TVTheme.ink)
+                            }
                         }
                     }
+                    Button("ホームに戻る") { returnHome() }
+                        .buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
                 }
-                Button("ホームに戻る") { returnHome() }
-                    .buttonStyle(PrimaryButtonStyle(color: TVTheme.pink, textColor: .white))
+                .padding(24)
+                .frame(maxWidth: 640)
+                .frame(maxWidth: .infinity)
             }
-            .padding(24)
-            .frame(maxWidth: 640)
-            .frame(maxWidth: .infinity)
         }
     }
 

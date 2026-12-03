@@ -4,6 +4,10 @@ import TelopperCore
 
 /// Explicit screenshot fixtures. These are never written to the user's repository.
 enum PreviewFixtures {
+    static let periodSession = makeSession(offset: -172_800, lines: [
+        "ファミコンと写ルンですの話。",
+        "黒板と黒板消し、時間割を見ていた。"
+    ])
     static let sessions: [RecordingSession] = [
         makeSession(offset: 0, lines: [
             "週末はサウナで整うのが楽しみ。",
@@ -16,7 +20,8 @@ enum PreviewFixtures {
             "あの映画、オチとフラグが伏線になってたね。",
             "帰りはカフェインを控えてチルしよう。",
             "またサウナに行こう。コスパもいいし。"
-        ])
+        ]),
+        periodSession
     ]
 
     private static func makeSession(offset: TimeInterval, lines: [String]) -> RecordingSession {

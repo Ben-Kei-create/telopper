@@ -7,9 +7,23 @@ struct ConversationSceneEncyclopediaView: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 16) {
+                if history.errorMessage != nil || history.ignoredFileCount > 0 {
+                    TVPanel {
+                        VStack(alignment: .leading, spacing: 12) {
+                            Label("一部の履歴を確認できません", systemImage: "exclamationmark.triangle")
+                                .font(TVTheme.font(14).weight(.bold))
+                            Text(history.errorMessage ?? "読み込めない履歴が\(history.ignoredFileCount)件あります。会話図鑑は読み込めた履歴から表示しています。")
+                                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                            Button("履歴を再読み込み") { history.reload() }
+                                .font(TVTheme.font(13).weight(.bold))
+                        }
+                    }
+                }
                 if history.conversationScenes.isEmpty {
                     TVPanel {
-                        Text("まだ総括がありません。収録後に出た総括がここに並びます。")
+                        Text(history.errorMessage != nil || history.ignoredFileCount > 0
+                             ? "表示できる総括はありません。履歴を再読み込みしてください。"
+                             : "まだ総括がありません。収録後に出た総括がここに並びます。")
                             .font(TVTheme.font(14))
                     }
                 }

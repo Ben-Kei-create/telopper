@@ -6,6 +6,21 @@ import XCTest
 
 @MainActor
 final class RecordingControllerTests: XCTestCase {
+    func testRecordingKeepsTheStartingVocabularySnapshotAndDemoClearsIt() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety, knownTerms: ["サウナ"]) { _ in true }
+        await waitForStart(controller)
+        speech.onUpdate?("サウナで整った。", false)
+        controller.stop()
+        XCTAssertEqual(controller.knownTermsAtStart, ["サウナ"])
+        let results = RecordingResults(session: controller.session!, knownTerms: controller.knownTermsAtStart)
+        XCTAssertEqual(results.newWords.map(\.id), ["整う"])
+        controller.startDemo(style: .variety)
+        XCTAssertTrue(controller.knownTermsAtStart.isEmpty)
+        controller.stop()
+    }
+
     func testRecognitionFailureSavesLatestCaptionBeforePublishingFailure() async {
         let speech = SpeechStub()
         let controller = RecordingController(speech: speech)

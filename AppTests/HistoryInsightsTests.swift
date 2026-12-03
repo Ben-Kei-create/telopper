@@ -5,6 +5,28 @@ import XCTest
 
 @MainActor
 final class HistoryInsightsTests: XCTestCase {
+    func testConversationSceneCollectionUpdatesWhenItsLastConversationIsDeleted() {
+        let start = Date(timeIntervalSince1970: 1_700_000_000)
+        func recording(_ offset: Double, scene: String) -> RecordingSession {
+            .init(startedAt: start.addingTimeInterval(offset),
+                  endedAt: start.addingTimeInterval(offset + 10), style: .variety,
+                  segments: [.init(text: "発酵とうま味", startTime: 0, endTime: 5)],
+                  telops: [], conversationScene: scene)
+        }
+        let first = recording(0, scene: "昭和の茶の間")
+        let second = recording(20, scene: "昭和の茶の間")
+        let third = recording(40, scene: "学校での学級会")
+        let store = HistoryStore(previewSessions: [first, second, third])
+        XCTAssertEqual(store.conversationScenes.map(\.title), ["学校での学級会", "昭和の茶の間"])
+        XCTAssertEqual(store.conversationScenes.last?.sessions.map(\.id), [second.id, first.id])
+        store.delete(second)
+        XCTAssertEqual(store.conversationScenes.last?.sessions.map(\.id), [first.id])
+        store.delete(first)
+        XCTAssertEqual(store.conversationScenes.map(\.title), ["学校での学級会"])
+        store.delete(third)
+        XCTAssertTrue(store.conversationScenes.isEmpty)
+    }
+
     func testSavingReplacingAndDeletingAConversationRefreshesHomeInsights() {
         let store = HistoryStore(previewSessions: [])
         let start = Date(timeIntervalSince1970: 1_700_000_000)

@@ -3,6 +3,7 @@ import TelopperCore
 
 struct ConversationSummaryCard: View {
     let session: RecordingSession
+    var revealStage: Int = 4
 
     var body: some View {
         TVPanel {
@@ -11,16 +12,19 @@ struct ConversationSummaryCard: View {
                     .font(TVTheme.font(14).weight(.bold))
                 if let summary = ConversationSummary.make(for: session) {
                     ConversationRadar(summary: summary)
-                    Text("\(summary.title)みたいな会話")
-                        .font(TVTheme.displayFont(25, relativeTo: .title2))
-                        .foregroundStyle(TVTheme.pink)
-                        .fixedSize(horizontal: false, vertical: true)
-                    let examples = summary.words.prefix(6).map { "「\($0)」" }.joined(separator: "・")
-                    Text(summary.words.count > 6 ? "\(examples) ほか" : examples)
-                        .font(TVTheme.font(13))
-                    Text("時代の軸は、時代の手がかりになる登録語の割合です。")
-                        .font(TVTheme.font(11, relativeTo: .caption))
-                        .foregroundStyle(TVTheme.secondary)
+                    if revealStage >= 2 {
+                        Text("\(summary.title)みたいな会話")
+                            .id(RecordingResultSection.title)
+                            .font(TVTheme.displayFont(25, relativeTo: .title2))
+                            .foregroundStyle(TVTheme.pink)
+                            .fixedSize(horizontal: false, vertical: true)
+                        let examples = summary.words.prefix(6).map { "「\($0)」" }.joined(separator: "・")
+                        Text(summary.words.count > 6 ? "\(examples) ほか" : examples)
+                            .font(TVTheme.font(13))
+                        Text("時代の軸は、時代の手がかりになる登録語の割合です。")
+                            .font(TVTheme.font(11, relativeTo: .caption))
+                            .foregroundStyle(TVTheme.secondary)
+                    }
                 } else if let scene = session.conversationScene {
                     Text("\(scene)みたいな会話")
                         .font(TVTheme.displayFont(25, relativeTo: .title2))
@@ -75,7 +79,7 @@ private struct ConversationRadar: View {
                     let outline = polygon(fractions: axes.map(\.fraction), center: center, radius: radius)
                     outline.fill(TVTheme.pink.opacity(0.24))
                     outline.stroke(TVTheme.pink, style: StrokeStyle(lineWidth: 2, lineJoin: .round))
-                    ForEach(Array(axes.enumerated()), id: \.element) { index, axis in
+                    ForEach(Array(axes.enumerated()), id: \.element.id) { index, axis in
                         let fraction = axis.fraction
                         if fraction > 0 {
                             Circle()

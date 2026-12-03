@@ -130,6 +130,12 @@ struct HomeView: View {
                         showingOptions = true
                     } else if arguments.contains("-TELOPPER_SUGGESTION") {
                         previewPage = .suggestion
+                    } else if arguments.contains("-TELOPPER_SCENES") {
+                        previewPage = .scenes
+                    } else if arguments.contains("-TELOPPER_PERIOD_RECAP") {
+                        previewPage = .periodRecap
+                    } else if arguments.contains("-TELOPPER_RESULTS") {
+                        previewPage = .results
                     } else if arguments.contains("-TELOPPER_ENCYCLOPEDIA") {
                         previewPage = .encyclopedia
                     } else if arguments.contains("-TELOPPER_WORD_DETAIL") {
@@ -264,7 +270,7 @@ struct HomeView: View {
 
     private var stamp: some View {
         let encyclopedia = history.encyclopedia
-        let current = VocabularyStamp(completionPercentage: encyclopedia.completionPercentage)
+        let current = VocabularyStamp(usedCount: encyclopedia.usedCount, totalCount: encyclopedia.totalCount)
         return VStack(alignment: .leading, spacing: 12) {
             sectionHeading("語彙力スタンプ", symbol: "seal.fill")
             NavigationLink { WordEncyclopediaView() } label: {
@@ -314,6 +320,19 @@ struct HomeView: View {
         case .sessionWords: WordEncyclopediaView(session: PreviewFixtures.sessions[0])
         case .sessionDetail: SessionDetailView(session: PreviewFixtures.sessions[0])
         case .suggestion: WordSuggestionView()
+        case .scenes: ConversationSceneEncyclopediaView()
+        case .periodRecap: SessionDetailView(session: PreviewFixtures.periodSession)
+        case .results:
+            ScrollViewReader { proxy in
+                ScrollView {
+                    RecordingResultsView(session: PreviewFixtures.sessions[0], knownTerms: [], isSaved: true) { section in
+                        withAnimation(.easeInOut(duration: 0.25)) {
+                            proxy.scrollTo(section, anchor: section == .growth ? .center : .top)
+                        }
+                    }
+                    .padding(24)
+                }
+            }
         }
         #else
         EmptyView()
@@ -327,6 +346,6 @@ private struct RecordingLaunch: Identifiable {
 }
 
 private enum PreviewPage: String, Identifiable {
-    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion
+    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion, scenes, periodRecap, results
     var id: String { rawValue }
 }

@@ -21,6 +21,7 @@ final class RecordingController: ObservableObject {
     @Published private(set) var session: RecordingSession?
     @Published private(set) var saved = false
     @Published private(set) var challenge: WordChallenge?
+    @Published private(set) var knownTermsAtStart: Set<String> = []
 
     static let maximumDuration = RecordingSession.maximumDuration
 
@@ -104,6 +105,7 @@ final class RecordingController: ObservableObject {
                persist: @escaping (RecordingSession) -> Bool) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: false)
+        knownTermsAtStart = knownTerms
         scheduler = TelopScheduler(excludedTerms: includeKnownWords ? [] : knownTerms)
         if challengeEnabled {
             challenge = WordChallenge(terms: GlossaryCatalog.defaultTerms.shuffled(), knownTerms: knownTerms)
@@ -180,6 +182,7 @@ final class RecordingController: ObservableObject {
         errorMessage = nil
         session = nil
         challenge = nil
+        knownTermsAtStart = []
         saved = false
         persist = nil
         demoIndex = 0
