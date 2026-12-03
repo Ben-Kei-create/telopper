@@ -64,12 +64,18 @@ public struct ConversationSummary: Equatable, Sendable {
         let title: String
         if let saved = session.conversationScene {
             title = saved
-        } else if let setting = ConversationSetting.strongest(in: terms), let axis = strongest.first {
-            title = setting.recap(for: axis)
-        } else if let generic = ConversationScenes.title(for: Set(strongest), words: words) {
-            title = generic
         } else {
-            return nil
+            let setting = ConversationSetting.strongest(in: terms)
+            let settingTitle = strongest.first.flatMap { axis in setting?.recap(for: axis) }
+            if let period = ConversationPeriod.strongest(in: terms) {
+                title = period.recap(settingTitle: settingTitle)
+            } else if let settingTitle {
+                title = settingTitle
+            } else if let generic = ConversationScenes.title(for: Set(strongest), words: words) {
+                title = generic
+            } else {
+                return nil
+            }
         }
         return Self(title: title, words: words, tagCounts: tagCounts, duration: session.duration)
     }

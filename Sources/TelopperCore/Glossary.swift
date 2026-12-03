@@ -8,6 +8,7 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
     public var metadata: GlossaryMetadata?
     public var conversationTags: [ConversationAxis]?
     public var settingTag: ConversationSetting?
+    public var periodTag: ConversationPeriod?
     private let excludedSuffixes: [String]?
 
     public var category: WordCategory { metadata?.category ?? .everyday }
@@ -16,13 +17,15 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
 
     public init(term: String, conversationTags: [ConversationAxis]? = nil, explanation: String,
                 aliases: [String] = [], metadata: GlossaryMetadata? = nil,
-                settingTag: ConversationSetting? = nil, excludedSuffixes: [String]? = nil) {
+                settingTag: ConversationSetting? = nil, periodTag: ConversationPeriod? = nil,
+                excludedSuffixes: [String]? = nil) {
         self.term = term
         self.conversationTags = conversationTags
         self.explanation = explanation
         self.aliases = aliases
         self.metadata = metadata
         self.settingTag = settingTag
+        self.periodTag = periodTag
         self.excludedSuffixes = excludedSuffixes
     }
 
@@ -142,5 +145,5 @@ public struct GlossaryCatalog: Sendable {
         .init(term: "カフェイン", conversationTags: [.expertise, .analysis, .curiosity], explanation: "コーヒーや茶などに含まれる成分の一つ。"),
         .init(term: "発酵", conversationTags: [.expertise, .analysis, .curiosity], explanation: "微生物の働きを生かして物質を変化させること。"),
         .init(term: "うま味", conversationTags: [.expertise, .analysis, .curiosity, .relaxation], explanation: "甘味などと並ぶ、基本的な味の一つ。", aliases: ["旨味", "旨み", "うまみ"])
-    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary).map(categorized)
+    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary + retroVocabulary).map(categorized)
 }

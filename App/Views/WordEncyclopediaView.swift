@@ -459,6 +459,11 @@ struct WordDetailView: View {
                         .font(TVTheme.font(12).weight(.bold))
                         .foregroundStyle(TVTheme.cyan)
                 }
+                if let period = term.periodTag {
+                    Label("時代の手がかり：\(period.title)", systemImage: "clock")
+                        .font(TVTheme.font(12).weight(.bold))
+                        .foregroundStyle(TVTheme.cyan)
+                }
                 if let metadata = term.metadata {
                     if !metadata.reading.isEmpty {
                         Text("読み：\(metadata.reading)").font(TVTheme.font(13))

@@ -84,6 +84,24 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertEqual(ConversationSummary.make(for: saved)?.title, "保存済みの作戦会議")
     }
 
+    func testPeriodNeedsMultipleDistinctCluesAndPrefersTheMoreSpecificDecade() {
+        XCTAssertEqual(ConversationSummary.make(for: session("ファミコンと写ルンです。"))?.title, "1980年代の放課後")
+        XCTAssertEqual(ConversationSummary.make(for: session("黒電話とウォークマン。"))?.title, "昭和の茶の間")
+        XCTAssertEqual(ConversationSummary.make(for: session("黒電話とファミコン。"))?.title, "昭和の茶の間")
+        let mixed = ConversationSummary.make(for: session("ファミコン、ファミリーコンピュータ。待ち合わせで寄り道。"))
+        XCTAssertNotNil(mixed)
+        XCTAssertFalse(mixed?.title.hasPrefix("昭和") ?? true)
+        XCTAssertFalse(mixed?.title.hasPrefix("1980年代") ?? true)
+        XCTAssertFalse(GlossaryCatalog().candidates(in: "スーパーファミコンで遊んだ").contains { $0.id == "ファミコン" })
+    }
+
+    func testPeriodCanQualifyTheSettingAndCannotOverwriteASavedTitle() {
+        var recording = session("黒電話にウォークマン。黒板と黒板消し、時間割。")
+        XCTAssertTrue(ConversationSummary.make(for: recording)?.title.hasPrefix("昭和の学校での") ?? false)
+        recording.conversationScene = "保存済みの総括"
+        XCTAssertEqual(ConversationSummary.make(for: recording)?.title, "保存済みの総括")
+    }
+
     func testEachBuiltInWordHasMultipleDistinctConversationTags() {
         XCTAssertEqual(ConversationAxis.allCases.count, 8)
         for word in GlossaryCatalog.defaultTerms {
