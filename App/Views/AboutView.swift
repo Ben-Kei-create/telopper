@@ -4,6 +4,8 @@ import TelopperCore
 struct AboutView: View {
     @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
 
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
@@ -13,6 +15,8 @@ struct AboutView: View {
                     Toggle("テロップが出たときに振動", isOn: $telopHapticsEnabled)
                         .font(TVTheme.font(15))
                         .tint(TVTheme.pink)
+                    Toggle("クリア・結果発表で振動", isOn: $resultHapticsEnabled)
+                        .font(TVTheme.font(15)).tint(TVTheme.pink)
                 }
                 section("声の扱い", text: "マイクの音声を端末内で文字に変えます。音声ファイルの保存や、音声・字幕の自動送信は行いません。ことばの提案では、入力した提案だけを本人の操作でGitHubへ渡します。日本語の端末内音声認識が使えない端末では、収録できません。認識用データの準備は端末の設定をご確認ください。")
                 section("参加者みんなの同意を", text: "始める前に、必ず参加者全員に同意画面を見せてください。同意をやめたい人がいたら、すぐに収録を終了してください。別のアプリの通話音声や、システム音声の取り込みには対応していません。")

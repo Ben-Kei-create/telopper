@@ -11,6 +11,7 @@ struct StudioView: View {
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @EnvironmentObject private var history: HistoryStore
     @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
     @AppStorage("showRemainingTime") private var showRemainingTime = true
     @AppStorage("includeKnownWords") private var includeKnownWords = true
     @AppStorage("challengeEnabled") private var challengeEnabled = false
@@ -44,7 +45,7 @@ struct StudioView: View {
                 #endif
             }
             else {
-                controller.start(style: style, hapticsEnabled: telopHapticsEnabled,
+                controller.start(style: style, hapticsEnabled: telopHapticsEnabled || (challengeEnabled && resultHapticsEnabled),
                     includeKnownWords: includeKnownWords,
                     knownTerms: Set(history.encyclopedia.entries.filter(\.isUsed).map(\.id)),
                     challengeEnabled: challengeEnabled) { [history] session in
@@ -56,14 +57,22 @@ struct StudioView: View {
             if phase == .background { controller.stop(); brightness.restore() }
         }
         .onChange(of: telopHapticsEnabled) { _, enabled in
-            controller.updateHapticsEnabled(enabled)
+            controller.updateHapticsEnabled(enabled || (challengeEnabled && resultHapticsEnabled))
+        }
+        .onChange(of: resultHapticsEnabled) { _, enabled in
+            controller.updateHapticsEnabled(telopHapticsEnabled || (challengeEnabled && enabled))
+        }
+        .onChange(of: controller.challenge?.isComplete) { previous, complete in
+            guard complete == true, previous != true, resultHapticsEnabled,
+                  !isDemo, scenePhase == .active, controller.state == .recording else { return }
+            UINotificationFeedbackGenerator().notificationOccurred(.success)
         }
         .onChange(of: controller.state) { _, state in
             if state == .recording { brightness.begin() }
             if state == .finished || state == .failed { showingOptions = false; brightness.restore() }
         }
         .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
-            guard telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
+            guard controller.challenge?.isComplete != true, telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
                   current.contains(where: { !previous.contains($0) }) else { return }
             UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
@@ -245,6 +254,11 @@ struct StudioView: View {
         .padding(.horizontal, 16).padding(.vertical, 12)
         .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 14))
         .overlay(RoundedRectangle(cornerRadius: 14).stroke(TVTheme.ink, lineWidth: 2))
+        .overlay(alignment: .top) {
+            if challenge.isComplete && !reduceMotion && !UIAccessibility.isVoiceOverRunning {
+                CelebrationBurst()
+            }
+        }
         .accessibilityElement(children: .combine)
         .accessibilityHint("お題のことばを会話で使うと、解説と次のお題が出ます")
     }

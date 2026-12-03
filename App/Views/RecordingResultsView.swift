@@ -12,6 +12,8 @@ struct RecordingResultsView: View {
     let onReveal: (RecordingResultSection) -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var revealStage = 0
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+    @Environment(\.scenePhase) private var scenePhase
 
     init(session: RecordingSession, knownTerms: Set<String>, isSaved: Bool, challenge: WordChallenge? = nil,
          onReveal: @escaping (RecordingResultSection) -> Void = { _ in }) {
@@ -37,7 +39,7 @@ struct RecordingResultsView: View {
                     .transition(.opacity.combined(with: .scale(scale: 0.97)))
             }
             if revealStage >= 4 {
-                VocabularyGrowthView(results: results, isSaved: isSaved)
+                VocabularyGrowthView(results: results, isSaved: isSaved, challengeCleared: challenge?.isComplete == true)
                     .id(RecordingResultSection.growth)
                     .transition(.opacity)
             }
@@ -56,6 +58,10 @@ struct RecordingResultsView: View {
             } catch { }
         }
         .onChange(of: revealStage) { _, stage in
+            if resultHapticsEnabled, scenePhase == .active, !reduceMotion,
+               !UIAccessibility.isVoiceOverRunning, stage == 2 || stage == 3 {
+                UIImpactFeedbackGenerator(style: .light).impactOccurred(intensity: 0.6)
+            }
             guard !reduceMotion, !UIAccessibility.isVoiceOverRunning else { return }
             switch stage {
             case 1: onReveal(.radar)
@@ -103,19 +109,32 @@ struct RecordingResultsView: View {
 private struct VocabularyGrowthView: View {
     let results: RecordingResults
     let isSaved: Bool
+    let challengeCleared: Bool
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+    @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var progress: Double
     @State private var advanced = false
+    @State private var celebrated = false
+    @State private var showBurst = false
 
-    init(results: RecordingResults, isSaved: Bool) {
+    init(results: RecordingResults, isSaved: Bool, challengeCleared: Bool) {
         self.results = results
         self.isSaved = isSaved
+        self.challengeCleared = challengeCleared
         _progress = State(initialValue: results.beforeFraction)
     }
 
     var body: some View {
         TVPanel {
             VStack(alignment: .leading, spacing: 14) {
+                if isSaved {
+                    Label(challengeCleared ? "チャレンジクリア！" : "収録クリア！", systemImage: "checkmark.seal.fill")
+                        .font(TVTheme.displayFont(21, relativeTo: .title2))
+                        .foregroundStyle(TVTheme.pink)
+                    Text(challengeCleared ? "お題をすべて達成。おみごと！" : results.newWords.isEmpty ? "会話を記録しました。また次の会話で！" : "今日の会話が、図鑑の一歩に。")
+                        .font(TVTheme.font(13))
+                }
                 Label("語彙力レベル", systemImage: "seal.fill")
                     .font(TVTheme.displayFont(17, relativeTo: .headline))
                 HStack(alignment: .firstTextBaseline) {
@@ -152,6 +171,26 @@ private struct VocabularyGrowthView: View {
                         .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
                 }
             }
+        }
+        .overlay(alignment: .top) {
+            if showBurst && !reduceMotion && !UIAccessibility.isVoiceOverRunning {
+                CelebrationBurst()
+            }
+        }
+        .task(id: isSaved) {
+            guard isSaved, !celebrated else { return }
+            do {
+                if !reduceMotion && !UIAccessibility.isVoiceOverRunning {
+                    try await Task.sleep(for: .milliseconds(850))
+                }
+                try Task.checkCancellation()
+                guard scenePhase == .active else { return }
+                celebrated = true
+                showBurst = true
+                if resultHapticsEnabled {
+                    UINotificationFeedbackGenerator().notificationOccurred(.success)
+                }
+            } catch { }
         }
         .onAppear { grow() }
         .onChange(of: isSaved) { _, _ in grow() }

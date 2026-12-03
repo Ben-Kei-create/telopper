@@ -9,6 +9,8 @@ struct RecordingOptionsView: View {
     @AppStorage("includeKnownWords") private var includeKnownWords = true
     @AppStorage("challengeEnabled") private var challengeEnabled = false
 
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+
     var body: some View {
         NavigationStack {
             ScrollView {
@@ -33,6 +35,8 @@ struct RecordingOptionsView: View {
                             Toggle("残り時間を表示", isOn: $showRemainingTime)
                             Divider()
                             Toggle("テロップが出たときに振動", isOn: $hapticsEnabled)
+                            Divider()
+                            Toggle("クリア・結果発表で振動", isOn: $resultHapticsEnabled)
                         }
                         .font(TVTheme.font(15)).tint(TVTheme.pink)
                     }

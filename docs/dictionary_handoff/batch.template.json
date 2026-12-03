@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "batchId": "gemini-nature-001",
+  "producer": "Gemini",
+  "scope": "自然・科学／初級",
+  "candidates": [
+    {
+      "entry": {
+        "term": "発酵",
+        "explanation": "微生物の働きを生かして物質を変化させること。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "はっこう",
+          "sources": []
+        },
+        "conversationTags": [
+          "expertise",
+          "analysis",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [],
+        "positiveExamples": [
+          "発酵の仕組みについて話そう。"
+        ],
+        "negativeExamples": [
+          "学校へ行こう。"
+        ],
+        "notes": "構造を示す既存語の例。新規候補として提出しない。出典確認前なので採用不可。"
+      }
+    }
+  ],
+  "unverified": []
+}

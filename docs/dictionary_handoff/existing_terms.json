@@ -1,0 +1,809 @@
+{
+  "asOf": "2026-12-03",
+  "count": 173,
+  "terms": [
+    {
+      "term": "サウナ",
+      "aliases": []
+    },
+    {
+      "term": "整う",
+      "aliases": [
+        "整った",
+        "ととのう",
+        "ととのった"
+      ]
+    },
+    {
+      "term": "エモい",
+      "aliases": [
+        "エモかった"
+      ]
+    },
+    {
+      "term": "伏線",
+      "aliases": []
+    },
+    {
+      "term": "フラグ",
+      "aliases": []
+    },
+    {
+      "term": "沼",
+      "aliases": [
+        "沼った",
+        "沼る"
+      ]
+    },
+    {
+      "term": "推し",
+      "aliases": []
+    },
+    {
+      "term": "解像度",
+      "aliases": []
+    },
+    {
+      "term": "リスケ",
+      "aliases": []
+    },
+    {
+      "term": "コスパ",
+      "aliases": []
+    },
+    {
+      "term": "タイパ",
+      "aliases": []
+    },
+    {
+      "term": "フルリモート",
+      "aliases": []
+    },
+    {
+      "term": "アサイン",
+      "aliases": []
+    },
+    {
+      "term": "アジェンダ",
+      "aliases": []
+    },
+    {
+      "term": "ブレスト",
+      "aliases": []
+    },
+    {
+      "term": "サブスク",
+      "aliases": []
+    },
+    {
+      "term": "メタ",
+      "aliases": []
+    },
+    {
+      "term": "チル",
+      "aliases": []
+    },
+    {
+      "term": "ガチ",
+      "aliases": []
+    },
+    {
+      "term": "バズる",
+      "aliases": [
+        "バズった"
+      ]
+    },
+    {
+      "term": "ドーパミン",
+      "aliases": []
+    },
+    {
+      "term": "ルーティン",
+      "aliases": [
+        "ルーチン"
+      ]
+    },
+    {
+      "term": "デジャブ",
+      "aliases": [
+        "デジャヴ"
+      ]
+    },
+    {
+      "term": "ジンクス",
+      "aliases": []
+    },
+    {
+      "term": "アンコール",
+      "aliases": []
+    },
+    {
+      "term": "アドリブ",
+      "aliases": []
+    },
+    {
+      "term": "オチ",
+      "aliases": []
+    },
+    {
+      "term": "大喜利",
+      "aliases": []
+    },
+    {
+      "term": "カンペ",
+      "aliases": []
+    },
+    {
+      "term": "テロップ",
+      "aliases": []
+    },
+    {
+      "term": "リハーサル",
+      "aliases": []
+    },
+    {
+      "term": "逆光",
+      "aliases": []
+    },
+    {
+      "term": "画角",
+      "aliases": []
+    },
+    {
+      "term": "リズム",
+      "aliases": []
+    },
+    {
+      "term": "テンポ",
+      "aliases": []
+    },
+    {
+      "term": "ポモドーロ",
+      "aliases": []
+    },
+    {
+      "term": "マルチタスク",
+      "aliases": []
+    },
+    {
+      "term": "インプット",
+      "aliases": []
+    },
+    {
+      "term": "アウトプット",
+      "aliases": []
+    },
+    {
+      "term": "フィードバック",
+      "aliases": []
+    },
+    {
+      "term": "デジタルデトックス",
+      "aliases": []
+    },
+    {
+      "term": "ミニマリスト",
+      "aliases": []
+    },
+    {
+      "term": "アップサイクル",
+      "aliases": []
+    },
+    {
+      "term": "カフェイン",
+      "aliases": []
+    },
+    {
+      "term": "発酵",
+      "aliases": []
+    },
+    {
+      "term": "うま味",
+      "aliases": [
+        "旨味",
+        "旨み",
+        "うまみ"
+      ]
+    },
+    {
+      "term": "夏目漱石",
+      "aliases": []
+    },
+    {
+      "term": "森鴎外",
+      "aliases": [
+        "森鷗外"
+      ]
+    },
+    {
+      "term": "紫式部",
+      "aliases": []
+    },
+    {
+      "term": "源氏物語",
+      "aliases": []
+    },
+    {
+      "term": "平安時代",
+      "aliases": []
+    },
+    {
+      "term": "平安京",
+      "aliases": []
+    },
+    {
+      "term": "API",
+      "aliases": []
+    },
+    {
+      "term": "生成AI",
+      "aliases": [
+        "生成ＡＩ"
+      ]
+    },
+    {
+      "term": "アルゴリズム",
+      "aliases": []
+    },
+    {
+      "term": "機械学習",
+      "aliases": []
+    },
+    {
+      "term": "相づち",
+      "aliases": [
+        "相槌",
+        "あいづち"
+      ]
+    },
+    {
+      "term": "気配り",
+      "aliases": []
+    },
+    {
+      "term": "ワンチャン",
+      "aliases": []
+    },
+    {
+      "term": "温故知新",
+      "aliases": []
+    },
+    {
+      "term": "あるある",
+      "aliases": []
+    },
+    {
+      "term": "気まずい",
+      "aliases": [
+        "気まずかった"
+      ]
+    },
+    {
+      "term": "ひと息",
+      "aliases": [
+        "一息"
+      ]
+    },
+    {
+      "term": "段取り",
+      "aliases": []
+    },
+    {
+      "term": "気分転換",
+      "aliases": []
+    },
+    {
+      "term": "聞き役",
+      "aliases": []
+    },
+    {
+      "term": "言い回し",
+      "aliases": [
+        "言いまわし"
+      ]
+    },
+    {
+      "term": "遠回し",
+      "aliases": []
+    },
+    {
+      "term": "思い込み",
+      "aliases": []
+    },
+    {
+      "term": "早とちり",
+      "aliases": []
+    },
+    {
+      "term": "勘違い",
+      "aliases": []
+    },
+    {
+      "term": "思いやり",
+      "aliases": []
+    },
+    {
+      "term": "照れ隠し",
+      "aliases": []
+    },
+    {
+      "term": "錯覚",
+      "aliases": []
+    },
+    {
+      "term": "おすそ分け",
+      "aliases": [
+        "お裾分け"
+      ]
+    },
+    {
+      "term": "待ち合わせ",
+      "aliases": [
+        "待ち合せ"
+      ]
+    },
+    {
+      "term": "寄り道",
+      "aliases": [
+        "より道"
+      ]
+    },
+    {
+      "term": "乗り換え",
+      "aliases": [
+        "乗換え"
+      ]
+    },
+    {
+      "term": "道草",
+      "aliases": []
+    },
+    {
+      "term": "散歩道",
+      "aliases": []
+    },
+    {
+      "term": "日帰り",
+      "aliases": []
+    },
+    {
+      "term": "時差ぼけ",
+      "aliases": [
+        "時差ボケ"
+      ]
+    },
+    {
+      "term": "雨宿り",
+      "aliases": []
+    },
+    {
+      "term": "夕涼み",
+      "aliases": []
+    },
+    {
+      "term": "夜更かし",
+      "aliases": [
+        "夜ふかし"
+      ]
+    },
+    {
+      "term": "二度寝",
+      "aliases": []
+    },
+    {
+      "term": "寝落ち",
+      "aliases": []
+    },
+    {
+      "term": "木漏れ日",
+      "aliases": [
+        "木もれ日"
+      ]
+    },
+    {
+      "term": "どしゃ降り",
+      "aliases": [
+        "土砂降り"
+      ]
+    },
+    {
+      "term": "天気雨",
+      "aliases": []
+    },
+    {
+      "term": "作り置き",
+      "aliases": [
+        "作りおき"
+      ]
+    },
+    {
+      "term": "下ごしらえ",
+      "aliases": []
+    },
+    {
+      "term": "食べ比べ",
+      "aliases": [
+        "食べくらべ"
+      ]
+    },
+    {
+      "term": "食感",
+      "aliases": []
+    },
+    {
+      "term": "食べごろ",
+      "aliases": [
+        "食べ頃"
+      ]
+    },
+    {
+      "term": "隠し味",
+      "aliases": []
+    },
+    {
+      "term": "ひと手間",
+      "aliases": [
+        "一手間"
+      ]
+    },
+    {
+      "term": "焼き目",
+      "aliases": []
+    },
+    {
+      "term": "煮詰める",
+      "aliases": [
+        "煮詰めた"
+      ]
+    },
+    {
+      "term": "味見",
+      "aliases": []
+    },
+    {
+      "term": "腹ごしらえ",
+      "aliases": []
+    },
+    {
+      "term": "つまみ食い",
+      "aliases": []
+    },
+    {
+      "term": "おかわり",
+      "aliases": [
+        "お代わり"
+      ]
+    },
+    {
+      "term": "口直し",
+      "aliases": []
+    },
+    {
+      "term": "食べ歩き",
+      "aliases": []
+    },
+    {
+      "term": "見積もり",
+      "aliases": [
+        "見積り"
+      ]
+    },
+    {
+      "term": "締め切り",
+      "aliases": [
+        "締切り",
+        "締切"
+      ]
+    },
+    {
+      "term": "持ち越し",
+      "aliases": []
+    },
+    {
+      "term": "大詰め",
+      "aliases": []
+    },
+    {
+      "term": "下調べ",
+      "aliases": []
+    },
+    {
+      "term": "仮決め",
+      "aliases": []
+    },
+    {
+      "term": "目安",
+      "aliases": []
+    },
+    {
+      "term": "手分け",
+      "aliases": []
+    },
+    {
+      "term": "見直し",
+      "aliases": []
+    },
+    {
+      "term": "見落とし",
+      "aliases": []
+    },
+    {
+      "term": "すり合わせ",
+      "aliases": [
+        "擦り合わせ"
+      ]
+    },
+    {
+      "term": "仕切り直し",
+      "aliases": []
+    },
+    {
+      "term": "持ち回り",
+      "aliases": []
+    },
+    {
+      "term": "たたき台",
+      "aliases": [
+        "叩き台"
+      ]
+    },
+    {
+      "term": "思いつき",
+      "aliases": []
+    },
+    {
+      "term": "見せ場",
+      "aliases": []
+    },
+    {
+      "term": "聞きどころ",
+      "aliases": [
+        "聴きどころ"
+      ]
+    },
+    {
+      "term": "読み返し",
+      "aliases": []
+    },
+    {
+      "term": "出だし",
+      "aliases": []
+    },
+    {
+      "term": "舞台裏",
+      "aliases": []
+    },
+    {
+      "term": "見立て",
+      "aliases": []
+    },
+    {
+      "term": "掛け合い",
+      "aliases": [
+        "かけ合い"
+      ]
+    },
+    {
+      "term": "相棒",
+      "aliases": []
+    },
+    {
+      "term": "ひらめき",
+      "aliases": [
+        "閃き"
+      ]
+    },
+    {
+      "term": "言葉遊び",
+      "aliases": []
+    },
+    {
+      "term": "小ネタ",
+      "aliases": []
+    },
+    {
+      "term": "たとえ話",
+      "aliases": [
+        "例え話"
+      ]
+    },
+    {
+      "term": "ぶっつけ本番",
+      "aliases": []
+    },
+    {
+      "term": "裏話",
+      "aliases": []
+    },
+    {
+      "term": "読み合わせ",
+      "aliases": []
+    },
+    {
+      "term": "先入観",
+      "aliases": []
+    },
+    {
+      "term": "思考実験",
+      "aliases": []
+    },
+    {
+      "term": "正反対",
+      "aliases": []
+    },
+    {
+      "term": "手がかり",
+      "aliases": [
+        "手掛かり"
+      ]
+    },
+    {
+      "term": "試行錯誤",
+      "aliases": []
+    },
+    {
+      "term": "見当違い",
+      "aliases": []
+    },
+    {
+      "term": "こだわり",
+      "aliases": []
+    },
+    {
+      "term": "気づき",
+      "aliases": [
+        "気付き"
+      ]
+    },
+    {
+      "term": "共通点",
+      "aliases": []
+    },
+    {
+      "term": "思い出話",
+      "aliases": []
+    },
+    {
+      "term": "懐かしさ",
+      "aliases": []
+    },
+    {
+      "term": "うわの空",
+      "aliases": [
+        "上の空"
+      ]
+    },
+    {
+      "term": "ひとり言",
+      "aliases": [
+        "独り言"
+      ]
+    },
+    {
+      "term": "ひと工夫",
+      "aliases": [
+        "一工夫"
+      ]
+    },
+    {
+      "term": "気がかり",
+      "aliases": [
+        "気掛かり"
+      ]
+    },
+    {
+      "term": "黒板",
+      "aliases": []
+    },
+    {
+      "term": "黒板消し",
+      "aliases": [
+        "黒板けし"
+      ]
+    },
+    {
+      "term": "時間割",
+      "aliases": [
+        "時間割り"
+      ]
+    },
+    {
+      "term": "給食",
+      "aliases": []
+    },
+    {
+      "term": "ランドセル",
+      "aliases": []
+    },
+    {
+      "term": "体育館",
+      "aliases": []
+    },
+    {
+      "term": "学級会",
+      "aliases": []
+    },
+    {
+      "term": "職員室",
+      "aliases": []
+    },
+    {
+      "term": "保健室",
+      "aliases": []
+    },
+    {
+      "term": "ドパガキ",
+      "aliases": [
+        "どぱがき"
+      ]
+    },
+    {
+      "term": "メロい",
+      "aliases": [
+        "メロかった"
+      ]
+    },
+    {
+      "term": "フレネミー",
+      "aliases": []
+    },
+    {
+      "term": "すぎて滅",
+      "aliases": [
+        "過ぎて滅"
+      ]
+    },
+    {
+      "term": "風呂キャン",
+      "aliases": [
+        "風呂キャンセル界隈",
+        "風呂キャンセル"
+      ]
+    },
+    {
+      "term": "ビジュ",
+      "aliases": []
+    },
+    {
+      "term": "ホビ垢",
+      "aliases": [
+        "ホビアカ"
+      ]
+    },
+    {
+      "term": "ガチャ活",
+      "aliases": []
+    },
+    {
+      "term": "ファミコン",
+      "aliases": [
+        "ファミリーコンピュータ",
+        "ファミリーコンピューター"
+      ]
+    },
+    {
+      "term": "写ルンです",
+      "aliases": [
+        "写ルンデス"
+      ]
+    },
+    {
+      "term": "テレホンカード",
+      "aliases": []
+    },
+    {
+      "term": "黒電話",
+      "aliases": []
+    },
+    {
+      "term": "ウォークマン",
+      "aliases": []
+    },
+    {
+      "term": "VHS",
+      "aliases": [
+        "ブイエイチエス"
+      ]
+    }
+  ]
+}
