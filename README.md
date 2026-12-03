@@ -83,3 +83,5 @@ GitHub Actionsでは共通テスト80件、iOSシミュレータ向けビルド�
 [収録モード・チャレンジ・会話タイトルの仕様](docs/recording_modes.md)。チャレンジの未登場語は、現在の公開済み辞書から選びます。
 
 [Gemini・Claudeに渡す辞書作成フォーマット](docs/dictionary_handoff/README.md)：担当分け、共通JSON、173語の除外一覧、相互レビュー依頼文をまとめています。
+
+クリア時は短い紙吹雪と成功の振動を表示します。「クリア・結果発表で振動」は設定で変更できます（初期オン）。[保存後のクリア画面](docs/previews/2026-12-03-celebration/result-celebration.png)。

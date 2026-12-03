@@ -1,0 +1,17 @@
+{
+  "commit": "3cdf409284d8ea9e40113623e7b30f22db511490",
+  "device": "iPhone 17e",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "launchArguments": [
+    "-SCREENSHOT_MODE",
+    "-TELOPPER_RESULTS"
+  ],
+  "nativeScreenshots": true,
+  "imagesModified": false,
+  "usesSampleConversation": true,
+  "microphoneUsed": false,
+  "physicalHapticsTested": false,
+  "note": "Final static result after animation. No microphone or persisted user history. Does not verify physical vibration or animation cadence.",
+  "file": "result-celebration.png",
+  "sha256": "f30ac729826ccd32d8dbef7cf7537f0fcbb7a0801093a1494ac905c05b17af1f"
+}
