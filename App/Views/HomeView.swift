@@ -286,7 +286,7 @@ struct HomeView: View {
                             .font(TVTheme.font(13).weight(.bold))
                         ProgressView(value: encyclopedia.completionFraction).tint(TVTheme.pink)
                         if let next = current.next {
-                            Text("次は「\(next.title)」 · 図鑑\(next.rawValue)%から")
+                            Text(current == .starting ? "次は「\(next.title)」 · まずは1語" : "次は「\(next.title)」 · 図鑑\(next.rawValue)%から")
                                 .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
                         }
                         Label("ことば図鑑を見る", systemImage: "arrow.up.right")

@@ -129,7 +129,7 @@ def capture(app: Path, output: Path, requested_device: str | None = None) -> Non
             run(*arguments)
             # The app presents the requested real screen. The demo's first sample
             # phrase appears at one second; capture while its telops are active.
-            time.sleep(3)
+            time.sleep(8 if route_argument == "-TELOPPER_RESULTS" else 3)
             screenshot = output / filename
             run('xcrun', 'simctl', 'io', device_id, 'screenshot', '--type=png', str(screenshot))
             entry = png_metadata(screenshot)
