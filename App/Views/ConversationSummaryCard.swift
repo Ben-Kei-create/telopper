@@ -11,6 +11,9 @@ struct ConversationSummaryCard: View {
                     .font(TVTheme.font(14).weight(.bold))
                 if let summary = ConversationSummary.make(for: session) {
                     ConversationRadar(summary: summary)
+                    Text("たとえるなら")
+                        .font(TVTheme.font(12).weight(.bold))
+                        .foregroundStyle(TVTheme.secondary)
                     Text(summary.title)
                         .font(TVTheme.displayFont(25, relativeTo: .title2))
                         .foregroundStyle(TVTheme.pink)

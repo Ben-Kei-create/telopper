@@ -17,7 +17,6 @@ final class ConversationSummaryTests: XCTestCase {
     func testLeadingTagsSelectTheSameSceneFamilyAcrossGenres() {
         let science = ConversationSummary.make(for: session("発酵とうま味、カフェインの話。"))
         let researchTitles = ConversationScenes.scenesByAxis[[.expertise, .analysis], default: []]
-            .map { "\($0)みたいな会話" }
         XCTAssertTrue(researchTitles.contains(science?.title ?? ""))
         XCTAssertEqual(Set(science?.words ?? []), ["発酵", "うま味", "カフェイン"])
         XCTAssertEqual(science?.fraction(for: .expertise), 1)
@@ -61,6 +60,7 @@ final class ConversationSummaryTests: XCTestCase {
         let allScenes = scenes.values.flatMap { $0 }
         XCTAssertEqual(allScenes.count, 128)
         XCTAssertEqual(Set(allScenes).count, allScenes.count)
+        XCTAssertTrue(allScenes.allSatisfy { (1...12).contains($0.count) })
     }
 
     func testSceneSelectionVariesWithinTheSamePairButStaysStableWhenWordsAreReordered() {
