@@ -11,9 +11,6 @@ struct ConversationSummaryCard: View {
                     .font(TVTheme.font(14).weight(.bold))
                 if let summary = ConversationSummary.make(for: session) {
                     ConversationRadar(summary: summary)
-                    Text("会話時間 \(summary.duration.formattedForConversation)")
-                        .font(TVTheme.font(12).weight(.bold))
-                        .foregroundStyle(TVTheme.secondary)
                     Text("\(summary.title)みたいな会話")
                         .font(TVTheme.displayFont(25, relativeTo: .title2))
                         .foregroundStyle(TVTheme.pink)
@@ -21,7 +18,7 @@ struct ConversationSummaryCard: View {
                     let examples = summary.words.prefix(6).map { "「\($0)」" }.joined(separator: "・")
                     Text(summary.words.count > 6 ? "\(examples) ほか" : examples)
                         .font(TVTheme.font(13))
-                    Text("特徴は当てはまる登録語の割合。会話時間の外枠は10分です。")
+                    Text("時代の軸は、時代の手がかりになる登録語の割合です。")
                         .font(TVTheme.font(11, relativeTo: .caption))
                         .foregroundStyle(TVTheme.secondary)
                 } else if let scene = session.conversationScene {
@@ -46,17 +43,14 @@ private struct ConversationRadar: View {
     private struct Axis: Identifiable {
         let title: String
         let fraction: Double
-        let value: String
+        var value: String { fraction.formatted(.percent.precision(.fractionLength(0))) }
         var id: String { title }
     }
 
     private var axes: [Axis] {
         ConversationAxis.allCases.map { axis in
-            let fraction = summary.fraction(for: axis)
-            return Axis(title: axis.title, fraction: fraction,
-                        value: fraction.formatted(.percent.precision(.fractionLength(0))))
-        } + [Axis(title: "会話時間", fraction: summary.durationFraction,
-                  value: summary.duration.formattedForConversation)]
+            Axis(title: axis.title, fraction: summary.fraction(for: axis))
+        } + [Axis(title: "時代", fraction: summary.periodClueFraction)]
     }
 
     var body: some View {
@@ -132,15 +126,5 @@ private struct ConversationRadar: View {
         let angle = Double(index) * 2 * .pi / Double(ConversationAxis.allCases.count + 1) - .pi / 2
         return CGPoint(x: center.x + radius * CGFloat(cos(angle)),
                        y: center.y + radius * CGFloat(sin(angle)))
-    }
-}
-
-private extension TimeInterval {
-    var formattedForConversation: String {
-        let seconds = Int(self)
-        if seconds < 60 { return "\(seconds)秒" }
-        let minutes = seconds / 60
-        let remainder = seconds % 60
-        return remainder == 0 ? "\(minutes)分" : "\(minutes)分\(remainder)秒"
     }
 }

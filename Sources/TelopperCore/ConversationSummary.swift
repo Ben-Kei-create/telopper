@@ -24,11 +24,7 @@ public struct ConversationSummary: Equatable, Sendable {
     public let title: String
     public let words: [String]
     public let tagCounts: [ConversationAxis: Int]
-    public let duration: TimeInterval
-
-    public var durationFraction: Double {
-        min(1, duration / RecordingSession.maximumDuration)
-    }
+    public let periodClueFraction: Double
 
     /// Each axis measures the share of distinct tagged words that carry that tag.
     public func fraction(for axis: ConversationAxis) -> Double {
@@ -77,6 +73,8 @@ public struct ConversationSummary: Equatable, Sendable {
                 return nil
             }
         }
-        return Self(title: title, words: words, tagCounts: tagCounts, duration: session.duration)
+        let periodClueCount = terms.filter { $0.periodTag != nil }.count
+        return Self(title: title, words: words, tagCounts: tagCounts,
+                    periodClueFraction: Double(periodClueCount) / Double(terms.count))
     }
 }

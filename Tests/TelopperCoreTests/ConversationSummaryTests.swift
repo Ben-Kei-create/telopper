@@ -39,23 +39,27 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertEqual(summary?.title, ConversationSummary.make(for: session("サウナで整う。"))?.title)
     }
 
-    func testTimeAxisUsesRecordingDurationWithoutChangingWordTraits() throws {
-        var recording = session("発酵とうま味。")
+    func testRecordingDurationDoesNotAffectTheSummary() throws {
+        var recording = session("ファミコンと写ルンです、カフェインの話。")
         let short = try XCTUnwrap(ConversationSummary.make(for: recording))
-        XCTAssertEqual(short.duration, 30)
-        XCTAssertEqual(short.durationFraction, 0.05)
+        XCTAssertEqual(short.title, "1980年代の放課後")
 
         recording.endedAt = recording.startedAt.addingTimeInterval(300)
-        let longer = try XCTUnwrap(ConversationSummary.make(for: recording))
-        XCTAssertEqual(longer.duration, 300)
-        XCTAssertEqual(longer.durationFraction, 0.5)
-        XCTAssertEqual(longer.tagCounts, short.tagCounts)
-        XCTAssertEqual(longer.title, short.title)
+        XCTAssertEqual(ConversationSummary.make(for: recording), short)
 
         recording.endedAt = recording.startedAt.addingTimeInterval(900)
-        let legacy = try XCTUnwrap(ConversationSummary.make(for: recording))
-        XCTAssertEqual(legacy.duration, 900)
-        XCTAssertEqual(legacy.durationFraction, 1)
+        XCTAssertEqual(ConversationSummary.make(for: recording), short)
+    }
+
+    func testPeriodAxisUsesTheShareOfDistinctTaggedWordsWithPeriodClues() throws {
+        let none = try XCTUnwrap(ConversationSummary.make(for: session("発酵とうま味。")))
+        let mixed = try XCTUnwrap(ConversationSummary.make(for: session("ファミコン、ファミリーコンピュータ。発酵とうま味。")))
+        let all = try XCTUnwrap(ConversationSummary.make(for: session("ファミコン、黒電話。")))
+        XCTAssertEqual(none.periodClueFraction, 0)
+        XCTAssertEqual(mixed.periodClueFraction, 1.0 / 3)
+        XCTAssertFalse(mixed.title.hasPrefix("1980年代"))
+        XCTAssertFalse(mixed.title.hasPrefix("昭和"))
+        XCTAssertEqual(all.periodClueFraction, 1)
     }
 
     func testSchoolSettingNeedsIndependentWordsRatherThanAMatchingSubstring() {
