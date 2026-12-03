@@ -8,10 +8,14 @@ public struct WordFrequency: Identifiable, Sendable {
     /// Saved-caption mentions, including hidden cards. Deleting history removes its evidence.
     public static func topTen(in sessions: [RecordingSession], catalog: GlossaryCatalog = .init()) -> [Self] {
         let captions = WordEntry.uniqueSessions(sessions).flatMap { $0.segments.map(\.text) }
-        var seen: Set<String> = []
-        return catalog.terms.filter { seen.insert($0.id).inserted }.compactMap { term in
-            let count = captions.reduce(0) { $0 + catalog.occurrenceCount(of: term, in: $1) }
-            return count > 0 ? Self(term: term, count: count) : nil
+        var counts: [Int: Int] = [:]
+        for caption in captions {
+            for (index, count) in catalog.occurrenceCounts(in: caption) {
+                counts[index, default: 0] += count
+            }
+        }
+        return counts.map { index, count in
+            Self(term: catalog.terms[index], count: count)
         }.sorted {
             if $0.count != $1.count { return $0.count > $1.count }
             return $0.id < $1.id

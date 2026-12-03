@@ -26,87 +26,71 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
         self.excludedSuffixes = excludedSuffixes
     }
 
-    fileprivate var blockedSuffixes: [String] { excludedSuffixes ?? [] }
+    var blockedSuffixes: [String] { excludedSuffixes ?? [] }
 }
 
 /// A curated allowlist. Arbitrary names and unrecognized words are never sent to AI.
 public struct GlossaryCatalog: Sendable {
-    public var terms: [GlossaryTerm]
+    public var terms: [GlossaryTerm] {
+        didSet { index = GlossaryIndex(terms: terms) }
+    }
+    private var index: GlossaryIndex
+    private static let bundledIndex = GlossaryIndex(terms: defaultTerms)
 
-    public init(terms: [GlossaryTerm] = Self.defaultTerms) {
+    public init() {
+        terms = Self.defaultTerms
+        index = Self.bundledIndex
+    }
+
+    public init(terms: [GlossaryTerm]) {
         self.terms = terms
+        index = GlossaryIndex(terms: terms)
     }
 
     public func candidates(in text: String) -> [GlossaryTerm] {
-        let normalized = text.precomposedStringWithCompatibilityMapping.lowercased()
-        return terms.filter { entry in
-            ([entry.term] + entry.aliases).contains { spelling in
-                let needle = spelling.precomposedStringWithCompatibilityMapping.lowercased()
-                guard !needle.isEmpty else { return false }
-                return !matchingRanges(needle, in: normalized, excluding: entry.blockedSuffixes).isEmpty
+        matches(in: [text], canonicalOnly: false)
+    }
+
+    func matches(in captions: [String], canonicalOnly: Bool = true) -> [GlossaryTerm] {
+        var hits: Set<Int> = []
+        for caption in captions {
+            index.scan(caption) { match in
+                if !canonicalOnly || index.isCanonical(match.termIndex) {
+                    hits.insert(match.termIndex)
+                }
             }
         }
+        return hits.sorted().map { terms[$0] }
+    }
+
+    var canonicalTerms: [GlossaryTerm] {
+        index.canonicalIndices.map { terms[$0] }
     }
 
     /// Count saved-caption mentions, merging overlapping aliases of the same word.
     public func occurrenceCount(of term: GlossaryTerm, in text: String) -> Int {
-        let normalized = text.precomposedStringWithCompatibilityMapping.lowercased()
-        let ranges = ([term.term] + term.aliases).flatMap { spelling in
-            matchingRanges(spelling.precomposedStringWithCompatibilityMapping.lowercased(), in: normalized,
-                           excluding: term.blockedSuffixes)
-        }.sorted {
-            if $0.lowerBound != $1.lowerBound { return $0.lowerBound < $1.lowerBound }
-            return $0.upperBound > $1.upperBound
-        }
-        var end = normalized.startIndex
-        var count = 0
-        for range in ranges where range.lowerBound >= end {
-            count += 1
-            end = range.upperBound
-        }
-        return count
+        GlossaryCatalog(terms: [term]).occurrenceCounts(in: text)[0, default: 0]
     }
 
-    private func matchingRanges(_ needle: String, in text: String, excluding suffixes: [String]) -> [Range<String.Index>] {
-        guard !needle.isEmpty else { return [] }
-        var ranges: [Range<String.Index>] = []
-        var searchStart = text.startIndex
-        while searchStart < text.endIndex,
-              let range = text.range(of: needle, range: searchStart..<text.endIndex) {
-            let before = range.lowerBound > text.startIndex ? text[text.index(before: range.lowerBound)] : nil
-            let after = range.upperBound < text.endIndex ? text[range.upperBound] : nil
-            // Keep katakana and Latin terms out of longer words (ガチョウ, taskbar).
-            let katakana = needle.allSatisfy { isKatakana($0) }
-            let latin = needle.allSatisfy { $0.isASCII && ($0.isLetter || $0.isNumber || $0 == " ") }
-            // A one-character slang word must not annotate a place/name such as 沼津.
-            let singleKanji = needle.count == 1 && needle.allSatisfy { isKanji($0) }
-            if (!katakana || (!isKatakana(before) && !isKatakana(after))) &&
-                (!latin || (!isLatinWord(before) && !isLatinWord(after))) &&
-                (!singleKanji || (!isKanji(before) && !isKanji(after))) &&
-                !suffixes.contains(where: { text[range.upperBound...].hasPrefix($0) }) {
-                ranges.append(range)
+    func occurrenceCounts(in text: String) -> [Int: Int] {
+        var rangesByTerm: [Int: [Range<Int>]] = [:]
+        index.scan(text) { match in
+            if index.isCanonical(match.termIndex) {
+                rangesByTerm[match.termIndex, default: []].append(match.range)
             }
-            searchStart = range.upperBound
         }
-        return ranges
-    }
-
-    private func isKatakana(_ character: Character?) -> Bool {
-        guard let character else { return false }
-        return character.unicodeScalars.allSatisfy {
-            (0x30A1...0x30FA).contains($0.value) || (0x30FC...0x30FF).contains($0.value)
-        }
-    }
-
-    private func isLatinWord(_ character: Character?) -> Bool {
-        guard let character else { return false }
-        return character.isASCII && (character.isLetter || character.isNumber || character == "_")
-    }
-
-    private func isKanji(_ character: Character?) -> Bool {
-        guard let character else { return false }
-        return character.unicodeScalars.contains {
-            (0x3400...0x9FFF).contains($0.value) || (0x20000...0x3134F).contains($0.value)
+        return rangesByTerm.mapValues { ranges in
+            let ordered = ranges.sorted {
+                if $0.lowerBound != $1.lowerBound { return $0.lowerBound < $1.lowerBound }
+                return $0.upperBound > $1.upperBound
+            }
+            var end = 0
+            var count = 0
+            for range in ordered where range.lowerBound >= end {
+                count += 1
+                end = range.upperBound
+            }
+            return count
         }
     }
 

@@ -56,11 +56,10 @@ public struct WordEncyclopedia: Sendable {
     }
 
     public init(sessions: [RecordingSession], catalog: GlossaryCatalog = .init()) {
-        let terms = Self.uniqueTerms(catalog.terms)
-        let uniqueCatalog = GlossaryCatalog(terms: terms)
+        let terms = catalog.canonicalTerms
         var conversationsByTerm: [String: [RecordingSession]] = [:]
         for session in WordEntry.uniqueSessions(sessions) {
-            for term in Self.usedTerms(in: session, catalog: uniqueCatalog) {
+            for term in Self.usedTerms(in: session, catalog: catalog) {
                 conversationsByTerm[term.id, default: []].append(session)
             }
         }
@@ -73,26 +72,17 @@ public struct WordEncyclopedia: Sendable {
     /// Only legacy records with no nonblank caption content fall back to stored telop terms.
     public static func usedTerms(in session: RecordingSession,
                                  catalog: GlossaryCatalog = .init()) -> [GlossaryTerm] {
-        let terms = uniqueTerms(catalog.terms)
         let captions = session.segments.map(\.text).filter {
             !$0.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
         }
-        let usedIDs: Set<String>
         if captions.isEmpty {
             let eventTerms = Set(session.telops.map { normalized($0.term) })
-            usedIDs = Set(terms.filter { term in
+            guard !eventTerms.isEmpty else { return [] }
+            return catalog.canonicalTerms.filter { term in
                 ([term.term] + term.aliases).contains { eventTerms.contains(normalized($0)) }
-            }.map(\.id))
-        } else {
-            let uniqueCatalog = GlossaryCatalog(terms: terms)
-            usedIDs = Set(captions.flatMap { uniqueCatalog.candidates(in: $0).map(\.id) })
+            }
         }
-        return terms.filter { usedIDs.contains($0.id) }
-    }
-
-    private static func uniqueTerms(_ terms: [GlossaryTerm]) -> [GlossaryTerm] {
-        var seen: Set<String> = []
-        return terms.filter { seen.insert($0.id).inserted }
+        return catalog.matches(in: captions)
     }
 
     private static func normalized(_ text: String) -> String {

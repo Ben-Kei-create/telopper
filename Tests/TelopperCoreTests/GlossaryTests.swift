@@ -2,6 +2,18 @@ import XCTest
 @testable import TelopperCore
 
 final class GlossaryTests: XCTestCase {
+    func testIndexFindsSuffixMatchesInCatalogOrderAndRebuildsAfterInsertion() {
+        var catalog = GlossaryCatalog(terms: [
+            .init(term: "道草", explanation: ""),
+            .init(term: "山道", explanation: ""),
+            .init(term: "山道草", explanation: "")
+        ])
+        XCTAssertEqual(catalog.candidates(in: "山道草").map(\.term), ["道草", "山道", "山道草"])
+        catalog.terms.removeLast()
+        catalog.terms.append(.init(term: "草原", explanation: ""))
+        XCTAssertEqual(catalog.candidates(in: "山道草原").map(\.term), ["道草", "山道", "草原"])
+    }
+
     func testJapaneseAliasesCollapseToOneTerm() {
         let matches = GlossaryCatalog().candidates(in: "整った、ととのう、整う")
         XCTAssertEqual(matches.filter { $0.term == "整う" }.count, 1)
