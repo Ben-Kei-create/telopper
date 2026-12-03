@@ -9,6 +9,7 @@ final class HistoryStore: ObservableObject {
     @Published private(set) var ignoredFileCount = 0
     @Published private(set) var encyclopedia = WordEncyclopedia(sessions: [])
     @Published private(set) var wordRanking: [WordFrequency] = []
+    @Published private(set) var conversationScenes: [ConversationSceneHistory] = []
     private var repository: SessionRepository?
     private var isPreview = false
 
@@ -94,6 +95,7 @@ final class HistoryStore: ObservableObject {
     private func updateInsights() {
         encyclopedia = WordEncyclopedia(sessions: sessions)
         wordRanking = WordFrequency.topTen(in: sessions)
+        conversationScenes = ConversationSceneHistory.discovered(in: sessions)
     }
 
 }

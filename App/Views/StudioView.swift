@@ -17,8 +17,7 @@ struct StudioView: View {
     @StateObject private var controller = RecordingController()
     @StateObject private var brightness = ScreenBrightnessController()
     @State private var confirmingDiscard = false
-    @State private var showingSavedSession = false
-    @State private var showingEncyclopedia = false
+    @State private var reviewPage: ReviewPage?
     @State private var showingOptions = false
 
     private var saved: Bool { controller.saved }
@@ -77,22 +76,19 @@ struct StudioView: View {
         } message: {
             Text("今回の字幕とテロップはまだ保存できていません。戻ると、この会話の記録は失われます。")
         }
-        .sheet(isPresented: Binding(
-            get: { showingSavedSession || showingEncyclopedia },
-            set: { if !$0 { closeSessionSheet() } }
-        )) {
+        .sheet(item: $reviewPage) { page in
             if let session = controller.session {
                 NavigationStack {
                     Group {
-                        if showingEncyclopedia {
-                            WordEncyclopediaView(session: session)
-                        } else {
-                            SessionDetailView(session: session)
+                        switch page {
+                        case .session: SessionDetailView(session: session)
+                        case .words: WordEncyclopediaView(session: session)
+                        case .scenes: ConversationSceneEncyclopediaView()
                         }
                     }
                     .toolbar {
                         ToolbarItem(placement: .confirmationAction) {
-                            Button("閉じる") { closeSessionSheet() }
+                            Button("閉じる") { reviewPage = nil }
                         }
                     }
                 }
@@ -404,15 +400,20 @@ struct StudioView: View {
                                 Label("出てきたことば \(WordEncyclopedia.usedTerms(in: session).count)語", systemImage: "book.closed.fill")
                                     .font(TVTheme.font(17, relativeTo: .headline).weight(.black))
                                 Button("ことば図鑑を見る") {
-                                    showingSavedSession = false
-                                    showingEncyclopedia = true
+                                    reviewPage = .words
                                 }
                                 .buttonStyle(PrimaryButtonStyle())
                             }
                         }
+                        Button {
+                            reviewPage = .scenes
+                        } label: {
+                            Label("会話図鑑を見る", systemImage: "sparkles")
+                                .font(TVTheme.font(15).weight(.bold))
+                                .frame(maxWidth: .infinity, minHeight: 44)
+                        }
                         Button("今回の字幕とテロップを見る") {
-                            showingEncyclopedia = false
-                            showingSavedSession = true
+                            reviewPage = .session
                         }
                         .font(TVTheme.font(15).weight(.bold))
                         .frame(maxWidth: .infinity, minHeight: 50)
@@ -480,9 +481,9 @@ struct StudioView: View {
         }
     }
 
-    private func closeSessionSheet() {
-        showingSavedSession = false
-        showingEncyclopedia = false
+    private enum ReviewPage: String, Identifiable {
+        case session, words, scenes
+        var id: String { rawValue }
     }
 
     private func returnHome() {

@@ -34,7 +34,9 @@ final class SessionRepositoryTests: XCTestCase {
         let original = session()
         try repository.save(original)
         let loaded = try repository.list()
-        XCTAssertEqual(loaded.sessions, [original])
+        var expected = original
+        expected.conversationScene = try XCTUnwrap(ConversationSummary.make(for: original)?.title)
+        XCTAssertEqual(loaded.sessions, [expected])
         XCTAssertEqual(loaded.sessions.first?.duration, 12.5)
         XCTAssertEqual(loaded.ignoredFileCount, 0)
     }
@@ -72,6 +74,36 @@ final class SessionRepositoryTests: XCTestCase {
         XCTAssertEqual(try repository.list().sessions.map(\.id), [second.id])
     }
 
+    func testSceneCollectionUsesSavedTitlesGroupsLegacyRecordsAndFollowsDeletion() throws {
+        let legacy = session()
+        let title = try XCTUnwrap(ConversationSummary.make(for: legacy)?.title)
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .millisecondsSince1970
+        try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
+        let legacyURL = directory.appendingPathComponent(legacy.id.uuidString).appendingPathExtension("json")
+        try encoder.encode(legacy).write(to: legacyURL)
+
+        var latest = session(start: 1_700_000_100)
+        latest.conversationScene = title
+        latest.segments[0].text = "辞書の語が出ていない"
+        try repository.save(latest)
+
+        var withoutScene = session(start: 1_700_000_200)
+        withoutScene.segments[0].text = "こんにちは"
+        try repository.save(withoutScene)
+
+        var discovered = ConversationSceneHistory.discovered(in: try repository.list().sessions)
+        XCTAssertEqual(discovered.map(\.title), [title])
+        XCTAssertEqual(discovered.first?.sessions.map(\.id), [latest.id, legacy.id])
+
+        try repository.delete(id: latest.id)
+        discovered = ConversationSceneHistory.discovered(in: try repository.list().sessions)
+        XCTAssertEqual(discovered.first?.sessions.map(\.id), [legacy.id])
+
+        try repository.delete(id: legacy.id)
+        XCTAssertTrue(ConversationSceneHistory.discovered(in: try repository.list().sessions).isEmpty)
+    }
+
     func testInvalidTimesAreRejectedBeforeWriting() throws {
         var invalid = session()
         invalid.endedAt = invalid.startedAt.addingTimeInterval(-1)
@@ -94,7 +126,7 @@ final class SessionRepositoryTests: XCTestCase {
         let file = directory.appendingPathComponent(value.id.uuidString).appendingPathExtension("json")
         let data = try Data(contentsOf: file)
         let object = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
-        XCTAssertEqual(Set(object.keys), Set(["id", "startedAt", "endedAt", "style", "segments", "telops"]))
+        XCTAssertEqual(Set(object.keys), Set(["id", "startedAt", "endedAt", "style", "segments", "telops", "conversationScene"]))
         XCTAssertEqual(try FileManager.default.contentsOfDirectory(atPath: directory.path), [file.lastPathComponent])
     }
 }

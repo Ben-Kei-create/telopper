@@ -61,7 +61,7 @@ public struct ConversationSummary: Equatable, Sendable {
             .prefix(2)
             .map(\.element)
         let words = terms.map(\.term)
-        guard let title = ConversationScenes.title(for: Set(strongest), words: words) else { return nil }
+        guard let title = session.conversationScene ?? ConversationScenes.title(for: Set(strongest), words: words) else { return nil }
         return Self(title: title, words: words, tagCounts: tagCounts, duration: session.duration)
     }
 }

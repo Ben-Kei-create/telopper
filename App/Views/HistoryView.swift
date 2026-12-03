@@ -10,10 +10,14 @@ struct HistoryView: View {
             VStack(alignment: .leading, spacing: 18) {
                 Text("あの会話を、もう一度。")
                     .font(TVTheme.font(24, relativeTo: .title2).weight(.bold))
-                Text("音声は残さず、字幕とテロップだけ。")
+                Text("字幕・テロップ・会話の総括を見返せます。")
                     .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
                 NavigationLink { WordEncyclopediaView() } label: {
                     Label("ことば図鑑を見る", systemImage: "book.closed.fill")
+                        .font(TVTheme.displayFont(14, relativeTo: .headline))
+                }
+                NavigationLink { ConversationSceneEncyclopediaView() } label: {
+                    Label("会話図鑑を見る", systemImage: "sparkles")
                         .font(TVTheme.displayFont(14, relativeTo: .headline))
                 }
                 if history.ignoredFileCount > 0 {

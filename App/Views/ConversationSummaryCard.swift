@@ -24,6 +24,10 @@ struct ConversationSummaryCard: View {
                     Text("特徴は当てはまる登録語の割合。会話時間の外枠は10分です。")
                         .font(TVTheme.font(11, relativeTo: .caption))
                         .foregroundStyle(TVTheme.secondary)
+                } else if let scene = session.conversationScene {
+                    Text("\(scene)みたいな会話")
+                        .font(TVTheme.displayFont(25, relativeTo: .title2))
+                        .foregroundStyle(TVTheme.pink)
                 } else {
                     Text("特徴のある登録語が2種類以上出ると、会話のかたちが表示されます。")
                         .font(TVTheme.font(13))

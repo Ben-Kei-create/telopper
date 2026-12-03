@@ -19,8 +19,12 @@ public struct SessionRepository: Sendable {
 
     public init(directory: URL) { self.directory = directory }
 
-    public func save(_ session: RecordingSession) throws {
+    public func save(_ recording: RecordingSession) throws {
+        var session = recording
         guard isValid(session) else { throw SessionRepositoryError.invalidSession }
+        if session.conversationScene == nil {
+            session.conversationScene = ConversationSummary.make(for: session)?.title
+        }
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.prettyPrinted, .sortedKeys]

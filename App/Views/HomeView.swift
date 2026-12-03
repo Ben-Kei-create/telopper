@@ -32,6 +32,18 @@ struct HomeView: View {
                         Button("履歴を再読み込み") { history.reload() }
                     }
                     previousConversation
+                    NavigationLink { ConversationSceneEncyclopediaView() } label: {
+                        TVPanel {
+                            HStack {
+                                Label("会話図鑑", systemImage: "sparkles")
+                                    .font(TVTheme.displayFont(17, relativeTo: .headline))
+                                Spacer()
+                                Image(systemName: "chevron.right").accessibilityHidden(true)
+                            }
+                            .contentShape(Rectangle())
+                        }
+                    }
+                    .buttonStyle(.plain)
                     ranking
                     stamp
                 }

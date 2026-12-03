@@ -71,15 +71,17 @@ public struct RecordingSession: Identifiable, Codable, Equatable, Sendable {
     public var style: ProgramStyle
     public var segments: [TranscriptSegment]
     public var telops: [TelopEvent]
+    public var conversationScene: String?
 
     public init(id: UUID = UUID(), startedAt: Date, endedAt: Date, style: ProgramStyle,
-                segments: [TranscriptSegment], telops: [TelopEvent]) {
+                segments: [TranscriptSegment], telops: [TelopEvent], conversationScene: String? = nil) {
         self.id = id
         self.startedAt = startedAt
         self.endedAt = endedAt
         self.style = style
         self.segments = segments
         self.telops = telops
+        self.conversationScene = conversationScene
     }
 
     public var duration: TimeInterval { max(0, endedAt.timeIntervalSince(startedAt)) }
