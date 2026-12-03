@@ -298,12 +298,7 @@ struct StudioView: View {
             VStack(alignment: .leading, spacing: 9) {
                 Label(isDemo ? "サンプル字幕" : "ただいまの字幕", systemImage: "quote.bubble.fill")
                     .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
-                Text(controller.liveCaption.isEmpty ? "声を待っています…" : String(controller.liveCaption.suffix(100)))
-                    .font(TVTheme.font(20, relativeTo: .title3).weight(.bold))
-                    .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
-                    .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity, minHeight: 58, alignment: .leading)
-                    .accessibilityLabel(controller.liveCaption.isEmpty ? "声を待っています" : controller.liveCaption)
+                LiveCaptionText(caption: controller.liveCaption)
             }
             .foregroundStyle(.white)
             .padding(18)
@@ -493,6 +488,53 @@ struct StudioView: View {
     private func returnHome() {
         if controller.session != nil && !saved { confirmingDiscard = true }
         else { dismiss() }
+    }
+}
+
+private struct LiveCaptionText: View {
+    let caption: String
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @State private var revealedCaption = ""
+
+    var body: some View {
+        let visible = reduceMotion ? caption : revealedCaption
+        Text(caption.isEmpty ? "声を待っています…" : String(visible.suffix(100)))
+            .font(TVTheme.displayFont(26, relativeTo: .title2))
+            .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
+            .truncationMode(.head)
+            .fixedSize(horizontal: false, vertical: true)
+            .frame(maxWidth: .infinity, minHeight: 74, alignment: .leading)
+            .accessibilityLabel(caption.isEmpty ? "声を待っています" : caption)
+            .task(id: reduceMotion ? nil : caption) {
+                await reveal(caption, immediately: reduceMotion)
+            }
+    }
+
+    @MainActor
+    private func reveal(_ target: String, immediately: Bool) async {
+        guard !Task.isCancelled else { return }
+        // Apply recognizer corrections immediately instead of replaying earlier text.
+        guard !immediately, target.hasPrefix(revealedCaption) else {
+            revealedCaption = target
+            return
+        }
+
+        var remaining = target.dropFirst(revealedCaption.count)
+        // Show the first characters now and finish in at most three short pauses.
+        let chunkSize = max(1, (remaining.count + 3) / 4)
+        while !remaining.isEmpty {
+            let chunk = remaining.prefix(chunkSize)
+            revealedCaption.append(contentsOf: chunk)
+            remaining = remaining.dropFirst(chunk.count)
+            guard !remaining.isEmpty else { break }
+            do {
+                try await Task.sleep(for: .milliseconds(24))
+                try Task.checkCancellation()
+            } catch {
+                return
+            }
+        }
     }
 }
 
