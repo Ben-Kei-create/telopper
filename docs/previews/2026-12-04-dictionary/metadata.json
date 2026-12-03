@@ -1,0 +1,16 @@
+{
+  "commit": "55e9dc3461fd07d7a5725679cbf3f9506fb04ab3",
+  "device": "iPhone 17e",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "launchArguments": [
+    "-SCREENSHOT_MODE",
+    "-TELOPPER_ENCYCLOPEDIA"
+  ],
+  "nativeScreenshots": true,
+  "imagesModified": false,
+  "usesSampleConversation": true,
+  "microphoneUsed": false,
+  "file": "dictionary-302.png",
+  "sha256": "cd2613d7dbeb65c7c65ba46e4e865b1b1927780c6119d80a4993f2d0cbc2c049",
+  "note": "Debug encyclopedia preview using in-memory sample history; verifies 302-term catalog, not real speech recognition."
+}
