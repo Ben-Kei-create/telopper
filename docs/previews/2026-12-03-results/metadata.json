@@ -1,0 +1,174 @@
+{
+  "capturedAtUTC": "2026-12-03T11:36:55.226789+00:00",
+  "commit": "e05fe1a9e7cb2904cc4526e687d02cf241f60246",
+  "repository": "Ben-Kei-create/telopper",
+  "xcode": "Xcode 27.2\nBuild version 27B52",
+  "sdkVersion": "27.2",
+  "device": {
+    "name": "iPhone 17e",
+    "udid": "8C6FB49A-DFE0-46FF-B9FA-7E8DC63E7E87",
+    "runtime": "com.apple.CoreSimulator.SimRuntime.iOS-27-2"
+  },
+  "bundleIdentifier": "com.example.telopper",
+  "nativeScreenshots": true,
+  "captureTool": "xcrun simctl io screenshot",
+  "imagesModified": false,
+  "microphoneUsed": false,
+  "audioRecognitionTested": false,
+  "note": "Debug build of the actual SwiftUI app. Demo and encyclopedia/history preview routes use clearly identified sample conversations in memory, without microphone or persisted history changes. These are implementation previews, not App Store submission images.",
+  "screenshots": [
+    {
+      "file": "01-home.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "1f7e4bc4ac765e3618062b1fe864f35c4952b21377a50973c877367a35d78297",
+      "launchArguments": [
+        "-SCREENSHOT_MODE"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "02-consent.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "2a1a7fc95679ad9c0b8eaa28a4607c5c0b1a36bda6d8a4acdc459dfbd5316eec",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CONSENT"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "03-demo.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "49e0d7215825828ca73494f1e395e5f4f3fe766b7320c88e37d5e4c29e1ff841",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_DEMO"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "04-encyclopedia.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "5bbc4283edc4ade27c3af29f3b325a6dd44f81bf718f9c32f31aa3a46a4acc88",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_ENCYCLOPEDIA"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "05-word-detail.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "626c731c41ba4dd516d7b5451a76914cdae0fbdd15ebe291424720867efa6044",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_WORD_DETAIL"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "06-session-words.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "79cadda5149cbc9c88b7df2a7de5ac4b5f03fbd7e508ea05592f56fb24377224",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_WORDS"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "07-session-detail.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "745f010cd5a344ffa1fc012796f50160deba31c8a98e11c4de71056683c17468",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_DETAIL"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "08-home-data.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "4618ab15a4701fcdf60b074c51507a90cd2519883431df19aea43a7b642b4e85",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_HOME_DATA"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "09-recording-options.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "df7939d5879885fd10bf04f38b413b5313673a8b16f7962ab31350852ca57f8a",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_OPTIONS"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "10-word-suggestion.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "3787bca4919684e4325f6209f97ed7d6346b65a6c94a7ce7b29572a36eaabb16",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SUGGESTION"
+      ],
+      "usesSampleConversation": false
+    },
+    {
+      "file": "11-challenge.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "ad93f868c3796607512b119f2e7ea9ed0bed1d03518964d1a8766038091d8113",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CHALLENGE_DEMO"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "12-conversation-scenes.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "a2139ef172d7c66a6574993d495b031a71f6eacfd1d77ba618e4888c781ee71a",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SCENES"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "13-period-recap.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "d453bc5ec08ee3443793692c7bfe80c3949c724afbad4524e3c47bfcddb60be7",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_PERIOD_RECAP"
+      ],
+      "usesSampleConversation": true
+    },
+    {
+      "file": "14-recording-results.png",
+      "width": 1170,
+      "height": 2532,
+      "sha256": "1428a0e0b10b82c2e5ca62b87c03b3ee3dc949c1954d63cdd329f1d3f82668b3",
+      "launchArguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_RESULTS"
+      ],
+      "usesSampleConversation": true
+    }
+  ]
+}

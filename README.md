@@ -15,6 +15,7 @@
 - 同じことばの解説は1収録につき1回。次の収録では再表示が標準。開始前に登場済みの語を除外できる
 - 収録画面のつまみで実際の画面の明るさを調整。終了・背景移行で元へ戻す
 - ことばの特徴8軸と時代の手がかりを9軸のレーダーチャートにし、出てきたことばに応じた会話タイトルを終了後に表示。会話図鑑には出会った総括だけが並び、タップするとその会話の履歴を開ける
+- 終了時はレーダー→会話タイトル→テロップ枚数・新規語数→語彙力ゲージの順に結果発表。保存した新規語の分だけゲージが伸びる
 - 「設定と使い方」でテロップの振動をオンにできる（初期設定オフ）。効果音なし
 - 分野・表現・年代の図鑑フィルターと、開発者への単語・解説提案（GitHubの公開投稿・要アカウント）
 - 前回の会話、登録語の登場回数TOP10（空き順位は「-」）、図鑑の達成率に応じた語彙力スタンプ
@@ -26,7 +27,11 @@
 
 ## 実際の画面
 
-8軸チャートを追加する前の、iPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
+iPhone 17eの縦向きシミュレータ画像です（2026-12-03）。
+
+[結果発表・語彙力ゲージ](docs/previews/2026-12-03-results/14-recording-results.png) · [9軸レーダー・時代の総括](docs/previews/2026-12-03-results/13-period-recap.png) · [会話図鑑](docs/previews/2026-12-03-results/12-conversation-scenes.png)
+
+以下はチャレンジ追加時点の画面です。
 
 [チャレンジ](docs/previews/2026-12-03-challenge/11-challenge.png) · [ことば提案](docs/previews/2026-12-03-challenge/10-word-suggestion.png) · [会話タイトル](docs/previews/2026-12-03-challenge/07-session-detail.png) · [ホーム](docs/previews/2026-12-03-challenge/01-home.png) · [同意画面](docs/previews/2026-12-03-challenge/02-consent.png) · [テロップ表示のデモ](docs/previews/2026-12-03-challenge/03-demo.png) · [データありのホーム](docs/previews/2026-12-03-challenge/08-home-data.png) · [収録オプション](docs/previews/2026-12-03-challenge/09-recording-options.png) · [図鑑](docs/previews/2026-12-03-challenge/04-encyclopedia.png) · [語の詳細](docs/previews/2026-12-03-challenge/05-word-detail.png)
 
@@ -67,7 +72,7 @@ xcodebuild -project Telopper.xcodeproj -scheme Telopper \
   CODE_SIGNING_ALLOWED=NO build
 ```
 
-GitHub Actionsでは共通テスト61件、iOSシミュレータ向けビルド、画面取得、収録制御・ホーム集計の回帰テスト15件を実行します。MacのXcodeでscheme `Telopper` を選び、Product → Testでも収録制御のテストを実行できます。収録制御のテストは模擬音声サービスを使います。実機マイクと認識の遅延は未確認です。検証の区別と実機チェックリストは [docs/verification.md](docs/verification.md) に記録しています。
+GitHub Actionsでは共通テスト80件、iOSシミュレータ向けビルド、画面取得、収録制御・ホーム集計の回帰テスト17件を実行します。MacのXcodeでscheme `Telopper` を選び、Product → Testでも収録制御のテストを実行できます。収録制御のテストは模擬音声サービスを使います。実機マイクと認識の遅延は未確認です。検証の区別と実機チェックリストは [docs/verification.md](docs/verification.md) に記録しています。
 
 開発規約は `dev_format` の `4feffccbcbd6cbace0a12c0e585b0ccf636b9512` をApple / SwiftUI向けに導入しました。取り込んだ規約の雛形にある将来の機能・公開作業は、このアプリの実装済み機能を示すものではありません。
 
