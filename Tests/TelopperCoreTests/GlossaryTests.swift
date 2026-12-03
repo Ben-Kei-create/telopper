@@ -19,6 +19,15 @@ final class GlossaryTests: XCTestCase {
         XCTAssertEqual(matches.filter { $0.term == "整う" }.count, 1)
     }
 
+    func testReviewedSlangUsesTheLocalDictionaryWithoutMatchingUnrelatedWords() {
+        var scheduler = TelopScheduler()
+        XCTAssertEqual(scheduler.process(text: "自分もどぱがきかも", at: 0).map(\.term), ["ドパガキ"])
+        let catalog = GlossaryCatalog()
+        XCTAssertEqual(catalog.candidates(in: "かわいすぎて滅！").map(\.term), ["すぎて滅"])
+        XCTAssertEqual(catalog.candidates(in: "大きすぎて滅茶苦茶になった。ビジュアルを確認。").map(\.term), [])
+        XCTAssertEqual(catalog.candidates(in: "風呂キャンセル界隈にいる。").map(\.term), ["風呂キャン"])
+    }
+
     func testKatakanaBoundaryAvoidsDifferentWords() {
         let catalog = GlossaryCatalog()
         XCTAssertFalse(catalog.candidates(in: "ガチョウを見た").contains { $0.term == "ガチ" })

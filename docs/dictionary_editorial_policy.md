@@ -1,6 +1,6 @@
 # テロッパー辞書の編集・提案方針
 
-更新日：2026-12-03。最終目標は日常会話・専門語・新語・流行語・俗語・古語・人物・歴史を広く扱うこと。現時点は独自の159語で、網羅済みではない。まず300〜500語の編集済み辞書を目指し、利用中に不足する語を追加する。
+更新日：2026-12-03。最終目標は日常会話・専門語・新語・流行語・俗語・古語・人物・歴史を広く扱うこと。現時点は独自の167語で、網羅済みではない。まず300〜500語の編集済み辞書を目指し、利用中に不足する語を追加する。
 
 ## 掲載するデータ
 
@@ -9,6 +9,12 @@
 60語版で14語を追加した際の出典は以下。人物・歴史・文化の事実確認は、[漱石山房記念館](https://soseki-museum.jp/soseki-natsume/work-introduction/)、[森鴎外記念館](https://moriogai-kinenkan.jp/modules/contents/index.php?content_id=11)、[文化庁](https://www.bunka.go.jp/prmagazine/rensai/bunkazai/bunkazai_149.html)、[京都市の歴史](https://www.city.kyoto.lg.jp/sogo/page/0000015599.html)・[こども情報館](https://www.city.kyoto.lg.jp/sogo/page/0000097185.html?furigana=on)を参照。専門語は[IBMのAPI解説](https://www.ibm.com/jp-ja/think/topics/api)・[生成AI解説](https://www.ibm.com/jp-ja/think/topics/generative-ai)などで確認。タイパの新語・流行語としての分類は[三省堂「今年の新語2022」](https://dictionary.sanseido-publ.co.jp/shingo/2022/)の選出事実を確認し、辞書の語釈は転載せず従来の独自文を維持した。
 
 150語版では、雑談で出やすい語を90語追加した。一般的な語義を独自の短文で書き、読み・分野・会話の特徴タグを付けた。話し言葉の表記揺れは意味が同じものに限って別名へ登録した。
+
+## 流行語を追加する
+
+流行語は `GlossaryTrendVocabulary.swift` にまとめている。2026-12-03に「ドパガキ」「メロい」など8語を追加した。[Simejiの調査](https://simeji.me/blog/details/16125)や[渋谷トレンドリサーチ](https://shibuya-trendresearch.jp/monthlytrendsurvey/4622/)などで実例を確認し、出典は各語に添える。確認した語をアプリの辞書に同梱し、収録時は端末内で他の語と同じように照合する。ことば提案から届いた語も同じ手順で確認して追加する。
+
+「ドパガキ」など人に使うと強く響く語は、話者を評価せず、俗語としての意味を短く記述する。「滅」のように通常の意味と区別しづらい表記は、使われ方が分かる長めの形だけ登録する。確認に時間をかけるのは掲載前で、会話中の表示を意図的に遅らせるものではない。
 
 ## 掲載対象外
 

@@ -142,5 +142,5 @@ public struct GlossaryCatalog: Sendable {
         .init(term: "カフェイン", conversationTags: [.expertise, .analysis, .curiosity], explanation: "コーヒーや茶などに含まれる成分の一つ。"),
         .init(term: "発酵", conversationTags: [.expertise, .analysis, .curiosity], explanation: "微生物の働きを生かして物質を変化させること。"),
         .init(term: "うま味", conversationTags: [.expertise, .analysis, .curiosity, .relaxation], explanation: "甘味などと並ぶ、基本的な味の一つ。", aliases: ["旨味", "旨み", "うまみ"])
-    ] + expansion + everydayVocabulary + schoolVocabulary).map(categorized)
+    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary).map(categorized)
 }

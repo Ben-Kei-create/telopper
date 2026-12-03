@@ -55,7 +55,7 @@ final class WordSuggestionTests: XCTestCase {
 
     func testPublishedPeopleHaveFactSourcesAndAllPublishedTermsHaveClassification() throws {
         let terms = GlossaryCatalog.defaultTerms
-        XCTAssertEqual(terms.count, 159)
+        XCTAssertEqual(terms.count, 167)
         XCTAssertTrue(terms.allSatisfy { $0.metadata != nil && !$0.tags.isEmpty })
         let people = terms.filter { $0.category == .people }
         XCTAssertFalse(people.isEmpty)
