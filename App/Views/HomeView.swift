@@ -3,6 +3,7 @@ import TelopperCore
 
 struct HomeView: View {
     @EnvironmentObject private var history: HistoryStore
+    @ScaledMetric(relativeTo: .body) private var rankingWordWidth: CGFloat = 92
     @State private var showingConsent = false
     @State private var consentCompleted = false
     @State private var showingOptions = false
@@ -171,7 +172,8 @@ struct HomeView: View {
     }
 
     private var ranking: some View {
-        VStack(alignment: .leading, spacing: 12) {
+        let maximum = history.wordRanking.first?.count ?? 0
+        return VStack(alignment: .leading, spacing: 12) {
             sectionHeading("よく出ることば TOP10", symbol: "chart.bar.fill")
             TVPanel {
                 VStack(spacing: 0) {
@@ -179,11 +181,11 @@ struct HomeView: View {
                         if index < history.wordRanking.count {
                             let word = history.wordRanking[index]
                             NavigationLink { WordDetailView(term: word.term) } label: {
-                                rankingRow(index: index, word: word)
+                                rankingRow(index: index, word: word, maximum: maximum)
                             }
                             .buttonStyle(.plain)
                         } else {
-                            rankingRow(index: index, word: nil)
+                            rankingRow(index: index, word: nil, maximum: maximum)
                         }
                         if index < 9 { Divider().overlay(TVTheme.ink.opacity(0.08)) }
                     }
@@ -195,22 +197,57 @@ struct HomeView: View {
         }
     }
 
-    private func rankingRow(index: Int, word: WordFrequency?) -> some View {
-        HStack(spacing: 14) {
-            Text("\(index + 1)")
-                .font(TVTheme.number(15, relativeTo: .headline).weight(.bold))
-                .frame(width: 32, height: 32)
-                .background(index < 3 ? TVTheme.lime : TVTheme.background, in: Circle())
-            Text(word?.term.term ?? "-")
-                .font(TVTheme.font(15).weight(.bold))
-                .frame(maxWidth: .infinity, alignment: .leading)
-            Text(word.map { "\($0.count)回" } ?? "-")
-                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+    private func rankingRow(index: Int, word: WordFrequency?, maximum: Int) -> some View {
+        let rank = Text("\(index + 1)")
+            .font(TVTheme.number(15, relativeTo: .headline).weight(.bold))
+            .frame(width: 32, height: 32)
+            .background(index < 3 ? TVTheme.lime : TVTheme.background, in: Circle())
+        let term = Text(word?.term.term ?? "-")
+            .font(TVTheme.font(15).weight(.bold))
+            .fixedSize(horizontal: false, vertical: true)
+        let count = Text(word.map { "\($0.count)回" } ?? "-")
+        let countColumn = Text("\(maximum)回")
+            .hidden()
+            .overlay(alignment: .trailing) { count }
+            .font(TVTheme.font(12).monospacedDigit())
+            .foregroundStyle(TVTheme.secondary)
+            .fixedSize()
+        let fraction = CGFloat(word?.count ?? 0) / CGFloat(max(1, maximum))
+        return ViewThatFits(in: .horizontal) {
+            HStack(spacing: 10) {
+                rank
+                term.frame(width: rankingWordWidth, alignment: .leading)
+                rankingBar(fraction: fraction).frame(minWidth: 44)
+                countColumn
+            }
+            VStack(alignment: .leading, spacing: 6) {
+                HStack(spacing: 10) {
+                    rank
+                    term.frame(maxWidth: .infinity, alignment: .leading)
+                    countColumn
+                }
+                if word != nil {
+                    rankingBar(fraction: fraction).padding(.leading, 42)
+                }
+            }
         }
         .padding(.vertical, 10)
         .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
         .accessibilityLabel(word.map { "\(index + 1)位、\($0.term.term)、\($0.count)回" } ?? "\(index + 1)位、データなし")
+    }
+
+    private func rankingBar(fraction: CGFloat) -> some View {
+        GeometryReader { geometry in
+            Capsule().fill(TVTheme.background)
+                .overlay(alignment: .leading) {
+                    Capsule().fill(TVTheme.pink)
+                        .frame(width: geometry.size.width * fraction)
+                }
+        }
+        .frame(height: 10)
+        .opacity(fraction > 0 ? 1 : 0)
+        .accessibilityHidden(true)
     }
 
     private var stamp: some View {
