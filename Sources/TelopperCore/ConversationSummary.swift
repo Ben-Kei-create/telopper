@@ -18,19 +18,6 @@ public enum ConversationAxis: String, CaseIterable, Codable, Identifiable, Senda
         case .relaxation: return "くつろぎ"
         }
     }
-
-    fileprivate var scene: String {
-        switch self {
-        case .expertise: return "専門家の座談会"
-        case .analysis: return "謎解き会議"
-        case .ideas: return "アイデア工房"
-        case .planning: return "作戦会議"
-        case .empathy: return "友達とのお茶会"
-        case .humor: return "バラエティ番組"
-        case .curiosity: return "探検前の打ち合わせ"
-        case .relaxation: return "休日の喫茶店"
-        }
-    }
 }
 
 public struct ConversationSummary: Equatable, Sendable {
@@ -68,30 +55,8 @@ public struct ConversationSummary: Equatable, Sendable {
             }
             .prefix(2)
             .map(\.element)
-        guard let first = strongest.first else { return nil }
-
-        let scenes: [Set<ConversationAxis>: String] = [
-            [.expertise, .analysis]: "研究室の雑談",
-            [.expertise, .curiosity]: "ふしぎ発見の勉強会",
-            [.expertise, .ideas]: "発明家の打ち合わせ",
-            [.analysis, .planning]: "探偵の作戦会議",
-            [.analysis, .curiosity]: "謎を追う考察部",
-            [.ideas, .planning]: "新番組の企画会議",
-            [.ideas, .humor]: "大喜利の楽屋",
-            [.ideas, .curiosity]: "放課後の探検クラブ",
-            [.empathy, .humor]: "気の合う友達の楽屋トーク",
-            [.empathy, .relaxation]: "ソファでくつろぐお茶会",
-            [.humor, .relaxation]: "深夜ラジオのフリートーク",
-            [.curiosity, .relaxation]: "カフェで始まる小さな探検"
-        ]
-        let title: String
-        if let scene = scenes[Set(strongest)] {
-            title = "\(scene)みたいな会話"
-        } else if let second = strongest.dropFirst().first {
-            title = "\(second.title)もある、\(first.scene)みたいな会話"
-        } else {
-            title = "\(first.scene)みたいな会話"
-        }
-        return Self(title: title, words: terms.map(\.term), tagCounts: tagCounts)
+        let words = terms.map(\.term)
+        guard let title = ConversationScenes.title(for: Set(strongest), words: words) else { return nil }
+        return Self(title: title, words: words, tagCounts: tagCounts)
     }
 }

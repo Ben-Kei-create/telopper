@@ -14,9 +14,11 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertNil(ConversationSummary.make(for: session("こんにちは。いい天気。")))
     }
 
-    func testDifferentWordsAndGenresWithSameTagsProduceSameShapeAndTitle() {
+    func testLeadingTagsSelectTheSameSceneFamilyAcrossGenres() {
         let science = ConversationSummary.make(for: session("発酵とうま味、カフェインの話。"))
-        XCTAssertEqual(science?.title, "研究室の雑談みたいな会話")
+        let researchTitles = ConversationScenes.scenesByAxis[[.expertise, .analysis], default: []]
+            .map { "\($0)みたいな会話" }
+        XCTAssertTrue(researchTitles.contains(science?.title ?? ""))
         XCTAssertEqual(Set(science?.words ?? []), ["発酵", "うま味", "カフェイン"])
         XCTAssertEqual(science?.fraction(for: .expertise), 1)
         XCTAssertEqual(science?.fraction(for: .relaxation), 1.0 / 3)
@@ -26,7 +28,8 @@ final class ConversationSummaryTests: XCTestCase {
             .init(term: "科学", conversationTags: [.expertise, .analysis], explanation: "", metadata: .init(category: .nature)),
             .init(term: "会議", conversationTags: [.expertise, .analysis], explanation: "", metadata: .init(category: .everyday))
         ])
-        XCTAssertEqual(ConversationSummary.make(for: session("科学と会議。"), catalog: catalog)?.title, science?.title)
+        let other = ConversationSummary.make(for: session("科学と会議。"), catalog: catalog)
+        XCTAssertTrue(researchTitles.contains(other?.title ?? ""))
     }
 
     func testTagsAndRepeatedAliasesDoNotInflateAxisShares() {
@@ -34,7 +37,7 @@ final class ConversationSummaryTests: XCTestCase {
         XCTAssertEqual(summary?.words.count, 2)
         XCTAssertEqual(summary?.tagCounts[.relaxation], 2)
         XCTAssertEqual(summary?.fraction(for: .curiosity), 0.5)
-        XCTAssertEqual(summary?.title, "ソファでくつろぐお茶会みたいな会話")
+        XCTAssertEqual(summary?.title, ConversationSummary.make(for: session("サウナで整う。"))?.title)
     }
 
     func testEachBuiltInWordHasMultipleDistinctConversationTags() {
@@ -44,6 +47,29 @@ final class ConversationSummaryTests: XCTestCase {
             XCTAssertGreaterThanOrEqual(tags.count, 2, word.term)
             XCTAssertEqual(Set(tags).count, tags.count, word.term)
         }
+    }
+
+    func testEachAxisPairHasFourDistinctScenesAndSingleAxesAlsoHaveVariety() {
+        let axes = ConversationAxis.allCases
+        let scenes = ConversationScenes.scenesByAxis
+        for (index, first) in axes.enumerated() {
+            XCTAssertEqual(scenes[[first]]?.count, 2)
+            for second in axes.dropFirst(index + 1) {
+                XCTAssertEqual(scenes[[first, second]]?.count, 4)
+            }
+        }
+        let allScenes = scenes.values.flatMap { $0 }
+        XCTAssertEqual(allScenes.count, 128)
+        XCTAssertEqual(Set(allScenes).count, allScenes.count)
+    }
+
+    func testSceneSelectionVariesWithinTheSamePairButStaysStableWhenWordsAreReordered() {
+        let axes: Set<ConversationAxis> = [.expertise, .analysis]
+        let words = ["発酵", "カフェイン", "うま味", "解像度", "ドーパミン", "テンポ", "機械学習"]
+        let variants = words.compactMap { ConversationScenes.title(for: axes, words: ["発酵", $0]) }
+        XCTAssertGreaterThan(Set(variants).count, 1)
+        XCTAssertEqual(ConversationScenes.title(for: axes, words: words),
+                       ConversationScenes.title(for: axes, words: Array(words.reversed())))
     }
 
     func testStaleTelopsNeverAddEvidenceAndOutputIsDeterministic() {
