@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-trend-001",
+  "producer": "Claude",
+  "scope": "流行語／新語・流行語大賞の年間大賞・トップ10・ノミネート語",
+  "candidates": [
+    {
+      "entry": {
+        "term": "3密",
+        "explanation": "密閉・密集・密接を避けるよう呼びかけた言葉。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["trending", "newWord"],
+          "era": "reiwa",
+          "reading": "さんみつ",
+          "sources": ["https://www.nippon.com/ja/articles/-/2649"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.nippon.com/ja/articles/-/2649",
+            "supports": "2020年新語・流行語大賞の年間大賞。密集場所・密閉空間・密接場面を避ける注意喚起のための新語と説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["3密を避けて少人数で集まろう。", "会場は3密にならないよう席を空けた。"],
+        "negativeExamples": ["密教の教えを学ぶ講座に参加した。", "三密という仏教用語を調べた。"],
+        "notes": "別名に「三密」は入れない（仏教用語と衝突）。一次資料（自由国民社）は未確認で、nippon.comの記事に基づく。"
+      }
+    },
+    {
+      "entry": {
+        "term": "アマビエ",
+        "explanation": "疫病の終息を願って描かれた江戸時代の妖怪。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "あまびえ",
+          "sources": ["https://www.nippon.com/ja/articles/-/2649"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.nippon.com/ja/articles/-/2649",
+            "supports": "2020年新語・流行語大賞トップ10。江戸時代に姿を描き残して疫病の終息を願ったとされる妖怪で、関連グッズや厚生労働省の啓発アイコンにもなった。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["アマビエのお守りを買ってみた。", "アマビエの絵が描かれた和菓子が人気だった。"],
+        "negativeExamples": ["アマゾンの川を船で下ってみたい。", "エビの天ぷらを食べに行こう。"],
+        "notes": "否定例は部分的に似た語での誤反応確認用。見出し語を含む長い語は想定していない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ソロキャンプ",
+        "explanation": "ひとりで自由に自然の中で過ごすキャンプ。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "そろきゃんぷ",
+          "sources": ["https://www.nippon.com/ja/articles/-/2649"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.nippon.com/ja/articles/-/2649",
+            "supports": "2020年新語・流行語大賞トップ10。ひとりならではの自由さや自然との一体感を大切にするキャンプで、3密を気にせずに済む点でも注目されたと説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["週末はソロキャンプで焚き火をしてくる。", "ソロキャンプ用の小さなテントを買った。"],
+        "negativeExamples": ["ギターのソロでキャンプの話をした。", "家族でキャンプ場へ行く予定だ。"],
+        "notes": "「キャンプ」単独とは区別するため、否定例に複数人のキャンプを入れた。"
+      }
+    },
+    {
+      "entry": {
+        "term": "りくりゅう",
+        "explanation": "フィギュアのペア、三浦璃来・木原龍一組の愛称。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "りくりゅう",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年（2026年12月1日発表）の新語・流行語大賞で年間大賞。三浦璃来・木原龍一ペアの愛称で、2026年2月のミラノ・コルティナ冬季五輪の金メダルが背景。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["りくりゅうの演技に鳥肌が立った。", "りくりゅうの金メダルをみんなで見届けた。"],
+        "negativeExamples": ["りくの話をしていたら龍くんが来た。", "このリクリュックは軽くて使いやすい。"],
+        "notes": "公的な競技実績に基づく愛称のみ。個人の私生活は含めない。報道記事に基づき、一次資料は未確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "青切符",
+        "explanation": "自転車にも交通反則通告制度を適用すること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "あおきっぷ",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート30語の1つ。意味・背景は「自転車への交通反則通告制度の適用」と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["自転車にも青切符が使われるようになる。", "青切符の対象になる違反を調べておこう。"],
+        "negativeExamples": ["青い切符を握りしめて改札に向かった。", "この青切符売り場は混んでいる。"],
+        "notes": "意味の裏付けはノミネート語一覧の簡潔な記載のみ。制度の詳細や施行時期は警察庁等の一次資料で要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "警戒レベル5",
+        "explanation": "防災気象情報で最も高い警戒の段階。",
+        "aliases": ["警戒レベル５"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical", "trending"],
+          "era": "reiwa",
+          "reading": "けいかいれべるご",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は「防災気象情報における最高警戒レベル」と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["警戒レベル5は命を守る行動をとる段階だ。", "ニュースで警戒レベル5という言葉を聞いた。"],
+        "negativeExamples": ["警戒レベル4の情報が出ている。", "警戒レベル3から確認しておこう。"],
+        "notes": "気象庁・内閣府の一次資料は未確認。防災情報のため、公開前に一次資料で再照合を推奨。"
+      }
+    },
+    {
+      "entry": {
+        "term": "声の権利",
+        "explanation": "AIに自分の声を使われることをめぐる権利の問題。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["newWord", "trending"],
+          "era": "reiwa",
+          "reading": "こえのけんり",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は「生成AIによる音声利用をめぐる権利問題」と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["声の権利をどう守るかが議論されている。", "声の権利という言葉を初めて聞いた。"],
+        "negativeExamples": ["大きな声の権利者が前に出た。", "声の大きさについて話し合った。"],
+        "notes": "法的な位置づけは断定していない。法律上の扱いは別途専門資料で要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "スクイーズ",
+        "explanation": "握るとへこむ柔らかい感触を楽しむ玩具。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "すくいーず",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は「柔らかい感触を楽しむ玩具」と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["スクイーズをにぎにぎして気分転換した。", "新しいスクイーズを集めるのが趣味だ。"],
+        "negativeExamples": ["レモンをスクイーズして果汁を絞った。", "野球でスクイズが決まった。"],
+        "notes": "英語のsqueeze（絞る）や野球のスクイズとの混同に注意。「握るとへこむ」の部分は出典記載の範囲を超える補足なので、レビューで確認してほしい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "だけ弁当",
+        "explanation": "おかずを一品に絞って作るお弁当。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["newWord", "trending"],
+          "era": "reiwa",
+          "reading": "だけべんとう",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": "kitchen",
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は、おかずを1種類に絞った弁当と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日は鶏肉だけ弁当にして手間を省いた。", "だけ弁当なら朝の準備が楽になる。"],
+        "negativeExamples": ["それだけ弁当の中身が多いということだ。", "これだけ弁当を作るのは大変だ。"],
+        "notes": "否定例の「それだけ弁当」「これだけ弁当」は文字列として見出し語を含む誤反応の確認用。必要なら excludedSuffixes は付けず、アプリ側の照合方針で判断してほしい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "NISA貧乏",
+        "explanation": "投資に回しすぎて日々のお金が足りなくなること。",
+        "aliases": ["ＮＩＳＡ貧乏"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["newWord", "trending"],
+          "era": "reiwa",
+          "reading": "にーさびんぼう",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["analysis", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は、投資を優先して生活費が不足する状態と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["NISA貧乏にならないよう家計を見直した。", "友人がNISA貧乏気味だと笑っていた。"],
+        "negativeExamples": ["NISAの口座を開く手続きをした。", "貧乏ゆすりが止まらない。"],
+        "notes": "投資の助言ではなく、言葉の説明のみ。一般論として言葉の意味を述べるにとどめている。"
+      }
+    },
+    {
+      "entry": {
+        "term": "パンチくん",
+        "explanation": "市川市動植物園で話題になったニホンザルの愛称。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "ぱんちくん",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は「市川市動植物園のニホンザル」と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["パンチくんの動画をよく見ている。", "パンチくんに会いに動物園へ行きたい。"],
+        "negativeExamples": ["パンチ力のある選手が登場した。", "パンチを繰り出す練習をした。"],
+        "notes": "動物の愛称で、個人情報には当たらない。経緯の詳細は園の公式情報で要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ピックルボール",
+        "explanation": "米国で生まれた、ラケットで打ち合う競技。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["trending"],
+          "era": "reiwa",
+          "reading": "ぴっくるぼーる",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。アメリカ発祥のラケットスポーツと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["週末にピックルボールを体験してきた。", "ピックルボールのコートが近所にできた。"],
+        "negativeExamples": ["ピクルスをボールに入れて混ぜた。", "テニスのラケットを新調した。"],
+        "notes": "競技の詳細ルールは競技団体の一次資料で要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "フィジカルAI",
+        "explanation": "現実の空間を認識して動くAIのこと。",
+        "aliases": ["フィジカルＡＩ"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical", "trending"],
+          "era": "reiwa",
+          "reading": "ふぃじかるえーあい",
+          "sources": ["https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.goal.com/jp/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/shingo-ryukogo-taisho-sresults-2026/blt2c99eaab91dd04e8",
+            "supports": "2026年新語・流行語大賞のノミネート語。意味・背景は、現実空間を認識して行動するAIと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["フィジカルAIでロボットが現場作業を学ぶ。", "フィジカルAIの進歩が話題になっている。"],
+        "negativeExamples": ["フィジカルが強い選手がいる。", "生成AIで文章を作ってみた。"],
+        "notes": "既存の「生成AI」とは別語。定義の揺れがありうるため、技術団体等の一次資料での再確認を推奨。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "言語化", "reason": "2026年トップ10に入ったことはGoal.comで確認したが、語義を裏付ける資料は未開封。"},
+    {"term": "酷暑日", "reason": "2026年トップ10に入ったことは確認したが、定義の出典（気象庁等）は未開封。"},
+    {"term": "AI暴走", "reason": "2026年トップ10に入ったことは確認したが、語義を裏付ける資料は未開封。"},
+    {"term": "ナフサ", "reason": "2026年トップ10に入ったことは確認したが、語義の出典は未開封。"},
+    {"term": "ボンボンドロップシール", "reason": "2026年トップ10に入ったことは確認したが、商品名・語義の出典は未開封。"},
+    {"term": "ちいかわ（現象）", "reason": "2026年トップ10に入ったことは確認したが、作品名のため語義の出典を未確認。"},
+    {"term": "ギルティ", "reason": "「有罪」の意味と「背徳感を楽しむ」意味が分かれ、会話から判別できないため保留。"},
+    {"term": "setlog", "reason": "Goal.comの一覧にSNSとあるだけで、サービスか投稿形式かを確認できていない。"},
+    {"term": "データセンター", "reason": "2026年ノミネート語だが、一般技術語として一次資料での語義確認が未了。"},
+    {"term": "インスタ映え", "reason": "2017年の年間大賞はOricon記事で確認したが、語義を裏付ける資料は未開封。"},
+    {"term": "神ってる", "reason": "2016年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "爆買い", "reason": "2015年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "そだねー", "reason": "2018年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "ONE TEAM", "reason": "2019年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "アラフォー", "reason": "2008年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "イナバウアー", "reason": "2006年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "想定内（外）", "reason": "2005年の年間大賞は確認したが、語義の出典は未開封。"},
+    {"term": "品格", "reason": "2006年の年間大賞は確認したが、語義の出典は未開封。"}
+  ]
+}

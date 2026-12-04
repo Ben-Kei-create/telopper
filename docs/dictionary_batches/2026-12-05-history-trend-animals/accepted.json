@@ -1,0 +1,1673 @@
+{
+  "reviewedAt": "2026-12-05",
+  "entries": [
+    {
+      "term": "大化の改新",
+      "explanation": "七世紀に天皇中心の国づくりを目指して進められた政治改革。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "たいかのかいしん",
+        "sources": [
+          "https://www.pref.nara.jp/secure/40153/bessi2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "乙巳の変",
+      "explanation": "645年に蘇我氏の政権が倒れた、古代日本の政変。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "いっしのへん",
+        "sources": [
+          "https://www.pref.nara.jp/secure/40153/bessi2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "白村江の戦い",
+      "explanation": "663年、朝鮮半島で唐・新羅連合軍と戦った戦争。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "はくすきのえのたたかい",
+        "sources": [
+          "https://www.pref.nara.jp/secure/40153/bessi2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "大宝律令",
+      "explanation": "701年にまとめられた、国の制度などを定める律令の法典。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "たいほうりつりょう",
+        "sources": [
+          "https://www-2.kkr.mlit.go.jp/asuka/initiatives-heijo/history.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "公地公民",
+      "explanation": "土地と人民は国のものとし、私有を認めない古代の原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "こうちこうみん",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_306.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "墾田永年私財法",
+      "explanation": "新しく開墾した土地の永久私有を認めた、743年の法律。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "こんでんえいねんしざいほう",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_306.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "防人",
+      "explanation": "古代に東国の農民が徴兵され、九州北部の警備に当たった兵。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "さきもり",
+        "sources": [
+          "https://shoryobu.kunaicho.go.jp/Publication/PDF/000/kiyo050a001.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "平城京",
+      "explanation": "710年に都が移された、奈良の地に築かれた古代の都。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "へいじょうきょう",
+        "sources": [
+          "https://www-2.kkr.mlit.go.jp/asuka/initiatives-heijo/history.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "国風文化",
+      "explanation": "仮名文学など、日本風に発展した平安時代中期の文化。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "こくふうぶんか",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_305.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "院政",
+      "explanation": "上皇が政治の実権を握った政治のしくみ。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "いんせい",
+        "sources": [
+          "https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "白河上皇の院政",
+        "院政を始めた白河",
+        "院政を始めたのは白河",
+        "院政の時代",
+        "上皇による院政"
+      ]
+    },
+    {
+      "term": "保元の乱",
+      "explanation": "上皇と天皇の対立や藤原氏の内紛で、武士も加わった争い。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "ほうげんのらん",
+        "sources": [
+          "https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "鎌倉幕府",
+      "explanation": "源頼朝が鎌倉に開いた、初の武家政権。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "かまくらばくふ",
+        "sources": [
+          "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3",
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "守護",
+      "explanation": "鎌倉幕府が国ごとに置き、軍事や警察を担当させた役職。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "しゅご",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_402.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "大名",
+        "請",
+        "霊"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "守護と地頭",
+        "地頭と守護",
+        "鎌倉幕府の守護",
+        "鎌倉時代の守護",
+        "守護の役職",
+        "守護の役割は軍事"
+      ]
+    },
+    {
+      "term": "地頭",
+      "explanation": "荘園や公領に置かれ、年貢の取り立てなどを担った役職。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "じとう",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_402.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "守護と地頭",
+        "地頭と守護",
+        "荘園の地頭",
+        "地頭は荘園",
+        "鎌倉時代の地頭",
+        "鎌倉幕府の地頭",
+        "地頭の年貢"
+      ]
+    },
+    {
+      "term": "征夷大将軍",
+      "explanation": "朝廷が任じる官職で、鎌倉時代以降は武家政権の首長の称号。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "せいいたいしょうぐん",
+        "sources": [
+          "https://www.archives.go.jp/exhibition/digital/ieyasu/history.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "御恩と奉公",
+      "explanation": "将軍が御家人に土地を保証し、御家人が軍役で応える関係。",
+      "aliases": [
+        "ご恩と奉公"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "ごおんとほうこう",
+        "sources": [
+          "https://www.gakugeikan.ed.jp/up_load_files/news_1/1772_file.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "承久の乱",
+      "explanation": "後鳥羽上皇が鎌倉幕府を倒そうとして敗れた戦い。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "じょうきゅうのらん",
+        "sources": [
+          "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf",
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "六波羅探題",
+      "explanation": "承久の乱後、京都で朝廷の監視や西国統治を担った機関。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "ろくはらたんだい",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_502.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "執権政治",
+      "explanation": "北条氏が代々執権の職を握り、幕府の実権を持った政治。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "しっけんせいじ",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "御成敗式目",
+      "explanation": "1232年に北条泰時のもとで制定された、武士のための法。",
+      "aliases": [
+        "貞永式目"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "ごせいばいしきもく",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_502.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "蒙古襲来",
+      "explanation": "モンゴル帝国の元が二度にわたり日本に攻め寄せた出来事。",
+      "aliases": [
+        "元寇"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "もうこしゅうらい",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf",
+          "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "石築地",
+      "explanation": "元軍の再来に備え、博多湾沿いに築かれた防壁。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "いしついじ",
+        "sources": [
+          "https://www.city.fukuoka.lg.jp/keizai/ds-suishin/life/genkoborui_hakozaki.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "鎌倉文化",
+      "explanation": "武士の気風を映す、写実的で力強い鎌倉時代の文化。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "かまくらぶんか",
+        "sources": [
+          "https://www.meihaku.jp/japanese-history-category/period-kamakura/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "南北朝時代",
+      "explanation": "京都の北朝と吉野の南朝が対立した時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "なんぼくちょうじだい",
+        "sources": [
+          "https://ichigo-drill.jp/wp-content/uploads/2026/05/f3bc79c8b0271a28c42494cf8d556f48-16.pdf",
+          "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "観応の擾乱",
+      "explanation": "足利尊氏の執事と弟の対立から起きた、幕府内の内乱。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "かんのうのじょうらん",
+        "sources": [
+          "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "守護大名",
+      "explanation": "守護が権限を広げ、力をつけた室町時代の有力な大名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "しゅごだいみょう",
+        "sources": [
+          "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf",
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "半済令",
+      "explanation": "軍費のため、守護が荘園などの年貢の半分を取れるとした法令。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "はんぜいれい",
+        "sources": [
+          "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "守護請",
+      "explanation": "荘園領主が年貢の徴収を守護に任せる仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "しゅごうけ",
+        "sources": [
+          "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "勘合貿易",
+      "explanation": "明の発行した勘合という証明書を使って行った日明貿易。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "medieval",
+        "reading": "かんごうぼうえき",
+        "sources": [
+          "https://www.kyohaku.go.jp/jp/learn/home/dictio/shoseki/nichimin/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "応仁の乱",
+      "explanation": "将軍家の跡継ぎ問題などから京都で11年続いた大乱。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "おうにんのらん",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "下剋上",
+      "explanation": "下の位の者が実力で上の者を倒し、権力を得ること。",
+      "aliases": [
+        "下克上"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "げこくじょう",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis",
+        "humor"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "戦国時代",
+      "explanation": "各地の大名が領国を支配し、勢力を争った日本の時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "せんごくじだい",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "戦国大名",
+      "explanation": "自らの力で領国を支配した、戦国時代の大名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "せんごくだいみょう",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "安土桃山時代",
+      "explanation": "信長や秀吉による天下統一が進んだ、日本の歴史上の時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "あづちももやまじだい",
+        "sources": [
+          "https://www.maff.go.jp/tohoku/nouson/seibi/rekisi/nenpyo03.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "関ヶ原の戦い",
+      "explanation": "1600年、徳川家康が石田三成らと争って勝った戦い。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "せきがはらのたたかい",
+        "sources": [
+          "https://www.gakugeikan.ed.jp/up_load_files/news_1/1772_file.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "江戸幕府",
+      "explanation": "1603年に徳川家康が征夷大将軍となって開いた武家政権。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "えどばくふ",
+        "sources": [
+          "https://www.archives.go.jp/exhibition/digital/shogunnoarchives/momijiyama.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "譜代大名",
+      "explanation": "関ヶ原の戦い以前から徳川氏に従っていた大名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "ふだいだいみょう",
+        "sources": [
+          "https://www.gakugeikan.ed.jp/up_load_files/news_1/1772_file.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "外様大名",
+      "explanation": "関ヶ原の戦い前後から徳川氏に従った大名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "とざまだいみょう",
+        "sources": [
+          "https://www.gakugeikan.ed.jp/up_load_files/news_1/1772_file.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "参勤交代",
+      "explanation": "大名が領地と江戸を行き来し、将軍に仕える江戸幕府の制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "さんきんこうたい",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc16/iga/etc/kinsei/nigiwai.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "享保の改革",
+      "explanation": "8代将軍徳川吉宗が質素倹約などで進めた幕政改革。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "きょうほうのかいかく",
+        "sources": [
+          "https://www.ir.nihon-u.ac.jp/pdf/research/publication/02_41_01.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "田沼時代",
+      "explanation": "18世紀後半、田沼意次らが幕政で力を持った時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "たぬまじだい",
+        "sources": [
+          "https://www.ir.nihon-u.ac.jp/pdf/research/publication/02_41_01.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "日米修好通商条約",
+      "explanation": "開国後に結ばれた、内容が不平等とされる日米間の通商条約。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "にちべいしゅうこうつうしょうじょうやく",
+        "sources": [
+          "https://www.mofa.go.jp/mofaj/annai/honsho/shiryo/akebono/09.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "自由民権運動",
+      "explanation": "藩閥政府への不満から広まり、国会開設につながった運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "meijiTaisho",
+        "reading": "じゆうみんけんうんどう",
+        "sources": [
+          "https://www.archives.go.jp/exhibition/digital/modean_state/contents/establish-diet/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "文明開化",
+      "explanation": "明治初期、欧米の文化が入り生活や社会が変わったこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "ぶんめいかいか",
+        "sources": [
+          "https://www.metro.ed.jp/adachishinden-h/l_pdf/7%20%E6%97%A5%E6%9C%AC%E5%8F%B2%EF%BC%A1.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "藩閥政治",
+      "explanation": "薩摩・長州などの出身者が政権の中心を占めた政治。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "meijiTaisho",
+        "reading": "はんばつせいじ",
+        "sources": [
+          "https://www.archives.go.jp/exhibition/digital/2007_01/kiyotaka_kuroda/archive05_01.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "大正デモクラシー",
+      "explanation": "大正期に広がった、民主化を求める政治・社会運動の高まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "meijiTaisho",
+        "reading": "たいしょうでもくらしー",
+        "sources": [
+          "https://www.ndl.go.jp/kaleido/entry/10/1.html",
+          "https://spaceshipearth.jp/taisho-era/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "米騒動",
+      "explanation": "1918年、米価の急騰を背景に全国へ広がった騒動。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "meijiTaisho",
+        "reading": "こめそうどう",
+        "sources": [
+          "https://www.ndl.go.jp/kaleido/entry/10/1.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "関東大震災",
+      "explanation": "1923年9月、関東地方に大きな被害をもたらした地震。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "かんとうだいしんさい",
+        "sources": [
+          "https://www.ndl.go.jp/kaleido/entry/10/1.html",
+          "https://spaceshipearth.jp/taisho-era/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "普通選挙",
+      "explanation": "財産や納税額を選挙権の条件にしない選挙制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふつうせんきょ",
+        "sources": [
+          "https://www.shugiin.go.jp/internet/itdb_kenpou.nsf/html/kenpou/shukenshi092.pdf/$File/shukenshi092.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "一揆",
+      "explanation": "人々が目的のために集まる集団や、集団で行う行動のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いっき",
+        "sources": [
+          "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_805.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "3密",
+      "explanation": "密閉・密集・密接という、感染対策で使われる三つの密。",
+      "aliases": [
+        "３密"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "trending",
+          "newWord"
+        ],
+        "era": "reiwa",
+        "reading": "さんみつ",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/houdou_kouhou/kouhou_shuppan/magazine/202012_00005.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "アマビエ",
+      "explanation": "江戸時代の瓦版に描かれた、疫病の流行を予言する妖怪。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "あまびえ",
+        "sources": [
+          "https://www.kulib.kyoto-u.ac.jp/mainlib/exhibition/exh2022"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "りくりゅう",
+      "explanation": "フィギュアのペア、三浦璃来・木原龍一組の愛称。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "りくりゅう",
+        "sources": [
+          "https://www.joc.or.jp/article/milano_cortina2026/miura_kihara.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "警戒レベル5",
+      "explanation": "災害が発生・切迫し、命の危険がある段階を示す避難情報。",
+      "aliases": [
+        "警戒レベル５"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "けいかいれべるご",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "スクイーズ",
+      "explanation": "握るとへこむ柔らかい感触を楽しむ玩具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すくいーず",
+        "sources": [
+          "https://i-bloom.shop/pages/about-us"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "スクイーズを握",
+        "スクイーズをにぎ",
+        "スクイーズの玩具",
+        "スクイーズのおもちゃ",
+        "スクイーズを集め",
+        "スクイーズを買"
+      ]
+    },
+    {
+      "term": "だけ弁当",
+      "explanation": "おかず一種類の、ローソンストア100の弁当シリーズ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "newWord",
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "だけべんとう",
+        "sources": [
+          "https://store100.lawson.co.jp/sp/special/campaign/2023/dakebentou/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "excludedPrefixes": [
+        "それ",
+        "これ",
+        "どれ"
+      ]
+    },
+    {
+      "term": "パンチくん",
+      "explanation": "市川市動植物園で話題になったニホンザルの愛称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "ぱんちくん",
+        "sources": [
+          "https://www.city.ichikawa.lg.jp/uploaded/attachment/43457.pdf"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ピックルボール",
+      "explanation": "専用のパドルで穴あきの樹脂製ボールを打ち合う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴっくるぼーる",
+        "sources": [
+          "https://japanpickleball.org/pickleball/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "フィジカルAI",
+      "explanation": "ロボットなどを通じ、現実の物理的な環境で行動するAI。",
+      "aliases": [
+        "フィジカルＡＩ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃじかるえーあい",
+        "sources": [
+          "https://www.nvidia.com/ja-jp/glossary/generative-physical-ai/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "カモノハシ",
+      "explanation": "卵を産む、数少ない哺乳類の仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かものはし",
+        "sources": [
+          "https://www2.sci.hokudai.ac.jp/article/10520"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "ハリモグラ",
+      "explanation": "カモノハシと並ぶ、卵を産む哺乳類の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はりもぐら",
+        "sources": [
+          "https://www2.sci.hokudai.ac.jp/article/10520"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "冬眠",
+      "explanation": "冬に代謝や体温を下げ、活動を抑えて過ごす動物のしくみ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうみん",
+        "sources": [
+          "https://www.nips.ac.jp/thermalbio/handbook/2-18v2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "擬態",
+      "explanation": "生き物が周囲や他の生物に姿を似せること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎたい",
+        "sources": [
+          "https://eic.or.jp/ecoterm/?act=view&serial=603"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "語"
+      ]
+    },
+    {
+      "term": "托卵",
+      "explanation": "他の鳥の巣に卵を産み、育てさせる習性。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たくらん",
+        "sources": [
+          "https://www.furanotourism.com/jp/bigkey/seasons/animals/no08.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "鳥の托卵",
+        "カッコウの托卵",
+        "カッコウは托卵",
+        "托卵する鳥",
+        "托卵されたオオヨシキリ"
+      ]
+    },
+    {
+      "term": "イリオモテヤマネコ",
+      "explanation": "西表島だけにすむ、国の特別天然記念物のヤマネコ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いりおもてやまねこ",
+        "sources": [
+          "https://www.env.go.jp/nature/kisho/hogozoushoku/iriomoteyamaneko.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": []
+    },
+    {
+      "term": "トキ",
+      "explanation": "白い体に淡い桃色の翼をもち、佐渡で野生復帰が進められる鳥。",
+      "aliases": [
+        "朱鷺"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とき",
+        "sources": [
+          "https://www.env.go.jp/content/900491938.pdf",
+          "https://www.env.go.jp/nature/kisho/hogozoushoku/toki.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "メ",
+        "オ",
+        "ワ",
+        "メッセ"
+      ]
+    },
+    {
+      "term": "ナマケモノ",
+      "explanation": "中南米の森林で、木にぶら下がりゆっくり動く哺乳類。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なまけもの",
+        "sources": [
+          "https://www.tokyo-zoo.net/ueno/blog/11147/index.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "humor"
+      ],
+      "settingTag": null,
+      "periodTag": null,
+      "excludedSuffixes": [
+        "倶楽部"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "動物園のナマケモノ",
+        "動物園でナマケモノ",
+        "ナマケモノの生態",
+        "ナマケモノは哺乳類",
+        "ナマケモノの赤ちゃん",
+        "ナマケモノを見"
+      ]
+    }
+  ],
+  "receipts": [
+    {
+      "file": "received-01.json",
+      "sha256": "7246c68fb966823080af60b0031cf8248d337e20a08fb17789c02a4ea481a354",
+      "batchId": "claude-history-001",
+      "candidateCount": 50
+    },
+    {
+      "file": "received-02.json",
+      "sha256": "1986897ca86520238237ad283809c1774374fd8a3a182b9807df9a43284f5713",
+      "batchId": "claude-trend-001",
+      "candidateCount": 13
+    },
+    {
+      "file": "received-03.json",
+      "sha256": "89e7a0187bf092fa2c4092e6e27bd27f5945d202294aef2852b0dff2d8581902",
+      "batchId": "claude-animals-001",
+      "candidateCount": 8
+    }
+  ],
+  "duplicates": [
+    "ソロキャンプ"
+  ],
+  "held": [
+    {
+      "term": "青切符",
+      "reason": "交通違反に関する語のため、犯罪関連語を扱わない編集方針に従い保留。"
+    },
+    {
+      "term": "声の権利",
+      "reason": "単独の法的権利として誤解を招かない定義と一次資料が未確認。"
+    },
+    {
+      "term": "NISA貧乏",
+      "reason": "提示された流行語記事以外に、意味を裏付ける十分な出典が未確認。"
+    }
+  ]
+}

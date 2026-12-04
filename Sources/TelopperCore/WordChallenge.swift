@@ -13,7 +13,7 @@ public struct WordChallenge: Sendable {
     /// Callers can shuffle the published catalog before starting; known terms are a start snapshot.
     public init(terms: [GlossaryTerm], knownTerms: Set<String>) {
         var seen: Set<String> = []
-        targets = Array(terms.filter { !knownTerms.contains($0.id) && seen.insert($0.id).inserted }.prefix(Self.maximumWords))
+        targets = Array(terms.filter { $0.requiresContext != true && !knownTerms.contains($0.id) && seen.insert($0.id).inserted }.prefix(Self.maximumWords))
         catalog = GlossaryCatalog(terms: targets)
     }
 

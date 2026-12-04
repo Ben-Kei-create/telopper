@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-04",
-  "count": 302,
+  "asOf": "2026-12-05",
+  "count": 369,
   "terms": [
     {
       "term": "サウナ",
@@ -1353,6 +1353,343 @@
         "はしをわたり",
         "はしを渡り"
       ]
+    },
+    {
+      "term": "大化の改新",
+      "aliases": []
+    },
+    {
+      "term": "乙巳の変",
+      "aliases": []
+    },
+    {
+      "term": "白村江の戦い",
+      "aliases": []
+    },
+    {
+      "term": "大宝律令",
+      "aliases": []
+    },
+    {
+      "term": "公地公民",
+      "aliases": []
+    },
+    {
+      "term": "墾田永年私財法",
+      "aliases": []
+    },
+    {
+      "term": "防人",
+      "aliases": []
+    },
+    {
+      "term": "平城京",
+      "aliases": []
+    },
+    {
+      "term": "国風文化",
+      "aliases": []
+    },
+    {
+      "term": "院政",
+      "aliases": [],
+      "contextPhrases": [
+        "白河上皇の院政",
+        "院政を始めた白河",
+        "院政を始めたのは白河",
+        "院政の時代",
+        "上皇による院政"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "保元の乱",
+      "aliases": []
+    },
+    {
+      "term": "鎌倉幕府",
+      "aliases": []
+    },
+    {
+      "term": "守護",
+      "aliases": [],
+      "contextPhrases": [
+        "守護と地頭",
+        "地頭と守護",
+        "鎌倉幕府の守護",
+        "鎌倉時代の守護",
+        "守護の役職",
+        "守護の役割は軍事"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "地頭",
+      "aliases": [],
+      "contextPhrases": [
+        "守護と地頭",
+        "地頭と守護",
+        "荘園の地頭",
+        "地頭は荘園",
+        "鎌倉時代の地頭",
+        "鎌倉幕府の地頭",
+        "地頭の年貢"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "征夷大将軍",
+      "aliases": []
+    },
+    {
+      "term": "御恩と奉公",
+      "aliases": [
+        "ご恩と奉公"
+      ]
+    },
+    {
+      "term": "承久の乱",
+      "aliases": []
+    },
+    {
+      "term": "六波羅探題",
+      "aliases": []
+    },
+    {
+      "term": "執権政治",
+      "aliases": []
+    },
+    {
+      "term": "御成敗式目",
+      "aliases": [
+        "貞永式目"
+      ]
+    },
+    {
+      "term": "蒙古襲来",
+      "aliases": [
+        "元寇"
+      ]
+    },
+    {
+      "term": "石築地",
+      "aliases": []
+    },
+    {
+      "term": "鎌倉文化",
+      "aliases": []
+    },
+    {
+      "term": "南北朝時代",
+      "aliases": []
+    },
+    {
+      "term": "観応の擾乱",
+      "aliases": []
+    },
+    {
+      "term": "守護大名",
+      "aliases": []
+    },
+    {
+      "term": "半済令",
+      "aliases": []
+    },
+    {
+      "term": "守護請",
+      "aliases": []
+    },
+    {
+      "term": "勘合貿易",
+      "aliases": []
+    },
+    {
+      "term": "応仁の乱",
+      "aliases": []
+    },
+    {
+      "term": "下剋上",
+      "aliases": [
+        "下克上"
+      ]
+    },
+    {
+      "term": "戦国時代",
+      "aliases": []
+    },
+    {
+      "term": "戦国大名",
+      "aliases": []
+    },
+    {
+      "term": "安土桃山時代",
+      "aliases": []
+    },
+    {
+      "term": "関ヶ原の戦い",
+      "aliases": []
+    },
+    {
+      "term": "江戸幕府",
+      "aliases": []
+    },
+    {
+      "term": "譜代大名",
+      "aliases": []
+    },
+    {
+      "term": "外様大名",
+      "aliases": []
+    },
+    {
+      "term": "参勤交代",
+      "aliases": []
+    },
+    {
+      "term": "享保の改革",
+      "aliases": []
+    },
+    {
+      "term": "田沼時代",
+      "aliases": []
+    },
+    {
+      "term": "日米修好通商条約",
+      "aliases": []
+    },
+    {
+      "term": "自由民権運動",
+      "aliases": []
+    },
+    {
+      "term": "文明開化",
+      "aliases": []
+    },
+    {
+      "term": "藩閥政治",
+      "aliases": []
+    },
+    {
+      "term": "大正デモクラシー",
+      "aliases": []
+    },
+    {
+      "term": "米騒動",
+      "aliases": []
+    },
+    {
+      "term": "関東大震災",
+      "aliases": []
+    },
+    {
+      "term": "普通選挙",
+      "aliases": []
+    },
+    {
+      "term": "一揆",
+      "aliases": []
+    },
+    {
+      "term": "3密",
+      "aliases": [
+        "３密"
+      ]
+    },
+    {
+      "term": "アマビエ",
+      "aliases": []
+    },
+    {
+      "term": "りくりゅう",
+      "aliases": []
+    },
+    {
+      "term": "警戒レベル5",
+      "aliases": [
+        "警戒レベル５"
+      ]
+    },
+    {
+      "term": "スクイーズ",
+      "aliases": [],
+      "contextPhrases": [
+        "スクイーズを握",
+        "スクイーズをにぎ",
+        "スクイーズの玩具",
+        "スクイーズのおもちゃ",
+        "スクイーズを集め",
+        "スクイーズを買"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "だけ弁当",
+      "aliases": []
+    },
+    {
+      "term": "パンチくん",
+      "aliases": []
+    },
+    {
+      "term": "ピックルボール",
+      "aliases": []
+    },
+    {
+      "term": "フィジカルAI",
+      "aliases": [
+        "フィジカルＡＩ"
+      ]
+    },
+    {
+      "term": "カモノハシ",
+      "aliases": []
+    },
+    {
+      "term": "ハリモグラ",
+      "aliases": []
+    },
+    {
+      "term": "冬眠",
+      "aliases": []
+    },
+    {
+      "term": "擬態",
+      "aliases": []
+    },
+    {
+      "term": "托卵",
+      "aliases": [],
+      "contextPhrases": [
+        "鳥の托卵",
+        "カッコウの托卵",
+        "カッコウは托卵",
+        "托卵する鳥",
+        "托卵されたオオヨシキリ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "イリオモテヤマネコ",
+      "aliases": []
+    },
+    {
+      "term": "トキ",
+      "aliases": [
+        "朱鷺"
+      ]
+    },
+    {
+      "term": "ナマケモノ",
+      "aliases": [],
+      "contextPhrases": [
+        "動物園のナマケモノ",
+        "動物園でナマケモノ",
+        "ナマケモノの生態",
+        "ナマケモノは哺乳類",
+        "ナマケモノの赤ちゃん",
+        "ナマケモノを見"
+      ],
+      "requiresContext": true
     }
   ]
 }

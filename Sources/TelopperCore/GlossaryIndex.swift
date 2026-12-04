@@ -52,7 +52,8 @@ struct GlossaryIndex: Sendable {
             let suffixes = term.blockedSuffixes.map { Array(Self.normalized($0)) }
             let prefixes = term.blockedPrefixes.map { Array(Self.normalized($0)) }
             var seenSpellings: Set<String> = []
-            for rawSpelling in [term.term] + term.aliases + (term.contextPhrases ?? []) {
+            let spellings = (term.requiresContext == true ? [] : [term.term] + term.aliases) + (term.contextPhrases ?? [])
+            for rawSpelling in spellings {
                 let spelling = Self.normalized(rawSpelling)
                 guard !spelling.isEmpty, seenSpellings.insert(spelling).inserted else { continue }
                 var node = 0

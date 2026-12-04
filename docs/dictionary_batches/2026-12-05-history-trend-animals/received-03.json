@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-animals-001",
+  "producer": "Claude",
+  "scope": "動物に関することば／初級",
+  "candidates": [
+    {
+      "entry": {
+        "term": "カモノハシ",
+        "explanation": "卵を産む、数少ない哺乳類の仲間。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "かものはし",
+          "sources": [
+            "https://www2.sci.hokudai.ac.jp/article/10520"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www2.sci.hokudai.ac.jp/article/10520",
+            "supports": "北海道大学の記事。カモノハシとハリモグラが唯一の卵を産む哺乳類であると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "カモノハシって卵を産むんだって。",
+          "動物園でカモノハシを初めて見たよ。"
+        ],
+        "negativeExamples": [
+          "カモの話はまた別の日にしよう。",
+          "ハシを持つ手が震えてしまった。"
+        ],
+        "notes": "否定例は部分一致の確認用。見出し語を含む別の長い語は見つからなかった。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ハリモグラ",
+        "explanation": "カモノハシと並ぶ、卵を産む哺乳類の一種。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "はりもぐら",
+          "sources": [
+            "https://www2.sci.hokudai.ac.jp/article/10520"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www2.sci.hokudai.ac.jp/article/10520",
+            "supports": "北海道大学の記事。カモノハシとハリモグラが唯一の卵を産む哺乳類であると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "ハリモグラも卵を産むって知ってた？",
+          "ハリモグラとカモノハシは仲間なんだね。"
+        ],
+        "negativeExamples": [
+          "庭のモグラ対策を考えないといけない。",
+          "ハリのある声で歌い上げていたよ。"
+        ],
+        "notes": "「モグラ」単独の語は登録しない。ハリモグラはモグラの仲間ではない点は説明に含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "冬眠",
+        "explanation": "寒く食べ物が乏しい季節を、体温と代謝を下げて越す。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "とうみん",
+          "sources": [
+            "https://repository.dl.itc.u-tokyo.ac.jp/record/2005150/files/A37266_abstract.pdf",
+            "https://www.nips.ac.jp/thermalbio/handbook/2-18v2.pdf"
+          ]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://repository.dl.itc.u-tokyo.ac.jp/record/2005150/files/A37266_abstract.pdf",
+            "supports": "東京大学リポジトリの博士論文要旨。冬眠は食糧不足と気温低下の冬季を、体温・代謝率を著しく低下させて乗り越える生存戦略と記載。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.nips.ac.jp/thermalbio/handbook/2-18v2.pdf",
+            "supports": "理化学研究所の研究者による解説。冬眠は全身の酸素消費量が低下し、代謝が抑制されて体温が二次的に低下する現象と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "クマはなぜ冬眠できるのか調べてみた。",
+          "リスも冬眠するって初めて知ったよ。"
+        ],
+        "negativeExamples": [
+          "冬の朝は眠くて布団から出られない。",
+          "冬休みは毎日ゆっくり眠って過ごした。"
+        ],
+        "notes": "人が長く眠ることの比喩としても使われるが、解説は動物の意味に限定した。"
+      }
+    },
+    {
+      "entry": {
+        "term": "擬態",
+        "explanation": "生き物が周囲や他の生物に姿を似せること。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "ぎたい",
+          "sources": [
+            "https://eic.or.jp/ecoterm/?act=view&serial=603"
+          ]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["語"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://eic.or.jp/ecoterm/?act=view&serial=603",
+            "supports": "環境イノベーション情報機構の環境用語集。生物が他の動植物や周囲のものに似た色彩・形・姿勢をもつことと定義。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "ナナフシは枝に擬態しているんだよ。",
+          "あのカエルは葉っぱに擬態するらしい。"
+        ],
+        "negativeExamples": [
+          "擬態語と擬音語の違いを調べた。",
+          "擬態語が多い文章は読みやすいと思う。"
+        ],
+        "notes": "「擬態語」は別の意味なので excludedSuffixes に「語」を提案。「擬態する」などの正しい用例は除外されない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "托卵",
+        "explanation": "他の鳥の巣に卵を産み、育てさせる習性。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "たくらん",
+          "sources": [
+            "https://www.furanotourism.com/jp/bigkey/seasons/animals/no08.html"
+          ]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.furanotourism.com/jp/bigkey/seasons/animals/no08.html",
+            "supports": "富良野市の観光情報ページ。托卵性を、自分で巣を作らず他の鳥の巣に卵を産んでヒナを育てさせる寄生繁殖と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "カッコウは托卵をする鳥として有名だよ。",
+          "托卵されたオオヨシキリが必死に餌を運んでた。"
+        ],
+        "negativeExamples": [
+          "卵焼きの作り方を教えてもらった。",
+          "卵を割るのが苦手で、いつも失敗する。"
+        ],
+        "notes": "人間関係の比喩として俗に使われる場合がある。また保護現場で人が卵を入れ替える意味でも使われる（栃木市コウノトリの報道）。解説は鳥の習性に限定した。否定例は見出し語を含む長い語が見当たらなかったため、無関係な文にしている。"
+      }
+    },
+    {
+      "entry": {
+        "term": "イリオモテヤマネコ",
+        "explanation": "西表島だけにすむ、国の特別天然記念物のヤマネコ。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "いりおもてやまねこ",
+          "sources": [
+            "https://www.env.go.jp/nature/kisho/hogozoushoku/iriomoteyamaneko.html"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.env.go.jp/nature/kisho/hogozoushoku/iriomoteyamaneko.html",
+            "supports": "環境省の保護増殖事業ページ。沖縄県西表島のみに分布する固有種で、1977年（昭和52年）に特別天然記念物に指定と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "西表島ではイリオモテヤマネコの交通事故が問題らしい。",
+          "イリオモテヤマネコの数は約100頭と聞いたよ。"
+        ],
+        "negativeExamples": [
+          "ツシマヤマネコは長崎県の対馬にすんでいる。",
+          "飼いネコを病院に連れて行く予定だよ。"
+        ],
+        "notes": "「ヤマネコ」単独は別種（ツシマヤマネコ等）と混同するため別名に入れない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "トキ",
+        "explanation": "日本では一度野生絶滅し、佐渡で野生復帰が進む鳥。",
+        "aliases": ["朱鷺"],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "とき",
+          "sources": [
+            "https://www.env.go.jp/content/900491938.pdf",
+            "https://www.env.go.jp/nature/kisho/hogozoushoku/toki.html"
+          ]
+        },
+        "conversationTags": ["curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["メ", "オ", "ワ"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.env.go.jp/content/900491938.pdf",
+            "supports": "環境省のトキ保護増殖事業の概要。1981年に野生の最後の5羽を捕獲、2003年に日本産最後のキンが死亡、2008年から佐渡で放鳥を開始。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.env.go.jp/nature/kisho/hogozoushoku/toki.html",
+            "supports": "環境省のトキのページ。ペリカン目トキ科の鳥で、特別天然記念物、佐渡で野生復帰に取り組んでいると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "佐渡に行ってトキを見てきたんだ。",
+          "トキの野生復帰って、どこまで進んだのかな。"
+        ],
+        "negativeExamples": [
+          "あの映画にはトキメキを感じたよ。",
+          "トキワ荘の漫画家について調べている。"
+        ],
+        "notes": "カタカナ2文字で誤反応しやすい。トキメキ、トキオ、トキワなどを除外するため excludedSuffixes を提案。数字など広く使われる語尾は追加の検討が必要。別名「朱鷺」は新潟県・環境省資料で使用を確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ナマケモノ",
+        "explanation": "木の上で長く眠り、ゆっくり動く中南米の哺乳類。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "なまけもの",
+          "sources": [
+            "https://fields.canpan.info/data/organizations/116/116615/1166158731/files/xPXK5Wb1.pdf",
+            "https://report.iko-yo.net/articles/34725"
+          ]
+        },
+        "conversationTags": ["curiosity", "humor"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["倶楽部"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://fields.canpan.info/data/organizations/116/116615/1166158731/files/xPXK5Wb1.pdf",
+            "supports": "NPOの資料。中南米の熱帯雨林にすむ哺乳類で、木の枝にぶら下がって一生の大半を過ごし、動きはスローと記載。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://report.iko-yo.net/articles/34725",
+            "supports": "動物園紹介記事。フタユビナマケモノは1日18時間近く眠り、ほとんどの時間を木の上で過ごすといわれると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "ナマケモノは一日中ほとんど動かないらしい。",
+          "動物園でナマケモノを見て癒やされたよ。"
+        ],
+        "negativeExamples": [
+          "怠け者の弟に宿題を手伝わせた。",
+          "休日はなまけてのんびり過ごしたい。"
+        ],
+        "notes": "公的機関・大学の資料は確認できず、動物園の紹介記事とNPO資料による裏付けにとどまる。レビューで一次資料を探してほしい。人を指す比喩にも使われるが、解説は動物に限定した。「ナマケモノ倶楽部」は別の団体名なので excludedSuffixes に「倶楽部」を提案。"
+      }
+    }
+  ],
+  "unverified": [
+    { "term": "ジンベエザメ", "reason": "今回の作業で水族館・研究機関の資料を開いて確認できなかった。" },
+    { "term": "ミーアキャット", "reason": "今回の作業で資料を開いて確認できなかった。" },
+    { "term": "クラゲ", "reason": "今回の作業で資料を開いて確認できなかった。" },
+    { "term": "ダンゴムシ", "reason": "今回の作業で資料を開いて確認できなかった。" },
+    { "term": "ホタル", "reason": "今回の作業で資料を開いて確認できなかった。" },
+    { "term": "夜行性", "reason": "今回の作業で定義を示す資料を開いて確認できなかった。" },
+    { "term": "渡り鳥", "reason": "今回の作業で資料を開いて確認できなかった。" },
+    { "term": "変温動物", "reason": "今回の作業で資料を開いて確認できなかった。" },
+    { "term": "縄張り", "reason": "動物の意味と、人間関係の比喩としての意味に分かれる可能性があり、資料も未確認。" },
+    { "term": "反芻", "reason": "動物の意味と、考えを繰り返す意味に分かれる可能性があり、資料も未確認。" }
+  ]
+}

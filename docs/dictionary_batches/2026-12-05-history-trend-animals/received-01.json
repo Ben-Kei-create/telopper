@@ -1,0 +1,1396 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-history-001",
+  "producer": "Claude",
+  "scope": "歴史のことば／古代〜大正（日本史）",
+  "candidates": [
+    {
+      "entry": {
+        "term": "大化の改新",
+        "explanation": "645年に始まった、天皇中心の国づくりを目指す政治改革。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "たいかのかいしん",
+          "sources": ["https://www.pref.nara.jp/secure/40153/bessi2.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.pref.nara.jp/secure/40153/bessi2.pdf", "supports": "中大兄皇子・中臣鎌足らが天皇中心の国家体制を目指し、645年に蘇我入鹿を排除。年号を大化と定め政治改革に取り組んだ", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["大化の改新って教科書で習ったよね。", "大化の改新から律令国家づくりが始まったそうだ。"],
+        "negativeExamples": ["大化という元号は初めて聞いた。", "新しい改革案を会議に出そう。"],
+        "notes": "開始年は645年説と646年説がある。説明は645年に始まった一連の改革とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "乙巳の変",
+        "explanation": "645年に蘇我氏政権が倒れ、大化の改新の発端となった政変。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "いっしのへん",
+          "sources": ["https://www.pref.nara.jp/secure/40153/bessi3.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.pref.nara.jp/secure/40153/bessi3.pdf", "supports": "645年6月、飛鳥板蓋宮で蘇我入鹿が討たれ、翌日蝦夷も自害して蘇我体制が終わった事件を乙巳の変と呼ぶ", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["乙巳の変は645年の出来事だよ。", "乙巳の変のあと孝徳天皇が即位した。"],
+        "negativeExamples": ["今日は乙の日だね。", "巳年生まれの人が多いらしい。"],
+        "notes": "犯罪関連の語を避け、事件の説明は政変とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "白村江の戦い",
+        "explanation": "663年に朝鮮半島で唐・新羅連合軍と戦った、古代の対外戦争。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "はくすきのえのたたかい",
+          "sources": ["https://www.pref.nara.jp/secure/40153/bessi2.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.pref.nara.jp/secure/40153/bessi2.pdf", "supports": "663年、朝鮮半島の白村江で唐・新羅連合軍と戦った", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["白村江の戦いのあと防衛が強化された。", "白村江の戦いは入試によく出るよ。"],
+        "negativeExamples": ["この戦いは長引きそうだ。", "村の江戸っ子が集まった。"],
+        "notes": "勝敗は出典で確認した文言に含まれないため説明に入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "大宝律令",
+        "explanation": "701年に完成した、日本で初めての完全な法律とされるもの。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "たいほうりつりょう",
+          "sources": ["https://ja.wikibooks.org/wiki/%E5%8F%A4%E4%BB%A3%E5%9B%BD%E5%AE%B6%E3%81%AE%E5%BD%A2%E6%88%90"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E5%8F%A4%E4%BB%A3%E5%9B%BD%E5%AE%B6%E3%81%AE%E5%BD%A2%E6%88%90", "supports": "文武天皇の時代に日本初の完全な法律として大宝律令が701年に完成した。718年に養老律令が作られた", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["大宝律令で役所の仕組みが整ったんだって。", "大宝律令と養老律令の違いを調べた。"],
+        "negativeExamples": ["宝くじの当選番号を見た。", "大宝寺という寺に行った。"],
+        "notes": "ウィキブックスのため、レビュー時に一次資料での再確認が望ましい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "公地公民",
+        "explanation": "土地と人民は国のものとし、私有を認めない古代の原則。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "こうちこうみん",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_306.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_306.pdf", "supports": "土地や人民は国（公）のものとし、私有を認めないという律令制度の原則", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["公地公民の原則は次第に崩れたらしい。", "公地公民って土地は全部国のものってことだよね。"],
+        "negativeExamples": ["公民館で講座がある。", "公園の地面を整備した。"],
+        "notes": "「公民館」など別語との混同を否定例にした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "墾田永年私財法",
+        "explanation": "新しく開墾した土地の永久私有を認めた、743年の法律。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "こんでんえいねんしざいほう",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/416d2744fa512bfe947e7268482d2879-13.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/416d2744fa512bfe947e7268482d2879-13.pdf", "supports": "聖武天皇の時代、743年に出された、新しく開墾した土地を永久に自分のものにすることを認めた法律", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["墾田永年私財法で荘園が増えていったんだ。", "墾田永年私財法は743年だよね。"],
+        "negativeExamples": ["畑を開墾する計画を立てた。", "私財を整理して家を売った。"],
+        "notes": "学習プリント由来。出典の質が低いため、官公庁・教科書系資料での再確認を推奨。"
+      }
+    },
+    {
+      "entry": {
+        "term": "防人",
+        "explanation": "古代に東国の農民が徴兵され、九州北部の警備に当たった兵。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "さきもり",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/416d2744fa512bfe947e7268482d2879-13.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/416d2744fa512bfe947e7268482d2879-13.pdf", "supports": "律令国家の軍事制度で、主に東国の農民が徴兵され九州北部の警備にあたった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["防人は故郷を離れて九州で警備したんだって。", "防人の歌が万葉集に残っているよね。"],
+        "negativeExamples": ["家の防犯を強化しよう。", "人を守る仕事に就きたい。"],
+        "notes": "「防人」は単独で見出し語として自然。"
+      }
+    },
+    {
+      "entry": {
+        "term": "平城京",
+        "explanation": "710年に元明天皇のもと奈良に築かれた、唐の長安を手本とした都。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "へいじょうきょう",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/8e93df1ef157588243ed6cbdf0a66702-12.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/8e93df1ef157588243ed6cbdf0a66702-12.pdf", "supports": "710年に元明天皇によって奈良の地に建設された都。唐の都長安をモデルに設計された", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["平城京は碁盤の目の街だったらしい。", "平城京から長岡京に都が移った。"],
+        "negativeExamples": ["平安京の話も聞きたい。", "平城山の景色がきれいだった。"],
+        "notes": "平安京は既存語。「平城」の部分一致に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "国風文化",
+        "explanation": "唐風の影響が弱まり、仮名など日本風に発展した平安中期の文化。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "こくふうぶんか",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_305.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_305.pdf", "supports": "平安中期以降、唐の衰退と遣唐使廃止で唐文化の影響が弱まり、貴族生活を背景に、仮名の発明で国文学が発展した日本風の文化", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["国風文化では仮名文学が発展したよ。", "国風文化は貴族の暮らしと関係が深い。"],
+        "negativeExamples": ["この国の風土について調べた。", "地方文化の祭りに参加した。"],
+        "notes": "学習資料由来。"
+      }
+    },
+    {
+      "entry": {
+        "term": "院政",
+        "explanation": "上皇が政治の実権を握った政治のしくみ。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "いんせい",
+          "sources": ["https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf", "supports": "白河・鳥羽・後白河上皇の約100年間を院政期と呼び、政治の実権を上皇が持っていた", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["院政を始めたのは白河上皇だよね。", "院政の時代に武士が力をつけたんだって。"],
+        "negativeExamples": ["病院で診察を受けた。", "学院の政治学の授業に出た。"],
+        "notes": "大阪府教育委員会の資料。「病院」「学院」のように後続語に含まれる誤反応に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "保元の乱",
+        "explanation": "上皇と天皇の対立や藤原氏の内紛で、武士も加わった争い。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "ancient",
+          "reading": "ほうげんのらん",
+          "sources": ["https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf", "supports": "保元の乱は上皇と天皇の対立、藤原氏内部の勢力争いが原因で、武士を巻き込んでおこった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["保元の乱のあとに平治の乱が起きたよね。", "保元の乱で武士の存在感が増した。"],
+        "negativeExamples": ["元号が変わる話を聞いた。", "保険の乱立で選べない。"],
+        "notes": "平安末期。"
+      }
+    },
+    {
+      "entry": {
+        "term": "鎌倉幕府",
+        "explanation": "源頼朝が鎌倉に開いた、初の武家政権。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "medieval",
+          "reading": "かまくらばくふ",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3", "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3", "supports": "頼朝が鎌倉に幕府という武家政治の拠点を開いた", "checkedAt": "2026-12-05"},
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf", "supports": "初の武家政権として成立した鎌倉幕府", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["鎌倉幕府は何年にできたのか諸説あるよね。", "鎌倉幕府の仕組みを調べているんだ。"],
+        "negativeExamples": ["鎌倉の海岸を散歩した。", "室町幕府についても知りたい。"],
+        "notes": "成立年は1185年説・1192年説などがあるため年は書いていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "守護",
+        "explanation": "鎌倉幕府が国ごとに置き、軍事や警察を担当させた役職。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "しゅご",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["大名", "請", "霊"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3", "supports": "1185年、国ごとに守護が置かれ、御家人の統制や取り締まりなど軍事・警察の管理を担った", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["頼朝は各国に守護と地頭を置いたんだ。", "守護の役割は軍事と警察だったそうだ。"],
+        "negativeExamples": ["守護大名は室町時代の話だよね。", "守護霊って本当にいるのかな。"],
+        "notes": "守護大名・守護請・守護霊との混同を除外接尾で防ぐ提案。"
+      }
+    },
+    {
+      "entry": {
+        "term": "地頭",
+        "explanation": "荘園や公領に置かれ、年貢の取り立てなどを担った役職。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "じとう",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3", "supports": "荘園や公領には地頭が置かれ、荘園・公領の管理と年貢の取り立てを担当した", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["地頭は荘園の管理もしていたそうだ。", "守護と地頭の違いを整理したい。"],
+        "negativeExamples": ["地面の頭上に雲が低く垂れていた。", "この土地の頭金はいくら。"],
+        "notes": "「泣く子と地頭」のような慣用句は別途検討。"
+      }
+    },
+    {
+      "entry": {
+        "term": "征夷大将軍",
+        "explanation": "武士の最高権力者が任じられる官職で、もとは蝦夷を討つ将軍。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "せいいたいしょうぐん",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E9%8E%8C%E5%80%89%E6%99%82%E4%BB%A3", "supports": "頼朝は1192年に朝廷から征夷大将軍に任命された。元は蝦夷を征服する将軍の意味で、頼朝の時代から武士の最高権力者の意味になった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["頼朝が征夷大将軍になった年を覚えている？", "征夷大将軍は元々は蝦夷を討つ将軍だったんだ。"],
+        "negativeExamples": ["将軍様のドラマを見た。", "大将軍という名前の神社に行った。"],
+        "notes": "「将軍」単独は別名にしない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "御恩と奉公",
+        "explanation": "将軍が御家人に土地を保証し、御家人が軍役で応える関係。",
+        "aliases": ["ご恩と奉公"],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "ごおんとほうこう",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "https://edo.repo.nii.ac.jp/record/636/files/05EEv3.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "supports": "将軍が御家人に本領を安堵したり新恩を給与したりすることと、御家人が軍役などを果たすことの結びつき", "checkedAt": "2026-12-05"},
+          {"url": "https://edo.repo.nii.ac.jp/record/636/files/05EEv3.pdf", "supports": "小学校教科書の単元で「ご恩と奉公」という語が将軍と御家人の強い結びつきを表す語として使われている", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["御恩と奉公の関係で武士はつながっていたんだ。", "ご恩と奉公って、いざ鎌倉につながる話だよね。"],
+        "negativeExamples": ["ご恩は一生忘れません。", "地域に奉公する気持ちを持ちたい。"],
+        "notes": "「ご恩」「奉公」単独は別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "承久の乱",
+        "explanation": "後鳥羽上皇が鎌倉幕府を倒そうとして敗れた戦い。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "じょうきゅうのらん",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "supports": "後鳥羽上皇が鎌倉幕府の打倒を目指して挙兵し敗北した事件", "checkedAt": "2026-12-05"},
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf", "supports": "承久の乱に勝利して幕府の支配が全国に広がった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["承久の乱のあと六波羅探題ができたんだ。", "承久の乱で幕府の力が強まったよね。"],
+        "negativeExamples": ["保元の乱とは別の事件だよね。", "久しぶりに乱れた生活をしている。"],
+        "notes": "保元の乱・平治の乱との混同を否定例にした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "六波羅探題",
+        "explanation": "承久の乱後、京都で朝廷の監視や西国統治を担った機関。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "ろくはらたんだい",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "supports": "承久の乱の後、京都で朝廷の監視や西国の統治を行う六波羅探題が設置された", "checkedAt": "2026-12-05"},
+          {"url": "https://www.pref.osaka.lg.jp/documents/25642/reki_hoju_kai_03.pdf", "supports": "六波羅探題は執権につぐ重職だった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["六波羅探題は京都に置かれたんだよね。", "六波羅探題の役割をおさらいしよう。"],
+        "negativeExamples": ["六波羅蜜寺に行ってみたい。", "探題の意味は何だろう。"],
+        "notes": "「六波羅蜜寺」は別語。単独の「探題」は別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "執権政治",
+        "explanation": "北条氏が代々執権の職を握り、幕府の実権を持った政治。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "しっけんせいじ",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf", "supports": "他の有力御家人を倒して権力を独占した北条氏が代々執権職を独占し、執権政治が確立された", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["執権政治では北条氏が力を持ったんだ。", "執権政治の成立過程を整理しよう。"],
+        "negativeExamples": ["彼の執着が強すぎて困る。", "政治の話は苦手だな。"],
+        "notes": "「執着」などとの部分一致に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "御成敗式目",
+        "explanation": "1232年に北条泰時のもとで制定された、武士のための法。",
+        "aliases": ["貞永式目"],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "ごせいばいしきもく",
+          "sources": ["https://rikkyo.repo.nii.ac.jp/record/21506/files/AA12450203_05_02.pdf", "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://rikkyo.repo.nii.ac.jp/record/21506/files/AA12450203_05_02.pdf", "supports": "貞永元年（1232）、執権北条泰時のもとで制定された五十一箇条の法で、貞永式目とも呼ばれる", "checkedAt": "2026-12-05"},
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf", "supports": "頼朝以来の先例や武家社会の慣習に基づく、日本最初の武家法", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["御成敗式目は武家社会のルールを定めたよね。", "御成敗式目を作ったのは北条泰時だ。"],
+        "negativeExamples": ["成敗する前にまず話を聞こう。", "式目という言葉は初めて聞いた。"],
+        "notes": "立教大学の研究論文が出典。"
+      }
+    },
+    {
+      "entry": {
+        "term": "蒙古襲来",
+        "explanation": "モンゴル帝国の元が二度にわたり日本に攻め寄せた出来事。",
+        "aliases": ["元寇"],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "もうこしゅうらい",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf", "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_501.pdf", "supports": "モンゴル帝国（後の元帝国）の勢力拡大の中で二度にわたる蒙古襲来があり、御家人は疲弊した", "checkedAt": "2026-12-05"},
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "supports": "選択肢に元寇が承久の乱などと並ぶ鎌倉時代の事件名として出ている", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["蒙古襲来で幕府の財政は苦しくなったんだ。", "元寇のときに作られた防塁を見に行きたい。"],
+        "negativeExamples": ["蒙古斑が残っている赤ちゃんだ。", "モンゴルの草原を旅行したい。"],
+        "notes": "別名「元寇」は同じ出来事の別表記として採用。「蒙古斑」との混同を否定例にした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "石築地",
+        "explanation": "元軍の再来に備え、博多湾沿いに築かれた防壁。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "いしついじ",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/8e93df1ef157588243ed6cbdf0a66702-14.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/8e93df1ef157588243ed6cbdf0a66702-14.pdf", "supports": "設問に「元軍の再来に備えて北条時宗が博多湾岸に築かせた防壁」とあり、選択肢の石築地が該当する", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["石築地は博多湾沿いに作られたんだって。", "石築地の遺構が今も残っているらしい。"],
+        "negativeExamples": ["石垣の積み方を見学した。", "築地市場に行ってみたい。"],
+        "notes": "解答欄が資料に掲載されていないため、設問文と選択肢から判断。信頼度は中。"
+      }
+    },
+    {
+      "entry": {
+        "term": "鎌倉文化",
+        "explanation": "武士の気風を映し、写実的で力強い特徴をもつ鎌倉時代の文化。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "かまくらぶんか",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/d724aa0bdc1553c9a08e02ff896ff277-15.pdf", "supports": "武士の気風を反映し、写実的で力強い特徴を持つ、鎌倉時代に栄えた文化を鎌倉文化という", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["鎌倉文化の彫刻は力強いよね。", "鎌倉文化と国風文化を比べてみよう。"],
+        "negativeExamples": ["鎌倉の食文化を調べたい。", "鎌倉に旅行に行った。"],
+        "notes": "学習プリント由来。"
+      }
+    },
+    {
+      "entry": {
+        "term": "南北朝時代",
+        "explanation": "京都の北朝と吉野の南朝が対立した時代。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "なんぼくちょうじだい",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/f3bc79c8b0271a28c42494cf8d556f48-16.pdf", "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/f3bc79c8b0271a28c42494cf8d556f48-16.pdf", "supports": "京都の北朝と吉野の南朝の対立を、第3代将軍が合体させて終わらせた", "checkedAt": "2026-12-05"},
+          {"url": "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf", "supports": "抗争が続いたため南北朝時代は長く続いた", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["南北朝時代は北朝と南朝があったんだよね。", "南北朝時代の終わりに合体したと習った。"],
+        "negativeExamples": ["南と北の地方で気候が違う。", "朝の時間を大切にしたい。"],
+        "notes": "京都府立高校の資料も参照。"
+      }
+    },
+    {
+      "entry": {
+        "term": "観応の擾乱",
+        "explanation": "足利尊氏の執事と弟の対立から起きた、幕府内の内乱。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "かんのうのじょうらん",
+          "sources": ["https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf", "supports": "尊氏の執事高師直と尊氏の弟直義との対立から、幕府方の内乱ともいうべき観応の擾乱が起こった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["観応の擾乱で足利家が割れたんだ。", "観応の擾乱の原因をまとめたい。"],
+        "negativeExamples": ["観光応対の研修を受けた。", "擾乱という言葉は難しい。"],
+        "notes": "高校の教育資料。"
+      }
+    },
+    {
+      "entry": {
+        "term": "守護大名",
+        "explanation": "守護が権限を広げ、力をつけた室町時代の有力な大名。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "しゅごだいみょう",
+          "sources": ["https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf", "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf", "supports": "守護の権限が拡大し、実力をつけたものがいわゆる守護大名となった", "checkedAt": "2026-12-05"},
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf", "supports": "足利義満の死後、各地の守護大名が力を伸ばした", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["守護大名が力を持つと幕府が弱まったんだ。", "守護大名と戦国大名の違いを知りたい。"],
+        "negativeExamples": ["守護と地頭の話の続きをしよう。", "大名行列を見学した。"],
+        "notes": "「守護」は別項目のため、守護単独とは重複照合に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "半済令",
+        "explanation": "軍費のため、守護が荘園などの年貢の半分を取れるとした法令。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "はんぜいれい",
+          "sources": ["https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf", "supports": "1352年、軍費調達のために一国内の荘園や公領の年貢の半分を徴収できる半済令を出した", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["半済令で守護の力が強まったんだね。", "半済令は最初は期限つきだったらしい。"],
+        "negativeExamples": ["半分済ませたら休憩しよう。", "法令を守って運転しよう。"],
+        "notes": "高校の教育資料。"
+      }
+    },
+    {
+      "entry": {
+        "term": "守護請",
+        "explanation": "荘園領主が年貢の徴収を守護に任せる仕組み。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "しゅごうけ",
+          "sources": ["https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.kyoto-be.ne.jp/rakuhoku-hs/mt/education/pdf/social368_26.pdf", "supports": "荘園や公領の領主が年貢の徴収を守護に請け負わせる守護請を獲得し、守護は実力をつけた", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["守護請で守護が年貢を集めるようになったんだ。", "守護請は室町時代の仕組みだよ。"],
+        "negativeExamples": ["守護霊のお告げを信じる？", "請求書を送っておいて。"],
+        "notes": "「守護」は別項目。部分一致に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "勘合貿易",
+        "explanation": "明の発行した勘合という証明書を使って行った日明貿易。",
+        "aliases": ["日明貿易"],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "medieval",
+          "reading": "かんごうぼうえき",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/0172ac04c86f1c12ddbbbd61b1a858fa-16.pdf", "https://www.metro.ed.jp/fujimori-h/img_sub/filelink/filelink-pdffile-20839.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/0172ac04c86f1c12ddbbbd61b1a858fa-16.pdf", "supports": "日明貿易が勘合貿易と呼ばれるのは、明の皇帝が発行した勘合という証明書を使用したことによる", "checkedAt": "2026-12-05"},
+          {"url": "https://www.metro.ed.jp/fujimori-h/img_sub/filelink/filelink-pdffile-20839.pdf", "supports": "日明貿易（勘合貿易）という並記がある", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["勘合貿易の証明書があったんだ。", "日明貿易は勘合を使って行われたよ。"],
+        "negativeExamples": ["貿易会社に就職したい。", "合意の勘定を確認してください。"],
+        "notes": "別名「日明貿易」は同一事項の別称として採用。"
+      }
+    },
+    {
+      "entry": {
+        "term": "応仁の乱",
+        "explanation": "将軍家の跡継ぎ問題などから京都で11年続いた大乱。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "medieval",
+          "reading": "おうにんのらん",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf", "supports": "将軍の後継問題と有力守護大名の結びつきで幕府を二分する争乱となり、京都を中心に11年間続いて京都の大半が焼け野原になった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["応仁の乱から戦国時代が始まったんだよね。", "応仁の乱で京都が荒れたんだって。"],
+        "negativeExamples": ["仁義を大切にしよう。", "乱雑な部屋を片づけた。"],
+        "notes": "開始年（1467年）は別資料で確認済みだが説明には入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "下剋上",
+        "explanation": "下の位の者が実力で上の者を倒し、権力を得ること。",
+        "aliases": ["下克上"],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "medieval",
+          "reading": "げこくじょう",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis", "humor"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf", "supports": "下の位の者が上の位の者に打ち勝って権力を手に入れることを下剋上（下克上）という", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["戦国時代は下剋上の時代だったね。", "あの会社でまさに下克上が起きたらしい。"],
+        "negativeExamples": ["剋服という言葉は初めて見た。", "上司と部下の関係について学んだ。"],
+        "notes": "現代の比喩的用法も「実力で上位を逆転する」で一致するため、humor タグを付与。"
+      }
+    },
+    {
+      "entry": {
+        "term": "戦国時代",
+        "explanation": "下剋上の争いが約100年続いた、応仁の乱後の時代。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "medieval",
+          "reading": "せんごくじだい",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf", "supports": "応仁の乱以降、下剋上の争いが続いた約100年間を戦国時代という", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["戦国時代のゲームが好きなんだ。", "戦国時代は約100年続いたらしい。"],
+        "negativeExamples": ["戦国武将の兜の写真を見た。", "時代劇の撮影を見学した。"],
+        "notes": "「戦国武将」など別語は照合対象外にしたい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "戦国大名",
+        "explanation": "自らの力で領国を支配した、戦国時代の大名。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "medieval",
+          "reading": "せんごくだいみょう",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_802.pdf", "supports": "この時代に自らの力で領国を支配した大名を戦国大名とよぶ。北条早雲や毛利元就など", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["戦国大名は自分の領国を治めていたんだ。", "戦国大名の中で誰が好き？"],
+        "negativeExamples": ["守護大名との違いを調べたい。", "大名行列を見に行った。"],
+        "notes": "守護大名との対比が会話で出やすい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "安土桃山時代",
+        "explanation": "信長が安土、秀吉が桃山で政治を行ったことに由来する時代名。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "あづちももやまじだい",
+          "sources": ["https://ja.wikibooks.org/wiki/%E5%B0%8F%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A/6%E5%AD%A6%E5%B9%B4/%E6%AD%B4%E5%8F%B2%E7%B7%A8/%E6%88%A6%E4%B9%B1%E3%81%AE%E4%B8%96%E3%81%AE%E4%B8%AD%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E7%B5%B1%E4%B8%80-%E6%88%A6%E5%9B%BD%E6%99%82%E4%BB%A3%E3%83%BB%E5%AE%89%E5%9C%9F%E6%A1%83%E5%B1%B1%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E5%B0%8F%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A/6%E5%AD%A6%E5%B9%B4/%E6%AD%B4%E5%8F%B2%E7%B7%A8/%E6%88%A6%E4%B9%B1%E3%81%AE%E4%B8%96%E3%81%AE%E4%B8%AD%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E7%B5%B1%E4%B8%80-%E6%88%A6%E5%9B%BD%E6%99%82%E4%BB%A3%E3%83%BB%E5%AE%89%E5%9C%9F%E6%A1%83%E5%B1%B1%E6%99%82%E4%BB%A3", "supports": "信長は安土に城を築いて政治を行い、秀吉は桃山（伏見）で政治を行ったため、この時代を安土桃山時代と言う", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["安土桃山時代の文化は豪華だよね。", "安土桃山時代に天下統一が進んだんだ。"],
+        "negativeExamples": ["安土城跡に行ってみたい。", "桃山の和菓子をお土産に買った。"],
+        "notes": "ウィキブックス（小学校社会）由来。別名の「桃山時代」は短く別意味の可能性があるため未採用。"
+      }
+    },
+    {
+      "entry": {
+        "term": "関ヶ原の戦い",
+        "explanation": "1600年、徳川家康が石田三成らと争って勝った戦い。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "せきがはらのたたかい",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3", "supports": "石田三成などが豊臣秀頼の政権を守ろうとして家康と対立し、家康は1600年の関ヶ原の戦いで勝利、1603年に征夷大将軍となった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["関ヶ原の戦いで家康が天下を握ったんだね。", "関ヶ原の戦いの場所は岐阜県だよ。"],
+        "negativeExamples": ["関ヶ原にドライブに行った。", "原っぱで戦ごっこをした。"],
+        "notes": "「関ヶ原」の地名単独は別名にしない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "江戸幕府",
+        "explanation": "1603年に徳川家康が征夷大将軍となって開いた武家政権。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "えどばくふ",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3", "supports": "家康は1603年に朝廷により征夷大将軍に任命され、江戸幕府を開いた", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["江戸幕府は約260年続いたそうだ。", "江戸幕府の仕組みを説明して。"],
+        "negativeExamples": ["江戸前寿司を食べに行こう。", "幕府の話は鎌倉が中心だと思っていた。"],
+        "notes": "鎌倉幕府など他の幕府と区別。"
+      }
+    },
+    {
+      "entry": {
+        "term": "譜代大名",
+        "explanation": "関ヶ原の戦い以前から徳川氏に従っていた大名。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "earlyModern",
+          "reading": "ふだいだいみょう",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3", "supports": "関ヶ原の戦い以前から徳川氏に従っていた家。井伊氏などが代表で、江戸周辺や京都・大阪周辺の要地に配置された", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["譜代大名は幕府の要地に置かれたんだ。", "譜代大名と外様大名の違いを覚えた？"],
+        "negativeExamples": ["代々の家系図を調べている。", "大名行列を見たことがある。"],
+        "notes": "親藩との区別は説明に入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "外様大名",
+        "explanation": "関ヶ原の戦い前後から徳川氏に従った大名。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "earlyModern",
+          "reading": "とざまだいみょう",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3", "supports": "関ヶ原の戦い前後から徳川氏に従った家。土佐の山内家などが挙げられている", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["外様大名は江戸から遠い所に置かれたんだよね。", "土佐の山内家は外様大名だよ。"],
+        "negativeExamples": ["外様と言われて少し寂しかった。", "大名の暮らしを想像してみた。"],
+        "notes": "「外様」単独は日常語にもなるため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "参勤交代",
+        "explanation": "大名が一年おきに領地と江戸を往復し、将軍に仕える制度。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "さんきんこうたい",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/5f6eac0ed3e3c9f6dc3a9f7a0d7848f0-3.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/5f6eac0ed3e3c9f6dc3a9f7a0d7848f0-3.pdf", "supports": "大名が一年おきに領地と江戸を往復し、将軍に仕える制度を参勤交代という", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["参勤交代で大名は費用がかさんだんだって。", "参勤交代の行列を再現したイベントがある。"],
+        "negativeExamples": ["交代で当番を決めよう。", "出勤時間をずらしたいな。"],
+        "notes": "学習プリント由来。"
+      }
+    },
+    {
+      "entry": {
+        "term": "享保の改革",
+        "explanation": "8代将軍徳川吉宗が質素倹約などで進めた幕政改革。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "earlyModern",
+          "reading": "きょうほうのかいかく",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E7%A4%BE%E4%BC%9A%E3%81%AE%E5%A4%89%E5%8C%96%E3%81%A8%E6%B1%9F%E6%88%B8%E5%B9%95%E5%BA%9C", "https://www.ir.nihon-u.ac.jp/pdf/research/publication/02_41_01.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E7%A4%BE%E4%BC%9A%E3%81%AE%E5%A4%89%E5%8C%96%E3%81%A8%E6%B1%9F%E6%88%B8%E5%B9%95%E5%BA%9C", "supports": "8代将軍徳川吉宗の一連の治世を享保の改革という。質素倹約を推し進め、新田開発などを行った", "checkedAt": "2026-12-05"},
+          {"url": "https://www.ir.nihon-u.ac.jp/pdf/research/publication/02_41_01.pdf", "supports": "吉宗が1716年（享保元年）から享保の改革を行い、財政再建を図った", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["享保の改革では質素倹約が進められたよね。", "享保の改革の中心人物は吉宗だよ。"],
+        "negativeExamples": ["寛政の改革とは違う内容だった。", "改革案をチームで検討しよう。"],
+        "notes": "寛政・天保の改革は出典不足のため unverified。"
+      }
+    },
+    {
+      "entry": {
+        "term": "田沼時代",
+        "explanation": "18世紀後半、田沼意次らが幕政で力を持った時代。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "earlyModern",
+          "reading": "たぬまじだい",
+          "sources": ["https://www.ir.nihon-u.ac.jp/pdf/research/publication/02_41_01.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.ir.nihon-u.ac.jp/pdf/research/publication/02_41_01.pdf", "supports": "18世紀後半に登場した田沼意次と意知の親子が強い権勢を振るった時代を、通常「田沼時代」と呼ぶ", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["田沼時代は商業が活発だったと聞いた。", "田沼時代のあとに寛政の改革が来たんだね。"],
+        "negativeExamples": ["田沼さんの家に遊びに行った。", "時代が変わったと感じる。"],
+        "notes": "出典には「腐敗した政治」との評価が書かれているが、評価は説明に入れず中立に留めた。人物の性格判定は含まない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "日米修好通商条約",
+        "explanation": "開国後に結ばれた、内容が不平等とされる日米間の通商条約。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "earlyModern",
+          "reading": "にちべいしゅうこうつうしょうじょうやく",
+          "sources": ["https://www.metro.ed.jp/adachishinden-h/l_pdf/7%20%E6%97%A5%E6%9C%AC%E5%8F%B2%EF%BC%A1.pdf", "https://www.pref.osaka.lg.jp/documents/25642/sya_2reki_9_2hoju_kai.docx"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.metro.ed.jp/adachishinden-h/l_pdf/7%20%E6%97%A5%E6%9C%AC%E5%8F%B2%EF%BC%A1.pdf", "supports": "日米修好通商条約の締結で日本が欧米の貿易市場として開かれ、その内容が不平等な条約であったことを知る", "checkedAt": "2026-12-05"},
+          {"url": "https://www.pref.osaka.lg.jp/documents/25642/sya_2reki_9_2hoju_kai.docx", "supports": "日米修好通商条約の締結により、日米和親条約で開港した下田は閉鎖された", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["日米修好通商条約は不平等な内容だったんだ。", "日米修好通商条約と日米和親条約は別ものだよ。"],
+        "negativeExamples": ["日米の貿易について論文を読んだ。", "友好条約を結んだ国の話をしていた。"],
+        "notes": "締結年（1858年）は出典で確認できなかったため説明に入れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "自由民権運動",
+        "explanation": "藩閥政府への不満から広まり、国会開設につながった運動。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "meijiTaisho",
+          "reading": "じゆうみんけんうんどう",
+          "sources": ["https://www.metro.ed.jp/katsushikano-h/site/zen/content/200000335.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.metro.ed.jp/katsushikano-h/site/zen/content/200000335.pdf", "supports": "藩閥政府に対する不満と不平士族の反乱が自由民権運動につながり、士族から豪農層、貧農へと政治的関心が高まった。憲法制定・国会開設に至る一連の動き（別資料にも記載）", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["自由民権運動のあとに国会が開かれたんだ。", "自由民権運動は士族だけの運動じゃなかったよね。"],
+        "negativeExamples": ["自由に意見を言える職場がいいな。", "民権という言葉は聞き慣れない。"],
+        "notes": "都立高校の学力スタンダード（教育資料）が出典。"
+      }
+    },
+    {
+      "entry": {
+        "term": "文明開化",
+        "explanation": "明治初期に欧米の文化が入り、人々の生活が変わっていったこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "ぶんめいかいか",
+          "sources": ["https://www.metro.ed.jp/adachishinden-h/l_pdf/7%20%E6%97%A5%E6%9C%AC%E5%8F%B2%EF%BC%A1.pdf"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.metro.ed.jp/adachishinden-h/l_pdf/7%20%E6%97%A5%E6%9C%AC%E5%8F%B2%EF%BC%A1.pdf", "supports": "殖産興業と文明開化の項で、欧米文化が導入され人々の生活が変化していったことを知る", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["文明開化でガス灯や洋服が広まったんだよね。", "文明開化の時代の暮らしを調べたい。"],
+        "negativeExamples": ["古代文明の遺跡を見に行った。", "新しい街が開化したように感じる。"],
+        "notes": "具体例（ガス灯など）は出典に無いため説明には含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "藩閥政治",
+        "explanation": "薩摩・長州などの出身者が政権の中心を占めた政治。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "meijiTaisho",
+          "reading": "はんばつせいじ",
+          "sources": ["https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E5%A4%A7%E6%AD%A3%E6%99%82%E4%BB%A3", "https://ichigo-drill.jp/wp-content/uploads/2026/05/2f166fdcfb7b311d746f728ea9a33670-7.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ja.wikibooks.org/wiki/%E4%B8%AD%E5%AD%A6%E6%A0%A1%E7%A4%BE%E4%BC%9A_%E6%AD%B4%E5%8F%B2/%E5%A4%A7%E6%AD%A3%E6%99%82%E4%BB%A3", "supports": "薩摩・長州出身者の藩閥政治が崩壊し始め、政党政治の提唱が行われた", "checkedAt": "2026-12-05"},
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/2f166fdcfb7b311d746f728ea9a33670-7.pdf", "supports": "特定の藩出身者が政治を独占する仕組みを批判した動きが大正時代初期に起きた", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["藩閥政治への批判が護憲運動につながったんだ。", "藩閥政治は薩摩と長州が中心だったよね。"],
+        "negativeExamples": ["派閥争いに巻き込まれたくない。", "政治の話題はちょっと苦手。"],
+        "notes": "「派閥」と混同しない否定例を提示。"
+      }
+    },
+    {
+      "entry": {
+        "term": "大正デモクラシー",
+        "explanation": "大正期に広がった、民主化を求める政治・社会運動の高まり。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "meijiTaisho",
+          "reading": "たいしょうでもくらしー",
+          "sources": ["https://www.ndl.go.jp/kaleido/entry/10/1.html", "https://spaceshipearth.jp/taisho-era/"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.ndl.go.jp/kaleido/entry/10/1.html", "supports": "大正時代は大衆が自由を求める傾向が強まり、政治運動・社会運動・労働運動などの大衆運動が盛り上がった。いわゆる大正デモクラシー", "checkedAt": "2026-12-05"},
+          {"url": "https://spaceshipearth.jp/taisho-era/", "supports": "大正デモクラシーは民主化の動きで、政党による内閣運営が定着していった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["大正デモクラシーの時期に普選運動が盛んだった。", "大正デモクラシーって民主化の流れのことだよね。"],
+        "negativeExamples": ["デモクラシーの意味を知りたい。", "大正ロマン風のカフェに行った。"],
+        "notes": "国立国会図書館の資料が出典の一つ。"
+      }
+    },
+    {
+      "entry": {
+        "term": "米騒動",
+        "explanation": "1918年、米価の急騰を背景に全国へ広がった騒動。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "meijiTaisho",
+          "reading": "こめそうどう",
+          "sources": ["https://ichigo-drill.jp/wp-content/uploads/2026/05/2f166fdcfb7b311d746f728ea9a33670-7.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://ichigo-drill.jp/wp-content/uploads/2026/05/2f166fdcfb7b311d746f728ea9a33670-7.pdf", "supports": "シベリア出兵の影響などで米価が急騰し、1918年に全国規模で発生し、原敬内閣誕生のきっかけとなった", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["米騒動は米の値段が上がったことが原因だよね。", "米騒動のあと原敬内閣ができたんだ。"],
+        "negativeExamples": ["お米の値段が最近上がったよね。", "米どころの旅行を計画している。"],
+        "notes": "学習プリント由来。現代の米価の話題と混同しないよう否定例に設定。"
+      }
+    },
+    {
+      "entry": {
+        "term": "関東大震災",
+        "explanation": "1923年9月に関東地方を襲い、大きな被害を出した大地震。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "かんとうだいしんさい",
+          "sources": ["https://www.ndl.go.jp/kaleido/entry/10/1.html", "https://spaceshipearth.jp/taisho-era/"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.ndl.go.jp/kaleido/entry/10/1.html", "supports": "大正12（1923）年9月に起きた関東大震災は、戦後恐慌が続く日本経済にさらなる打撃を与えた", "checkedAt": "2026-12-05"},
+          {"url": "https://spaceshipearth.jp/taisho-era/", "supports": "1923年の関東大震災は未曽有の大災害で社会に大きな変化をもたらした", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["関東大震災は1923年だよね。", "関東大震災の後に復興が進んだ。"],
+        "negativeExamples": ["関東地方の天気を教えて。", "地震に備えて防災グッズを買った。"],
+        "notes": "被害の数値や二次災害の詳細は出典未確認のため省略。説明は中立に留めた。"
+      }
+    },
+    {
+      "entry": {
+        "term": "普通選挙",
+        "explanation": "税金などの条件なしに、決められた年齢で選挙権が与えられる制度。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ふつうせんきょ",
+          "sources": ["https://cms.edu.city.kyoto.jp/206600/download/document/17726003"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://cms.edu.city.kyoto.jp/206600/download/document/17726003", "supports": "普通選挙とは税金など特別な条件なしに、決められた年齢になれば選挙権が与えられること", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["普通選挙が実現したのは大正時代だった。", "普通選挙と制限選挙の違いを知りたい。"],
+        "negativeExamples": ["普通の選挙事務所を見学した。", "選挙の日に投票へ行った。"],
+        "notes": "歴史用語としての一般語。男女・年齢の範囲は時代により異なるため、出典の一般的定義にとどめた。"
+      }
+    },
+    {
+      "entry": {
+        "term": "一揆",
+        "explanation": "人々が目的のために集まる集団や、集団で行う行動のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "いっき",
+          "sources": ["https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_805.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {"url": "https://www.tufs.ac.jp/documents/institutions/ojec/projects/jsl/japanese-history/japanese_805.pdf", "supports": "もともとは目的のために集まった集団、集団で行う行動をさす。室町時代には支配者に対抗する目的で集まることが多く、国人一揆・土一揆などがある", "checkedAt": "2026-12-05"}
+        ],
+        "positiveExamples": ["室町時代には各地で一揆が起きたんだ。", "一揆って農民だけのものじゃないんだね。"],
+        "negativeExamples": ["一気に仕事を片づけた。", "一期一会という言葉が好きだ。"],
+        "notes": "2文字の短い見出し語のため、「土一揆」「国人一揆」は同じ意味の長い語として別途扱う。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "御家人", "reason": "鎌倉時代の将軍の家臣と、江戸時代の旗本の下に位置する幕府の武士で意味が分かれる（大阪府教育委員会資料でも注意喚起）。会話から判別できない場合は保留の規定に従った。"},
+    {"term": "班田収授法", "reason": "取得した資料は語を列挙しているだけで、定義を示す文面を確認できなかった。"},
+    {"term": "廃藩置県", "reason": "資料は明治政府の諸改革として列挙しているだけで、内容を示す文面を確認できなかった。"},
+    {"term": "地租改正", "reason": "同上。語の存在は確認したが、意味を裏付ける本文を確認できなかった。"},
+    {"term": "富国強兵", "reason": "同上。定義を示す資料を開けていない。"},
+    {"term": "殖産興業", "reason": "同上。定義を示す資料を開けていない。"},
+    {"term": "大政奉還", "reason": "単元名の列挙のみで、内容を裏付ける本文を確認できなかった。"},
+    {"term": "鎖国", "reason": "江戸幕府の対外政策として語は確認したが、定義を示す本文を確認できなかった。"},
+    {"term": "五箇条の御誓文", "reason": "天皇が神に誓う形で出された点は確認したが、内容を示す本文を確認できなかった。"},
+    {"term": "武家諸法度", "reason": "年間授業計画に語が出るのみで、定義を確認できなかった。"},
+    {"term": "太閤検地", "reason": "同上。年間授業計画に語が出るのみ。"},
+    {"term": "刀狩", "reason": "同上。年間授業計画に語が出るのみ。"},
+    {"term": "寛政の改革", "reason": "松平定信の登場は確認したが、内容を述べた本文は一部しか開けなかった。"},
+    {"term": "天保の改革", "reason": "指導案に語が出るのみで、内容を確認できなかった。"},
+    {"term": "摂関政治", "reason": "確認テストの設問に語が出るのみで、定義を確認できなかった。"},
+    {"term": "日米和親条約", "reason": "下田・函館の開港という断片は確認したが、条約の内容を述べた本文は十分に確認できなかった。"},
+    {"term": "桜田門外の変", "reason": "出典で確認できたが、解説が暗殺事件にあたるため、犯罪関連を避ける編集ルールに照らして保留。"},
+    {"term": "嘉吉の変", "reason": "6代将軍足利義教が暗殺された事件のため、犯罪関連を避ける編集ルールに照らして保留。"},
+    {"term": "大犯三箇条", "reason": "内容に犯罪行為の語が含まれ、説明の書き方を要検討のため保留。"},
+    {"term": "倭寇", "reason": "海賊を指す語で、犯罪関連を避ける編集ルールに照らして保留。"},
+    {"term": "惣村", "reason": "室町期の資料の見出しとして語を確認したのみで、定義を示す本文を確認できなかった。"},
+    {"term": "土一揆", "reason": "語の存在は確認したが、定義の本文が途中で切れており十分に確認できなかった。「一揆」を採用済みのため重複の整理も要検討。"}
+  ]
+}
