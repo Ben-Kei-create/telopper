@@ -11,7 +11,7 @@ struct ConversationSummaryCard: View {
                 Label("会話のかたち", systemImage: "sparkles")
                     .font(TVTheme.font(14).weight(.bold))
                 if let summary = ConversationSummary.make(for: session) {
-                    ConversationRadar(summary: summary)
+                    ConversationProfileChart(summary: summary)
                     if revealStage >= 2 {
                         Text("\(summary.title)みたいな会話")
                             .id(RecordingResultSection.title)
@@ -21,16 +21,13 @@ struct ConversationSummaryCard: View {
                         let examples = summary.words.prefix(6).map { "「\($0)」" }.joined(separator: "・")
                         Text(summary.words.count > 6 ? "\(examples) ほか" : examples)
                             .font(TVTheme.font(13))
-                        Text("時代の軸は、時代の手がかりになる登録語の割合です。")
-                            .font(TVTheme.font(11, relativeTo: .caption))
-                            .foregroundStyle(TVTheme.secondary)
                     }
                 } else if let scene = session.conversationScene {
                     Text("\(scene)みたいな会話")
                         .font(TVTheme.displayFont(25, relativeTo: .title2))
                         .foregroundStyle(TVTheme.pink)
                 } else {
-                    Text("特徴のある登録語が2種類以上出ると、会話のかたちが表示されます。")
+                    Text("登録語が2種類必要です")
                         .font(TVTheme.font(13))
                         .foregroundStyle(TVTheme.secondary)
                 }
@@ -40,7 +37,7 @@ struct ConversationSummaryCard: View {
     }
 }
 
-private struct ConversationRadar: View {
+private struct ConversationProfileChart: View {
     let summary: ConversationSummary
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
 
@@ -58,77 +55,52 @@ private struct ConversationRadar: View {
     }
 
     var body: some View {
-        let axes = self.axes
-        VStack(alignment: .leading, spacing: 10) {
-            GeometryReader { geometry in
-                let center = CGPoint(x: geometry.size.width / 2, y: geometry.size.height / 2)
-                let radius = max(0, min(center.x - 50, center.y - 25))
-                ZStack {
-                    ForEach(1...4, id: \.self) { ring in
-                        polygon(fractions: Array(repeating: Double(ring) / 4, count: axes.count),
-                                center: center, radius: radius)
-                            .stroke(TVTheme.ink.opacity(0.16), lineWidth: 1)
-                    }
-                    Path { path in
-                        for index in axes.indices {
-                            path.move(to: center)
-                            path.addLine(to: point(index, center: center, radius: radius))
-                        }
-                    }
-                    .stroke(TVTheme.ink.opacity(0.12), lineWidth: 1)
-                    let outline = polygon(fractions: axes.map(\.fraction), center: center, radius: radius)
-                    outline.fill(TVTheme.pink.opacity(0.24))
-                    outline.stroke(TVTheme.pink, style: StrokeStyle(lineWidth: 2, lineJoin: .round))
-                    ForEach(Array(axes.enumerated()), id: \.element.id) { index, axis in
-                        let fraction = axis.fraction
-                        if fraction > 0 {
-                            Circle()
-                                .fill(TVTheme.pink)
-                                .frame(width: 6, height: 6)
-                                .position(point(index, center: center, radius: radius * CGFloat(fraction)))
-                        }
-                        if !dynamicTypeSize.isAccessibilitySize {
-                            Text(axis.title)
-                                .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
-                                .fixedSize()
-                                .position(point(index, center: center, radius: radius + 16))
-                        }
-                    }
-                }
-            }
-            .frame(height: 252)
-            .frame(maxWidth: 320)
-            .frame(maxWidth: .infinity)
-            .accessibilityElement(children: .ignore)
-            .accessibilityLabel("会話のレーダーチャート")
-            .accessibilityValue(axes.map { axis in
-                "\(axis.title) \(axis.value)"
-            }.joined(separator: "、"))
-            .accessibilityHidden(dynamicTypeSize.isAccessibilitySize)
-
-            if dynamicTypeSize.isAccessibilitySize {
+        if dynamicTypeSize.isAccessibilitySize {
+            VStack(alignment: .leading, spacing: 10) {
                 ForEach(axes) { axis in
                     Text("\(axis.title) \(axis.value)")
                         .font(TVTheme.font(13))
                 }
             }
-        }
-    }
+        } else {
+            let axes = self.axes
+            GeometryReader { geometry in
+                let center = CGPoint(x: geometry.size.width / 2, y: geometry.size.height / 2)
+                let innerRadius: CGFloat = 18
+                let radius = max(innerRadius, min(center.x - 50, center.y - 29))
+                let length = radius - innerRadius
+                ZStack {
+                    ForEach(Array(axes.enumerated()), id: \.element.id) { index, axis in
+                        let angle = Angle.degrees(Double(index) * 360 / Double(axes.count))
+                        ZStack(alignment: .bottom) {
+                            Capsule().fill(TVTheme.ink.opacity(0.10))
+                            Capsule().fill(TVTheme.pink)
+                                .frame(height: length * CGFloat(axis.fraction))
+                        }
+                        .frame(width: 12, height: length)
+                        .rotationEffect(angle)
+                        .position(point(center: center, radius: innerRadius + length / 2, angle: angle))
 
-    private func polygon(fractions: [Double], center: CGPoint, radius: CGFloat) -> Path {
-        Path { path in
-            for (index, fraction) in fractions.enumerated() {
-                let vertex = point(index, center: center, radius: radius * CGFloat(fraction))
-                if index == 0 { path.move(to: vertex) }
-                else { path.addLine(to: vertex) }
+                        Text(axis.title)
+                            .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
+                            .fixedSize()
+                            .position(point(center: center, radius: radius + 16, angle: angle))
+                    }
+                }
             }
-            path.closeSubpath()
+            .frame(height: 216)
+            .frame(maxWidth: 320)
+            .frame(maxWidth: .infinity)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("会話の特徴")
+            .accessibilityValue(axes.map { axis in
+                "\(axis.title) \(axis.value)"
+            }.joined(separator: "、"))
         }
     }
 
-    private func point(_ index: Int, center: CGPoint, radius: CGFloat) -> CGPoint {
-        let angle = Double(index) * 2 * .pi / Double(ConversationAxis.allCases.count + 1) - .pi / 2
-        return CGPoint(x: center.x + radius * CGFloat(cos(angle)),
-                       y: center.y + radius * CGFloat(sin(angle)))
+    private func point(center: CGPoint, radius: CGFloat, angle: Angle) -> CGPoint {
+        CGPoint(x: center.x + radius * CGFloat(sin(angle.radians)),
+                y: center.y - radius * CGFloat(cos(angle.radians)))
     }
 }

@@ -392,18 +392,16 @@ struct StudioView: View {
         ScrollViewReader { proxy in
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
-                    Label(isDemo ? "デモ、おつかれさまでした。" : "収録、おつかれさまでした。", systemImage: "checkmark.circle.fill")
-                        .font(TVTheme.font(14).weight(.bold))
                     if isDemo {
+                        Label("デモ終了", systemImage: "checkmark.circle.fill")
+                            .font(TVTheme.font(14).weight(.bold))
                         TVPanel {
                             ViewThatFits(in: .horizontal) {
                                 HStack(spacing: 30) { summaryStatistics }
                                 VStack(alignment: .leading, spacing: 22) { summaryStatistics }
                             }
                         }
-                    }
-                    if isDemo {
-                        Text("今回はサンプル会話です。ホームの「収録スタート」から、実際の会話で試せます。デモは履歴に残りません。")
+                        Text("デモは履歴に残りません。")
                             .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
                     } else if let session = controller.session {
                         RecordingResultsView(session: session, knownTerms: controller.knownTermsAtStart,
@@ -414,8 +412,6 @@ struct StudioView: View {
                             }
                         }
                             .id(session.id)
-                        Text(saved ? "字幕とテロップを端末内の履歴に保存しました。" : "履歴をまだ保存できていません。この画面を閉じる前に再試行してください。")
-                            .font(TVTheme.font(14)).foregroundStyle(saved ? TVTheme.secondary : TVTheme.ink)
                         if saved {
                             TVPanel {
                                 VStack(alignment: .leading, spacing: 14) {
@@ -441,6 +437,8 @@ struct StudioView: View {
                             .frame(maxWidth: .infinity, minHeight: 50)
                             .contentShape(Rectangle())
                         } else {
+                            Text("履歴を保存できませんでした。")
+                                .font(TVTheme.font(14))
                             Button("保存を再試行") { controller.retrySave() }
                                 .buttonStyle(PrimaryButtonStyle())
                             if let error = history.errorMessage {
