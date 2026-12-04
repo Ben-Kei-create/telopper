@@ -9,6 +9,7 @@ struct HomeView: View {
     @State private var showingOptions = false
     @State private var startAfterOptions = false
     @State private var recording: RecordingLaunch?
+    @State private var checkedForDraft = false
     @State private var previewPage: PreviewPage?
 
     var body: some View {
@@ -110,7 +111,7 @@ struct HomeView: View {
                 }
             }
             .fullScreenCover(item: $recording) { launch in
-                StudioView(style: .variety, isDemo: launch.isDemo)
+                StudioView(style: .variety, isDemo: launch.isDemo, recoveredDraft: launch.recoveredDraft)
             }
             .safeAreaInset(edge: .top) {
                 #if DEBUG
@@ -119,6 +120,13 @@ struct HomeView: View {
             }
             .onAppear { history.reload() }
             .task {
+                if !checkedForDraft {
+                    checkedForDraft = true
+                    if let draft = history.recoverDraft() {
+                        recording = RecordingLaunch(isDemo: false, recoveredDraft: draft)
+                        return
+                    }
+                }
                 #if DEBUG
                 let arguments = ProcessInfo.processInfo.arguments
                 if arguments.contains("-SCREENSHOT_MODE") {
@@ -343,6 +351,7 @@ struct HomeView: View {
 private struct RecordingLaunch: Identifiable {
     let id = UUID()
     let isDemo: Bool
+    var recoveredDraft: RecordingDraft? = nil
 }
 
 private enum PreviewPage: String, Identifiable {

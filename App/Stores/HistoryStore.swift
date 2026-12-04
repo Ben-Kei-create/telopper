@@ -2,6 +2,24 @@ import Combine
 import Foundation
 import TelopperCore
 
+struct RecordingChallengeProgress: Codable {
+    let completed: Int
+    let total: Int
+
+    init(_ challenge: WordChallenge) {
+        completed = challenge.completed.count
+        total = challenge.targets.count
+    }
+
+    var isComplete: Bool { total > 0 && completed == total }
+}
+
+struct RecordingDraft: Codable {
+    let session: RecordingSession
+    let knownTerms: Set<String>
+    let challenge: RecordingChallengeProgress?
+}
+
 @MainActor
 final class HistoryStore: ObservableObject {
     @Published private(set) var sessions: [RecordingSession] = []
@@ -11,9 +29,12 @@ final class HistoryStore: ObservableObject {
     @Published private(set) var wordRanking: [WordFrequency] = []
     @Published private(set) var conversationScenes: [ConversationSceneHistory] = []
     private var repository: SessionRepository?
+    private var draftURL: URL? {
+        repository?.directory.deletingLastPathComponent().appendingPathComponent("RecordingDraft.json")
+    }
     private var isPreview = false
 
-    init(previewSessions: [RecordingSession]? = nil) {
+    init(previewSessions: [RecordingSession]? = nil, storageDirectory: URL? = nil) {
         if let previewSessions {
             isPreview = true
             sessions = previewSessions.sorted { $0.startedAt > $1.startedAt }
@@ -21,8 +42,8 @@ final class HistoryStore: ObservableObject {
             return
         }
         do {
-            let base = try FileManager.default.url(for: .applicationSupportDirectory,
-                                                  in: .userDomainMask, appropriateFor: nil, create: true)
+            let base = try storageDirectory ?? FileManager.default.url(for: .applicationSupportDirectory,
+                                                                       in: .userDomainMask, appropriateFor: nil, create: true)
             repository = SessionRepository(directory: base.appendingPathComponent("Telopper/Sessions", isDirectory: true))
             reload()
         } catch {
@@ -91,6 +112,39 @@ final class HistoryStore: ObservableObject {
         } catch {
             errorMessage = "履歴を削除できませんでした。もう一度お試しください。"
         }
+    }
+
+    func saveDraft(_ draft: RecordingDraft) {
+        guard let draftURL else { return }
+        do {
+            try FileManager.default.createDirectory(at: draftURL.deletingLastPathComponent(),
+                                                    withIntermediateDirectories: true)
+            let data = try JSONEncoder().encode(draft)
+            try data.write(to: draftURL, options: [.atomic, .completeFileProtectionUntilFirstUserAuthentication])
+        } catch {
+            // Keep the last atomic checkpoint. A normal stop still attempts the final save.
+        }
+    }
+
+    func recoverDraft() -> RecordingDraft? {
+        guard let draftURL, let data = try? Data(contentsOf: draftURL),
+              let draft = try? JSONDecoder().decode(RecordingDraft.self, from: data) else { return nil }
+        if sessions.contains(where: { $0.id == draft.session.id }) {
+            discardDraft()
+            return nil
+        }
+        return draft
+    }
+
+    func finishRecording(_ session: RecordingSession) -> Bool {
+        guard save(session) else { return false }
+        discardDraft()
+        return true
+    }
+
+    func discardDraft() {
+        guard let draftURL else { return }
+        try? FileManager.default.removeItem(at: draftURL)
     }
     private func updateInsights() {
         encyclopedia = WordEncyclopedia(sessions: sessions)

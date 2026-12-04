@@ -8,14 +8,14 @@ struct RecordingResultsView: View {
     let session: RecordingSession
     let results: RecordingResults
     let isSaved: Bool
-    var challenge: WordChallenge?
+    var challenge: RecordingChallengeProgress?
     let onReveal: (RecordingResultSection) -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var revealStage = 0
     @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
     @Environment(\.scenePhase) private var scenePhase
 
-    init(session: RecordingSession, knownTerms: Set<String>, isSaved: Bool, challenge: WordChallenge? = nil,
+    init(session: RecordingSession, knownTerms: Set<String>, isSaved: Bool, challenge: RecordingChallengeProgress? = nil,
          onReveal: @escaping (RecordingResultSection) -> Void = { _ in }) {
         self.session = session
         results = RecordingResults(session: session, knownTerms: knownTerms)
@@ -81,7 +81,7 @@ struct RecordingResultsView: View {
                     VStack(alignment: .leading, spacing: 16) { wordCounts }
                 }
                 if let challenge {
-                    Label("チャレンジ \(challenge.completed.count) / \(challenge.targets.count)語", systemImage: "flag.fill")
+                    Label("チャレンジ \(challenge.completed) / \(challenge.total)語", systemImage: "flag.fill")
                         .font(TVTheme.font(14).weight(.bold))
                 }
             }

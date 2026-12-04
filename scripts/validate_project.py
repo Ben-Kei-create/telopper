@@ -127,7 +127,7 @@ def validate():
     info = plistlib.loads((ROOT / 'App/Info.plist').read_bytes())
     for key in ('NSMicrophoneUsageDescription', 'NSSpeechRecognitionUsageDescription'):
         require(bool(info.get(key)), f'Missing permission explanation: {key}')
-    require(not info.get('UIBackgroundModes'), 'Recording must not continue in background')
+    require(info.get('UIBackgroundModes') == ['audio'], 'Expected audio-only background mode')
     require(not info.get('NSAppTransportSecurity', {}).get('NSAllowsArbitraryLoads'), 'Unexpected insecure networking allowance')
     for filename in info.get('UIAppFonts', []):
         matches = list((ROOT / 'App').rglob(filename))

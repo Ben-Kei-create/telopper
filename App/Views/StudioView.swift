@@ -5,6 +5,7 @@ import UIKit
 struct StudioView: View {
     let style: ProgramStyle
     let isDemo: Bool
+    var recoveredDraft: RecordingDraft? = nil
     @Environment(\.dismiss) private var dismiss
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -37,24 +38,27 @@ struct StudioView: View {
         .foregroundStyle(TVTheme.ink)
         .background(TVTheme.background.ignoresSafeArea())
         .task {
-            if isDemo {
+            if let recoveredDraft {
+                controller.restore(recoveredDraft) { [history] session in history.finishRecording(session) }
+            } else if isDemo {
                 #if DEBUG
                 controller.startDemo(style: style, challengeEnabled: ProcessInfo.processInfo.arguments.contains("-TELOPPER_CHALLENGE_DEMO"))
                 #else
                 controller.startDemo(style: style)
                 #endif
-            }
-            else {
+            } else {
                 controller.start(style: style, hapticsEnabled: telopHapticsEnabled || (challengeEnabled && resultHapticsEnabled),
                     includeKnownWords: includeKnownWords,
                     knownTerms: Set(history.encyclopedia.entries.filter(\.isUsed).map(\.id)),
-                    challengeEnabled: challengeEnabled) { [history] session in
-                    history.save(session)
+                    challengeEnabled: challengeEnabled,
+                    persistDraft: { [history] draft in history.saveDraft(draft) }) { [history] session in
+                    history.finishRecording(session)
                 }
             }
         }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .background { controller.stop(); brightness.restore() }
+            if phase == .background { brightness.restore() }
+            if phase == .active, controller.state == .recording { brightness.begin() }
         }
         .onChange(of: telopHapticsEnabled) { _, enabled in
             controller.updateHapticsEnabled(enabled || (challengeEnabled && resultHapticsEnabled))
@@ -68,7 +72,7 @@ struct StudioView: View {
             UINotificationFeedbackGenerator().notificationOccurred(.success)
         }
         .onChange(of: controller.state) { _, state in
-            if state == .recording { brightness.begin() }
+            if state == .recording, scenePhase == .active { brightness.begin() }
             if state == .finished || state == .failed { showingOptions = false; brightness.restore() }
         }
         .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
@@ -80,7 +84,7 @@ struct StudioView: View {
         .sheet(isPresented: $showingOptions) { RecordingOptionsView(isRecording: true) }
         .alert("保存せずに戻りますか？", isPresented: $confirmingDiscard) {
             Button("保存を再試行") { controller.retrySave() }
-            Button("保存せずに戻る", role: .destructive) { dismiss() }
+            Button("保存せずに戻る", role: .destructive) { history.discardDraft(); dismiss() }
             Button("キャンセル", role: .cancel) { }
         } message: {
             Text("今回の字幕とテロップはまだ保存できていません。戻ると、この会話の記録は失われます。")
@@ -405,7 +409,7 @@ struct StudioView: View {
                             .font(TVTheme.font(14)).foregroundStyle(TVTheme.secondary)
                     } else if let session = controller.session {
                         RecordingResultsView(session: session, knownTerms: controller.knownTermsAtStart,
-                                             isSaved: saved, challenge: controller.challenge) { section in
+                                             isSaved: saved, challenge: controller.challengeProgress) { section in
                             guard !reduceMotion, !UIAccessibility.isVoiceOverRunning else { return }
                             withAnimation(.easeInOut(duration: 0.25)) {
                                 proxy.scrollTo(section, anchor: section == .growth ? .center : .top)

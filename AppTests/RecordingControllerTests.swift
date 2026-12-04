@@ -63,18 +63,69 @@ final class RecordingControllerTests: XCTestCase {
         XCTAssertEqual(writes.last?.segments.count, 1)
     }
 
-    func testBackgroundStopsAndSavesWithoutAViewObservingState() async {
+    func testBackgroundKeepsCaptureAndCheckpointsUntilTheTimeLimit() async {
         let speech = SpeechStub()
-        let controller = RecordingController(speech: speech)
+        var uptime: TimeInterval = 100
+        let controller = RecordingController(speech: speech, uptime: { uptime })
+        var drafts: [RecordingDraft] = []
         var writes: [RecordingSession] = []
-        controller.start(style: .variety) { writes.append($0); return true }
+        controller.start(style: .variety, persistDraft: { drafts.append($0) }) { writes.append($0); return true }
         await waitForStart(controller)
         speech.onUpdate?("タイパがいい", false)
+        let stops = speech.stopCount
         NotificationCenter.default.post(name: UIApplication.didEnterBackgroundNotification, object: nil)
-        for _ in 0..<100 where controller.state == .recording { await Task.yield() }
+        for _ in 0..<100 where drafts.count < 2 { await Task.yield() }
+        XCTAssertEqual(controller.state, .recording)
+        XCTAssertEqual(drafts.last?.session.segments.first?.text, "タイパがいい")
+        XCTAssertTrue(writes.isEmpty)
+
+        uptime += 46
+        controller.tick()
+        XCTAssertEqual(speech.startCount, 1)
+        XCTAssertEqual(speech.restartCount, 1)
+        XCTAssertEqual(speech.stopCount, stops)
+        speech.onUpdate?("サウナの話", false)
+        uptime += 3
+        controller.tick()
+        XCTAssertEqual(drafts.last?.session.segments.map(\.text), ["タイパがいい", "サウナの話"])
+
+        uptime += 551
+        controller.tick()
         XCTAssertEqual(controller.state, .finished)
-        XCTAssertEqual(writes.first?.segments.first?.text, "タイパがいい")
+        XCTAssertEqual(writes.first?.id, drafts.first?.session.id)
+        XCTAssertEqual(writes.first?.duration, 600)
         XCTAssertTrue(controller.saved)
+    }
+
+    func testRecoveredDraftOpensResultsWithoutRestartingTheMicrophone() async throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let originalHistory = HistoryStore(storageDirectory: directory)
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety, knownTerms: ["サウナ"], challengeEnabled: true,
+                         persistDraft: { originalHistory.saveDraft($0) }) { _ in true }
+        await waitForStart(controller)
+        speech.onUpdate?("サウナで整った。", false)
+        controller.enterBackground()
+        let reopenedHistory = HistoryStore(storageDirectory: directory)
+        XCTAssertTrue(reopenedHistory.sessions.isEmpty)
+        let draft = try XCTUnwrap(reopenedHistory.recoverDraft())
+        controller.stop()
+
+        let reopened = RecordingController(speech: speech)
+        reopened.restore(draft) { session in
+            XCTAssertEqual(session, draft.session)
+            return reopenedHistory.finishRecording(session)
+        }
+        XCTAssertEqual(reopened.state, .finished)
+        XCTAssertEqual(reopened.session?.segments.map(\.text), ["サウナで整った。"])
+        XCTAssertEqual(reopened.knownTermsAtStart, ["サウナ"])
+        XCTAssertEqual(reopened.challengeProgress?.total, 15)
+        XCTAssertEqual(speech.startCount, 1)
+        XCTAssertTrue(reopened.saved)
+        XCTAssertNil(reopenedHistory.recoverDraft())
+        XCTAssertEqual(reopenedHistory.sessions.map(\.id), [draft.session.id])
     }
 
     func testAudioInterruptionSavesAndStopsCapture() async {
@@ -253,6 +304,7 @@ private final class SpeechStub: SpeechTranscribing {
     var suspendPermissions = false
     var permissionContinuation: CheckedContinuation<Void, Never>?
     var startCount = 0
+    var restartCount = 0
     var stopCount = 0
 
     func requestPermissions() async throws {
@@ -268,4 +320,6 @@ private final class SpeechStub: SpeechTranscribing {
     }
 
     func stop() { stopCount += 1 }
+
+    func restartRecognition() throws { restartCount += 1 }
 }

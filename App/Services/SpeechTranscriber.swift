@@ -10,6 +10,7 @@ protocol SpeechTranscribing: AnyObject {
     var hapticsEnabled: Bool { get set }
     func requestPermissions() async throws
     func start() throws
+    func restartRecognition() throws
     func stop()
 }
 
@@ -48,7 +49,7 @@ final class SpeechTranscriber: SpeechTranscribing {
     }
 
     private var engine: AVAudioEngine?
-    private var request: SFSpeechAudioBufferRecognitionRequest?
+    private let inputRequest = SpeechInputRequest()
     private var recognitionTask: SFSpeechRecognitionTask?
     private var recognizer: SFSpeechRecognizer?
     private var hasInputTap = false
@@ -58,7 +59,7 @@ final class SpeechTranscriber: SpeechTranscribing {
         // The view also stops explicitly on dismissal; release capture if its owner disappears.
         engine?.stop()
         if hasInputTap { engine?.inputNode.removeTap(onBus: 0) }
-        request?.endAudio()
+        inputRequest.replace(with: nil)
         recognitionTask?.cancel()
     }
 
@@ -78,7 +79,6 @@ final class SpeechTranscriber: SpeechTranscribing {
         guard microphoneAllowed else { throw Failure.microphonePermission }
     }
 
-    /// A new recognition task is created periodically by RecordingController.
     func start() throws {
         stop()
         guard SFSpeechRecognizer.authorizationStatus() == .authorized else {
@@ -93,7 +93,8 @@ final class SpeechTranscriber: SpeechTranscribing {
 
         let audioSession = AVAudioSession.sharedInstance()
         do {
-            try audioSession.setCategory(.record, mode: .measurement, options: [])
+            try audioSession.setCategory(.playAndRecord, mode: .measurement,
+                                         options: [.mixWithOthers, .defaultToSpeaker])
             // Keep recognition available even if the device cannot allow haptics during capture.
             try? audioSession.setAllowHapticsAndSystemSoundsDuringRecording(hapticsEnabled)
             try audioSession.setActive(true)
@@ -102,41 +103,12 @@ final class SpeechTranscriber: SpeechTranscribing {
             engine = audioEngine
             let input = audioEngine.inputNode
             let format = input.outputFormat(forBus: 0)
-            guard format.sampleRate > 0, format.channelCount > 0 else {
-                throw Failure.microphoneUnavailable
-            }
-
-            let bufferRequest = SFSpeechAudioBufferRecognitionRequest()
-            bufferRequest.shouldReportPartialResults = true
-            bufferRequest.requiresOnDeviceRecognition = true
-            bufferRequest.taskHint = .dictation
-            request = bufferRequest
-
-            // The audio callback captures only the request, never actor-isolated controller state.
-            input.installTap(onBus: 0, bufferSize: 1_024, format: format) { @Sendable buffer, _ in
-                bufferRequest.append(buffer)
+            guard format.sampleRate > 0, format.channelCount > 0 else { throw Failure.microphoneUnavailable }
+            try restartRecognition()
+            input.installTap(onBus: 0, bufferSize: 1_024, format: format) { @Sendable [inputRequest] buffer, _ in
+                inputRequest.append(buffer)
             }
             hasInputTap = true
-            let currentGeneration = generation
-            recognitionTask = recognizer.recognitionTask(with: bufferRequest) { @Sendable [weak self] result, error in
-                let text = result?.bestTranscription.formattedString
-                let isFinal = result?.isFinal ?? false
-                let failed = error != nil
-                Task { @MainActor [weak self] in
-                    guard let self, self.generation == currentGeneration else { return }
-                    if isFinal {
-                        // Release the old task before the controller starts the next utterance.
-                        self.stop()
-                    }
-                    if let text {
-                        self.onUpdate?(text, isFinal)
-                    }
-                    if failed && !isFinal {
-                        self.stop()
-                        self.onFailure?("音声認識が中断されました。ここまでの字幕を残して収録を終了しました。もう一度お試しください。")
-                    }
-                }
-            }
             audioEngine.prepare()
             try audioEngine.start()
         } catch {
@@ -145,19 +117,66 @@ final class SpeechTranscriber: SpeechTranscribing {
         }
     }
 
-    func stop() {
+    /// Keep the input engine and audio session active between recognition tasks, including in background.
+    func restartRecognition() throws {
+        guard let recognizer, recognizer.isAvailable else { throw Failure.recognizerUnavailable }
+        endRecognition()
+
+        let bufferRequest = SFSpeechAudioBufferRecognitionRequest()
+        bufferRequest.shouldReportPartialResults = true
+        bufferRequest.requiresOnDeviceRecognition = true
+        bufferRequest.taskHint = .dictation
+        inputRequest.replace(with: bufferRequest)
+        let currentGeneration = generation
+        recognitionTask = recognizer.recognitionTask(with: bufferRequest) { @Sendable [weak self] result, error in
+            let text = result?.bestTranscription.formattedString
+            let isFinal = result?.isFinal ?? false
+            let failed = error != nil
+            Task { @MainActor [weak self] in
+                guard let self, self.generation == currentGeneration else { return }
+                if let text { self.onUpdate?(text, isFinal) }
+                if failed && !isFinal {
+                    self.onFailure?("音声認識が中断されました。ここまでの字幕を残して収録を終了しました。もう一度お試しください。")
+                }
+            }
+        }
+    }
+
+    private func endRecognition() {
         generation = UUID()
+        inputRequest.replace(with: nil)
+        recognitionTask?.cancel()
+        recognitionTask = nil
+    }
+
+    func stop() {
         engine?.stop()
         if hasInputTap {
             engine?.inputNode.removeTap(onBus: 0)
             hasInputTap = false
         }
-        request?.endAudio()
-        recognitionTask?.cancel()
-        recognitionTask = nil
+        endRecognition()
         recognizer = nil
-        request = nil
         engine = nil
         try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+    }
+}
+
+/// Serializes tap delivery with request swaps. The input tap stays installed throughout a recording.
+private final class SpeechInputRequest: @unchecked Sendable {
+    private let lock = NSLock()
+    private var request: SFSpeechAudioBufferRecognitionRequest?
+
+    func append(_ buffer: AVAudioPCMBuffer) {
+        lock.withLock { request?.append(buffer) }
+    }
+
+    func replace(with next: SFSpeechAudioBufferRecognitionRequest?) {
+        let previous = lock.withLock {
+            let previous = request
+            request = next
+            return previous
+        }
+        previous?.endAudio()
     }
 }

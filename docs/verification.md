@@ -38,7 +38,7 @@ iPhone 17e / iOS 27.2で11画面を取得し、`docs/previews/2026-12-03-challen
 - `python3 scripts/validate_project.py`: アプリ・テストtarget、共有scheme、フォント・権限の構造検証成功。CIにもiOS収録制御のテストを追加。
 - 最新版の7画面を横向きシミュレータで取得し、`docs/previews/2026-12-03/` に無加工で保存。表示確認で見つけたパネル・ボタンの文字の二重影を、背景図形だけに影を付けることで修正。各画面はスクロール前の表示領域のみであり、全操作のUIテストではない。
 
-これは実マイクの音声認識、実際の電話・Bluetooth通知、端末ロック中のファイル保護、容量不足を再現した試験ではない。OSにプロセスを強制終了された場合の途中復旧は未実装。
+これは実マイクの音声認識、実際の電話・Bluetooth通知、端末ロック中のファイル保護、容量不足を再現した試験ではない。この時点では強制終了後の復旧に未対応だった。
 
 今回の変更は既存画面と動作の修正のため、画像生成は不要。レビューでは `App/Recording/RecordingController.swift`、`Sources/TelopperCore/TelopScheduler.swift`、`App/Views/StudioView.swift` を対象に、中断時の保存・デモの保存抑止・非表示と60枚上限の整合性を確認する。
 

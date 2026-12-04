@@ -23,6 +23,10 @@ final class RecordingController: ObservableObject {
     @Published private(set) var challenge: WordChallenge?
     @Published private(set) var knownTermsAtStart: Set<String> = []
 
+    var challengeProgress: RecordingChallengeProgress? {
+        challenge.map(RecordingChallengeProgress.init) ?? recoveredChallenge
+    }
+
     static let maximumDuration = RecordingSession.maximumDuration
 
     var remainingSeconds: Int { max(0, Int(ceil(Self.maximumDuration - elapsed))) }
@@ -34,6 +38,9 @@ final class RecordingController: ObservableObject {
     private let speech: any SpeechTranscribing
     private let uptime: () -> TimeInterval
     private var persist: ((RecordingSession) -> Bool)?
+    private var persistDraft: ((RecordingDraft) -> Void)?
+    private var recoveredChallenge: RecordingChallengeProgress?
+    private var lastCheckpoint: TimeInterval = 0
     private var scheduler = TelopScheduler()
     private var style: ProgramStyle = .information
     private var startedAt: Date?
@@ -42,7 +49,6 @@ final class RecordingController: ObservableObject {
     private var partialText = ""
     private var timer: Timer?
     private var startTask: Task<Void, Never>?
-    private var restartTask: Task<Void, Never>?
     private var runID = UUID()
     private var observers: [NSObjectProtocol] = []
     private var demoIndex = 0
@@ -69,7 +75,7 @@ final class RecordingController: ObservableObject {
         observers.append(center.addObserver(
             forName: UIApplication.didEnterBackgroundNotification, object: nil, queue: .main
         ) { [weak self] _ in
-            Task { @MainActor [weak self] in self?.stop() }
+            Task { @MainActor [weak self] in self?.enterBackground() }
         })
         observers.append(center.addObserver(
             forName: AVAudioSession.interruptionNotification, object: nil, queue: .main
@@ -96,12 +102,12 @@ final class RecordingController: ObservableObject {
     deinit {
         timer?.invalidate()
         startTask?.cancel()
-        restartTask?.cancel()
         for observer in observers { NotificationCenter.default.removeObserver(observer) }
     }
 
     func start(style: ProgramStyle, hapticsEnabled: Bool = false,
                includeKnownWords: Bool = true, knownTerms: Set<String> = [], challengeEnabled: Bool = false,
+               persistDraft: ((RecordingDraft) -> Void)? = nil,
                persist: @escaping (RecordingSession) -> Bool) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: false)
@@ -112,6 +118,7 @@ final class RecordingController: ObservableObject {
             scheduler = TelopScheduler()
         }
         self.persist = persist
+        self.persistDraft = persistDraft
         speech.hapticsEnabled = hapticsEnabled
         state = .preparing
         let currentRun = runID
@@ -120,14 +127,38 @@ final class RecordingController: ObservableObject {
             do {
                 try await self.speech.requestPermissions()
                 guard !Task.isCancelled, self.runID == currentRun, self.state == .preparing else { return }
+                guard UIApplication.shared.applicationState != .background else {
+                    self.stop()
+                    return
+                }
                 try self.speech.start()
                 self.beginClock()
                 self.state = .recording
+                self.checkpoint()
                 self.startTimer()
             } catch {
                 guard !Task.isCancelled, self.runID == currentRun else { return }
                 self.fail(error.localizedDescription)
             }
+        }
+    }
+
+    func restore(_ draft: RecordingDraft, persist: @escaping (RecordingSession) -> Bool) {
+        guard state == .idle else { return }
+        session = draft.session
+        knownTermsAtStart = draft.knownTerms
+        recoveredChallenge = draft.challenge
+        self.persist = persist
+        saved = persist(draft.session)
+        state = .finished
+    }
+
+    func enterBackground() {
+        if state == .preparing || isDemo {
+            stop()
+        } else if state == .recording {
+            updateElapsed()
+            checkpoint()
         }
     }
 
@@ -150,6 +181,7 @@ final class RecordingController: ObservableObject {
     func reportTelop(id: UUID) {
         scheduler.hideTerm(eventID: id)
         refreshTelops()
+        checkpoint()
     }
 
     func retrySave() {
@@ -164,7 +196,6 @@ final class RecordingController: ObservableObject {
     private func reset(style: ProgramStyle, demo: Bool) {
         runID = UUID()
         startTask?.cancel()
-        restartTask?.cancel()
         timer?.invalidate()
         timer = nil
         speech.stop()
@@ -185,6 +216,9 @@ final class RecordingController: ObservableObject {
         knownTermsAtStart = []
         saved = false
         persist = nil
+        persistDraft = nil
+        recoveredChallenge = nil
+        lastCheckpoint = 0
         demoIndex = 0
     }
 
@@ -229,6 +263,7 @@ final class RecordingController: ObservableObject {
             commitPartial()
             restartRecognition()
         }
+        if elapsed - lastCheckpoint >= 3 { checkpoint() }
         refreshTelops()
     }
 
@@ -266,19 +301,27 @@ final class RecordingController: ObservableObject {
     }
 
     private func restartRecognition() {
-        speech.stop()
-        restartTask?.cancel()
-        let currentRun = runID
-        restartTask = Task { [weak self] in
-            await Task.yield()
-            guard let self, !Task.isCancelled, self.runID == currentRun, self.state == .recording else { return }
-            do {
-                self.segmentStart = self.elapsed
-                try self.speech.start()
-            } catch {
-                self.fail(error.localizedDescription)
-            }
+        do {
+            try speech.restartRecognition()
+        } catch {
+            fail(error.localizedDescription)
         }
+    }
+
+    private func checkpoint() {
+        guard state == .recording, let persistDraft, let snapshot = recordingSnapshot() else { return }
+        persistDraft(RecordingDraft(session: snapshot, knownTerms: knownTermsAtStart, challenge: challengeProgress))
+        lastCheckpoint = elapsed
+    }
+
+    private func recordingSnapshot() -> RecordingSession? {
+        guard let startedAt, !isDemo else { return nil }
+        var captions = segments
+        if !partialText.isEmpty {
+            captions.append(TranscriptSegment(text: partialText, startTime: segmentStart, endTime: elapsed))
+        }
+        return RecordingSession(id: runID, startedAt: startedAt, endedAt: startedAt.addingTimeInterval(elapsed),
+                                style: style, segments: captions, telops: scheduler.events)
     }
 
     private func refreshTelops() {
@@ -294,11 +337,11 @@ final class RecordingController: ObservableObject {
     private func finish(finalState: RecordingState) {
         updateElapsed()
         commitPartial()
+        checkpoint()
+        session = recordingSnapshot()
         runID = UUID()
         startTask?.cancel()
         startTask = nil
-        restartTask?.cancel()
-        restartTask = nil
         timer?.invalidate()
         timer = nil
         speech.stop()
@@ -307,18 +350,8 @@ final class RecordingController: ObservableObject {
             UIApplication.shared.isIdleTimerDisabled = previousIdleTimerDisabled
             self.previousIdleTimerDisabled = nil
         }
-        if let startedAt, !isDemo {
-            session = RecordingSession(
-                startedAt: startedAt,
-                endedAt: startedAt.addingTimeInterval(elapsed),
-                style: style,
-                segments: segments,
-                telops: scheduler.events
-            )
-            // Persist before returning from interruption/background handling. Saving
-            // must not depend on SwiftUI rendering the terminal state first.
-            if let session { saved = persist?(session) ?? false }
-        }
+        // Final persistence must not depend on SwiftUI observing the terminal state.
+        if let session { saved = persist?(session) ?? false }
         state = finalState
     }
 }

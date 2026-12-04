@@ -18,6 +18,7 @@ struct ConsentView: View {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 18) {
                             Label("音声は端末内で認識し、保存しません。", systemImage: "mic.badge.xmark")
+                            Label("ホームや別のアプリに切り替えても、収録は続きます。", systemImage: "mic.fill")
                             Label("字幕とテロップは、この端末の履歴に残ります。履歴はあとから削除できます。", systemImage: "text.book.closed")
                             Label("周りの人の声も拾うことがあります。同意のない場所では始めないでください。", systemImage: "person.2")
                         }
