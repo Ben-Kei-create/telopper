@@ -18,6 +18,16 @@ struct AboutView: View {
                     Toggle("クリア・結果発表で振動", isOn: $resultHapticsEnabled)
                         .font(TVTheme.font(15)).tint(TVTheme.pink)
                 }
+                #if DEBUG
+                NavigationLink { PlusPlanPreview() } label: {
+                    Label("PLUS プレビュー", systemImage: "sparkles")
+                        .font(TVTheme.font(15).weight(.bold))
+                        .frame(maxWidth: .infinity, minHeight: 48, alignment: .leading)
+                        .padding(.horizontal, 16)
+                        .tvGlass(in: Capsule(), interactive: true)
+                }
+                .buttonStyle(.plain)
+                #endif
                 section("声の扱い", text: "マイクの音声を端末内で文字に変えます。音声ファイルの保存や、音声・字幕の自動送信は行いません。ことばの提案では、入力した提案だけを本人の操作でGitHubへ渡します。日本語の端末内音声認識が使えない端末では、収録できません。認識用データの準備は端末の設定をご確認ください。")
                 section("参加者みんなの同意を", text: "始める前に、必ず参加者全員に同意画面を見せてください。同意をやめたい人がいたら、すぐに収録を終了してください。別のアプリの通話音声や、システム音声の取り込みには対応していません。")
                 section("端末に残るもの", text: "会話の字幕・解説テロップ・日時・番組の雰囲気・収録時間を、端末内の履歴に保存します。「履歴」から会話ごとに削除できます。端末のバックアップには、OSの設定により含まれる場合があります。")

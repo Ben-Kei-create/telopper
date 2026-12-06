@@ -89,7 +89,7 @@ struct HomeView: View {
             .sheet(item: $previewPage) { page in
                 NavigationStack {
                     previewDestination(page)
-                        .safeAreaInset(edge: .top) { if page != .suggestion { sampleBanner } }
+                        .safeAreaInset(edge: .top) { if page != .suggestion && page != .plus { sampleBanner } }
                         .toolbar {
                             ToolbarItem(placement: .confirmationAction) {
                                 Button("閉じる") { previewPage = nil }
@@ -131,6 +131,8 @@ struct HomeView: View {
                         showingOptions = true
                     } else if arguments.contains("-TELOPPER_SUGGESTION") {
                         previewPage = .suggestion
+                    } else if arguments.contains("-TELOPPER_PLUS_PREVIEW") {
+                        previewPage = .plus
                     } else if arguments.contains("-TELOPPER_DISCOVERY_SETTINGS") {
                         previewPage = .discoverySettings
                     } else if arguments.contains("-TELOPPER_WORD_CONTEXT") {
@@ -345,6 +347,7 @@ struct HomeView: View {
         case .sessionWords: WordEncyclopediaView(session: PreviewFixtures.sessions[0])
         case .sessionDetail: SessionDetailView(session: PreviewFixtures.sessions[0])
         case .suggestion: WordSuggestionView()
+        case .plus: PlusPlanPreview()
         case .scenes: ConversationSceneEncyclopediaView()
         case .periodRecap: SessionDetailView(session: PreviewFixtures.periodSession)
         case .results:
@@ -366,6 +369,6 @@ private struct RecordingLaunch: Identifiable {
 }
 
 private enum PreviewPage: String, Identifiable {
-    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion, scenes, periodRecap, results, discoverySettings, wordContext, historyManager
+    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion, scenes, periodRecap, results, discoverySettings, wordContext, historyManager, plus
     var id: String { rawValue }
 }

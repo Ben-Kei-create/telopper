@@ -121,6 +121,7 @@ def capture(app: Path, output: Path, requested_device: str | None = None) -> Non
             ('13-period-recap.png', '-TELOPPER_PERIOD_RECAP'),
             ('14-recording-results.png', '-TELOPPER_RESULTS'),
             ('15-discovery-settings.png', '-TELOPPER_DISCOVERY_SETTINGS'),
+            ('16-plus-preview.png', '-TELOPPER_PLUS_PREVIEW'),
         )
         for filename, route_argument in screens:
             arguments = ['xcrun', 'simctl', 'launch', '--terminate-running-process',

@@ -19,6 +19,11 @@ struct WordEncyclopediaView: View {
     @State private var wordTag: WordTag?
     @State private var era: WordEra?
     @State private var metadataExpanded = false
+    @State private var destination: LibraryDestination?
+
+    private enum LibraryDestination: Hashable {
+        case preferences, suggestion
+    }
 
     init(session: RecordingSession? = nil, knownTermsAtStart: Set<String>? = nil) {
         self.session = session
@@ -119,13 +124,7 @@ struct WordEncyclopediaView: View {
                 if let session {
                     contextCard(session, totalCount: entries.count, usedCount: usedCount)
                 }
-                if session == nil {
-                    NavigationLink { WordDiscoveryPreferencesView() } label: {
-                        Label("表示設定", systemImage: "slider.horizontal.3")
-                            .font(TVTheme.font(12)).frame(minHeight: 44)
-                    }
-                }
-                searchField
+                TVSearchField(prompt: "ことば・意味を検索", text: $search)
                 kanaPicker
                 DisclosureGroup("流行した年・分野で絞り込む", isExpanded: $metadataExpanded) { metadataFilters }
                     .font(TVTheme.font(12)).tint(TVTheme.ink)
@@ -142,7 +141,7 @@ struct WordEncyclopediaView: View {
                 if visibleEntries.isEmpty {
                     emptyState
                 } else {
-                    pageControls(page)
+                    if page.count > 1 { pageControls(page) }
                     LazyVGrid(columns: columns, alignment: .leading, spacing: 12) {
                         ForEach(Array(visibleEntries[page.range])) { entry in
                             NavigationLink { WordDetailView(term: entry.term) } label: {
@@ -186,9 +185,21 @@ struct WordEncyclopediaView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
             ToolbarItem(placement: .topBarTrailing) {
-                NavigationLink { WordSuggestionView(term: search) } label: {
-                    Label("ことばを提案", systemImage: "plus.bubble")
+                Menu {
+                    if session == nil {
+                        Button("図鑑の表示設定", systemImage: "slider.horizontal.3") { destination = .preferences }
+                    }
+                    Button("ことばを提案", systemImage: "plus.bubble") { destination = .suggestion }
+                } label: {
+                    Image(systemName: "ellipsis")
                 }
+                .accessibilityLabel("図鑑メニュー")
+            }
+        }
+        .navigationDestination(item: $destination) { page in
+            switch page {
+            case .preferences: WordDiscoveryPreferencesView()
+            case .suggestion: WordSuggestionView(term: search)
             }
         }
     }
@@ -224,39 +235,39 @@ struct WordEncyclopediaView: View {
                 .disabled(page.index + 1 >= page.count).accessibilityLabel("次のページ")
         }
         .font(TVTheme.font(13).weight(.bold)).tint(TVTheme.ink)
+        .padding(.horizontal, 4)
+        .tvGlass(in: Capsule())
     }
 
     private var metadataFilters: some View {
         VStack(alignment: .leading, spacing: 8) {
             let years = Array(Set(globalEncyclopedia.entries.flatMap { VocabularyTimeline.trendYears(in: $0.term) })).sorted(by: >)
-            Picker("流行した年代", selection: $trendDecade) {
-                Text("流行した年代：すべて").tag(Optional<Int>.none)
+            TVGlassSelect(title: "流行した年代", value: trendDecade.map { String($0) + "年代" } ?? "すべて", selection: $trendDecade) {
+                Text("すべての年代").tag(Optional<Int>.none)
                 ForEach(Array(Set(years.map { $0 / 10 * 10 })).sorted(by: >), id: \.self) { decade in
                     Text("\(decade, format: .number.grouping(.never))年代").tag(Optional(decade))
                 }
             }
-            Picker("流行した年", selection: $trendYear) {
-                Text("流行した年：すべて").tag(Optional<Int>.none)
+            TVGlassSelect(title: "流行した年", value: trendYear.map { String($0) + "年" } ?? "すべて", selection: $trendYear) {
+                Text("すべての年").tag(Optional<Int>.none)
                 ForEach(years.filter { trendDecade == nil || $0 / 10 * 10 == trendDecade }, id: \.self) { year in
                     Text("\(year, format: .number.grouping(.never))年").tag(Optional(year))
                 }
             }
-            Text("出典で確認できた年だけを掲載。年が変わっても記録は残ります。")
-                .font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
-            Picker("分野", selection: $category) {
-                Text("分野：すべて").tag(Optional<WordCategory>.none)
+            TVGlassSelect(title: "分野", value: category?.title ?? "すべて", selection: $category) {
+                Text("すべての分野").tag(Optional<WordCategory>.none)
                 ForEach(WordCategory.allCases) { Text($0.title).tag(Optional($0)) }
             }
-            Picker("表現", selection: $wordTag) {
-                Text("表現：すべて").tag(Optional<WordTag>.none)
+            TVGlassSelect(title: "表現", value: wordTag?.title ?? "すべて", selection: $wordTag) {
+                Text("すべての表現").tag(Optional<WordTag>.none)
                 ForEach(WordTag.allCases) { Text($0.title).tag(Optional($0)) }
             }
-            Picker("時代区分", selection: $era) {
-                Text("時代区分：すべて").tag(Optional<WordEra>.none)
+            TVGlassSelect(title: "時代区分", value: era?.title ?? "すべて", selection: $era) {
+                Text("すべての時代区分").tag(Optional<WordEra>.none)
                 ForEach(WordEra.allCases) { Text($0.title).tag(Optional($0)) }
             }
         }
-        .pickerStyle(.menu).font(TVTheme.font(13))
+        .padding(.top, 8)
     }
 
     private var completionCard: some View {
@@ -298,43 +309,22 @@ struct WordEncyclopediaView: View {
         .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink.opacity(0.1)))
     }
 
-    private var searchField: some View {
-        HStack(spacing: 10) {
-            Image(systemName: "magnifyingglass")
-                .foregroundStyle(TVTheme.secondary)
-            TextField("ことば・意味を検索", text: $search, prompt: Text("ことば・意味を検索").foregroundStyle(TVTheme.secondary))
-                .font(TVTheme.font(14))
-                .textInputAutocapitalization(.never)
-                .autocorrectionDisabled()
-                .accessibilityLabel("図鑑のことば・意味を検索")
-            if !search.isEmpty {
-                Button { search = "" } label: {
-                    Image(systemName: "xmark.circle.fill")
-                        .foregroundStyle(TVTheme.secondary)
-                        .frame(minWidth: 44, minHeight: 44)
-                }
-                .accessibilityLabel("検索をクリア")
-            }
-        }
-        .padding(.leading, 16)
-        .padding(.trailing, search.isEmpty ? 16 : 4)
-        .frame(minHeight: 54)
-        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 16))
-        .overlay(RoundedRectangle(cornerRadius: 16).stroke(TVTheme.ink.opacity(0.15)))
-    }
-
     private func filterBar(totalCount: Int, usedCount: Int) -> some View {
         ViewThatFits(in: .horizontal) {
-            HStack(spacing: 8) {
+            HStack(spacing: 3) {
                 ForEach(WordUsageFilter.allCases) { item in
                     filterButton(item, count: count(for: item, totalCount: totalCount, usedCount: usedCount)).fixedSize(horizontal: true, vertical: false)
                 }
             }
-            VStack(alignment: .leading, spacing: 8) {
+            .padding(4)
+            .tvGlass(in: Capsule())
+            VStack(alignment: .leading, spacing: 4) {
                 ForEach(WordUsageFilter.allCases) { item in
                     filterButton(item, count: count(for: item, totalCount: totalCount, usedCount: usedCount))
                 }
             }
+            .padding(4)
+            .tvGlass(in: RoundedRectangle(cornerRadius: 22))
         }
     }
 
@@ -349,8 +339,7 @@ struct WordEncyclopediaView: View {
             .foregroundStyle(TVTheme.ink)
             .padding(.horizontal, 13)
             .frame(minHeight: 44)
-            .background(filter == item ? TVTheme.lime : TVTheme.panel, in: Capsule())
-            .overlay(Capsule().stroke(TVTheme.ink.opacity(filter == item ? 0.65 : 0.12), lineWidth: filter == item ? 1.5 : 1))
+            .background(filter == item ? TVTheme.lime : .clear, in: Capsule())
             .contentShape(Capsule())
         }
         .buttonStyle(.plain)
@@ -374,9 +363,14 @@ struct WordEncyclopediaView: View {
                     .foregroundStyle(entry.isUsed ? TVTheme.cyan : TVTheme.secondary.opacity(0.6))
                     .accessibilityHidden(true)
                 Spacer(minLength: 4)
-                Text(isNew ? "NEW · 初登場" : (entry.isUsed ? "使用済み" : "未使用"))
-                    .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
-                    .foregroundStyle(entry.isUsed ? TVTheme.cyan : TVTheme.secondary)
+                if isNew {
+                    TVGlassBadge(title: "NEW", symbol: "sparkle")
+                        .accessibilityLabel("初登場")
+                } else {
+                    Text(entry.isUsed ? "使用済み" : "未使用")
+                        .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
+                        .foregroundStyle(entry.isUsed ? TVTheme.cyan : TVTheme.secondary)
+                }
             }
             Text(entry.term.term)
                 .font(TVTheme.displayFont(22, relativeTo: .title2))

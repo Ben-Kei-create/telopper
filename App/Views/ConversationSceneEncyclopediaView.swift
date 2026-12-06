@@ -16,9 +16,7 @@ struct ConversationSceneEncyclopediaView: View {
                     Label("すべての会話・整理", systemImage: "tray.full")
                         .font(TVTheme.font(15).weight(.bold)).frame(minHeight: 44)
                 }
-                TextField("会話名・字幕を検索", text: $search)
-                    .font(TVTheme.font(14)).padding(14)
-                    .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 12))
+                TVSearchField(prompt: "会話名・字幕を検索", text: $search)
                 if history.errorMessage != nil || history.ignoredFileCount > 0 {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 12) {

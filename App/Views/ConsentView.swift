@@ -27,7 +27,7 @@ struct ConsentView: View {
                     }
                     Toggle("参加者全員に説明し、同意を得ました", isOn: $agreed)
                         .font(TVTheme.font(15))
-                        .tint(TVTheme.pink)
+                        .toggleStyle(TVCheckboxStyle())
                     Button(action: onAgree) {
                         Label("同意して収録を始める", systemImage: "mic.fill")
                     }

@@ -23,6 +23,8 @@ struct RecordingOptionsView: View {
                             Text("お題あり").tag(true)
                         }
                         .pickerStyle(.segmented)
+                        .padding(5)
+                        .tvGlass(in: RoundedRectangle(cornerRadius: 14))
                         Text(challengeEnabled ? "まだ使っていないことばをお題に。まずは3語、合わないお題はパスできます。" : "いつもの会話を、そのままどうぞ。")
                             .font(TVTheme.font(14))
                             .fixedSize(horizontal: false, vertical: true)

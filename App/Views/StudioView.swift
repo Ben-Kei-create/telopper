@@ -22,6 +22,7 @@ struct StudioView: View {
     @State private var reviewPage: ReviewPage?
     @State private var showingOptions = false
     @State private var showingBrightness = false
+    @State private var toast: TVToast?
 
     private var saved: Bool { controller.saved }
 
@@ -76,12 +77,17 @@ struct StudioView: View {
             if state == .recording, scenePhase == .active { brightness.begin() }
             if state == .finished || state == .failed { showingOptions = false; brightness.restore() }
         }
+        .onChange(of: saved) { _, didSave in
+            guard didSave, !isDemo else { return }
+            toast = TVToast(message: recoveredDraft == nil ? "履歴に保存しました" : "前回の収録を復元しました")
+        }
         .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
             guard controller.challenge?.isComplete != true, telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
                   current.contains(where: { !previous.contains($0) }) else { return }
             UIImpactFeedbackGenerator(style: .light).impactOccurred()
         }
         .onDisappear { controller.stop(); brightness.restore() }
+        .tvToast($toast)
         .sheet(isPresented: $showingOptions) { RecordingOptionsView(isRecording: true) }
         .alert("保存せずに戻りますか？", isPresented: $confirmingDiscard) {
             Button("保存を再試行") { controller.retrySave() }
@@ -151,10 +157,9 @@ struct StudioView: View {
                 Spacer(minLength: 0)
                 Button { showingOptions = true } label: {
                     Image(systemName: "gearshape.fill")
-                        .font(.system(size: 24, weight: .bold))
+                        .font(.system(size: 20, weight: .bold))
                         .frame(width: 48, height: 48)
-                        .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 15))
-                        .overlay(RoundedRectangle(cornerRadius: 15).stroke(TVTheme.ink, lineWidth: 2))
+                        .tvGlass(in: Circle(), interactive: true)
                 }
                 .buttonStyle(.plain)
                 .accessibilityLabel("収録オプションを開く")
@@ -178,16 +183,11 @@ struct StudioView: View {
     }
 
     private var recordingBadge: some View {
-        HStack(spacing: 8) {
-            Circle().fill(isDemo ? TVTheme.cyan : TVTheme.pink).frame(width: 9, height: 9)
-            Text(isDemo ? "DEMO / サンプル会話" : (controller.state == .recording ? "収録中" : "収録の準備中"))
-                .font(TVTheme.font(11, relativeTo: .caption).weight(.black))
-                .fixedSize(horizontal: false, vertical: true)
-        }
-        .padding(.horizontal, 12)
-        .padding(.vertical, 8)
-        .background(TVTheme.panel, in: Capsule())
-        .overlay(Capsule().stroke(TVTheme.ink, lineWidth: 2))
+        TVGlassBadge(
+            title: isDemo ? "サンプル会話" : (controller.state == .recording ? "収録中" : "収録の準備中"),
+            symbol: "circle.fill",
+            accent: isDemo ? TVTheme.cyan : TVTheme.pink
+        )
     }
 
     private var elapsedTime: some View {
@@ -204,9 +204,8 @@ struct StudioView: View {
             .buttonStyle(.plain)
             .accessibilityLabel(showRemainingTime ? "残り時間を非表示にする" : "残り時間を表示する")
         }
-            .padding(.horizontal, 12)
-            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 10))
-            .overlay(RoundedRectangle(cornerRadius: 10).stroke(TVTheme.ink, lineWidth: 2))
+        .padding(.leading, showRemainingTime ? 12 : 0)
+        .tvGlass(in: Capsule())
     }
 
     private var telopContent: some View {

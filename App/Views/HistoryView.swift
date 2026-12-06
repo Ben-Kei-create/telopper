@@ -10,6 +10,7 @@ struct HistoryView: View {
     @State private var selection: Set<UUID> = []
     @State private var deletingIDs: Set<UUID> = []
     @State private var confirmingDelete = false
+    @State private var toast: TVToast?
 
     private var months: [Date] {
         Array(Set(history.sessions.compactMap { Calendar.current.dateInterval(of: .month, for: $0.startedAt)?.start })).sorted(by: >)
@@ -32,17 +33,13 @@ struct HistoryView: View {
                     .font(TVTheme.displayFont(26, relativeTo: .title2))
                 Text("保存\(history.sessions.count)件 · 字幕と解説だけを保存")
                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                TextField("会話名・ことば・字幕を検索", text: $search,
-                          prompt: Text("会話名・ことば・字幕を検索").foregroundStyle(TVTheme.secondary))
-                    .font(TVTheme.font(14)).padding(14)
-                    .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 12))
-                    .textInputAutocapitalization(.never).autocorrectionDisabled()
-                Picker("収録した月", selection: $month) {
+                TVSearchField(prompt: "会話名・ことば・字幕を検索", text: $search)
+                TVGlassSelect(title: "収録した月", value: month?.formatted(.dateTime.year().month(.wide)) ?? "すべての月", selection: $month) {
                     Text("すべての月").tag(Optional<Date>.none)
                     ForEach(months, id: \.self) { date in
                         Text(date.formatted(.dateTime.year().month(.wide))).tag(Optional(date))
                     }
-                }.font(TVTheme.font(14)).tint(TVTheme.ink)
+                }
                 if let error = history.errorMessage {
                     Text(error).font(TVTheme.font(13)).foregroundStyle(TVTheme.pink)
                     Button("再読み込み") { history.reload() }
@@ -65,20 +62,29 @@ struct HistoryView: View {
                 ForEach(Array(sessions[page.range])) { session in
                     TVPanel {
                         if selecting {
-                            Button { if !selection.insert(session.id).inserted { selection.remove(session.id) } } label: {
-                                HStack {
-                                    Image(systemName: selection.contains(session.id) ? "checkmark.circle.fill" : "circle")
-                                    row(session)
-                                }
+                            Toggle(isOn: selectionBinding(for: session.id)) {
+                                row(session)
                             }
-                            .buttonStyle(.plain)
-                            .accessibilityAddTraits(selection.contains(session.id) ? .isSelected : [])
+                            .toggleStyle(TVCheckboxStyle())
                         } else {
-                            NavigationLink { SessionDetailView(session: session) } label: { row(session) }
-                                .buttonStyle(.plain)
-                                .contextMenu {
-                                    Button("この履歴を削除", role: .destructive) { deletingIDs = [session.id]; confirmingDelete = true }
+                            HStack(alignment: .center, spacing: 8) {
+                                NavigationLink { SessionDetailView(session: session) } label: { row(session) }
+                                    .buttonStyle(.plain)
+                                Menu {
+                                    Button(role: .destructive) {
+                                        deletingIDs = [session.id]
+                                        confirmingDelete = true
+                                    } label: {
+                                        Label("この履歴を削除", systemImage: "trash")
+                                    }
+                                } label: {
+                                    Image(systemName: "ellipsis")
+                                        .frame(width: 44, height: 44)
+                                        .tvGlass(in: Circle(), interactive: true)
                                 }
+                                .buttonStyle(.plain)
+                                .accessibilityLabel("履歴の操作")
+                            }
                         }
                     }
                 }
@@ -110,11 +116,12 @@ struct HistoryView: View {
             }
         }
         .alert("\(deletingIDs.count)件の履歴を削除しますか？", isPresented: $confirmingDelete) {
-            Button("削除", role: .destructive) { selection.subtract(history.delete(ids: deletingIDs)); deletingIDs = [] }
+            Button("削除", role: .destructive) { deleteRequestedSessions() }
             Button("キャンセル", role: .cancel) { deletingIDs = [] }
         } message: {
-            Text("選択した会話の字幕と解説を削除します。図鑑・ランキング・スタンプも再集計されます。取り消せません。")
+            Text("選んだ会話の字幕と解説が端末から消えます。取り消せません。")
         }
+        .tvToast($toast)
         .onAppear { history.reload() }
         .onChange(of: search) { _, _ in pageIndex = 0 }
         .onChange(of: month) { _, _ in pageIndex = 0 }
@@ -122,6 +129,23 @@ struct HistoryView: View {
             selection.formIntersection(ids)
             if let month, !months.contains(month) { self.month = nil }
         }
+    }
+
+    private func selectionBinding(for id: UUID) -> Binding<Bool> {
+        Binding {
+            selection.contains(id)
+        } set: { checked in
+            if checked { selection.insert(id) } else { selection.remove(id) }
+        }
+    }
+
+    private func deleteRequestedSessions() {
+        let removed = history.delete(ids: deletingIDs)
+        selection.subtract(removed)
+        if !removed.isEmpty, removed == deletingIDs {
+            toast = TVToast(message: "履歴を\(removed.count)件削除しました")
+        }
+        deletingIDs = []
     }
 
     private func row(_ session: RecordingSession) -> some View {
