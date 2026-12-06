@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "batchId": "life-001-01-everyday",
+  "entries": [
+    {
+      "term": "人気",
+      "explanation": "多くの人から好まれ、関心を集めていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チーム",
+      "explanation": "共通の目標に向かって協力する人の集まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちーむ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "話題",
+      "explanation": "会話や議論で取り上げている事柄のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わだい",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "年間",
+      "explanation": "一年の間、または一年を単位にした期間。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねんかん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自信",
+      "explanation": "自分の能力や判断を信じている気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じしん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "笑顔",
+      "explanation": "うれしさや楽しさなどが表れた、笑った顔。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えがお",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "予感",
+      "explanation": "何かが起こりそうだと、前もって感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よかん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "選択肢",
+      "explanation": "いくつかの候補から選ぶときの、それぞれの案。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんたくし",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チャンス",
+      "explanation": "目的を果たすのに都合のよい機会のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃんす",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "世間",
+      "explanation": "人々が暮らし、互いに関わり合っている社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せけん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青春",
+      "explanation": "若さや希望に満ちた、人生の若い時期のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいしゅん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "午後",
+      "explanation": "一日のうち、正午から午前零時までの時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごご",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "深夜",
+      "explanation": "夜がすっかり更けた、真夜中ごろの時間帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんや",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "特集",
+      "explanation": "一つの話題を中心に、まとめて取り上げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とくしゅう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "業務",
+      "explanation": "仕事として、日々継続して行う事務や作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょうむ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "職場",
+      "explanation": "仕事をするために通ったり、働いたりする場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくば",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "残業",
+      "explanation": "決められた勤務時間を超えて仕事をすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざんぎょう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "返信",
+      "explanation": "受け取った手紙や連絡に、返事を送ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんしん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本社",
+      "explanation": "会社全体の運営や管理の中心になる事業所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんしゃ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "製品",
+      "explanation": "材料を加工するなどして、作り上げた品物。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいひん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "送料",
+      "explanation": "荷物などを相手に送り届けるための料金。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうりょう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブランド",
+      "explanation": "商品やサービスを他と区別する名前や印。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらんど",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コンセプト",
+      "explanation": "企画や作品全体を貫く、基本的な考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんせぷと",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手紙",
+      "explanation": "用件や気持ちを文章にして、相手に送るもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てがみ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メディア",
+      "explanation": "新聞や放送など、情報を伝える手段や媒体。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めでぃあ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "録音",
+      "explanation": "音や声を、後から再生できる形で記録すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろくおん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "batchId": "life-001-05-culture",
+  "entries": [
+    {
+      "term": "主人公",
+      "explanation": "小説や映画などで、物語の中心になる登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅじんこう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "劇場",
+      "explanation": "演劇や音楽などを、観客に見せるための施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げきじょう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歌詞",
+      "explanation": "歌として歌われる、旋律に付けられた言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かし",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギター",
+      "explanation": "弦を指などではじいて音を出す、弦楽器の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎたー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コンサート",
+      "explanation": "演奏者が音楽を披露し、観客が鑑賞する催し。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんさーと",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "楽器",
+      "explanation": "音を出して、音楽を演奏するための道具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がっき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表紙",
+      "explanation": "本や冊子の中身を包み、保護する外側の部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうし",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポスター",
+      "explanation": "案内や宣伝などのため、壁などに貼る大きな紙。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすたー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "博物館",
+      "explanation": "歴史や自然などの資料を集め、保存・展示する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくぶつかん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ジム",
+      "explanation": "運動やトレーニングをするための設備がある施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じむ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テニス",
+      "explanation": "ネット越しに、ラケットでボールを打ち合う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てにす",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "ideas",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

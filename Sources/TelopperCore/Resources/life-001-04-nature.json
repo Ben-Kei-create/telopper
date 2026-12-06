@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "batchId": "life-001-04-nature",
+  "entries": [
+    {
+      "term": "物理",
+      "explanation": "物質やエネルギーの性質、運動などを調べる学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶつり",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "数学",
+      "explanation": "数や図形、構造などの性質を論理的に調べる学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すうがく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金属",
+      "explanation": "熱や電気を伝えやすく、光沢などを持つ物質の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんぞく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "温度",
+      "explanation": "物がどれほど熱いか、冷たいかを示す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おんど",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地球",
+      "explanation": "太陽の周りを回る、私たちが暮らす惑星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちきゅう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体重",
+      "explanation": "人や動物などの体について、重さを表したもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいじゅう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "血液",
+      "explanation": "体内を循環し、酸素や栄養などを運ぶ液体。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けつえき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ダム",
+      "explanation": "川などをせき止め、水をためたり流れを調整する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だむ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

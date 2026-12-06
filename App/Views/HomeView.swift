@@ -4,6 +4,8 @@ import TelopperCore
 struct HomeView: View {
     @EnvironmentObject private var history: HistoryStore
     @ScaledMetric(relativeTo: .body) private var rankingWordWidth: CGFloat = 92
+    @AppStorage("wordDiscoveryOnboarded") private var wordDiscoveryOnboarded = false
+    @State private var showingWordOnboarding = false
     @State private var showingConsent = false
     @State private var consentCompleted = false
     @State private var showingOptions = false
@@ -35,7 +37,6 @@ struct HomeView: View {
                     if history.sessions.isEmpty {
                         firstConversation
                     } else {
-                        previousConversation
                         if !history.wordRanking.isEmpty { ranking }
                     }
                     collectionLinks
@@ -69,6 +70,11 @@ struct HomeView: View {
                     NavigationLink { AboutView() } label: {
                         Label("設定と使い方", systemImage: "gearshape")
                     }
+                }
+            }
+            .sheet(isPresented: $showingWordOnboarding, onDismiss: { wordDiscoveryOnboarded = true }) {
+                NavigationStack {
+                    WordDiscoveryPreferencesView(onboarding: true) { wordDiscoveryOnboarded = true }
                 }
             }
             .sheet(isPresented: $showingConsent, onDismiss: {
@@ -121,6 +127,9 @@ struct HomeView: View {
                         return
                     }
                 }
+                if !wordDiscoveryOnboarded && !ProcessInfo.processInfo.arguments.contains("-SCREENSHOT_MODE") {
+                    showingWordOnboarding = true
+                }
                 #if DEBUG
                 let arguments = ProcessInfo.processInfo.arguments
                 if arguments.contains("-SCREENSHOT_MODE") {
@@ -135,6 +144,12 @@ struct HomeView: View {
                         showingOptions = true
                     } else if arguments.contains("-TELOPPER_SUGGESTION") {
                         previewPage = .suggestion
+                    } else if arguments.contains("-TELOPPER_DISCOVERY_SETTINGS") {
+                        previewPage = .discoverySettings
+                    } else if arguments.contains("-TELOPPER_WORD_CONTEXT") {
+                        previewPage = .wordContext
+                    } else if arguments.contains("-TELOPPER_HISTORY_MANAGER") {
+                        previewPage = .historyManager
                     } else if arguments.contains("-TELOPPER_SCENES") {
                         previewPage = .scenes
                     } else if arguments.contains("-TELOPPER_PERIOD_RECAP") {
@@ -211,43 +226,6 @@ struct HomeView: View {
         }
         .frame(maxWidth: .infinity, minHeight: 56)
         .contentShape(Rectangle())
-    }
-
-    private var previousConversation: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            sectionHeading("前回の会話", symbol: "clock.arrow.circlepath")
-            if let session = history.sessions.first {
-                NavigationLink { SessionDetailView(session: session) } label: {
-                    TVPanel {
-                        VStack(alignment: .leading, spacing: 10) {
-                            Text(session.startedAt.formatted(date: .abbreviated, time: .shortened))
-                                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                            Text(session.title)
-                                .font(TVTheme.font(18, relativeTo: .headline).weight(.bold))
-                                .lineLimit(2)
-                            HStack {
-                                Text("\(TVTheme.duration(session.duration)) · テロップ\(session.telops.count)枚")
-                                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                                Spacer()
-                                Image(systemName: "arrow.up.right")
-                            }
-                        }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                        .contentShape(Rectangle())
-                    }
-                }
-                .buttonStyle(.plain)
-            } else {
-                TVPanel {
-                    VStack(alignment: .leading, spacing: 10) {
-                        Text("まだ会話の履歴はありません")
-                            .font(TVTheme.font(16, relativeTo: .headline).weight(.bold))
-                        Text("収録した会話を、ここから振り返れます。")
-                            .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                    }
-                }
-            }
-        }
     }
 
     private var ranking: some View {
@@ -380,6 +358,9 @@ struct HomeView: View {
     private func previewDestination(_ page: PreviewPage) -> some View {
         #if DEBUG
         switch page {
+        case .discoverySettings: WordDiscoveryPreferencesView()
+        case .wordContext: WordUsageContextView(term: GlossaryCatalog.defaultTerms[0], session: PreviewFixtures.sessions[0])
+        case .historyManager: HistoryView()
         case .encyclopedia: WordEncyclopediaView()
         case .wordDetail: WordDetailView(term: GlossaryCatalog.defaultTerms[0])
         case .sessionWords: WordEncyclopediaView(session: PreviewFixtures.sessions[0])
@@ -406,6 +387,6 @@ private struct RecordingLaunch: Identifiable {
 }
 
 private enum PreviewPage: String, Identifiable {
-    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion, scenes, periodRecap, results
+    case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion, scenes, periodRecap, results, discoverySettings, wordContext, historyManager
     var id: String { rawValue }
 }

@@ -3,10 +3,22 @@ import TelopperCore
 
 struct ConversationSceneEncyclopediaView: View {
     @EnvironmentObject private var history: HistoryStore
+    @State private var search = ""
+    @State private var pageIndex = 0
 
     var body: some View {
-        ScrollView {
+        let query = search.trimmingCharacters(in: .whitespacesAndNewlines)
+        let scenes = history.conversationScenes.filter { query.isEmpty || $0.title.localizedStandardContains(query) || $0.sessions.contains { session in session.segments.contains { $0.text.localizedStandardContains(query) } } }
+        let page = LibraryPage(totalCount: scenes.count, pageSize: 20, index: pageIndex)
+        LibraryPagedScrollView(pageIndex: pageIndex) {
             LazyVStack(alignment: .leading, spacing: 16) {
+                NavigationLink { HistoryView() } label: {
+                    Label("すべての会話・整理", systemImage: "tray.full")
+                        .font(TVTheme.font(15).weight(.bold)).frame(minHeight: 44)
+                }
+                TextField("会話名・字幕を検索", text: $search)
+                    .font(TVTheme.font(14)).padding(14)
+                    .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 12))
                 if history.errorMessage != nil || history.ignoredFileCount > 0 {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 12) {
@@ -34,7 +46,7 @@ struct ConversationSceneEncyclopediaView: View {
                         }
                     }
                 }
-                ForEach(history.conversationScenes) { scene in
+                ForEach(Array(scenes[page.range])) { scene in
                     NavigationLink {
                         if scene.sessions.count == 1, let session = scene.sessions.first {
                             SessionDetailView(session: session)
@@ -60,6 +72,15 @@ struct ConversationSceneEncyclopediaView: View {
                     .buttonStyle(.plain)
                     .accessibilityElement(children: .combine)
                 }
+                if page.count > 1 {
+                    HStack {
+                        Button("前へ") { pageIndex = page.index - 1 }.disabled(page.index == 0)
+                        Spacer()
+                        Text("\(page.index + 1) / \(page.count)")
+                        Spacer()
+                        Button("次へ") { pageIndex = page.index + 1 }.disabled(page.index + 1 >= page.count)
+                    }.font(TVTheme.font(14)).frame(minHeight: 44)
+                }
             }
             .padding(24)
             .frame(maxWidth: 760)
@@ -67,6 +88,7 @@ struct ConversationSceneEncyclopediaView: View {
         }
         .background(TVTheme.background)
         .foregroundStyle(TVTheme.ink)
+        .onChange(of: search) { _, _ in pageIndex = 0 }
         .navigationTitle("会話図鑑")
         .navigationBarTitleDisplayMode(.inline)
     }
@@ -75,10 +97,12 @@ struct ConversationSceneEncyclopediaView: View {
 private struct ConversationSceneSessionsView: View {
     let title: String
     @EnvironmentObject private var history: HistoryStore
+    @State private var pageIndex = 0
 
     var body: some View {
         let sessions = history.conversationScenes.first { $0.title == title }?.sessions ?? []
-        ScrollView {
+        let page = LibraryPage(totalCount: sessions.count, pageSize: 20, index: pageIndex)
+        LibraryPagedScrollView(pageIndex: pageIndex) {
             LazyVStack(alignment: .leading, spacing: 16) {
                 Text("\(title)みたいな会話")
                     .font(TVTheme.displayFont(23, relativeTo: .title2))
@@ -87,7 +111,7 @@ private struct ConversationSceneSessionsView: View {
                     Text("この総括の会話履歴はありません。")
                         .font(TVTheme.font(14))
                 }
-                ForEach(sessions) { session in
+                ForEach(Array(sessions[page.range])) { session in
                     NavigationLink {
                         SessionDetailView(session: session)
                     } label: {
@@ -108,6 +132,15 @@ private struct ConversationSceneSessionsView: View {
                     }
                     .buttonStyle(.plain)
                     .accessibilityElement(children: .combine)
+                }
+                if page.count > 1 {
+                    HStack {
+                        Button("前へ") { pageIndex = page.index - 1 }.disabled(page.index == 0)
+                        Spacer()
+                        Text("\(page.index + 1) / \(page.count)")
+                        Spacer()
+                        Button("次へ") { pageIndex = page.index + 1 }.disabled(page.index + 1 >= page.count)
+                    }.font(TVTheme.font(14)).frame(minHeight: 44)
                 }
             }
             .padding(24)

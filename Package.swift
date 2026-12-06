@@ -6,7 +6,7 @@ let package = Package(
     platforms: [.iOS(.v17), .macOS(.v14)],
     products: [.library(name: "TelopperCore", targets: ["TelopperCore"])],
     targets: [
-        .target(name: "TelopperCore"),
+        .target(name: "TelopperCore", resources: [.process("Resources")]),
         .testTarget(name: "TelopperCoreTests", dependencies: ["TelopperCore"])
     ]
 )

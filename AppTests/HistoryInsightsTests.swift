@@ -46,3 +46,37 @@ final class HistoryInsightsTests: XCTestCase {
         XCTAssertEqual(store.encyclopedia.usedCount, 0)
     }
 }
+
+extension HistoryInsightsTests {
+    func testBatchDeletionPreservesUnselectedSessionsAndRebuildsInsights() throws {
+        let directory = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let store = HistoryStore(storageDirectory: directory)
+        let start = Date(timeIntervalSince1970: 1_700_000_000)
+        func recording(_ text: String) -> RecordingSession {
+            .init(startedAt: start, endedAt: start.addingTimeInterval(10), style: .variety,
+                  segments: [.init(text: text, startTime: 0, endTime: 8)], telops: [])
+        }
+        let first = recording("サウナに行こう")
+        let second = recording("発酵について話す")
+        let survivor = recording("サウナにまた行った")
+        XCTAssertTrue(store.save(first)); XCTAssertTrue(store.save(second)); XCTAssertTrue(store.save(survivor))
+        XCTAssertEqual(store.delete(ids: [first.id, second.id, UUID()]), [first.id, second.id])
+        XCTAssertEqual(store.sessions.map(\.id), [survivor.id])
+        XCTAssertEqual(store.wordRanking.map(\.id), ["サウナ"])
+        XCTAssertEqual(store.encyclopedia.usedCount, 1)
+        let reloaded = HistoryStore(storageDirectory: directory)
+        XCTAssertEqual(reloaded.sessions.map(\.id), [survivor.id])
+        XCTAssertEqual(store.delete(ids: []), [])
+    }
+}
+
+extension HistoryInsightsTests {
+    func testPublishedResourcesAndLicenseAreInTheIPhoneApp() throws {
+        XCTAssertEqual(GlossaryCatalog().terms.count, 500)
+        let url = try XCTUnwrap(Bundle.main.url(forResource: "JapaneseWordNet-LICENSE", withExtension: "txt"))
+        let license = try String(contentsOf: url, encoding: .utf8)
+        XCTAssertTrue(license.contains("Francis Bond"))
+        XCTAssertTrue(license.contains("Permission to use, copy, modify and distribute"))
+    }
+}

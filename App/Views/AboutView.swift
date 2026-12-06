@@ -30,6 +30,14 @@ struct AboutView: View {
                     Label("ことば図鑑を見る", systemImage: "character.book.closed")
                         .font(TVTheme.font(15))
                 }
+                NavigationLink { WordDiscoveryPreferencesView() } label: {
+                    Label("生まれた年代・図鑑の表示", systemImage: "books.vertical")
+                        .font(TVTheme.font(15))
+                }
+                NavigationLink { DictionaryLicenseView() } label: {
+                    Label("辞書の出典とライセンス", systemImage: "book.closed")
+                        .font(TVTheme.font(15))
+                }
                 NavigationLink { FontLicenseView() } label: {
                     Label("フォントのライセンス", systemImage: "textformat")
                         .font(TVTheme.font(15))
@@ -83,6 +91,26 @@ private struct FontLicenseView: View {
               let text = try? String(contentsOf: url, encoding: .utf8) else {
             return "ライセンスを読み込めませんでした。配布元: github.com/google/fonts"
         }
+        return text
+    }
+}
+
+private struct DictionaryLicenseView: View {
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 20) {
+                Text("日本語WordNet 2.1")
+                    .font(TVTheme.font(22, relativeTo: .title2).weight(.bold))
+                Text("語義や読みを参照し、テロッパー向けの短い説明に編集しています。各語の出典は図鑑の解説から確認できます。")
+                    .font(TVTheme.font(14))
+                Link("配布元", destination: URL(string: "https://bond-lab.github.io/wnja/")!)
+                Text(license).font(TVTheme.font(12)).textSelection(.enabled)
+            }.padding(24)
+        }.background(TVTheme.background).navigationTitle("辞書の出典")
+    }
+    private var license: String {
+        guard let url = Bundle.main.url(forResource: "JapaneseWordNet-LICENSE", withExtension: "txt"),
+              let text = try? String(contentsOf: url, encoding: .utf8) else { return "ライセンスを読み込めませんでした。" }
         return text
     }
 }

@@ -15,3 +15,5 @@
 2026-12-02: オーナーが選んだカメラOFFのポップ案（Canvaの参考 https://www.canva.com/M/MAHckWoZJhM ）を、SwiftUIの色・線・角丸・影で実装。生成画像そのものや人物画像はアプリに組み込んでいない。
 
 2026-12-03: ホームのタイトルを当初のNoto Sans JP Blackへ戻し、Dela Gothic Oneのフォント・ライセンスの同梱を取りやめた。語彙力スタンプはOS標準シンボルによる仮表示で、正式な絵柄は後日作成する。外部辞書の候補は `dictionary_research.md` に記録し、現時点では未組み込み。
+
+2026-12-06: 語彙の分割追加第1弾。日本語WordNet 2.1（https://bond-lab.github.io/wnja/ 、公式配布 https://github.com/bond-lab/wnja/releases/tag/v2.1 ）の語義・読みを参照し、説明を短文に編集。公式ライセンス https://raw.githubusercontent.com/bond-lab/wnja/master/docs/license.txt を確認し、使用・変更・商用再配布が可能であること、および著作権・条件・免責条項の保持を確認した。全文を `App/Resources/Licenses/JapaneseWordNet-LICENSE.txt` に同梱、設定から表示。個別の参照ID・追加の一次資料は `dictionary_batches/2026-12-06-reviewed-life-001/source-evidence.json`。WordNet全体やWikidata取得候補をそのままアプリに転載していない。wordfreqは候補調査のみに使用し、頻度データ・ランキング・数値を製品に同梱していない。Wikidata取得はサービス制限のため中止し、製品データには使っていない。

@@ -24,7 +24,7 @@ public enum WordTag: String, CaseIterable, Codable, Identifiable, Sendable {
         case .standard: return "一般語"
         case .technical: return "専門語"
         case .newWord: return "新語"
-        case .trending: return "流行語"
+        case .trending: return "流行したことば"
         case .slang: return "俗語"
         case .archaic: return "古語・古典の表現"
         }
@@ -54,13 +54,22 @@ public struct GlossaryMetadata: Codable, Equatable, Sendable {
     public var era: WordEra
     public var reading: String
     public var sources: [URL]
+    public var dictionarySource: String?
+    /// Documented years of popularity, not a claim that the word is currently trending.
+    public var trendYears: [Int]?
+    /// Years associated with a product, practice or expression, independently of its trend status.
+    public var associatedYears: [Int]?
 
     public init(category: WordCategory = .everyday, tags: [WordTag] = [.standard],
-                era: WordEra = .unspecified, reading: String = "", sources: [URL] = []) {
+                era: WordEra = .unspecified, reading: String = "", sources: [URL] = [],
+                dictionarySource: String? = nil, trendYears: [Int]? = nil, associatedYears: [Int]? = nil) {
         self.category = category
         self.tags = tags
         self.era = era
         self.reading = reading
         self.sources = sources
+        self.dictionarySource = dictionarySource
+        self.trendYears = trendYears
+        self.associatedYears = associatedYears
     }
 }

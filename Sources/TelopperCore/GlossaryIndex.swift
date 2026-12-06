@@ -20,6 +20,7 @@ struct GlossaryIndex: Sendable {
         let katakana: Bool
         let latin: Bool
         let singleKanji: Bool
+        let wholeKanjiWord: Bool
         let blockedSuffixes: [[Character]]
         let blockedPrefixes: [[Character]]
 
@@ -29,6 +30,7 @@ struct GlossaryIndex: Sendable {
             if katakana && (GlossaryIndex.isKatakana(before) || GlossaryIndex.isKatakana(after)) { return false }
             if latin && (GlossaryIndex.isLatinWord(before) || GlossaryIndex.isLatinWord(after)) { return false }
             if singleKanji && (GlossaryIndex.isKanji(before) || GlossaryIndex.isKanji(after)) { return false }
+            if wholeKanjiWord && (GlossaryIndex.isKanji(before) || GlossaryIndex.isKanji(after)) { return false }
             if blockedPrefixes.contains(where: { characters[..<range.lowerBound].suffix($0.count).elementsEqual($0) }) { return false }
             return !blockedSuffixes.contains { characters[range.upperBound...].starts(with: $0) }
         }
@@ -72,6 +74,7 @@ struct GlossaryIndex: Sendable {
                                         katakana: spelling.allSatisfy { Self.isKatakana($0) },
                                         latin: spelling.allSatisfy { $0.isASCII && ($0.isLetter || $0.isNumber || $0 == " ") },
                                         singleKanji: spelling.count == 1 && Self.isKanji(spelling.first),
+                                        wholeKanjiWord: term.matchesWholeKanjiWord == true && spelling.allSatisfy { Self.isKanji($0) },
                                         blockedSuffixes: suffixes, blockedPrefixes: prefixes))
             }
         }

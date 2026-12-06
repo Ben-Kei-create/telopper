@@ -8,7 +8,7 @@ final class ReviewedDailyVocabularyTests: XCTestCase {
     func testAcceptedBatchHasSourcesReadingsAndNoCanonicalOrAliasCollisions() {
         let words = GlossaryCatalog.reviewedDailyVocabulary
         XCTAssertEqual(words.count, 128)
-        XCTAssertEqual(catalog.terms.count, 369)
+        XCTAssertEqual(catalog.terms.count, 500)
         XCTAssertTrue(words.allSatisfy { !($0.metadata?.reading.isEmpty ?? true) })
         XCTAssertTrue(words.allSatisfy { !($0.metadata?.sources.isEmpty ?? true) })
         var owner: [String: String] = [:]
@@ -104,7 +104,7 @@ final class ReviewedDailyVocabularyTests: XCTestCase {
         XCTAssertEqual(Set(results.newWords.map(\.id)), ["真夏日", "おせち"])
         XCTAssertEqual(results.afterCount, 2)
         let encyclopedia = WordEncyclopedia(sessions: [session])
-        XCTAssertEqual(encyclopedia.totalCount, 369)
+        XCTAssertEqual(encyclopedia.totalCount, 500)
         XCTAssertEqual(encyclopedia.usedCount, 2)
     }
 }

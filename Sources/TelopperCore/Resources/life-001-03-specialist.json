@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "batchId": "life-001-03-specialist",
+  "entries": [
+    {
+      "term": "パソコン",
+      "explanation": "個人が使うことを想定した、小型のコンピュータ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱそこん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コンピュータ",
+      "explanation": "プログラムに従って、計算や情報処理を行う機械。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんぴゅーた",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インターネット",
+      "explanation": "世界中のコンピュータ網を結んだ、通信の仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんたーねっと",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ソフトウェア",
+      "explanation": "コンピュータを動かす、プログラムなどの総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そふとうぇあ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイク",
+      "explanation": "声などの音を、電気信号に変えるための装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タイヤ",
+      "explanation": "車輪の外側に取り付ける、路面に接する部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいや",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "燃料",
+      "explanation": "燃やすなどして、熱や動力のもとにする物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねんりょう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "資源",
+      "explanation": "人の暮らしや産業などに利用できる物や力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しげん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地図",
+      "explanation": "地表の様子や位置関係を、縮めて描いた図。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちず",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人口",
+      "explanation": "ある地域に住んでいる、人々の総数のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じんこう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "研究所",
+      "explanation": "科学や技術などの研究を行うための施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんきゅうじょ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

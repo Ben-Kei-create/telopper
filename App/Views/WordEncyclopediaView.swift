@@ -7,11 +7,21 @@ struct WordEncyclopediaView: View {
     var knownTermsAtStart: Set<String>? = nil
     @EnvironmentObject private var history: HistoryStore
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @AppStorage("wordBirthDecade") private var birthDecade = 0
+    @AppStorage("wordDefaultBrowseMode") private var defaultMode = WordBrowseMode.generation.rawValue
+    @State private var browseMode = WordBrowseMode.kana
+    @State private var appliedDefault = false
+    @State private var randomSeed = UInt64.random(in: 0...UInt64.max)
+    @State private var trendYear: Int?
+    @State private var trendDecade: Int?
     @State private var search = ""
+    @State private var kana: KanaSection?
+    @State private var pageIndex = 0
     @State private var filter: WordUsageFilter = .all
     @State private var category: WordCategory?
     @State private var wordTag: WordTag?
     @State private var era: WordEra?
+    @State private var metadataExpanded = false
 
     init(session: RecordingSession? = nil, knownTermsAtStart: Set<String>? = nil) {
         self.session = session
@@ -52,7 +62,12 @@ struct WordEncyclopediaView: View {
             let matchesSearch = query.isEmpty ||
                 ([entry.term.term, entry.term.explanation, entry.term.metadata?.reading ?? ""] + entry.term.aliases)
                     .contains { $0.localizedStandardContains(query) }
+            let years = VocabularyTimeline.trendYears(in: entry.term)
             return matchesUsage && matchesSearch &&
+                (session != nil || browseMode != .unused || !entry.isUsed) &&
+                (trendYear == nil || years.contains(trendYear!)) &&
+                (trendDecade == nil || years.contains { $0 / 10 * 10 == trendDecade }) &&
+                (kana == nil || KanaSection.section(for: entry.term) == kana) &&
                 (category == nil || entry.term.category == category) &&
                 (wordTag.map { entry.term.tags.contains($0) } ?? true) &&
                 (era == nil || entry.term.era == era)
@@ -68,15 +83,31 @@ struct WordEncyclopediaView: View {
     var body: some View {
         let entries = displayedEntries(in: globalEncyclopedia)
         let newIDs = newWordIDs
-        let visibleEntries = filteredEntries(in: entries).sorted {
+        let filtered = filteredEntries(in: entries)
+        let keys = Dictionary(uniqueKeysWithValues: filtered.map { ($0.id, KanaSection.sortKey(for: $0.term)) })
+        let currentYear = Calendar.current.component(.year, from: .now)
+        let distances = Dictionary(uniqueKeysWithValues: filtered.map { ($0.id, VocabularyTimeline.generationDistance(for: $0.term, birthDecade: birthDecade, currentYear: currentYear) ?? Int.max) })
+        let visibleEntries = filtered.sorted {
             if session != nil && newIDs.contains($0.id) != newIDs.contains($1.id) { return newIDs.contains($0.id) }
-            return $0.id < $1.id
+            if session == nil {
+                if browseMode == .random {
+                    let left = VocabularyTimeline.randomKey(for: $0.id, seed: randomSeed)
+                    let right = VocabularyTimeline.randomKey(for: $1.id, seed: randomSeed)
+                    if left != right { return left < right }
+                } else if browseMode == .generation {
+                    let left = distances[$0.id] ?? Int.max
+                    let right = distances[$1.id] ?? Int.max
+                    if left != right { return left < right }
+                }
+            }
+            let left = keys[$0.id] ?? $0.id, right = keys[$1.id] ?? $1.id
+            return left == right ? $0.id < $1.id : left < right
         }
+        let page = LibraryPage(totalCount: visibleEntries.count, index: pageIndex)
         let usedCount = entries.filter(\.isUsed).count
-        ScrollView {
-            VStack(alignment: .leading, spacing: 24) {
-                if session == nil { heading }
-                else { Text("今回のことば").font(TVTheme.displayFont(28, relativeTo: .largeTitle)) }
+        LibraryPagedScrollView(pageIndex: pageIndex) {
+            VStack(alignment: .leading, spacing: 16) {
+                if session != nil { Text("今回のことば").font(TVTheme.displayFont(28, relativeTo: .largeTitle)) }
                 if history.ignoredFileCount > 0 || history.errorMessage != nil {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 10) {
@@ -95,23 +126,27 @@ struct WordEncyclopediaView: View {
                 if let session {
                     contextCard(session, totalCount: entries.count, usedCount: usedCount)
                 }
+                if session == nil { discoveryControls }
                 searchField
-                DisclosureGroup("分野・表現・年代で絞り込む") { metadataFilters }
+                kanaPicker
+                DisclosureGroup("流行した年・分野で絞り込む", isExpanded: $metadataExpanded) { metadataFilters }
                     .font(TVTheme.font(12)).tint(TVTheme.ink)
-                filterBar(totalCount: entries.count, usedCount: usedCount)
+                if session != nil || browseMode != .unused { filterBar(totalCount: entries.count, usedCount: usedCount) }
                 HStack {
-                    Text(session == nil ? "登録されていることば" : "この会話での使用状況")
+                    Text(verbatim: trendYear.map { String($0) + "年に流行したことば" } ?? (session == nil ? "登録されていることば" : "この会話での使用状況"))
                         .font(TVTheme.font(14, relativeTo: .headline).weight(.bold))
                     Spacer()
                     Text("\(visibleEntries.count)語")
                         .font(TVTheme.number(13, relativeTo: .caption).weight(.semibold))
                         .foregroundStyle(TVTheme.secondary)
                 }
+                Color.clear.frame(height: 0).id("library-word-grid")
                 if visibleEntries.isEmpty {
                     emptyState
                 } else {
+                    pageControls(page)
                     LazyVGrid(columns: columns, alignment: .leading, spacing: 12) {
-                        ForEach(visibleEntries) { entry in
+                        ForEach(Array(visibleEntries[page.range])) { entry in
                             NavigationLink { WordDetailView(term: entry.term) } label: {
                                 wordCard(entry, isNew: session != nil && newIDs.contains(entry.id))
                             }
@@ -119,6 +154,7 @@ struct WordEncyclopediaView: View {
                         }
                     }
                 }
+                if page.count > 1 { pageControls(page) }
                 Text("対象はこの図鑑に登録した\(globalEncyclopedia.totalCount)語です。字幕に現れたことばを自動で判定し、履歴を削除すると判定も更新されます。音声認識の聞き間違いを含む場合があります。")
                     .font(TVTheme.font(11, relativeTo: .caption))
                     .foregroundStyle(TVTheme.secondary)
@@ -128,6 +164,32 @@ struct WordEncyclopediaView: View {
             .frame(maxWidth: 760)
             .frame(maxWidth: .infinity)
         }
+        .onAppear {
+            if !appliedDefault && session == nil {
+                appliedDefault = true
+                browseMode = WordBrowseMode(rawValue: defaultMode) ?? .kana
+                if birthDecade == 0 && browseMode == .generation { browseMode = .kana }
+                #if DEBUG
+                if ProcessInfo.processInfo.arguments.contains("-SCREENSHOT_MODE") && ProcessInfo.processInfo.arguments.contains("-TELOPPER_TREND_YEAR") {
+                    trendYear = 2022
+                    metadataExpanded = true
+                }
+                #endif
+            }
+        }
+        .onChange(of: defaultMode) { _, value in
+            if session == nil { browseMode = WordBrowseMode(rawValue: value) ?? .kana }
+        }
+        .onChange(of: birthDecade) { _, _ in pageIndex = 0 }
+        .onChange(of: browseMode) { _, _ in pageIndex = 0; filter = .all }
+        .onChange(of: trendYear) { _, _ in pageIndex = 0 }
+        .onChange(of: trendDecade) { _, _ in pageIndex = 0; trendYear = nil }
+        .onChange(of: search) { _, _ in pageIndex = 0 }
+        .onChange(of: kana) { _, _ in pageIndex = 0 }
+        .onChange(of: filter) { _, _ in pageIndex = 0 }
+        .onChange(of: category) { _, _ in pageIndex = 0 }
+        .onChange(of: wordTag) { _, _ in pageIndex = 0 }
+        .onChange(of: era) { _, _ in pageIndex = 0 }
         .background(TVTheme.background)
         .foregroundStyle(TVTheme.ink)
         .navigationTitle(session == nil ? "ことば図鑑" : "この会話のことば")
@@ -141,96 +203,120 @@ struct WordEncyclopediaView: View {
         }
     }
 
+    private var discoveryControls: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            ScrollView(.horizontal, showsIndicators: false) {
+                HStack(spacing: 8) {
+                    ForEach(WordBrowseMode.allCases) { mode in
+                        Button(mode.title) { browseMode = mode; defaultMode = mode.rawValue }
+                            .font(TVTheme.font(13).weight(.bold))
+                            .padding(.horizontal, 14).frame(minHeight: 44)
+                            .background(browseMode == mode ? TVTheme.lime : TVTheme.panel, in: Capsule())
+                            .accessibilityAddTraits(browseMode == mode ? .isSelected : [])
+                    }
+                }.buttonStyle(.plain)
+            }
+            NavigationLink { WordDiscoveryPreferencesView() } label: {
+                Label("表示設定", systemImage: "slider.horizontal.3")
+                    .font(TVTheme.font(12)).frame(minHeight: 44)
+            }
+            if browseMode == .generation {
+                if birthDecade > 0 {
+                    Text("\(birthDecade, format: .number.grouping(.never))年代生まれ · 若い頃に近い年の語を優先")
+                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                } else {
+                    NavigationLink("生まれた年代を選ぶ") { WordDiscoveryPreferencesView() }
+                        .font(TVTheme.font(13)).frame(minHeight: 44)
+                }
+            }
+            if browseMode == .random {
+                Button("並べ直す") { randomSeed = .random(in: 0...UInt64.max); pageIndex = 0 }
+                    .font(TVTheme.font(13).weight(.bold)).frame(minHeight: 44)
+            }
+        }
+    }
+
+    private var kanaPicker: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                Button("すべて") { kana = nil }
+                    .padding(10).background(kana == nil ? TVTheme.lime : TVTheme.panel, in: Capsule())
+                ForEach(KanaSection.allCases) { row in
+                    Button(row.rawValue) { kana = row }
+                        .frame(minWidth: 44, minHeight: 44)
+                        .background(kana == row ? TVTheme.lime : TVTheme.panel, in: Capsule())
+                        .accessibilityLabel(row == .alphanumeric || row == .other ? row.rawValue : row.rawValue + "行")
+                        .accessibilityAddTraits(kana == row ? .isSelected : [])
+                }
+            }
+        }
+        .font(TVTheme.font(14).weight(.bold)).buttonStyle(.plain)
+    }
+
+    private func pageControls(_ page: LibraryPage) -> some View {
+        HStack {
+            Button { pageIndex = page.index - 1 } label: { Image(systemName: "chevron.left").frame(width: 44, height: 44) }
+                .disabled(page.index == 0).accessibilityLabel("前のページ")
+            Spacer()
+            Picker("ページ", selection: Binding(get: { page.index }, set: { pageIndex = $0 })) {
+                ForEach(0..<page.count, id: \.self) { Text("\($0 + 1) / \(page.count)ページ").tag($0) }
+            }
+            .pickerStyle(.menu)
+            Spacer()
+            Button { pageIndex = page.index + 1 } label: { Image(systemName: "chevron.right").frame(width: 44, height: 44) }
+                .disabled(page.index + 1 >= page.count).accessibilityLabel("次のページ")
+        }
+        .font(TVTheme.font(13).weight(.bold)).tint(TVTheme.ink)
+    }
+
     private var metadataFilters: some View {
         VStack(alignment: .leading, spacing: 8) {
+            let years = Array(Set(globalEncyclopedia.entries.flatMap { VocabularyTimeline.trendYears(in: $0.term) })).sorted(by: >)
+            Picker("流行した年代", selection: $trendDecade) {
+                Text("流行した年代：すべて").tag(Optional<Int>.none)
+                ForEach(Array(Set(years.map { $0 / 10 * 10 })).sorted(by: >), id: \.self) { decade in
+                    Text("\(decade, format: .number.grouping(.never))年代").tag(Optional(decade))
+                }
+            }
+            Picker("流行した年", selection: $trendYear) {
+                Text("流行した年：すべて").tag(Optional<Int>.none)
+                ForEach(years.filter { trendDecade == nil || $0 / 10 * 10 == trendDecade }, id: \.self) { year in
+                    Text("\(year, format: .number.grouping(.never))年").tag(Optional(year))
+                }
+            }
+            Text("出典で確認できた年だけを掲載。年が変わっても記録は残ります。")
+                .font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
             Picker("分野", selection: $category) {
-                Text("すべての分野").tag(Optional<WordCategory>.none)
+                Text("分野：すべて").tag(Optional<WordCategory>.none)
                 ForEach(WordCategory.allCases) { Text($0.title).tag(Optional($0)) }
             }
             Picker("表現", selection: $wordTag) {
-                Text("すべての表現").tag(Optional<WordTag>.none)
+                Text("表現：すべて").tag(Optional<WordTag>.none)
                 ForEach(WordTag.allCases) { Text($0.title).tag(Optional($0)) }
             }
-            Picker("年代", selection: $era) {
-                Text("すべての年代").tag(Optional<WordEra>.none)
+            Picker("時代区分", selection: $era) {
+                Text("時代区分：すべて").tag(Optional<WordEra>.none)
                 ForEach(WordEra.allCases) { Text($0.title).tag(Optional($0)) }
             }
         }
         .pickerStyle(.menu).font(TVTheme.font(13))
     }
 
-    private var heading: some View {
-        VStack(alignment: .leading, spacing: 14) {
-            Label("WORD INDEX", systemImage: "book.closed.fill")
-                .font(TVTheme.number(11, relativeTo: .caption).weight(.bold))
-                .tracking(1.8)
-                .foregroundStyle(TVTheme.cyan)
-            Text(session == nil ? "会話に出てきた、\nことばの記録。" : "この会話に、\nどんなことばが出た？")
-                .font(TVTheme.displayFont(29, relativeTo: .largeTitle))
-                .fixedSize(horizontal: false, vertical: true)
-            Text("保存した字幕から、使ったことばに自動でチェック。")
-                .font(TVTheme.font(13))
-                .foregroundStyle(TVTheme.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-    }
-
     private var completionCard: some View {
         TVPanel {
-            VStack(alignment: .leading, spacing: 16) {
-                HStack(alignment: .top, spacing: 12) {
-                    VStack(alignment: .leading, spacing: 5) {
-                        Text("コンプリート率")
-                            .font(TVTheme.font(15, relativeTo: .headline).weight(.bold))
-                        Text("全履歴 / 登録\(globalEncyclopedia.totalCount)語")
-                            .font(TVTheme.font(11, relativeTo: .caption))
-                            .foregroundStyle(TVTheme.secondary)
-                    }
-                    Spacer(minLength: 0)
-                    if globalEncyclopedia.usedCount == 0 {
-                        TVIllustration("empty_words").frame(width: 76, height: 57)
-                    }
+            VStack(alignment: .leading, spacing: 10) {
+                HStack(alignment: .firstTextBaseline) {
+                    Text("使用 \(globalEncyclopedia.usedCount) / \(globalEncyclopedia.totalCount)語")
+                        .font(TVTheme.font(18, relativeTo: .headline).weight(.bold))
+                    Spacer()
+                    Text("\(globalEncyclopedia.completionPercentage)%")
+                        .font(TVTheme.number(21, relativeTo: .title2).weight(.bold))
+                        .foregroundStyle(TVTheme.cyan)
                 }
-                ViewThatFits(in: .horizontal) {
-                    HStack(alignment: .firstTextBaseline, spacing: 12) {
-                        completionNumbers.fixedSize()
-                        Spacer(minLength: 0)
-                        completionPercentage.fixedSize()
-                    }
-                    VStack(alignment: .leading, spacing: 10) {
-                        completionNumbers
-                        completionPercentage
-                    }
-                }
-                ProgressView(value: Double(globalEncyclopedia.usedCount), total: Double(max(1, globalEncyclopedia.totalCount)))
-                    .tint(TVTheme.cyan)
-                    .accessibilityLabel("登録\(globalEncyclopedia.totalCount)語のうち、\(globalEncyclopedia.usedCount)語を使用済み")
-                Text("テロップが表示されなかったことばも、字幕にあれば数えます。")
-                    .font(TVTheme.font(11, relativeTo: .caption))
-                    .foregroundStyle(TVTheme.secondary)
-                    .fixedSize(horizontal: false, vertical: true)
+                ProgressView(value: globalEncyclopedia.completionFraction).tint(TVTheme.cyan)
+                    .accessibilityLabel("全履歴で登録\(globalEncyclopedia.totalCount)語のうち\(globalEncyclopedia.usedCount)語を使用済み")
             }
         }
-    }
-
-    private var completionNumbers: some View {
-        HStack(alignment: .firstTextBaseline, spacing: 8) {
-            Text("\(globalEncyclopedia.usedCount)")
-                .font(TVTheme.number(38, relativeTo: .largeTitle).weight(.bold))
-                .foregroundStyle(TVTheme.cyan)
-            Text("/ \(globalEncyclopedia.totalCount) 語")
-                .font(TVTheme.font(18, relativeTo: .title3).weight(.bold))
-        }
-        .accessibilityElement(children: .combine)
-    }
-
-    private var completionPercentage: some View {
-        Text("\(globalEncyclopedia.completionPercentage)%")
-            .font(TVTheme.number(21, relativeTo: .title2).weight(.bold))
-            .foregroundStyle(TVTheme.ink)
-            .padding(.horizontal, 14)
-            .padding(.vertical, 8)
-            .background(TVTheme.lime, in: Capsule())
     }
 
     private func contextCard(_ originalSession: RecordingSession, totalCount: Int, usedCount: Int) -> some View {
@@ -391,6 +477,7 @@ private enum WordUsageFilter: String, CaseIterable, Identifiable {
 
 struct WordDetailView: View {
     let term: GlossaryTerm
+    @State private var pageIndex = 0
     @EnvironmentObject private var history: HistoryStore
 
     private var entry: WordEntry? {
@@ -400,7 +487,8 @@ struct WordDetailView: View {
     private var sessions: [RecordingSession] { entry?.sessions ?? [] }
 
     var body: some View {
-        ScrollView {
+        let page = LibraryPage(totalCount: sessions.count, pageSize: 10, index: pageIndex)
+        LibraryPagedScrollView(pageIndex: pageIndex) {
             VStack(alignment: .leading, spacing: 24) {
                 definitionCard
                 NavigationLink {
@@ -421,13 +509,22 @@ struct WordDetailView: View {
                                 .fixedSize(horizontal: false, vertical: true)
                         }
                     } else {
-                        ForEach(sessions) { session in
-                            NavigationLink { SessionDetailView(session: session) } label: {
+                        ForEach(Array(sessions[page.range])) { session in
+                            NavigationLink { WordUsageContextView(term: term, session: session) } label: {
                                 conversationCard(session)
                             }
                             .buttonStyle(.plain)
                         }
                     }
+                }
+                if page.count > 1 {
+                    HStack {
+                        Button("前へ") { pageIndex = page.index - 1 }.disabled(page.index == 0)
+                        Spacer()
+                        Text("\(page.index + 1) / \(page.count)")
+                        Spacer()
+                        Button("次へ") { pageIndex = page.index + 1 }.disabled(page.index + 1 >= page.count)
+                    }.font(TVTheme.font(14)).frame(minHeight: 44)
                 }
                 Text("会話の字幕から判定しています。同じ会話で何度使っても1件と数えます。履歴を削除すると、この一覧と図鑑の使用率にも反映されます。")
                     .font(TVTheme.font(11, relativeTo: .caption))
@@ -485,11 +582,25 @@ struct WordDetailView: View {
                         .foregroundStyle(TVTheme.cyan)
                 }
                 if let metadata = term.metadata {
+                    if let source = metadata.dictionarySource {
+                        Text(source).font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                    }
+                    let years = VocabularyTimeline.trendYears(in: term)
+                    if !years.isEmpty {
+                        Text("流行した年：" + years.map { "\($0)年" }.joined(separator: "・"))
+                            .font(TVTheme.font(13).weight(.bold))
+                    } else if term.tags.contains(.trending) {
+                        Text("流行した年：未確認").font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                    }
+                    if let years = metadata.associatedYears, !years.isEmpty {
+                        Text("関連する年：" + years.map { "\($0)年" }.joined(separator: "・"))
+                            .font(TVTheme.font(12))
+                    }
                     if !metadata.reading.isEmpty {
                         Text("読み：\(metadata.reading)").font(TVTheme.font(13))
                     }
                     ForEach(Array(metadata.sources.enumerated()), id: \.offset) { index, url in
-                        Link("事実確認の出典 \(index + 1)", destination: url)
+                        Link("出典 \(index + 1)", destination: url)
                             .font(TVTheme.font(12))
                     }
                 }
@@ -545,8 +656,10 @@ struct WordDetailView: View {
                 Text("\(session.style.title) / \(TVTheme.duration(session.duration))")
                     .font(TVTheme.font(11, relativeTo: .caption))
                     .foregroundStyle(TVTheme.secondary)
-                if let caption = matchingCaption(in: session) {
-                    Text("「\(caption)」")
+                if let occurrence = WordUsageContext.occurrences(of: term, in: session).first {
+                    Text("\(TVTheme.duration(occurrence.segment.startTime))付近 · 前後の字幕を見る")
+                        .font(TVTheme.font(12).weight(.bold)).foregroundStyle(TVTheme.cyan)
+                    Text("「\(occurrence.segment.text)」")
                         .font(TVTheme.font(13))
                         .foregroundStyle(TVTheme.ink)
                         .lineLimit(3)
@@ -556,9 +669,4 @@ struct WordDetailView: View {
         }
     }
 
-    private func matchingCaption(in session: RecordingSession) -> String? {
-        let catalog = GlossaryCatalog(terms: [term])
-        return session.segments.first { !catalog.candidates(in: $0.text).isEmpty }
-            .map { String($0.text.prefix(100)) }
-    }
 }

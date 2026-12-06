@@ -1,0 +1,50 @@
+{
+  "device": "iPhone 18 Pro Max simulator",
+  "data": "PreviewFixtures (sample transcripts; no audio)",
+  "screens": [
+    {
+      "file": "01-home.png",
+      "args": [
+        "-TELOPPER_HOME_DATA"
+      ],
+      "sha256": "8f1f130ac0a9392372de5c70f1eda4e7100a7e8eb18d3a533687303ecadfc81f"
+    },
+    {
+      "file": "02-dictionary.png",
+      "args": [
+        "-TELOPPER_ENCYCLOPEDIA"
+      ],
+      "sha256": "cc2e8f8b86d6f2cae026b42fcd6102395896d4244da5740ecf83f2fd98fc2e06"
+    },
+    {
+      "file": "03-trend-year.png",
+      "args": [
+        "-TELOPPER_ENCYCLOPEDIA",
+        "-TELOPPER_TREND_YEAR",
+        "-TELOPPER_BROWSER_RESULTS"
+      ],
+      "sha256": "24e99774f2db8d8d691a9627be70ed87354136fe1c421ac887b3d7c93b5f0b7d"
+    },
+    {
+      "file": "04-birth-decade.png",
+      "args": [
+        "-TELOPPER_DISCOVERY_SETTINGS"
+      ],
+      "sha256": "4c62c98fc0fcc633ee4d915bea9e07d06421ae0995ef803ef57a13fd2e024992"
+    },
+    {
+      "file": "05-word-context.png",
+      "args": [
+        "-TELOPPER_WORD_CONTEXT"
+      ],
+      "sha256": "6097633dbd91b23542d420c6818bb0af84ddc634516ebba294592c3fe154ebba"
+    },
+    {
+      "file": "06-history.png",
+      "args": [
+        "-TELOPPER_HISTORY_MANAGER"
+      ],
+      "sha256": "c37578f485cdee11964a4050acbc11feb8960d981becb3a0e02606cb12bb5977"
+    }
+  ]
+}

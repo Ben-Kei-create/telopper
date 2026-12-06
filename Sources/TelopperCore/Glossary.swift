@@ -13,6 +13,8 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
     public var contextPhrases: [String]?
     /// If true, only reviewed phrases identify this meaning; bare spellings are ambiguous.
     public var requiresContext: Bool?
+    /// Conservative compound boundaries for reviewed additions; never infer kana homonyms.
+    public var matchesWholeKanjiWord: Bool?
     private let excludedSuffixes: [String]?
     private let excludedPrefixes: [String]?
 
@@ -23,7 +25,8 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
     public init(term: String, conversationTags: [ConversationAxis]? = nil, explanation: String,
                 aliases: [String] = [], metadata: GlossaryMetadata? = nil,
                 settingTag: ConversationSetting? = nil, periodTag: ConversationPeriod? = nil,
-                excludedSuffixes: [String]? = nil, excludedPrefixes: [String]? = nil, contextPhrases: [String]? = nil, requiresContext: Bool? = nil) {
+                excludedSuffixes: [String]? = nil, excludedPrefixes: [String]? = nil, contextPhrases: [String]? = nil, requiresContext: Bool? = nil,
+                matchesWholeKanjiWord: Bool? = nil) {
         self.term = term
         self.conversationTags = conversationTags
         self.explanation = explanation
@@ -35,6 +38,7 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
         self.excludedPrefixes = excludedPrefixes
         self.contextPhrases = contextPhrases
         self.requiresContext = requiresContext
+        self.matchesWholeKanjiWord = matchesWholeKanjiWord
     }
 
     var blockedSuffixes: [String] { excludedSuffixes ?? [] }
@@ -154,5 +158,5 @@ public struct GlossaryCatalog: Sendable {
         .init(term: "カフェイン", conversationTags: [.expertise, .analysis, .curiosity], explanation: "コーヒーや茶などに含まれる成分の一つ。"),
         .init(term: "発酵", conversationTags: [.expertise, .analysis, .curiosity], explanation: "微生物の働きを生かして物質を変化させること。"),
         .init(term: "うま味", conversationTags: [.expertise, .analysis, .curiosity, .relaxation], explanation: "甘味などと並ぶ、基本的な味の一つ。", aliases: ["旨味", "旨み", "うまみ"])
-    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary + retroVocabulary + reviewedDailyVocabulary + contextVocabulary + reviewedHistoryTrendAnimals).map(categorized)
+    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary + retroVocabulary + reviewedDailyVocabulary + contextVocabulary + reviewedHistoryTrendAnimals + bundledVocabulary).map(categorized).map(applyingReviewedReading).map(applyingVocabularyTimeline)
 }

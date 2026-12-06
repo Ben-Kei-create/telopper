@@ -54,7 +54,7 @@ final class HistoryStore: ObservableObject {
     static func makeForLaunch() -> HistoryStore {
         #if DEBUG
         let arguments = ProcessInfo.processInfo.arguments
-        let previewRoutes = ["-TELOPPER_RECOVERY", "-TELOPPER_RESULTS", "-TELOPPER_SCENES", "-TELOPPER_PERIOD_RECAP", "-TELOPPER_HOME_DATA", "-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
+        let previewRoutes = ["-TELOPPER_DISCOVERY_SETTINGS", "-TELOPPER_WORD_CONTEXT", "-TELOPPER_HISTORY_MANAGER", "-TELOPPER_RECOVERY", "-TELOPPER_RESULTS", "-TELOPPER_SCENES", "-TELOPPER_PERIOD_RECAP", "-TELOPPER_HOME_DATA", "-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
                              "-TELOPPER_SESSION_WORDS", "-TELOPPER_SESSION_DETAIL"]
         if arguments.contains("-SCREENSHOT_MODE"), previewRoutes.contains(where: arguments.contains) {
             return HistoryStore(previewSessions: PreviewFixtures.sessions)
@@ -112,6 +112,28 @@ final class HistoryStore: ObservableObject {
         } catch {
             errorMessage = "履歴を削除できませんでした。もう一度お試しください。"
         }
+    }
+
+    /// Deletes only the user's explicit selection and refreshes derived collections once.
+    @discardableResult
+    func delete(ids: Set<UUID>) -> Set<UUID> {
+        let selected = sessions.filter { ids.contains($0.id) }
+        if isPreview {
+            sessions.removeAll { ids.contains($0.id) }
+            updateInsights()
+            return Set(selected.map(\.id))
+        }
+        guard let repository else { return [] }
+        var removed: Set<UUID> = []
+        for session in selected {
+            do { try repository.delete(id: session.id); removed.insert(session.id) }
+            catch { continue }
+        }
+        reload()
+        if removed.count != selected.count {
+            errorMessage = "一部の履歴を削除できませんでした。残った履歴を確認して、もう一度お試しください。"
+        }
+        return removed
     }
 
     func saveDraft(_ draft: RecordingDraft) {

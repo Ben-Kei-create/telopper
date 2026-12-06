@@ -3,84 +3,139 @@ import TelopperCore
 
 struct HistoryView: View {
     @EnvironmentObject private var history: HistoryStore
-    @State private var deleting: RecordingSession?
+    @State private var search = ""
+    @State private var month: Date?
+    @State private var pageIndex = 0
+    @State private var selecting = false
+    @State private var selection: Set<UUID> = []
+    @State private var deletingIDs: Set<UUID> = []
+    @State private var confirmingDelete = false
+
+    private var months: [Date] {
+        Array(Set(history.sessions.compactMap { Calendar.current.dateInterval(of: .month, for: $0.startedAt)?.start })).sorted(by: >)
+    }
+    private var filtered: [RecordingSession] {
+        let query = search.trimmingCharacters(in: .whitespacesAndNewlines)
+        return history.sessions.filter { session in
+            let inMonth = month == nil || Calendar.current.dateInterval(of: .month, for: session.startedAt)?.start == month
+            let texts = [session.title, session.conversationScene ?? ""] + session.segments.map(\.text) + session.telops.map(\.term)
+            return inMonth && (query.isEmpty || texts.contains { $0.localizedStandardContains(query) })
+        }
+    }
 
     var body: some View {
-        ScrollView {
-            VStack(alignment: .leading, spacing: 18) {
-                Text("あの会話を、もう一度。")
-                    .font(TVTheme.font(24, relativeTo: .title2).weight(.bold))
-                Text("字幕・テロップ・会話の総括を見返せます。")
-                    .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
-                NavigationLink { WordEncyclopediaView() } label: {
-                    Label("ことば図鑑を見る", systemImage: "book.closed.fill")
-                        .font(TVTheme.displayFont(14, relativeTo: .headline))
-                }
-                NavigationLink { ConversationSceneEncyclopediaView() } label: {
-                    Label("会話図鑑を見る", systemImage: "sparkles")
-                        .font(TVTheme.displayFont(14, relativeTo: .headline))
-                }
-                if history.ignoredFileCount > 0 {
-                    Text("読み込めない履歴が\(history.ignoredFileCount)件あります。他の履歴は表示できます。")
-                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
-                }
+        let sessions = filtered
+        let page = LibraryPage(totalCount: sessions.count, pageSize: 20, index: pageIndex)
+        LibraryPagedScrollView(pageIndex: pageIndex) {
+            LazyVStack(alignment: .leading, spacing: 18) {
+                Text("会話の整理")
+                    .font(TVTheme.displayFont(26, relativeTo: .title2))
+                Text("保存\(history.sessions.count)件 · 字幕と解説だけを保存")
+                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                TextField("会話名・ことば・字幕を検索", text: $search,
+                          prompt: Text("会話名・ことば・字幕を検索").foregroundStyle(TVTheme.secondary))
+                    .font(TVTheme.font(14)).padding(14)
+                    .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 12))
+                    .textInputAutocapitalization(.never).autocorrectionDisabled()
+                Picker("収録した月", selection: $month) {
+                    Text("すべての月").tag(Optional<Date>.none)
+                    ForEach(months, id: \.self) { date in
+                        Text(date.formatted(.dateTime.year().month(.wide))).tag(Optional(date))
+                    }
+                }.font(TVTheme.font(14)).tint(TVTheme.ink)
                 if let error = history.errorMessage {
                     Text(error).font(TVTheme.font(13)).foregroundStyle(TVTheme.pink)
-                    Button("もう一度読み込む") { history.reload() }
+                    Button("再読み込み") { history.reload() }
                 }
-                if history.sessions.isEmpty {
-                    TVPanel {
-                        VStack(alignment: .leading, spacing: 12) {
-                            Image(systemName: "text.bubble").font(.largeTitle).foregroundStyle(TVTheme.ink)
-                            Text("まだ収録がありません")
-                                .font(TVTheme.font(18, relativeTo: .headline).weight(.bold))
-                            Text("ホームで番組の雰囲気を選び、会話を始めてみましょう。")
-                                .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
-                        }
-                    }
+                if history.ignoredFileCount > 0 {
+                    Text("読み込めない履歴が\(history.ignoredFileCount)件あります。")
+                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
                 }
-                ForEach(history.sessions) { session in
+                if selecting {
+                    HStack {
+                        Button("このページを選択") { selection.formUnion(sessions[page.range].map(\.id)) }
+                        Spacer()
+                        Button("選択を解除") { selection = [] }
+                    }.font(TVTheme.font(13)).frame(minHeight: 44)
+                }
+                if sessions.isEmpty {
+                    Text(history.sessions.isEmpty ? "まだ収録がありません。ホームの収録スタートから始められます。" : "条件に合う会話がありません。")
+                        .font(TVTheme.font(14))
+                }
+                ForEach(Array(sessions[page.range])) { session in
                     TVPanel {
-                        VStack(alignment: .leading, spacing: 16) {
-                            NavigationLink { SessionDetailView(session: session) } label: {
-                                VStack(alignment: .leading, spacing: 10) {
-                                    HStack {
-                                        Text(session.startedAt.formatted(date: .abbreviated, time: .shortened))
-                                            .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                                        Spacer()
-                                        Image(systemName: "chevron.right").foregroundStyle(TVTheme.ink)
-                                    }
-                                    Text(session.title).font(TVTheme.font(18, relativeTo: .headline).weight(.bold)).lineLimit(2)
-                                    Text("\(session.style.title) · \(TVTheme.duration(session.duration)) · \(session.telops.count)枚")
-                                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                        if selecting {
+                            Button { if !selection.insert(session.id).inserted { selection.remove(session.id) } } label: {
+                                HStack {
+                                    Image(systemName: selection.contains(session.id) ? "checkmark.circle.fill" : "circle")
+                                    row(session)
                                 }
-                                .frame(maxWidth: .infinity, alignment: .leading)
-                                .contentShape(Rectangle())
                             }
                             .buttonStyle(.plain)
-                            Button(role: .destructive) { deleting = session } label: {
-                                Label("この履歴を削除", systemImage: "trash")
-                                    .font(TVTheme.font(12))
-                            }
+                            .accessibilityAddTraits(selection.contains(session.id) ? .isSelected : [])
+                        } else {
+                            NavigationLink { SessionDetailView(session: session) } label: { row(session) }
+                                .buttonStyle(.plain)
+                                .contextMenu {
+                                    Button("この履歴を削除", role: .destructive) { deletingIDs = [session.id]; confirmingDelete = true }
+                                }
                         }
                     }
                 }
-            }
-            .padding(24).frame(maxWidth: 760).frame(maxWidth: .infinity)
+                if page.count > 1 {
+                    HStack {
+                        Button("前へ") { pageIndex = page.index - 1 }.disabled(page.index == 0)
+                        Spacer()
+                        Text("\(page.index + 1) / \(page.count)ページ")
+                        Spacer()
+                        Button("次へ") { pageIndex = page.index + 1 }.disabled(page.index + 1 >= page.count)
+                    }.font(TVTheme.font(14)).frame(minHeight: 44)
+                }
+            }.padding(20).frame(maxWidth: 760).frame(maxWidth: .infinity)
         }
-        .background(TVTheme.background)
-        .navigationTitle("収録の履歴")
-        .navigationBarTitleDisplayMode(.inline)
-        .alert("この履歴を削除しますか？", isPresented: Binding(get: { deleting != nil }, set: { if !$0 { deleting = nil } })) {
-            Button("削除", role: .destructive) {
-                if let session = deleting { history.delete(session) }
-                deleting = nil
+        .background(TVTheme.background).foregroundStyle(TVTheme.ink)
+        .navigationTitle("会話の整理").navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .topBarTrailing) {
+                Button(selecting ? "完了" : "選択") { selecting.toggle(); if !selecting { selection = [] } }
             }
-            Button("キャンセル", role: .cancel) { deleting = nil }
+        }
+        .safeAreaInset(edge: .bottom) {
+            if selecting {
+                Button("選択した\(selection.count)件を削除", role: .destructive) {
+                    deletingIDs = selection; confirmingDelete = true
+                }
+                .font(TVTheme.font(15).weight(.bold)).frame(maxWidth: .infinity, minHeight: 50)
+                .disabled(selection.isEmpty).background(TVTheme.panel)
+            }
+        }
+        .alert("\(deletingIDs.count)件の履歴を削除しますか？", isPresented: $confirmingDelete) {
+            Button("削除", role: .destructive) { selection.subtract(history.delete(ids: deletingIDs)); deletingIDs = [] }
+            Button("キャンセル", role: .cancel) { deletingIDs = [] }
         } message: {
-            Text("字幕とテロップを削除し、図鑑の使用状況も更新します。この操作は取り消せません。")
+            Text("選択した会話の字幕と解説を削除します。図鑑・ランキング・スタンプも再集計されます。取り消せません。")
         }
         .onAppear { history.reload() }
+        .onChange(of: search) { _, _ in pageIndex = 0 }
+        .onChange(of: month) { _, _ in pageIndex = 0 }
+        .onChange(of: history.sessions.map(\.id)) { _, ids in
+            selection.formIntersection(ids)
+            if let month, !months.contains(month) { self.month = nil }
+        }
+    }
+
+    private func row(_ session: RecordingSession) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text(session.startedAt.formatted(date: .abbreviated, time: .shortened))
+                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+            Text(session.conversationScene.map { $0 + "みたいな会話" } ?? session.title)
+                .font(TVTheme.font(17).weight(.bold)).lineLimit(2)
+            if session.conversationScene != nil {
+                Text(session.title).font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary).lineLimit(2)
+            }
+            Text("\(TVTheme.duration(session.duration)) · テロップ\(session.telops.count)枚")
+                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+        }.frame(maxWidth: .infinity, alignment: .leading).contentShape(Rectangle())
     }
 }
 
@@ -118,7 +173,7 @@ struct SessionDetailView: View {
                         } else {
                             LazyVGrid(columns: [GridItem(.adaptive(minimum: 110), alignment: .leading)], alignment: .leading, spacing: 10) {
                                 ForEach(words) { term in
-                                    NavigationLink { WordDetailView(term: term) } label: {
+                                    NavigationLink { WordUsageContextView(term: term, session: session) } label: {
                                         Label(term.term, systemImage: "checkmark.circle.fill")
                                             .font(TVTheme.font(12).weight(.bold))
                                             .padding(.horizontal, 10).padding(.vertical, 8)
@@ -126,7 +181,7 @@ struct SessionDetailView: View {
                                             .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 10))
                                     }
                                     .buttonStyle(.plain)
-                                    .accessibilityLabel("\(term.term)、この会話で使用。詳細を開く")
+                                    .accessibilityLabel("\(term.term)、この会話で使用。前後の字幕を開く")
                                 }
                             }
                         }

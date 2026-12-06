@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-05",
-  "count": 369,
+  "asOf": "2026-12-06",
+  "count": 500,
   "terms": [
     {
       "term": "サウナ",
@@ -1690,6 +1690,547 @@
         "ナマケモノを見"
       ],
       "requiresContext": true
+    },
+    {
+      "term": "人気",
+      "aliases": []
+    },
+    {
+      "term": "チーム",
+      "aliases": []
+    },
+    {
+      "term": "話題",
+      "aliases": []
+    },
+    {
+      "term": "年間",
+      "aliases": []
+    },
+    {
+      "term": "自信",
+      "aliases": []
+    },
+    {
+      "term": "笑顔",
+      "aliases": []
+    },
+    {
+      "term": "予感",
+      "aliases": []
+    },
+    {
+      "term": "選択肢",
+      "aliases": []
+    },
+    {
+      "term": "チャンス",
+      "aliases": []
+    },
+    {
+      "term": "世間",
+      "aliases": []
+    },
+    {
+      "term": "青春",
+      "aliases": []
+    },
+    {
+      "term": "午後",
+      "aliases": []
+    },
+    {
+      "term": "深夜",
+      "aliases": []
+    },
+    {
+      "term": "特集",
+      "aliases": []
+    },
+    {
+      "term": "業務",
+      "aliases": []
+    },
+    {
+      "term": "職場",
+      "aliases": []
+    },
+    {
+      "term": "残業",
+      "aliases": []
+    },
+    {
+      "term": "返信",
+      "aliases": []
+    },
+    {
+      "term": "本社",
+      "aliases": []
+    },
+    {
+      "term": "製品",
+      "aliases": []
+    },
+    {
+      "term": "送料",
+      "aliases": []
+    },
+    {
+      "term": "ブランド",
+      "aliases": []
+    },
+    {
+      "term": "コンセプト",
+      "aliases": []
+    },
+    {
+      "term": "手紙",
+      "aliases": []
+    },
+    {
+      "term": "メディア",
+      "aliases": []
+    },
+    {
+      "term": "録音",
+      "aliases": []
+    },
+    {
+      "term": "自宅",
+      "aliases": []
+    },
+    {
+      "term": "ベッド",
+      "aliases": []
+    },
+    {
+      "term": "台所",
+      "aliases": []
+    },
+    {
+      "term": "寝室",
+      "aliases": []
+    },
+    {
+      "term": "居間",
+      "aliases": []
+    },
+    {
+      "term": "洗濯機",
+      "aliases": []
+    },
+    {
+      "term": "冷蔵庫",
+      "aliases": []
+    },
+    {
+      "term": "掃除機",
+      "aliases": []
+    },
+    {
+      "term": "電子レンジ",
+      "aliases": []
+    },
+    {
+      "term": "炊飯器",
+      "aliases": []
+    },
+    {
+      "term": "食器",
+      "aliases": []
+    },
+    {
+      "term": "石鹸",
+      "aliases": [
+        "石けん",
+        "せっけん"
+      ]
+    },
+    {
+      "term": "歯ブラシ",
+      "aliases": []
+    },
+    {
+      "term": "タオル",
+      "aliases": []
+    },
+    {
+      "term": "玄関",
+      "aliases": []
+    },
+    {
+      "term": "廊下",
+      "aliases": []
+    },
+    {
+      "term": "靴下",
+      "aliases": []
+    },
+    {
+      "term": "手袋",
+      "aliases": []
+    },
+    {
+      "term": "帽子",
+      "aliases": []
+    },
+    {
+      "term": "財布",
+      "aliases": []
+    },
+    {
+      "term": "水着",
+      "aliases": []
+    },
+    {
+      "term": "制服",
+      "aliases": []
+    },
+    {
+      "term": "ポケット",
+      "aliases": []
+    },
+    {
+      "term": "指輪",
+      "aliases": []
+    },
+    {
+      "term": "自転車",
+      "aliases": []
+    },
+    {
+      "term": "空港",
+      "aliases": []
+    },
+    {
+      "term": "ホテル",
+      "aliases": []
+    },
+    {
+      "term": "スーパー",
+      "aliases": []
+    },
+    {
+      "term": "運賃",
+      "aliases": []
+    },
+    {
+      "term": "時刻表",
+      "aliases": []
+    },
+    {
+      "term": "定期券",
+      "aliases": []
+    },
+    {
+      "term": "切符",
+      "aliases": []
+    },
+    {
+      "term": "改札",
+      "aliases": []
+    },
+    {
+      "term": "地下鉄",
+      "aliases": []
+    },
+    {
+      "term": "電車",
+      "aliases": []
+    },
+    {
+      "term": "飛行機",
+      "aliases": []
+    },
+    {
+      "term": "タクシー",
+      "aliases": []
+    },
+    {
+      "term": "レストラン",
+      "aliases": []
+    },
+    {
+      "term": "カレー",
+      "aliases": []
+    },
+    {
+      "term": "ケーキ",
+      "aliases": []
+    },
+    {
+      "term": "ピザ",
+      "aliases": []
+    },
+    {
+      "term": "パスタ",
+      "aliases": []
+    },
+    {
+      "term": "サラダ",
+      "aliases": []
+    },
+    {
+      "term": "ヨーグルト",
+      "aliases": []
+    },
+    {
+      "term": "豆乳",
+      "aliases": []
+    },
+    {
+      "term": "味噌",
+      "aliases": [
+        "みそ"
+      ]
+    },
+    {
+      "term": "醤油",
+      "aliases": [
+        "しょうゆ",
+        "しょう油"
+      ]
+    },
+    {
+      "term": "砂糖",
+      "aliases": []
+    },
+    {
+      "term": "小麦粉",
+      "aliases": []
+    },
+    {
+      "term": "白菜",
+      "aliases": []
+    },
+    {
+      "term": "豚肉",
+      "aliases": []
+    },
+    {
+      "term": "牛肉",
+      "aliases": []
+    },
+    {
+      "term": "鶏肉",
+      "aliases": []
+    },
+    {
+      "term": "豆腐",
+      "aliases": [
+        "とうふ"
+      ]
+    },
+    {
+      "term": "納豆",
+      "aliases": []
+    },
+    {
+      "term": "緑茶",
+      "aliases": []
+    },
+    {
+      "term": "紅茶",
+      "aliases": []
+    },
+    {
+      "term": "コーヒー",
+      "aliases": []
+    },
+    {
+      "term": "麦茶",
+      "aliases": []
+    },
+    {
+      "term": "チーズ",
+      "aliases": []
+    },
+    {
+      "term": "バター",
+      "aliases": []
+    },
+    {
+      "term": "牛乳",
+      "aliases": []
+    },
+    {
+      "term": "食パン",
+      "aliases": []
+    },
+    {
+      "term": "バナナ",
+      "aliases": []
+    },
+    {
+      "term": "キャベツ",
+      "aliases": []
+    },
+    {
+      "term": "レタス",
+      "aliases": []
+    },
+    {
+      "term": "トマト",
+      "aliases": []
+    },
+    {
+      "term": "ほうれん草",
+      "aliases": [
+        "ホウレンソウ"
+      ]
+    },
+    {
+      "term": "じゃがいも",
+      "aliases": [
+        "ジャガイモ",
+        "じゃが芋"
+      ]
+    },
+    {
+      "term": "昆布",
+      "aliases": []
+    },
+    {
+      "term": "海苔",
+      "aliases": []
+    },
+    {
+      "term": "わかめ",
+      "aliases": [
+        "ワカメ"
+      ]
+    },
+    {
+      "term": "うどん",
+      "aliases": []
+    },
+    {
+      "term": "ラーメン",
+      "aliases": []
+    },
+    {
+      "term": "スープ",
+      "aliases": []
+    },
+    {
+      "term": "パソコン",
+      "aliases": []
+    },
+    {
+      "term": "コンピュータ",
+      "aliases": []
+    },
+    {
+      "term": "インターネット",
+      "aliases": []
+    },
+    {
+      "term": "ソフトウェア",
+      "aliases": []
+    },
+    {
+      "term": "マイク",
+      "aliases": []
+    },
+    {
+      "term": "タイヤ",
+      "aliases": []
+    },
+    {
+      "term": "燃料",
+      "aliases": []
+    },
+    {
+      "term": "資源",
+      "aliases": []
+    },
+    {
+      "term": "地図",
+      "aliases": []
+    },
+    {
+      "term": "人口",
+      "aliases": []
+    },
+    {
+      "term": "研究所",
+      "aliases": []
+    },
+    {
+      "term": "物理",
+      "aliases": []
+    },
+    {
+      "term": "数学",
+      "aliases": []
+    },
+    {
+      "term": "金属",
+      "aliases": []
+    },
+    {
+      "term": "温度",
+      "aliases": []
+    },
+    {
+      "term": "地球",
+      "aliases": []
+    },
+    {
+      "term": "体重",
+      "aliases": []
+    },
+    {
+      "term": "血液",
+      "aliases": []
+    },
+    {
+      "term": "ダム",
+      "aliases": []
+    },
+    {
+      "term": "主人公",
+      "aliases": []
+    },
+    {
+      "term": "劇場",
+      "aliases": []
+    },
+    {
+      "term": "歌詞",
+      "aliases": []
+    },
+    {
+      "term": "ギター",
+      "aliases": []
+    },
+    {
+      "term": "コンサート",
+      "aliases": []
+    },
+    {
+      "term": "楽器",
+      "aliases": []
+    },
+    {
+      "term": "表紙",
+      "aliases": []
+    },
+    {
+      "term": "ポスター",
+      "aliases": []
+    },
+    {
+      "term": "博物館",
+      "aliases": []
+    },
+    {
+      "term": "ジム",
+      "aliases": []
+    },
+    {
+      "term": "テニス",
+      "aliases": []
     }
   ]
 }

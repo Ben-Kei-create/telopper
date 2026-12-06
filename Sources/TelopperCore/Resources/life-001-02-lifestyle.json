@@ -1,0 +1,1753 @@
+{
+  "schemaVersion": 1,
+  "batchId": "life-001-02-lifestyle",
+  "entries": [
+    {
+      "term": "自宅",
+      "explanation": "ほかの人の家に対して、自分が暮らす家。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じたく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベッド",
+      "explanation": "体を横たえて眠るための、脚や台のある寝具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べっど",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "台所",
+      "explanation": "食材を洗ったり、料理を作ったりする場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいどころ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寝室",
+      "explanation": "家の中で、主に眠るために使われる部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんしつ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "居間",
+      "explanation": "家族などが集まり、くつろいで過ごす部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いま",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "洗濯機",
+      "explanation": "衣服などの汚れを、水や洗剤で洗い落とす機械。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんたくき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冷蔵庫",
+      "explanation": "食品などを低温に保ち、冷やして保存する機器。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいぞうこ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "掃除機",
+      "explanation": "空気とともに、ほこりやごみを吸い取る機械。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうじき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1",
+          "https://www.sharp.co.jp/souji/guide/"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電子レンジ",
+      "explanation": "マイクロ波を利用して、食品を温める調理器具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でんしれんじ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "炊飯器",
+      "explanation": "米と水を加熱して、ご飯を炊くための器具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すいはんき",
+        "sources": [
+          "https://www.zojirushi.co.jp/syohin/rice/"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "食器",
+      "explanation": "料理を盛ったり、食事に使ったりする器の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょっき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "石鹸",
+      "explanation": "水とともに使い、体や物の汚れを落とす洗浄剤。",
+      "aliases": [
+        "石けん",
+        "せっけん"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せっけん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歯ブラシ",
+      "explanation": "歯の表面などをこすり、汚れを落とすブラシ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はぶらし",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タオル",
+      "explanation": "体や物を拭くための、吸水性のある布のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たおる",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "玄関",
+      "explanation": "建物の出入り口にあり、人を迎える場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんかん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "廊下",
+      "explanation": "建物の中で、部屋と部屋などをつなぐ通路。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろうか",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "靴下",
+      "explanation": "足を保護したり温めたりするために履く衣類。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くつした",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手袋",
+      "explanation": "寒さや汚れなどから手を守るために着けるもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぶくろ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帽子",
+      "explanation": "日差しや寒さを防ぐなどのために頭にかぶるもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうし",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "財布",
+      "explanation": "現金やカードなどを入れて持ち歩く小さな入れ物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいふ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水着",
+      "explanation": "水泳など、水の中で活動するときに着る衣服。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずぎ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "制服",
+      "explanation": "学校や組織などが、着用する形を定めた衣服。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいふく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポケット",
+      "explanation": "衣服やかばんに付けられた、小物を入れる袋。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽけっと",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "指輪",
+      "explanation": "飾りなどとして、手の指にはめる輪のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆびわ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自転車",
+      "explanation": "ペダルをこぐなどして進む、二輪の乗り物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じてんしゃ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "空港",
+      "explanation": "飛行機が発着し、人や荷物が乗り降りする施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くうこう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホテル",
+      "explanation": "旅行者などを泊め、客室やサービスを提供する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほてる",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スーパー",
+      "explanation": "食料品や日用品を、客が選んで買う小売店。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すーぱー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "スーパーで",
+        "スーパーに",
+        "スーパーへ",
+        "スーパーから",
+        "スーパーまで",
+        "スーパーの売り場"
+      ]
+    },
+    {
+      "term": "運賃",
+      "explanation": "電車やバスなどで、人や荷物を運ぶための料金。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うんちん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "時刻表",
+      "explanation": "電車やバスなどの、発着する時刻をまとめた表。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じこくひょう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定期券",
+      "explanation": "決まった期間、指定された区間などを使える切符。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていきけん",
+        "sources": [
+          "https://www.jreast.co.jp/mobilesuica/use/commute/general/continue_buy.html"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "切符",
+      "explanation": "運賃や入場料などを払った証しとなる券。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きっぷ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "改札",
+      "explanation": "駅などで、乗車券の確認を行うことやその場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいさつ",
+        "sources": [
+          "https://www.jreast.co.jp/ryokaku/02_hen/06_syo/02_setsu/"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地下鉄",
+      "explanation": "主に地下に造られた線路を走る鉄道のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちかてつ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電車",
+      "explanation": "電気を動力にして、線路の上を走る鉄道車両。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でんしゃ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "飛行機",
+      "explanation": "翼に生じる揚力などを利用して、空を飛ぶ乗り物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひこうき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タクシー",
+      "explanation": "客の希望する行き先まで、料金を受けて走る車。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たくしー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レストラン",
+      "explanation": "料理を作って提供し、客が食事をする飲食店。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れすとらん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カレー",
+      "explanation": "香辛料を使い、肉や野菜などを煮込んだ料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かれー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ケーキ",
+      "explanation": "小麦粉や卵、砂糖などを使って作る洋菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けーき",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピザ",
+      "explanation": "小麦粉の生地に、具やチーズなどをのせて焼く料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴざ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パスタ",
+      "explanation": "小麦粉などを練って成形した、イタリアの麺類。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱすた",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サラダ",
+      "explanation": "野菜などを盛り合わせ、調味して食べる料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さらだ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヨーグルト",
+      "explanation": "牛乳などを乳酸菌の働きで発酵させた食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よーぐると",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豆乳",
+      "explanation": "大豆を水とともにすりつぶすなどして得る液体。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうにゅう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "味噌",
+      "explanation": "大豆などに麹と塩を加え、発酵させた調味料。",
+      "aliases": [
+        "みそ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みそ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "醤油",
+      "explanation": "大豆や小麦などを発酵・熟成させた液体調味料。",
+      "aliases": [
+        "しょうゆ",
+        "しょう油"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうゆ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "砂糖",
+      "explanation": "甘みを付けるためなどに使う、糖を主成分とする食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さとう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小麦粉",
+      "explanation": "小麦の粒をひいて作る、パンや麺などの材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こむぎこ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白菜",
+      "explanation": "葉が重なって育つ、鍋物や漬物などに使う野菜。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくさい",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豚肉",
+      "explanation": "食用にする豚の肉で、炒め物や煮物などに使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶたにく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "牛肉",
+      "explanation": "食用にする牛の肉で、焼き物や煮物などに使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゅうにく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鶏肉",
+      "explanation": "食用にする鶏の肉で、揚げ物や煮物などに使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりにく",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豆腐",
+      "explanation": "豆乳ににがりなどの凝固剤を加え、固めた食品。",
+      "aliases": [
+        "とうふ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうふ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "納豆",
+      "explanation": "蒸した大豆などを、納豆菌の働きで発酵させた食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なっとう",
+        "sources": [
+          "https://www.natto.or.jp/make/"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緑茶",
+      "explanation": "摘んだ茶葉を、酸化を抑えるように加工したお茶。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りょくちゃ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "紅茶",
+      "explanation": "茶葉を十分に酸化させてから乾燥させたお茶。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうちゃ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コーヒー",
+      "explanation": "焙煎したコーヒー豆から、成分を抽出した飲み物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こーひー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1",
+          "https://www.ucc.co.jp/enjoy/brew/goodcoffee_grind_02.html"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "麦茶",
+      "explanation": "炒った大麦などを、煮出すか水に浸して作る飲み物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むぎちゃ",
+        "sources": [
+          "https://www.mhlw.go.jp/content/11135000/000568784.pdf"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チーズ",
+      "explanation": "乳を凝固させて水分を除き、加工して作る食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちーず",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バター",
+      "explanation": "乳から分けた脂肪分を練り上げて作る食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばたー",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "牛乳",
+      "explanation": "牛から搾った乳を、飲用などに適するよう処理したもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゅうにゅう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "食パン",
+      "explanation": "型に入れて焼き、薄く切るなどして食べるパン。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくぱん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バナナ",
+      "explanation": "細長い実が房になり、熟すと甘くなる熱帯の果物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばなな",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャベツ",
+      "explanation": "丸く重なった葉を、食用にするアブラナ科の野菜。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃべつ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レタス",
+      "explanation": "主に葉を生で食べ、サラダなどに使われる野菜。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れたす",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トマト",
+      "explanation": "生食や加熱調理に使う、果実を食用とする野菜。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とまと",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ほうれん草",
+      "explanation": "やわらかな葉を、おひたしや炒め物などに使う野菜。",
+      "aliases": [
+        "ホウレンソウ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうれんそう",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1",
+          "https://www.maff.go.jp/j/pr/aff/2301/spe1_01.html"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "じゃがいも",
+      "explanation": "地下の茎がふくらんだ部分を食べる、ナス科の作物。",
+      "aliases": [
+        "ジャガイモ",
+        "じゃが芋"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃがいも",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1",
+          "https://www.maff.go.jp/j/kids/agri/zyaga/z02.html"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "昆布",
+      "explanation": "だしを取ったり料理に使ったりする、大型の褐藻。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんぶ",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/kaisou-seihin.html"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "海苔",
+      "explanation": "海藻を薄くすいて乾燥させるなどした食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のり",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "わかめ",
+      "explanation": "汁物やサラダなどに使う、葉のような形の海藻。",
+      "aliases": [
+        "ワカメ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わかめ",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/kaisou-seihin.html"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "うどん",
+      "explanation": "小麦粉を練って作る、比較的太い日本の麺。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うどん",
+        "sources": [
+          "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/kokurui.html"
+        ],
+        "dictionarySource": "公開資料を確認し、テロッパーで短文を作成"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラーメン",
+      "explanation": "中華麺に、スープや具などを合わせた麺料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らーめん",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スープ",
+      "explanation": "肉や野菜などを煮出した汁を、調味した料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すーぷ",
+        "sources": [
+          "https://bond-lab.github.io/wnja/",
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+        ],
+        "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
