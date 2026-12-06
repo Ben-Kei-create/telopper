@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "batchId": "aozora-005-phrases",
+  "entries": [
+    {
+      "term": "五十歩百歩",
+      "explanation": "程度の差は少しあっても、本質的には変わらないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごじっぽひゃっぽ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "背水の陣",
+      "explanation": "後戻りできない状況を作り、全力を尽くそうとすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいすいのじん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誤算",
+      "explanation": "計算を間違うこと。見通しが実際と違って外れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごさん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "話半分",
+      "explanation": "話を全部は信じず、半分ほどのつもりで聞くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はなしはんぶん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/701_19624.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目の上の瘤",
+      "explanation": "見ていて気になり、何かをするうえで邪魔な存在。",
+      "aliases": [
+        "目の上のこぶ",
+        "目の上のたんこぶ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めのうえのこぶ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000023/files/1698_46840.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一世一代",
+      "explanation": "一生に一度と思えるほど大事で、またとない機会。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いっせいちだい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000023/files/1702_62367.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "臨終",
+      "explanation": "命が尽きようとする、ごく短い最後の時のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りんじゅう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自縄自縛",
+      "explanation": "自分の考えや発言に縛られ、身動きしにくくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じじょうじばく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "有為転変",
+      "explanation": "この世の物事が、同じ状態にとどまらず移り変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ういてんぺん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "純真無垢",
+      "explanation": "人を疑う気持ちなどが少なく、心が素直で飾り気がないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅんしんむく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "竜頭蛇尾",
+      "explanation": "初めは勢いがよく、しまいには弱々しくなること。",
+      "aliases": [
+        "龍頭蛇尾"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうとうだび",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/42688_45503.html",
+          "https://www.aozora.gr.jp/cards/001095/files/42621_21290.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,2492 @@
+{
+  "schemaVersion": 1,
+  "batchId": "aozora-005-novels",
+  "entries": [
+    {
+      "term": "云々",
+      "explanation": "話の残りを省略したり、細かな内容をまとめたりする語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うんぬん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "朋輩",
+      "explanation": "同じ組織や職場に身を置き、仕事などを共にする仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ほうばい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "咽喉",
+      "explanation": "口の奥にあり、空気や飲食物の通り道になる部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のど",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "挨拶",
+      "explanation": "出会いや別れなどに、言葉やしぐさで礼を交わすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいさつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "臆病",
+      "explanation": "何かを始めたり向き合ったりするとき、すぐ怖がること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おくびょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "根柢",
+      "explanation": "そこから物事が成り立つ、いちばん根本にあるもの。",
+      "aliases": [
+        "根底"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんてい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真面目",
+      "explanation": "ふざけず、責任をもってまっすぐ物事に取り組むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まじめ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "真面目に",
+        "真面目な",
+        "真面目すぎる"
+      ]
+    },
+    {
+      "term": "随分",
+      "explanation": "予想したより、程度や量がかなり大きいことを表す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ずいぶん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雰囲気",
+      "explanation": "人や場所を取り巻き、自然に感じ取られる空気や気配。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふんいき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "丁稚",
+      "explanation": "昔の商家などで、住み込みで仕事を覚えた年少の奉公人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "でっち",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/42688_45503.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "因縁",
+      "explanation": "物事が起こる原因と条件。人や物の深い縁も表す。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんねん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "嫉妬",
+      "explanation": "ほかの人が持つ立場や親しさを見て、うらやむ気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しっと",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "恰好",
+      "explanation": "人や物の姿や外見。何かにちょうどよいという意もある。",
+      "aliases": [
+        "格好"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かっこう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "憐愍",
+      "explanation": "人がつらい境遇にいるのを見て、気の毒に思うこと。",
+      "aliases": [
+        "憐憫"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れんびん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "昏々",
+      "explanation": "疲れなどで、深い眠りからなかなか覚めないさま。",
+      "aliases": [
+        "昏昏"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんこん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "最期",
+      "explanation": "人や生き物が亡くなる、その時を指す言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいご",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "焦躁",
+      "explanation": "思いどおりにならず、焦って気持ちが落ち着かないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうそう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "爾後",
+      "explanation": "ある事柄があったときより後を指す、改まった言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "じご",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "畢竟",
+      "explanation": "いくつかの事情を突き詰めると、結局こうなるという語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひっきょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真蒼",
+      "explanation": "一面が濃い青であるさま。顔が青ざめた様子にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まっさお",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "碌々",
+      "explanation": "十分にできていないと、打ち消しの語とともに使う言葉。",
+      "aliases": [
+        "碌碌"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろくろく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "祈祷",
+      "explanation": "神仏に願い事を伝え、守りや助けを求める祈り。",
+      "aliases": [
+        "祈禱"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きとう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "稼業",
+      "explanation": "ふだん生活のために続け、収入を得ている仕事。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かぎょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000040/files/42688_45503.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "納得",
+      "explanation": "説明を聞いて理解し、そういうことかと受け入れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なっとく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "綽名",
+      "explanation": "本名のほかに、人の特徴などに合わせて付ける名前。",
+      "aliases": [
+        "渾名"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あだな",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "羨望",
+      "explanation": "人の持つものや立場を、自分も得たいとうらやむこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんぼう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聡明",
+      "explanation": "理解が早く、物事の見通しをよく考えられること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうめい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "露骨",
+      "explanation": "気持ちや意図を隠さず、あからさまに表に出すさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろこつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "頑固",
+      "explanation": "周囲に何を言われても、自分の考えを変えようとしないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がんこ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一揖",
+      "explanation": "あいさつや礼のために、その場で一度おじぎをすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "いちゆう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不審",
+      "explanation": "事情が分からず、何かおかしいのではと疑うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふしん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不遜",
+      "explanation": "相手への礼を欠き、自分の方が上だと言わんばかりの態度。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふそん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "世帯",
+      "explanation": "住まいや生計を共にして暮らしている、一まとまりの人々。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょたい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "事柄",
+      "explanation": "説明したい出来事や問題を、一つのまとまりとして指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ことがら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二束三文",
+      "explanation": "物の値段が、いくらもないほど安いことを表す言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にそくさんもん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "何人",
+      "explanation": "どんな人でもという意味で、対象を広く指す改まった語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なんぴと",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "何人たりとも",
+        "何人であろうと"
+      ]
+    },
+    {
+      "term": "偉丈夫",
+      "explanation": "立派な体格をした、堂々たる風格を感じさせる男性。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いじょうふ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "傾向",
+      "explanation": "いくつかの事例を見ると分かる、偏りや共通の方向性。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいこう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "僧侶",
+      "explanation": "仏門に入って修行し、教えを伝えたり儀式を行ったりする人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうりょ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "僭越",
+      "explanation": "自分の立場を越えて、出過ぎた言動をすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんえつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "億劫",
+      "explanation": "するべきことに取りかかるのを、面倒に感じる気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おっくう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内緒",
+      "explanation": "特定の人だけで共有し、ほかの人には伏せておくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないしょ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/42688_45503.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "剽悍",
+      "explanation": "動きがすばやく、向かってくる力が荒々しいさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうかん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "勘当",
+      "explanation": "親などが子との縁を切る、昔の家族のしきたり。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "かんどう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000214/files/1669_8259.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "危惧",
+      "explanation": "この先困ったことが起きるのではないかと心配すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きぐ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "即座",
+      "explanation": "考える間も置かず、その場ですぐに何かが起こること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そくざ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "叱咤",
+      "explanation": "声を強めて誰かを叱ること。奮い立たせるときにも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しった",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "嘲弄",
+      "explanation": "相手を見下すような態度で、笑ったりからかったりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうろう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000038/files/1057_15980.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "執拗",
+      "explanation": "一つの行動を何度も繰り返し、なかなかやめないさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しつよう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "堆積",
+      "explanation": "運ばれてきた砂や泥などが、積み重なってたまること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいせき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "増上慢",
+      "explanation": "実際以上に悟りや力を得たと思い込み、うぬぼれること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうじょうまん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大股",
+      "explanation": "一歩で進む幅を大きくし、足を遠くへ踏み出す歩き方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおまた",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000038/files/1409_34798.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "妖精",
+      "explanation": "自然や花などと結びつけて語られる、伝承の小さな精霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ようせい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "尋常",
+      "explanation": "めずらしいところがなく、世間でありふれていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じんじょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "尾鰭",
+      "explanation": "魚の尾やひれ。話を大げさにする余計な付け足しのたとえ。",
+      "aliases": [
+        "尾ひれ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おひれ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "岩窟",
+      "explanation": "岩がむきだしになった斜面などに口を開けた洞穴。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がんくつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強靱",
+      "explanation": "強い力を受けても、たやすく折れたり破れたりしないこと。",
+      "aliases": [
+        "強靭"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうじん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "後生",
+      "explanation": "死んだあとに生まれ変わるとされる、次の世のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごしょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1669_8259.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "後生を願う",
+        "後生を祈る",
+        "後生のため"
+      ]
+    },
+    {
+      "term": "思惑",
+      "explanation": "周りにはっきり言わず、自分なりに考えている意図や予測。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おもわく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/42688_45503.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怠惰",
+      "explanation": "やるべきことを先に延ばし、手を抜いて過ごすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいだ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怫然",
+      "explanation": "不満や怒りを抑えきれず、表情や態度に出す様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふつぜん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "惨憺",
+      "explanation": "出来事や結果がひどく、見るに忍びないようなさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんたん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "愚痴",
+      "explanation": "どうにもならない不満を、人に繰り返しこぼすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐち",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "慟哭",
+      "explanation": "深い悲しみをこらえられず、声を上げて泣くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうこく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "憤怒",
+      "explanation": "我慢ができなくなり、心の中から激しい怒りがわくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふんぬ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "憤懣",
+      "explanation": "怒りや不満を発散できず、心にたまっていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふんまん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "排斥",
+      "explanation": "ある人や意見を受け入れず、集団の外に押し出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいせき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "明瞭",
+      "explanation": "形や意味がすぐ分かるほど、はっきりしているさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいりょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "昏睡",
+      "explanation": "深く意識を失い、呼びかけても目を覚まさない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんすい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "有為",
+      "explanation": "これからの活躍が見込まれるほど、能力や意欲があること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "有為の人",
+        "有為な人",
+        "有為な若者",
+        "有為の士"
+      ]
+    },
+    {
+      "term": "木蔭",
+      "explanation": "木の枝や葉が日光をさえぎり、その下が陰になった所。",
+      "aliases": [
+        "木陰"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こかげ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "気配",
+      "explanation": "まだはっきり見えない人や物事の存在を感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けはい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "没義道",
+      "explanation": "道理や人への思いやりを欠き、無情に振る舞うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もぎどう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "泥濘",
+      "explanation": "地面が水を含んでぬかるみ、足を取られやすい所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でいねい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "渾然",
+      "explanation": "さまざまなものが混ざり、区別しにくくなった様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんぜん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "溌剌",
+      "explanation": "生き生きとして、動きや話しぶりに元気があふれるさま。",
+      "aliases": [
+        "溌溂"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつらつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "漆喰",
+      "explanation": "石灰などを練り、壁や天井の表面を仕上げる材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しっくい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "炯々",
+      "explanation": "目などが強い光を帯び、鋭くきらめいているさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいけい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/624_14544.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煤煙",
+      "explanation": "燃料が燃えたときに出る、すすを含んだ黒い煙。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばいえん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "牽引",
+      "explanation": "物を引いて進めることや、集団をまとめて導くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんいん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猜疑",
+      "explanation": "相手の行動や気持ちを、何か裏があるのではと疑うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいぎ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産声",
+      "explanation": "赤ん坊が生まれたとき、初めてあげる泣き声。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うぶごえ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000025/files/206_20463.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白皙",
+      "explanation": "人の肌が、目立って白くきめ細かく見えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくせき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真青",
+      "explanation": "空など一面が鮮やかな青であるさま。青ざめた顔にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まっさお",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000025/files/211_20472.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "眼差し",
+      "explanation": "相手に向けた目つきや、そこから伝わってくる気持ち。",
+      "aliases": [
+        "眼差"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まなざし",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000311/files/1991_6525.html",
+          "https://www.aozora.gr.jp/cards/000311/files/2015_42509.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "瞑想",
+      "explanation": "心を静め、一つのことや内側の感覚に注意を向けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいそう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000038/files/1409_34798.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "石鹸",
+      "explanation": "水で泡立て、手や服などの汚れを落とすために使うもの。",
+      "aliases": [
+        "石けん"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せっけん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "累々",
+      "explanation": "同じような物が、あちらこちらに重なっているさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るいるい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "虚栄心",
+      "explanation": "身の丈以上によく見られたいと、見栄を張る気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょえいしん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蒟蒻",
+      "explanation": "コンニャクいもから作る、弾力のある食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんにゃく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/42688_45503.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "詰問",
+      "explanation": "相手の説明に疑問をもち、返答を厳しく迫ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きつもん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html",
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "諂諛",
+      "explanation": "相手に気に入られようとして、むやみに褒めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "てんゆ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "讃美",
+      "explanation": "何かを立派だ、美しいなどとたたえること。",
+      "aliases": [
+        "賛美"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんび",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豪奢",
+      "explanation": "費用を惜しまず、華美なものをふんだんに使ったさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごうしゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "貪婪",
+      "explanation": "すでに十分に持っていても、さらに欲しがること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どんらん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "賢者",
+      "explanation": "知恵があり、物事をよく見通せるとされる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんじゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遍歴",
+      "explanation": "各地をめぐり歩くことや、さまざまな経歴を重ねること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんれき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "重宝",
+      "explanation": "あるものが便利で、たびたび使いたくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうほう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "野鼠",
+      "explanation": "野原や山などにすむ、野生のネズミの呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のねずみ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/622_14497.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長椅子",
+      "explanation": "何人かが横に並んで座れる、座る面の長い椅子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ながいす",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000025/files/211_20472.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長襦袢",
+      "explanation": "くるぶし付近まで丈があり、着物の下に着る襦袢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ながじゅばん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1668_26031.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "闊達",
+      "explanation": "細かいことを気にせず、おおらかでのびのびとしていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かったつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "階子段",
+      "explanation": "はしごのように段をのぼって上へ行ける、急な階段。",
+      "aliases": [
+        "梯子段"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はしごだん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000025/files/211_20472.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "隠者",
+      "explanation": "世間と距離を置き、静かな所で暮らす人のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんじゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霹靂",
+      "explanation": "急に鳴り響く激しい雷。突然の大きな出来事にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へきれき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html",
+          "https://www.aozora.gr.jp/cards/000119/files/1737_14534.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "風采",
+      "explanation": "装いや顔つきなど、外から見た人の様子や身なり。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふうさい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高尚",
+      "explanation": "考えや趣味に落ち着きや深みがあり、品が高いさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうしょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/2521_14527.html",
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高飛車",
+      "explanation": "強い立場を利用し、一方的に相手を押さえつける態度。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たかびしゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一丁字",
+      "explanation": "一つの文字。文字に通じないことを強調するときにも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "いっていじ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/617_14530.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一入",
+      "explanation": "いつもよりさらに、いっそう強く感じることを表す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひとしお",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一喝",
+      "explanation": "ためらう相手などに、短く強い声を出して叱ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いっかつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html",
+          "https://www.aozora.gr.jp/cards/000214/files/1669_8259.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一抹",
+      "explanation": "心配や寂しさなどが、わずかに感じられること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちまつ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一瀉千里",
+      "explanation": "水が流れ下る勢いのように、物事が一気に進むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いっしゃせんり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000025/files/201_20052.html",
+          "https://www.aozora.gr.jp/cards/000096/files/2093_28841.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一諾千金",
+      "explanation": "一度引き受けた約束は、千金に値するほど重いということ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちだくせんきん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000119/files/1738_16623.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一途",
+      "explanation": "ただ一つのことを思い、ほかのことには心を向けないさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちず",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001095/files/42620_21407.html",
+          "https://www.aozora.gr.jp/cards/000040/files/452_42023.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万更",
+      "explanation": "打ち消しの語と組み合わせ、全くそうでもないと伝える語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんざら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000040/files/545_33102.html",
+          "https://www.aozora.gr.jp/cards/000023/files/199_44926.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

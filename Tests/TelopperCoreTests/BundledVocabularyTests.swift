@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 824)
+        XCTAssertEqual(words.count, 1042)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -98,5 +98,8 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(catalog.candidates(in: "銀杏の葉が落ちた。").contains { $0.id == "銀杏" })
         XCTAssertFalse(catalog.candidates(in: "銀杏を煎って食べよう。").contains { $0.id == "銀杏" })
         XCTAssertFalse(catalog.candidates(in: "松尾芭蕉の句を読んだ。").contains { $0.id == "芭蕉" })
+        XCTAssertTrue(catalog.candidates(in: "朋輩と働いた。話に含蓄がある。").contains { $0.id == "含蓄" })
+        XCTAssertTrue(catalog.candidates(in: "何人たりとも立ち入れない。").contains { $0.id == "何人" })
+        XCTAssertFalse(catalog.candidates(in: "今日は何人来る？").contains { $0.id == "何人" })
     }
 }
