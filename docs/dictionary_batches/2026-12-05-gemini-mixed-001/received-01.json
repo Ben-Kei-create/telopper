@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "batchId": "gemini-mixed-001",
+  "producer": "Gemini",
+  "scope": "動物・雑学・四字熟語・IT",
+  "candidates": [
+    {
+      "entry": {
+        "term": "カピバラ",
+        "explanation": "南米の水辺に暮らす世界最大の齧歯類の動物。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "かぴばら",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%94%E3%83%90%E3%83%A9"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%94%E3%83%90%E3%83%A9",
+            "supports": "南アメリカ東部アマゾン川流域を中心とした水辺に生息する現生種最大の齧歯類であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "動物園で温泉に入っているカピバラを見て癒やされたよ。",
+          "カピバラはネズミの仲間では一番大きいんだって。"
+        ],
+        "negativeExamples": [
+          "カピバラさんのぬいぐるみを部屋の棚に飾っている。",
+          "週末は川沿いの公園を散歩しようと思う。"
+        ],
+        "notes": "否定例の1つ目は見出し語を含むキャラクター名、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "オシドリ",
+        "explanation": "雄の鮮やかな羽色が特徴的な水辺の鳥の一種。",
+        "aliases": [
+          "おしどり"
+        ],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "おしどり",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%B7%E3%83%89%E3%83%AA"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%B7%E3%83%89%E3%83%AA",
+            "supports": "カモ科に分類され、渓流や湖沼に生息し繁殖期の雄が鮮やかな羽色を持つ鳥であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "冬になると池にオシドリのつがいがやって来るんだ。",
+          "野鳥観察でオスのオシドリを初めて見かけたよ。"
+        ],
+        "negativeExamples": [
+          "あの二人は周りから見てもおしどり夫婦だね。",
+          "玄関の前に宅配便の荷物が届いていた。"
+        ],
+        "notes": "否定例の1つ目は別名を含む慣用表現「おしどり夫婦」、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "トキ",
+        "explanation": "翼の淡い桃色が特徴的で保護が進む大型の鳥。",
+        "aliases": [
+          "朱鷺"
+        ],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "とき",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%AD"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%AD",
+            "supports": "学名Nipponia nippon、翼の下面が朱鷺色で、日中などで保護・再導入が進められている鳥類であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "佐渡島では野生復帰したトキが空を飛ぶ姿が見られるらしい。",
+          "淡いピンクがかった羽の色を朱鷺色と呼ぶんだって。"
+        ],
+        "negativeExamples": [
+          "今度の旅行では上越新幹線のとき号に乗る予定だ。",
+          "明日の朝は7時に目覚ましをセットしておこう。"
+        ],
+        "notes": "否定例の1つ目は同名の列車名、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ラッコ",
+        "explanation": "海上で仰向けになり貝などを食べるイタチ科の動物。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "らっこ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%83%E3%82%B3"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%83%E3%82%B3",
+            "supports": "食肉目イタチ科の海獣で、海上で生活し貝類やウニ類などを食べ、石を使う個体もいることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "水族館でラッコがお腹の上に貝を乗せて割っていたよ。",
+          "ラッコは体温を保つために一日中毛繕いをするそうだ。"
+        ],
+        "negativeExamples": [
+          "冬物のラッコ革のコートは昔かなり高価だったらしい。",
+          "海岸沿いの道路を車でドライブしてきた。"
+        ],
+        "notes": "見出し語を含む複合語と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "フラミンゴ",
+        "explanation": "長い脚と首を持ち塩湖に群れで暮らす大型の水鳥。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ふらみんご",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B4"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B4",
+            "supports": "長い脚と首を持ち、塩湖などで大きな群れを形成し、餌の色素によって羽が紅色になる大型の水鳥であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "フラミンゴがピンク色なのは食べているプランクトンの影響なんだね。",
+          "水辺でフラミンゴが片足立ちで休んでいるのが面白い。"
+        ],
+        "negativeExamples": [
+          "夏休みにスペインで本場のフラメンコを鑑賞した。",
+          "週末に近所のカフェでランチを食べたよ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、音韻が似た別語「フラメンコ」と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "雑学",
+        "explanation": "興味を引くものの体系立てられていない多様な知識。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ざつがく",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E9%9B%91%E5%AD%A6"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "humor"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E9%9B%91%E5%AD%A6",
+            "supports": "興味本位で面白さを重視し、互いに関連性が希薄で系統立っていない雑多な知識の集合を指すことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "彼はいろんな分野の雑学を知っていて話が面白い。",
+          "ちょっとした雑学を覚えておくと会話のネタになるよね。"
+        ],
+        "negativeExamples": [
+          "本屋で新しい週刊雑誌を買って帰った。",
+          "来週の月曜日は朝から健康診断がある。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む語と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "うんちく",
+        "explanation": "ある分野について長く蓄えられた深い知識のこと。",
+        "aliases": [
+          "蘊蓄"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "うんちく",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%81%86%E3%82%93%E3%81%A1%E3%81%8F"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%82%93%E3%81%A1%E3%81%8F",
+            "supports": "ある分野について蓄えた知識を指し、「蘊蓄」とも表記され近年は豆知識の意味でも使われることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "店長がコーヒーの淹れ方について熱心にうんちくを語ってくれた。",
+          "料理の歴史に関する蘊蓄を聞くのは楽しいね。"
+        ],
+        "negativeExamples": [
+          "押入れに古い本を積み上げて収納した。",
+          "駅前のパン屋で焼きたてのクロワッサンを買った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "トリビア",
+        "explanation": "日常の会話で話題にされる瑣末な豆知識のこと。",
+        "aliases": [
+          "トリヴィア"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "とりびあ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AA%E3%83%B4%E3%82%A3%E3%82%A2"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "humor"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AA%E3%83%B4%E3%82%A3%E3%82%A2",
+            "supports": "瑣末なことや雑学的な事柄・知識、豆知識を指し、トリヴィアまたはトリビアと表記されることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "動物に関する面白いトリビアをテレビ番組で知ったよ。",
+          "誰かに話したくなるようなトリビアを集めているんだ。"
+        ],
+        "negativeExamples": [
+          "数学の授業でトリビアルな解法について説明を受けた。",
+          "今晩は冷蔵庫の残り物でスープを作ろう。"
+        ],
+        "notes": "否定例の1つ目は関連語（形容詞形）「トリビアル」、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "コピ・ルアク",
+        "explanation": "ジャコウネコの糞から採る希少なコーヒー豆のこと。",
+        "aliases": [
+          "コピ・ルアック"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こぴるあく",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%94%E3%83%BB%E3%83%AB%E3%82%A2%E3%82%AF"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%94%E3%83%BB%E3%83%AB%E3%82%A2%E3%82%AF",
+            "supports": "インドネシアなどでマレージャコウネコの糞から採取される未消化のコーヒー豆で、コピ・ルアックとも呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "珍しいコーヒーとしてコピ・ルアクを一度飲んでみたいんだ。",
+          "旅行のお土産にコピ・ルアックを少しだけ買ってきたよ。"
+        ],
+        "negativeExamples": [
+          "資料をコピー機で10部ほど印刷しておいた。",
+          "今朝は深煎りのブラックコーヒーを淹れて飲んだ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、音の一部が重なる語と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "幽霊文字",
+        "explanation": "JIS基本漢字に含まれる典拠不明の漢字の総称。",
+        "aliases": [
+          "幽霊漢字"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "ゆうれいもじ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E5%B9%BD%E9%9C%8A%E6%96%87%E5%AD%97"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E5%B9%BD%E9%9C%8A%E6%96%87%E5%AD%97",
+            "supports": "JIS基本漢字に含まれる典拠不明の文字（漢字）の総称で、幽霊漢字とも呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "辞書に載っていない幽霊文字が文字コードに入っているらしいよ。",
+          "パソコンで変換するとたまに見慣れない幽霊漢字が出てくるよね。"
+        ],
+        "negativeExamples": [
+          "夏の夜にみんなで集まって幽霊話をして盛り上がった。",
+          "新しいフォントをパソコンにインストールしてみた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "花鳥風月",
+        "explanation": "季節ごとに移り変わる自然の美しい風物のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "かちょうふうげつ",
+          "sources": [
+            "https://yoji.jitenon.jp/yojic/1259"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://yoji.jitenon.jp/yojic/1259",
+            "supports": "季節によって変わる美しい自然の風景や、それを題材に書画や詩歌を作って楽しむことを指すと確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "歳を重ねて花鳥風月を楽しむ気持ちがわかってきたよ。",
+          "京都の庭園を歩きながら花鳥風月を味わった。"
+        ],
+        "negativeExamples": [
+          "来週の火曜日に花屋で鉢植えを受け取る予定だ。",
+          "台風の影響で夜から風が強くなってきた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "一陽来復",
+        "explanation": "冬が終わり春が来ることや物事が好転すること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いちようらいふく",
+          "sources": [
+            "https://yoji.jitenon.jp/yojic/1412"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://yoji.jitenon.jp/yojic/1412",
+            "supports": "悪い傾向にあった物事がよい傾向に向かうことや、冬が終わって春が来ることを意味すると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "厳しい時期が続いたけれど、そろそろ一陽来復を願いたいね。",
+          "冬至の日に一陽来復のお守りを神社でいただいてきた。"
+        ],
+        "negativeExamples": [
+          "陽当たりの良い南向きの部屋に引っ越した。",
+          "昨日の忘れ物を駅まで取りに行って往復した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "小春日和",
+        "explanation": "初冬のころに見られる春のように穏やかな晴天。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こはるびより",
+          "sources": [
+            "https://yoji.jitenon.jp/yojik/5430"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://yoji.jitenon.jp/yojik/5430",
+            "supports": "冬の初めの春のように暖かく穏やかに晴れた天候であり、「小春」が陰暦十月の別名であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "11月とは思えないくらい暖かい小春日和だね。",
+          "せっかくの小春日和だから公園を散歩してこよう。"
+        ],
+        "negativeExamples": [
+          "明日は洗濯日和になりそうだから布団を干そう。",
+          "春休みに家族で実家へ帰省する予定だ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、類似構成語「洗濯日和」と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "百花繚乱",
+        "explanation": "色とりどりの多くの花が美しく咲き乱れる様子。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ひゃっかりょうらん",
+          "sources": [
+            "https://www.mottainaihonpo.com/kaitori/contents/cat07/yojijukugo.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mottainaihonpo.com/kaitori/contents/cat07/yojijukugo.html",
+            "supports": "色とりどりのたくさんの花が咲き乱れることや、転じて秀でた人物が一時期に多く現れる意味を持つことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "春の植物園はまさに百花繚乱の美しさだったよ。",
+          "今年の大会は実力のある選手が多くて百花繚乱だね。"
+        ],
+        "negativeExamples": [
+          "花束を百本まとめて注文する人は珍しい。",
+          "部屋の中が本で散乱しているから片付けよう。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "電光石火",
+        "explanation": "稲光や火打ち石の火花のように極めて素早いこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "でんこうせっか",
+          "sources": [
+            "https://www.mottainaihonpo.com/kaitori/contents/cat07/yojijukugo.html"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mottainaihonpo.com/kaitori/contents/cat07/yojijukugo.html",
+            "supports": "電光（稲光）と石火（火打ち石の火花）に由来し、動作が非常に素早くあっという間であることを指すと確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "連絡を受けてから電光石火の速さで対応してくれたね。",
+          "電光石火のカウンター攻撃で一気に点が入った。"
+        ],
+        "negativeExamples": [
+          "夕立のあとに遠くの空で稲光が光った。",
+          "電気のスイッチを切り忘れて出かけてしまった。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "VPN",
+        "explanation": "公衆網上に仮想の専用線を実現する通信技術。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "ぶいぴーえぬ",
+          "sources": [
+            "https://www.nic.ad.jp/ja/basics/terms/vpn.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.nic.ad.jp/ja/basics/terms/vpn.html",
+            "supports": "Virtual Private Networkの略で、ネットワーク上に仮想の専用線を実現し安全なリモートアクセスなどに使われる技術であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "在宅勤務で社内システムに入るときはVPNに接続してね。",
+          "カフェの公衆Wi-Fiを使うときはVPNがあると安心だ。"
+        ],
+        "negativeExamples": [
+          "今日の会議はVIPルームで行うことになった。",
+          "新しいパソコンの初期設定を朝から進めている。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、似たアルファベット略語と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "クラウド",
+        "explanation": "ネットワーク経由でコンピュータ資源を使う形態。",
+        "aliases": [
+          "クラウドコンピューティング"
+        ],
+        "metadata": {
+          "category": "specialist",
+          "tags": [
+            "technical",
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "くらうど",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0",
+            "supports": "インターネットなどのネットワーク経由でコンピュータ資源をサービスとして提供する利用形態であり、略してクラウドと呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "写真のデータは容量を空けるためにクラウドに保存している。",
+          "社内システムをオンプレミスからクラウドへ移行したよ。"
+        ],
+        "negativeExamples": [
+          "新製品の資金をクラウドファンディングで募ることにした。",
+          "クラウドソーシングのサイトでロゴ制作を依頼した。"
+        ],
+        "notes": "否定例は英語のcrowd（群衆）に由来し本項と別概念である「クラウドファンディング」「クラウドソーシング」とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "パケット",
+        "explanation": "通信時にデータを小さく分割して送る際の単位。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "ぱけっと",
+          "sources": [
+            "https://it-yougo.net/%e3%83%91%e3%82%b1%e3%83%83%e3%83%88%ef%bd%9e%e7%84%a1%e7%b7%9alan%ef%bd%9c%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%94%a8%e8%aa%9e-%e5%9f%ba%e7%a4%8e3/"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://it-yougo.net/%e3%83%91%e3%82%b1%e3%83%83%e3%83%88%ef%bd%9e%e7%84%a1%e7%b7%9alan%ef%bd%9c%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%94%a8%e8%aa%9e-%e5%9f%ba%e7%a4%8e3/",
+            "supports": "ネットワーク上でデータを小さな単位に分割して送受信する際の最小単位であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "大容量のファイルも細かいパケットに分割して送られるんだよ。",
+          "回線が混み合ってパケットの欠損が起きているみたいだ。"
+        ],
+        "negativeExamples": [
+          "パン屋で焼きたてのバゲットを一本買ってきた。",
+          "ポケットの中に入れていた鍵が見つからない。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、音の似た食品名・日用品名を含む文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "プロトコル",
+        "explanation": "異なる機器間で通信するための共通の約束事。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "ぷろとこる",
+          "sources": [
+            "https://it-yougo.net/%e3%83%91%e3%82%b1%e3%83%83%e3%83%88%ef%bd%9e%e7%84%a1%e7%b7%9alan%ef%bd%9c%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%94%a8%e8%aa%9e-%e5%9f%ba%e7%a4%8e3/"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://it-yougo.net/%e3%83%91%e3%82%b1%e3%83%83%e3%83%88%ef%bd%9e%e7%84%a1%e7%b7%9alan%ef%bd%9c%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%94%a8%e8%aa%9e-%e5%9f%ba%e7%a4%8e3/",
+            "supports": "ネットワーク通信の規則や手順を定めたもので、異なるシステム間でのデータ通信を可能にすることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "Webページの閲覧にはHTTPというプロトコルが使われている。",
+          "通信プロトコルが合っていないと機器同士が会話できないんだ。"
+        ],
+        "negativeExamples": [
+          "試作品のプロトタイプを来週の展示会に出品する。",
+          "新しいプロジェクトのスケジュールを共有した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、接頭辞が同じ「プロトタイプ」と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ルーター",
+        "explanation": "異なるネットワーク同士を結びデータを中継する機器。",
+        "aliases": [
+          "ルータ"
+        ],
+        "metadata": {
+          "category": "specialist",
+          "tags": [
+            "technical",
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "るーたー",
+          "sources": [
+            "https://it-yougo.net/%e3%83%91%e3%82%b1%e3%83%83%e3%83%88%ef%bd%9e%e7%84%a1%e7%b7%9alan%ef%bd%9c%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%94%a8%e8%aa%9e-%e5%9f%ba%e7%a4%8e3/"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://it-yougo.net/%e3%83%91%e3%82%b1%e3%83%83%e3%83%88%ef%bd%9e%e7%84%a1%e7%b7%9alan%ef%bd%9c%e3%83%8d%e3%83%83%e3%83%88%e3%83%af%e3%83%bc%e3%82%af%e7%94%a8%e8%aa%9e-%e5%9f%ba%e7%a4%8e3/",
+            "supports": "異なるネットワーク間でデータを転送し、家庭内ネットワークとインターネットの接続などを担う機器であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "ネットが繋がらないときは一度ルーターを再起動してみて。",
+          "引っ越しに合わせて通信速度の速いWi-Fiルータに買い替えた。"
+        ],
+        "negativeExamples": [
+          "日曜大工で木材を削るためにトリマーとルーターを買った。",
+          "通勤ルートを電車から自転車に変えてみた。"
+        ],
+        "notes": "否定例の1つ目は同音異義語である木工用電動工具の「ルーター」、2つ目は関連の薄い語「ルート」を含む文。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "十人十色",
+      "reason": "Wikipedia（https://ja.wikipedia.org/wiki/%E5%8D%81%E4%BA%BA%E5%8D%81%E8%89%B2）を閲覧したが曖昧さ回避ページのみで、語釈の本文を確認できなかったため保留。"
+    },
+    {
+      "term": "IPアドレス",
+      "reason": "JPNICの用語解説URL（https://www.nic.ad.jp/ja/basics/terms/ip-address.html）が404でページを開けず、本文を確認できなかったため保留。"
+    }
+  ]
+}

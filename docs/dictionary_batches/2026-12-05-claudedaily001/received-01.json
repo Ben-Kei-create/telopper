@@ -1,0 +1,1417 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-daily-001",
+  "producer": "Claude",
+  "scope": "日常会話・暮らし／天気と季節のことば、食品の期限表示",
+  "candidates": [
+    {
+      "entry": {
+        "term": "真夏日",
+        "explanation": "一日の最高気温が30度以上の日。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "まなつび",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "真夏日を「日最高気温が30度以上の日」と定義している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今週は毎日のように真夏日になるらしいよ。",
+          "真夏日が続くと夜もなかなか眠れないね。"
+        ],
+        "negativeExamples": [
+          "真夏の日差しの中で花火大会に行った。",
+          "夏の日記を書き終えたところだよ。"
+        ],
+        "notes": "見出し語を含まない「真夏の日」との混同を確認する例。「夏日」は真夏日に含まれて誤反応するため登録しない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "猛暑日",
+        "explanation": "一日の最高気温が35度以上の日。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "もうしょび",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "猛暑日を「日最高気温が35度以上の日」と定義している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "昨日は猛暑日で外に出る気が起きなかった。",
+          "猛暑日が何日続いたか数えてみようよ。"
+        ],
+        "negativeExamples": [
+          "猛暑が続くので水分をこまめにとろう。",
+          "猛者の日と呼ばれる記念日があるらしい。"
+        ],
+        "notes": "「猛暑」だけの文は見出し語を含まないので反応させない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真冬日",
+        "explanation": "一日の最高気温が0度未満の日。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "まふゆび",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "真冬日を「日最高気温が0度未満の日」と定義している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "北海道では真冬日が何日も続くんだって。",
+          "今日は真冬日になるから雪道に気をつけてね。"
+        ],
+        "negativeExamples": [
+          "真冬の夜に鍋を囲むのが好きなんだ。",
+          "冬の日差しがやわらかくて気持ちいい。"
+        ],
+        "notes": "「冬日」は真冬日に含まれて誤反応するため登録しない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "熱帯夜",
+        "explanation": "夜間の最低気温が25度以上のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ねったいや",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "熱帯夜を「夜間の最低気温が25度以上のこと」と説明。気象庁の統計種目にはないと付記されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "熱帯夜でエアコンなしだと眠れないよね。",
+          "昨夜も熱帯夜で何度も目が覚めたよ。"
+        ],
+        "negativeExamples": [
+          "熱帯魚の夜の様子を水槽で観察した。",
+          "熱い夜のライブに行ってきたんだ。"
+        ],
+        "notes": "気象庁の統計種目ではなく解説用語に当たる点に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "残暑",
+        "explanation": "立秋から秋分までの間の暑さのこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ざんしょ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["見舞い"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "残暑を「立秋（8月8日頃）から秋分（9月23日頃）までの間の暑さ」と定義している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "九月に入っても残暑がきびしいね。",
+          "残暑のせいで秋服がまだ着られないよ。"
+        ],
+        "negativeExamples": [
+          "残暑見舞いのはがきを書かなきゃ。",
+          "暑さに負けず夏祭りで盛り上がった。"
+        ],
+        "notes": "「残暑見舞い」は別の語なので接尾「見舞い」を除外する提案。"
+      }
+    },
+    {
+      "entry": {
+        "term": "寒の戻り",
+        "explanation": "春先の3〜4月に再び寒くなること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "かんのもどり",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "寒の戻りを「3～4月に再び寒くなること」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "桜が咲いたのに寒の戻りでまた冷えるって。",
+          "寒の戻りで急にコートが必要になったよ。"
+        ],
+        "negativeExamples": [
+          "寒い日の戻りが遅れて電車が混んでいた。",
+          "寒がりな友だちは戻りも早足だった。"
+        ],
+        "notes": "否定例は見出し語を含まない似た語順の文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "三寒四温",
+        "explanation": "寒い日が3日ほど続き、次の4日ほど暖かい繰り返し。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "さんかんしおん",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "三寒四温を「冬期に3日間くらい寒い日が続き、次の4日間くらい暖かく、これが繰り返されること」と説明。中国北部などに顕著と付記。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "三寒四温でだんだん春が近づいてくるね。",
+          "三寒四温って言葉、天気予報で聞いたよ。"
+        ],
+        "negativeExamples": [
+          "三つの寒い島を巡る旅行を計画した。",
+          "四つの温泉を一日で回ってきたんだ。"
+        ],
+        "notes": "四字熟語として一語で扱う。"
+      }
+    },
+    {
+      "entry": {
+        "term": "冷え込む",
+        "explanation": "日中に比べて朝晩の気温が大きく下がること。",
+        "aliases": ["冷え込んだ"],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ひえこむ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "冷え込むを「日中の暖かさに対し、朝や晩の気温の下がりが大きいこと」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今夜は急に冷え込むから上着を持っていってね。",
+          "昨日の朝は冷え込んで布団から出られなかった。"
+        ],
+        "negativeExamples": [
+          "冷えた麦茶を飲んでひと息ついた。",
+          "冷蔵庫に入れ込む前に洗っておいたよ。"
+        ],
+        "notes": "活用形は「冷え込んだ」のみ別名にした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "放射冷却",
+        "explanation": "地表の熱が放射で奪われ気温が下がる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ほうしゃれいきゃく",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "放射冷却を「地表面の熱が放射によって奪われ気温が下がること」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "晴れた夜は放射冷却で朝がぐっと寒くなるよ。",
+          "放射冷却の影響で霜が降りたみたい。"
+        ],
+        "negativeExamples": [
+          "放射線の話は難しくてよくわからない。",
+          "冷却シートを額にはって寝たんだ。"
+        ],
+        "notes": "「放射線」「冷却」だけの文は別の語なので反応させない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "寒波",
+        "explanation": "冬に広い地域で数日、気温を大きく下げる寒気の到来。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "かんぱ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "寒波を「主として冬期に、広い地域に2〜3日、またはそれ以上にわたって顕著な気温の低下をもたらす寒気が到来すること」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "週末は強い寒波が来るってニュースで言ってた。",
+          "寒波のせいで水道管が凍らないか心配だよ。"
+        ],
+        "negativeExamples": [
+          "電波の寒い場所で通話が途切れてしまった。",
+          "北風の波が高くて海に近づけなかった。"
+        ],
+        "notes": "二字語のため部分一致に注意。否定例は無関係な文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "暖冬",
+        "explanation": "12〜2月の平均気温が高い冬のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "だんとう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "暖冬を「冬（12〜2月）の平均気温が3階級表現で『高い』冬」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今年は暖冬でセーターの出番が少ないね。",
+          "暖冬だとスキー場の雪が心配になるよ。"
+        ],
+        "negativeExamples": [
+          "暖房をつけて冬の読書を楽しんだ。",
+          "温かい冬野菜のスープを作ったよ。"
+        ],
+        "notes": "気象庁では解説用語（△）の扱い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "冷夏",
+        "explanation": "6〜8月の平均気温が低い夏のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "れいか",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "冷夏を「夏（6〜8月）の平均気温が3階級表現で『低い』夏」と説明。冷害と結び付けられやすいため使用に注意とも付記。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今年は冷夏でエアコンをあまり使わなかったよ。",
+          "冷夏の年は野菜の値段が上がりやすいらしい。"
+        ],
+        "negativeExamples": [
+          "冷麺を食べて夏バテを防ごう。",
+          "冷たい夏みかんのゼリーを作った。"
+        ],
+        "notes": "気象庁では解説用語（△）の扱い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "むし暑い",
+        "explanation": "風が弱く、湿度が高くて暑いこと。",
+        "aliases": ["蒸し暑い", "蒸し暑かった", "むし暑かった"],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "むしあつい",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["empathy", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "むし暑いを「風が弱く、湿度が高くて暑いこと」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今日は雨上がりでむし暑いね。",
+          "蒸し暑い夜は扇風機が手放せないよ。"
+        ],
+        "negativeExamples": [
+          "蒸しパンを作ってあたたかいうちに食べた。",
+          "虫の声が暑い夜に響いていた。"
+        ],
+        "notes": "蒸し暑い・蒸し暑かった・むし暑かったは表記と活用の違いのみ。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ヒートアイランド現象",
+        "explanation": "都市部を中心に気温が高くなる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ひーとあいらんどげんしょう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "ヒートアイランド現象を「都市部を中心に気温が上昇する現象。気温の高い地域が島のような形状に分布することから呼ばれる」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "都会が暑いのはヒートアイランド現象も関係あるよ。",
+          "ヒートアイランド現象を減らす街づくりを調べた。"
+        ],
+        "negativeExamples": [
+          "アイランド型のキッチンに憧れている。",
+          "ヒートテックを着て外に出たら暖かかった。"
+        ],
+        "notes": "気象庁では解説用語（△）の扱い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "フェーン現象",
+        "explanation": "山を越えた風が乾燥し、気温が高くなる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ふぇーんげんしょう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "フェーン現象を「湿った空気が山を越える時に雨を降らせ、その後山を吹き降りて乾燥し気温が高くなる現象」などと説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "日本海側が暑いのはフェーン現象のせいらしい。",
+          "フェーン現象で気温が急に上がったんだって。"
+        ],
+        "negativeExamples": [
+          "フェンスの現場で作業を手伝ってきたよ。",
+          "山の天気について家族と話した。"
+        ],
+        "notes": "気象現象としての意味のみ。ドイツ語の人名などは扱わない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "梅雨入り",
+        "explanation": "雨や曇りの日が多い梅雨の期間に入ること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "つゆいり",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["empathy", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "梅雨入りを「梅雨の期間に入ること」、梅雨を「晩春から夏にかけて雨や曇りの日が多く現れる現象、またはその期間」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "関東もそろそろ梅雨入りするみたいだよ。",
+          "梅雨入りしたら洗濯物が乾きにくくなるね。"
+        ],
+        "negativeExamples": [
+          "梅の花見に出かけて雨に降られた。",
+          "入り口で傘を預けておいたよ。"
+        ],
+        "notes": "「梅雨」単独は梅雨入り・空梅雨などと衝突するため登録しない。「梅雨入りした」などの活用は別名にしない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "梅雨明け",
+        "explanation": "雨や曇りの日が多い梅雨の期間が終わること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "つゆあけ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "梅雨明けを「梅雨の期間が終わること」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "梅雨明けしたら一気に暑くなったね。",
+          "梅雨明けの発表を待ってプールに行こう。"
+        ],
+        "negativeExamples": [
+          "夜明けの空があまりにきれいだった。",
+          "梅干しを明け方に干しておいたよ。"
+        ],
+        "notes": "否定例は見出し語を含まない似た表記の文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "空梅雨",
+        "explanation": "梅雨の時期に雨の日と雨量が非常に少ないこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "からつゆ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "空梅雨を「梅雨期間に雨の日が非常に少なく、降水量も少ない場合」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今年は空梅雨で水不足にならないか心配だよ。",
+          "空梅雨のおかげで洗濯物がよく乾いたね。"
+        ],
+        "negativeExamples": [
+          "空の旅の梅干しおにぎりがおいしかった。",
+          "空き地に梅の木を植えてみた。"
+        ],
+        "notes": "「梅雨」を含む語は他にもあるため、単独の「梅雨」は登録しない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "秋晴れ",
+        "explanation": "秋のよく晴れわたった天気のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "あきばれ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "秋晴れを「秋のよく晴れわたった天気」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今日は秋晴れだから外でお弁当を食べよう。",
+          "運動会は秋晴れの下で盛り上がったね。"
+        ],
+        "negativeExamples": [
+          "秋の味覚を買いに市場へ行った。",
+          "晴れた日にまた会おうよ。"
+        ],
+        "notes": "気象庁では解説用語（△）の扱い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "小春日和",
+        "explanation": "晩秋から初冬にかけての暖かく穏やかな晴天。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "こはるびより",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "小春日和を「晩秋から初冬にかけての暖かく穏やかな晴天」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今日は小春日和で散歩にぴったりだね。",
+          "小春日和の縁側でお茶を飲みたいな。"
+        ],
+        "negativeExamples": [
+          "小春さんは今日は日和見をしていた。",
+          "春の陽気に誘われてお花見に出かけた。"
+        ],
+        "notes": "人名の「小春」と混同しない例を入れた。"
+      }
+    },
+    {
+      "entry": {
+        "term": "初雪",
+        "explanation": "8月から翌年7月の間に初めて降る雪。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "はつゆき",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "初雪を「8月1日から翌年の7月31日までに初めて降る雪。みぞれでもよい」と定義している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "東京でも初雪が観測されたってニュースで見たよ。",
+          "初雪が降った朝は子どもみたいにはしゃいじゃう。"
+        ],
+        "negativeExamples": [
+          "初めての雪かきで腰を痛めてしまった。",
+          "雪見だいふくを初日に買ってしまった。"
+        ],
+        "notes": "気象庁の定義では8月1日からの1年間で数える。説明は短縮している。"
+      }
+    },
+    {
+      "entry": {
+        "term": "初冠雪",
+        "explanation": "山頂付近に初めて雪が積もること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "はつかんせつ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["curiosity", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "初冠雪を「8月1日から翌年の7月31日までに初めて山頂付近に雪が積もること」と定義している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "富士山の初冠雪が発表されたみたいだね。",
+          "初冠雪の知らせを聞くと秋が深まったと感じるな。"
+        ],
+        "negativeExamples": [
+          "冠をかぶった雪だるまを作ってみた。",
+          "初雪とはまた別の話題で盛り上がった。"
+        ],
+        "notes": "「初雪」とは別の語。見出し同士の部分一致はない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "秋雨",
+        "explanation": "秋に降る雨で、長雨になりやすいもの。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "あきさめ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "秋雨を「秋に降る雨、長雨になりやすい」と説明。おおむね8月後半から10月の現象で地域差があると付記されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "このところ秋雨が続いて洗濯が大変だよ。",
+          "秋雨の季節は気分も少し沈みがちになるね。"
+        ],
+        "negativeExamples": [
+          "秋の味覚と雨の日の過ごし方を話した。",
+          "雨の日は読書にぴったりだね。"
+        ],
+        "notes": "読みは「あきさめ」。秋雨前線なども含めて反応するのは自然な範囲。"
+      }
+    },
+    {
+      "entry": {
+        "term": "根雪",
+        "explanation": "冬に積もった雪が長期間消えずに残る状態。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ねゆき",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "根雪を「冬の期間中に積もった雪が、長期間消えずに残っている状態」と説明。積雪の継続期間は30日以上とすると付記されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "北海道は根雪になる前にタイヤを替えるんだって。",
+          "根雪が解けると春だなあって感じるよ。"
+        ],
+        "negativeExamples": [
+          "木の根元の雪をシャベルでどけたよ。",
+          "根気よく雪だるまを作った。"
+        ],
+        "notes": "「根」「雪」を別々に含む文で誤反応しないか確認する例。"
+      }
+    },
+    {
+      "entry": {
+        "term": "菜種梅雨",
+        "explanation": "菜の花が咲くころに降り続く長雨のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "なたねづゆ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kisetsu.html",
+            "supports": "菜種梅雨を「菜の花の咲く頃の長雨」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "春の菜種梅雨でお花見の予定がずれちゃった。",
+          "菜種梅雨って名前がきれいだよね。"
+        ],
+        "negativeExamples": [
+          "菜種油を使って天ぷらを揚げてみた。",
+          "梅雨前に衣替えを済ませておいた。"
+        ],
+        "notes": "「梅雨」単独は登録せず、菜種梅雨は一語で扱う。"
+      }
+    },
+    {
+      "entry": {
+        "term": "霧雨",
+        "explanation": "ごく細かい雨粒による弱い雨のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "きりさめ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "霧雨を「微小な雨滴（直径0.5mm未満）による弱い雨」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "霧雨くらいなら傘なしで歩いてもいいかな。",
+          "朝から霧雨で町がしっとりしているね。"
+        ],
+        "negativeExamples": [
+          "霧島の景色が雨に煙っていたよ。",
+          "霧の濃い山道を運転した。"
+        ],
+        "notes": "「霧」「雨」を別に含む文との違いを確認する例。"
+      }
+    },
+    {
+      "entry": {
+        "term": "長雨",
+        "explanation": "数日以上ずっと降り続く雨の天気のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ながあめ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["empathy", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "長雨を「数日以上続く雨の天気」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "長雨で野菜の値段が上がっているみたいだよ。",
+          "この長雨、いつになったらやむのかな。"
+        ],
+        "negativeExamples": [
+          "長い間ひとりで雨宿りをしていた。",
+          "長いトンネルを抜けたら雨があがった。"
+        ],
+        "notes": "「秋の長雨」は長雨を含むため同じ語に反応する。"
+      }
+    },
+    {
+      "entry": {
+        "term": "にわか雨",
+        "explanation": "あちこちで短時間だけ降ってやむ雨のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "にわかあめ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "にわか雨を「降水が地域的に散発する一過性の雨」と説明。「一時的に降る雨」の意味が含まれるとも付記されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "帰り道でにわか雨に降られてびしょ濡れだよ。",
+          "夕方にはにわか雨があるって予報だったね。"
+        ],
+        "negativeExamples": [
+          "にわか仕込みの知識で発表してしまった。",
+          "雨に濡れた傘を玄関に干した。"
+        ],
+        "notes": "既存の「天気雨」とは別の語。「にわか」を含む別の語との区別に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "みぞれ",
+        "explanation": "雨と雪が混ざって降る降水のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "みぞれ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "みぞれを「雨と雪が混在して降る降水」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今夜は雪じゃなくてみぞれになるみたいだよ。",
+          "みぞれの日は足元が冷たくてつらいね。"
+        ],
+        "negativeExamples": [
+          "みぞれ鍋を食べに居酒屋へ行ってきた。",
+          "みぞれ味のかき氷が気になっている。"
+        ],
+        "notes": "料理名・菓子名の「みぞれ」（大根おろしなど）とは別の意味。会話から判別できない場合は誤反応の可能性があり、Codex側で要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "線状降水帯",
+        "explanation": "積乱雲が列をなして同じ場所に強い雨を降らせる雨域。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "せんじょうこうすいたい",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "線状降水帯を、次々と発生する発達した積乱雲が列をなし、数時間にわたってほぼ同じ場所を通過・停滞して作る、線状に伸びる強い降水を伴う雨域と説明。専門家の間でも定義が様々とも付記されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "九州で線状降水帯が発生したってニュースだよ。",
+          "線状降水帯の情報が出たら早めに避難しよう。"
+        ],
+        "negativeExamples": [
+          "水が降り注ぐ滝の帯を写真に収めた。",
+          "降水量のグラフを大学の授業で見た。"
+        ],
+        "notes": "気象庁の注記どおり、専門家の間で定義が一定でない点を明記。"
+      }
+    },
+    {
+      "entry": {
+        "term": "局地的大雨",
+        "explanation": "急に強く降り、数十分ほど狭い範囲で降る雨。",
+        "aliases": ["局地的な大雨"],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きょくちてきおおあめ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "局地的大雨を「急に強く降り、数十分の短時間に狭い範囲に数十mm程度の雨量をもたらす雨」と説明。「局地的な大雨」とも言うと付記されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "局地的大雨で駅前の道路が冠水したみたい。",
+          "午後は局地的な大雨に注意してくださいって言ってた。"
+        ],
+        "negativeExamples": [
+          "大雨の後に川を見に行って怒られた。",
+          "局地戦を題材にしたゲームで遊んだ。"
+        ],
+        "notes": "「ゲリラ豪雨」は気象庁では使用を控える用語のため別名にしない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "集中豪雨",
+        "explanation": "同じ場所で数時間にわたり強く降る大雨のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "しゅうちゅうごうう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "集中豪雨を「同じような場所で数時間にわたり強く降り、100mmから数百mmの雨量をもたらす雨」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "集中豪雨で川の水位が一気に上がったらしいよ。",
+          "集中豪雨のときは地下に近づかないほうがいいね。"
+        ],
+        "negativeExamples": [
+          "集中力が切れて雨の音ばかり聞いていた。",
+          "豪華なランチを食べて雨宿りした。"
+        ],
+        "notes": "気象庁では解説用語（△）の扱い。「豪雨」「大雨」は他語に含まれるため登録しない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "吹雪",
+        "explanation": "風が雪を伴って吹き、視界が悪くなる状態。",
+        "aliases": ["ふぶき"],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ふぶき",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["empathy", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "ふぶき（吹雪）を「『やや強い風』程度以上の風が雪を伴って吹く状態」と説明し、視程の障害を伴うと付記している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "朝から吹雪で電車が止まっているらしいよ。",
+          "吹雪の中を歩くのはさすがにきつかった。"
+        ],
+        "negativeExamples": [
+          "桜吹雪の下でお弁当を食べたよ。",
+          "地吹雪を見に北国へ出かけたんだ。"
+        ],
+        "notes": "「桜吹雪」「地吹雪」は見出し語を含む別の長い語。照合で誤反応しないよう要確認。「ふぶき」は読みではなく表記違いの別名。"
+      }
+    },
+    {
+      "entry": {
+        "term": "小雨",
+        "explanation": "数時間続いても雨量が1ミリに達しない弱い雨。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "こさめ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["relaxation", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "小雨を「数時間続いても雨量が1mmに達しないくらいの雨」と説明している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "小雨だから傘はいらないかもね。",
+          "朝は小雨だったけれど昼には晴れたよ。"
+        ],
+        "negativeExamples": [
+          "小さな雨蛙が庭にいたよ。",
+          "小学校の雨漏りを直す工事があった。"
+        ],
+        "notes": "二字語のため部分一致に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ホワイトアウト",
+        "explanation": "吹雪などで視界が真っ白になり、方向がわからなくなる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ほわいとあうと",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html",
+            "supports": "ホワイトアウトを「視界が白一色になる現象」と説明し、吹雪や降雪時に識別できる地物がなく方向感覚がなくなり自分の位置がわからなくなると付記している。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "雪山でホワイトアウトになったら動かないほうがいいよ。",
+          "ホワイトアウトで前がまったく見えなかった。"
+        ],
+        "negativeExamples": [
+          "ホワイトボードに予定を書き出してから解散した。",
+          "白い服がインクで汚れてアウトだった。"
+        ],
+        "notes": "カタカナ語のため、映画や商品名の同名語との混同はCodex側で確認を。"
+      }
+    },
+    {
+      "entry": {
+        "term": "賞味期限",
+        "explanation": "未開封で、おいしく食べられる品質を保てる期限。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しょうみきげん",
+          "sources": ["https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html", "https://www.pref.hiroshima.lg.jp/uploaded/attachment/634931.pdf"]
+        },
+        "conversationTags": ["planning", "curiosity"],
+        "settingTag": "kitchen",
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html",
+            "supports": "賞味期限を「おいしく食べることができる期限」とし、定められた方法で保存した場合に期待される品質の保持が十分に可能と認められる期限、期限を過ぎてもすぐ食べられなくなるわけではないと説明。※検索で取得した本文抜粋で確認。ページ全文は未精読。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/634931.pdf",
+            "supports": "食品表示基準第2条第1項第8号の賞味期限の定義（期待される全ての品質の保持が十分に可能と認められる期限）と、消費期限との違いの図。※検索で取得した本文抜粋で確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "この牛乳、賞味期限が明日までだから使い切ろう。",
+          "賞味期限が切れていても少しは食べられるのかな。"
+        ],
+        "negativeExamples": [
+          "味見をして期限のない約束だと伝えた。",
+          "賞状を飾る期間を限定して展示している。"
+        ],
+        "notes": "settingTagのkitchenは、台所を連想させる語義として付けた。単に場所で使える語ではないか、Codex側で判断を。出典は都道府県のページ。食品表示基準（内閣府令）の原文は未確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "消費期限",
+        "explanation": "未開封で、過ぎたら食べない方がよい安全面の期限。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しょうひきげん",
+          "sources": ["https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html", "https://www.pref.hiroshima.lg.jp/uploaded/attachment/634931.pdf"]
+        },
+        "conversationTags": ["planning", "curiosity"],
+        "settingTag": "kitchen",
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.pref.hiroshima.lg.jp/uploaded/attachment/634931.pdf",
+            "supports": "食品表示基準第2条第1項第7号の消費期限の定義（定められた方法で保存した場合に、腐敗等の劣化に伴い安全性を欠くおそれがないと認められる期限）と、期限を過ぎたら食べない方がよい期限というイメージ図。※検索で取得した本文抜粋で確認。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.pref.hiroshima.lg.jp/soshiki/58/kigenhyouji.html",
+            "supports": "期限表示には賞味期限と消費期限の2種類があるとの説明。※検索で取得した本文抜粋で確認。ページ全文は未精読。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "お弁当の消費期限は今日の夜までだよ。",
+          "消費期限が近いお惣菜は割引になっていたね。"
+        ],
+        "negativeExamples": [
+          "消費税の話を会計のときに聞いた。",
+          "期限の延長を申し込んだら受理された。"
+        ],
+        "notes": "賞味期限と同じ注意。settingTagはCodex側で再判断を。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "夕立",
+      "reason": "気象庁の予報用語ページは「夏期のみに用いる」としか書いておらず、意味を裏付ける記述を確認できなかった。"
+    },
+    {
+      "term": "あられ",
+      "reason": "気象庁は「直径5mm未満の氷の粒」と説明しているが、菓子の「あられ」と同じ表記で、会話から判別できない場合は保留とするルールのため。"
+    },
+    {
+      "term": "しぐれ",
+      "reason": "気象庁に説明はあるが、地域で意味が分かれる（北陸などと関東で別）うえ、料理名「しぐれ煮」とも同じ表記のため保留。"
+    },
+    {
+      "term": "雷雨",
+      "reason": "気象庁の説明は「雷をともなう雨」のみで、15〜30字の独自解説にしても新しい情報が足りないため保留。"
+    },
+    {
+      "term": "夏日",
+      "reason": "気象庁の定義は確認済みだが、「真夏日」「猛暑日」の一部としても部分一致で反応してしまうため、登録を見送った。"
+    },
+    {
+      "term": "冬日",
+      "reason": "気象庁の定義は確認済みだが、「真冬日」に含まれて誤反応するため、登録を見送った。"
+    },
+    {
+      "term": "梅雨",
+      "reason": "気象庁の定義は確認済みだが、「梅雨入り」「梅雨明け」「空梅雨」「菜種梅雨」と部分一致で重なるため、単独では登録を見送った。"
+    }
+  ]
+}

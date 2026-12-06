@@ -1,0 +1,229 @@
+
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-daily-002",
+  "producer": "ChatGPT",
+  "scope": "日常会話・感情表現",
+  "candidates": [
+    {
+      "entry": {
+        "term": "居た堪れない",
+        "explanation": "恥ずかしさや苦痛で、その場に居続けられない気持ち。",
+        "aliases": [
+          "いたたまれない"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いたたまれない",
+          "sources": [
+            "https://kotobank.jp/word/居た堪れない-432994"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/居た堪れない-432994",
+            "supports": "デジタル大辞泉で、その場にとどまっていられないことや我慢できない意味を確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "みんなの前で失敗して、いたたまれなかった。",
+          "気まずい雰囲気になって居た堪れないよ。"
+        ],
+        "negativeExamples": [
+          "居ても立ってもいられないほど楽しみだ。",
+          "居心地のいいカフェでゆっくり過ごした。"
+        ],
+        "notes": "ひらがな表記を同義の別名として登録。居ても立ってもいられないは別表現なので別名には含めない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "気兼ね",
+        "explanation": "相手の気持ちや周囲の目を気にして遠慮すること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "きがね",
+          "sources": [
+            "https://kotobank.jp/word/気兼ね-472510"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/気兼ね-472510",
+            "supports": "デジタル大辞泉で、他人の思わくなどに気をつかうことと確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "そんなに気兼ねしないで、自由に食べてね。",
+          "友達の家だと少し気兼ねしちゃうんだよね。"
+        ],
+        "negativeExamples": [
+          "今日は天気がいいから散歩に行こう。",
+          "気分転換に好きな音楽を聴いている。"
+        ],
+        "notes": "誤反応しやすい複合語は既存リスト内に確認できなかったため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "後ろめたい",
+        "explanation": "自分の行動に悪い点があると感じ、心がとがめる様子。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "うしろめたい",
+          "sources": [
+            "https://kotobank.jp/word/後ろめたい-439737"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/後ろめたい-439737",
+            "supports": "デジタル大辞泉で、自分に悪い点があり気がとがめる意味を確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "内緒でケーキを食べちゃって、ちょっと後ろめたい。",
+          "約束を忘れていたことが後ろめたく感じる。"
+        ],
+        "negativeExamples": [
+          "後ろ姿がかっこよくて思わず見とれた。",
+          "後ろの席に座っている人に声をかけた。"
+        ],
+        "notes": "後ろという位置を表す語との誤認を避けるため、否定例に後ろ姿と後ろの席を使用。辞書には不安という別の意味もあるため、登録対象は日常会話で多い罪悪感の意味に限定。"
+      }
+    },
+    {
+      "entry": {
+        "term": "名残惜しい",
+        "explanation": "別れや終わりがつらく、もっと続いてほしいと思う様子。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "なごりおしい",
+          "sources": [
+            "https://kotobank.jp/word/名残惜しい-588594"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/名残惜しい-588594",
+            "supports": "デジタル大辞泉で、別れがつらく心残りがする様子を確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "楽しかった旅行も終わりだと思うと名残惜しいね。",
+          "もう帰る時間か、みんなと別れるのが名残惜しい。"
+        ],
+        "negativeExamples": [
+          "名残の桜が公園にまだ咲いていた。",
+          "残り時間を確認してから作業を始めよう。"
+        ],
+        "notes": "名残という単独の名詞との混同を確認するため、否定例に名残の桜を使用。"
+      }
+    },
+    {
+      "entry": {
+        "term": "胸騒ぎ",
+        "explanation": "悪いことが起こりそうで、心が落ち着かなくなること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "むなさわぎ",
+          "sources": [
+            "https://kotobank.jp/word/胸騒ぎ-642071"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/胸騒ぎ-642071",
+            "supports": "デジタル大辞泉で、心配事や悪い予感によって心が穏やかでない状態と確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "連絡がずっとないから、なんだか胸騒ぎがする。",
+          "出かける前から妙な胸騒ぎがしていたんだ。"
+        ],
+        "negativeExamples": [
+          "胸騒ぎのする話ではなく、楽しい旅行の話をしよう。",
+          "胸板を鍛えるために筋トレを始めた。"
+        ],
+        "notes": "胸という身体部位の話題との混同を確認。胸騒ぎは不安や悪い予感を表す語として登録。"
+      }
+    }
+  ],
+  "unverified": []
+}

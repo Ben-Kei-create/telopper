@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-science-001",
+  "producer": "Claude",
+  "scope": "自然・科学／気象・地震",
+  "candidates": [
+    {
+      "entry": {
+        "term": "偏西風",
+        "explanation": "極を回るように西から東へ吹く地球規模の風。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "へんせいふう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。偏西風は、極を中心に西から東へ向かって吹く地球規模の帯状風と説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["偏西風の影響で天気は西から変わる。", "偏西風が蛇行すると寒気が入りやすい。"],
+        "negativeExamples": ["偏東風は東から西へ吹く風だ。", "西風が強い日だった。"],
+        "notes": "「偏西風の蛇行」など複合語は別項目の可能性があるが、今回は単独語のみ提出。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ジェット気流",
+        "explanation": "上空を帯状に吹く非常に強い風の流れ。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "じぇっときりゅう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。対流圏上部または圏界面付近の狭い領域に集中して吹く帯状の非常に強い風と説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ジェット気流に乗ると飛行機は早く着く。", "冬はジェット気流が強まるらしい。"],
+        "negativeExamples": ["ジェットコースターに乗って叫んだ。", "気流の乱れで機体が揺れた。"],
+        "notes": "「ジェット」単独や「気流」単独には反応させない前提。"
+      }
+    },
+    {
+      "entry": {
+        "term": "エルニーニョ現象",
+        "explanation": "東太平洋の赤道付近で海面水温が平年より高くなる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "えるにーにょげんしょう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。東部太平洋赤道域で海面水温が平年より高くなり、半年から1年半ほど続く現象と説明されている。気象庁独自の定義（NINO.3海域の水温基準）も記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今年はエルニーニョ現象で冷夏になるかも。", "エルニーニョ現象が発生したと発表された。"],
+        "negativeExamples": ["ラニーニャ現象は水温が低くなる側だ。", "エルニーニョという名前の由来を調べた。"],
+        "notes": "別名に「エルニーニョ」単独は入れない（出典が、狭義では別の現象を指すと注記しているため）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ラニーニャ現象",
+        "explanation": "東太平洋の赤道付近で海面水温が平年より低くなる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "らにーにゃげんしょう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。エルニーニョ現象とは逆に、東部太平洋赤道域の海面水温が平年より低くなる現象と説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ラニーニャ現象の影響で冬は寒くなりそうだ。", "ラニーニャ現象の監視情報を確認した。"],
+        "negativeExamples": ["エルニーニョ現象は水温が高くなる側だ。", "ラニーニャという言葉は初めて聞いた。"],
+        "notes": "別名に「ラニーニャ」単独は入れない（出典も解説では「現象」付きを用いると注記）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "貿易風",
+        "explanation": "赤道付近の下層で定常的に東から吹く風。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぼうえきふう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。赤道付近で定常的に吹く対流圏下層の偏東風と説明され、エルニーニョ現象発生時には弱まると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["貿易風に乗って帆船が大洋を渡った。", "貿易風が弱まるとエルニーニョ現象が起きやすい。"],
+        "negativeExamples": ["海外との貿易が盛んな港町だ。", "風が強くて傘が壊れた。"],
+        "notes": "「貿易」を含む一般語との混同に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "モンスーン",
+        "explanation": "季節ごとに向きが入れ替わる風、季節風のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "もんすーん",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。季節的に交替する卓越風系（季節風）を意味し、広い意味では伴う雨季も含むと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["アジアのモンスーンで夏に雨が増える。", "モンスーンの時期は雨季にあたる。"],
+        "negativeExamples": ["モンスターが出る映画を観た。", "ひとつの季節が終わった。"],
+        "notes": "広義には雨季も含む点は説明文に入れていない（文字数制約）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ブロッキング現象",
+        "explanation": "上空の流れが長く停滞し、同じ天気が続く現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぶろっきんぐげんしょう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。長波の振幅が大きくなりその位相が長期間停滞する現象で、同じ天候が長く続くため異常気象の原因にもなると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ブロッキング現象で猛暑が長引いている。", "ブロッキング現象の解説を聞いた。"],
+        "negativeExamples": ["ブロッキングのやり方をバスケで習った。", "道路を塞ぐ工事で渋滞した。"],
+        "notes": "スポーツ・IT用語の「ブロッキング」とは別。見出し語は「現象」付きで登録。"
+      }
+    },
+    {
+      "entry": {
+        "term": "極渦",
+        "explanation": "北極付近の上空に形成される低圧の領域。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きょくうず",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。極渦は北極付近の上空に形成される低圧部のことと説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["極渦が弱まると寒気が南へ流れ込む。", "極渦の動きが冬の天気を左右する。"],
+        "negativeExamples": ["渦潮を見に海へ出かけた。", "極地の氷を調べる研究に興味がある。"],
+        "notes": "出典の説明のみに基づく。寒気との関係は本項目では断定していない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "圏界面",
+        "explanation": "対流圏と成層圏の境にあたる面のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "けんかいめん",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/haichi4.html",
+            "supports": "気象庁の予報用語集。対流圏と成層圏の境界である対流圏界面を、単に圏界面とも呼ぶと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["飛行機は圏界面の近くを飛ぶことがある。", "圏界面の高さは緯度で変わる。"],
+        "negativeExamples": ["成層圏の気温について調べた。", "県境の山道を歩いた。"],
+        "notes": "出典の説明は「対流圏界面を単に圏界面とも呼ぶ」。一般向けにはやや専門的なので採否はレビューで判断してほしい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "線状降水帯",
+        "explanation": "発達した積乱雲が列をなし、強い雨を降らせる帯状の雨域。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "reiwa",
+          "reading": "せんじょうこうすいたい",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yohokaisetu/senjoukousuitai_ooame.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yohokaisetu/senjoukousuitai_ooame.html",
+            "supports": "気象庁の解説ページ。次々発生する積乱雲が列をなして数時間ほぼ同じ場所を通過・停滞し、長さ50〜300km程度・幅20〜50km程度の強い降水域をつくるものと説明。用語の定義は専門家の間でも複数あると注記。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["線状降水帯が発生して大雨になった。", "線状降水帯の予測はまだ難しいと聞く。"],
+        "negativeExamples": ["降水確率は午後から高くなる。", "線路沿いの帯状の公園を歩いた。"],
+        "notes": "era は reiwa 扱いにしているが、語の使われ始めは気象庁ページでは確認していないため、unspecified への変更も可。年代の断定はしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "バックビルディング",
+        "explanation": "積乱雲が次々に発生して線状降水帯を保つ形成過程。",
+        "aliases": ["バックビルディング型形成"],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ばっくびるでぃんぐ",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/yohokaisetu/senjoukousuitai_ooame.html"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yohokaisetu/senjoukousuitai_ooame.html",
+            "supports": "気象庁の解説ページ。積乱雲が次々と発生して移動することで線状降水帯が形成・維持され、同じ場所に猛烈な雨を降らせる過程を「バックビルディング型形成」と呼ぶと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["バックビルディングで同じ場所に雨が続いた。", "バックビルディング型形成が大雨の要因だった。"],
+        "negativeExamples": ["ビルディングの建設現場を見学した。", "背中に背負ったバッグを下ろした。"],
+        "notes": "会話での使用頻度は低い専門語。採否はレビューで判断してほしい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "震度",
+        "explanation": "ある場所での地震の揺れの強さを表す尺度。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しんど",
+          "sources": ["https://www.data.jma.go.jp/nagoya/shosai/info/mini-jishin/magunitude.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.data.jma.go.jp/nagoya/shosai/info/mini-jishin/magunitude.html",
+            "supports": "気象庁名古屋の解説。震度は、ある場所における揺れの強さの程度で、震度計で観測すると説明されている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["昨日の地震は震度3だったそうだ。", "震度と地震の規模は別のものだ。"],
+        "negativeExamples": ["マグニチュードは地震の規模を表す。", "揺れを感じて目が覚めた。"],
+        "notes": "「震度計」など複合語は別語。excludedSuffixes は付けていない（「震度計」も関連語として許容できるため）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "マグニチュード",
+        "explanation": "地震そのものの規模を表す値で、Mと略す。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "まぐにちゅーど",
+          "sources": ["https://www.data.jma.go.jp/nagoya/shosai/info/mini-jishin/magunitude.html"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.data.jma.go.jp/nagoya/shosai/info/mini-jishin/magunitude.html",
+            "supports": "気象庁名古屋の解説。マグニチュードは地震の規模（大きさ）を表し、Magnitudeの頭文字Mで表す。1違うと地震のエネルギーは約32倍違う。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今回の地震はマグニチュード6.0だった。", "マグニチュードが1違うとエネルギーは大きく変わる。"],
+        "negativeExamples": ["震度は場所ごとの揺れの強さだ。", "マグネットで冷蔵庫にメモを貼った。"],
+        "notes": "別名に「M」は短すぎるため入れない。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "アメダス", "reason": "気象庁の白書ページの抜粋は検索結果で見たが、ページ自体を開いて確認していない。"},
+    {"term": "台風の強さ・大きさの階級", "reason": "国交省関東地方整備局の資料の抜粋のみで、気象庁の一次資料を開いていない。"},
+    {"term": "津波", "reason": "検索・確認に着手していない。"}
+  ]
+}

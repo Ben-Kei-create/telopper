@@ -1,0 +1,1538 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-hobby-001",
+  "producer": "Claude",
+  "scope": "趣味のことば（将棋・釣り・キャンプ・登山・園芸）／初級",
+  "candidates": [
+    {
+      "entry": {
+        "term": "合駒",
+        "explanation": "飛車などの王手を防ぐため、間に打ち込む駒。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "あいごま",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "日本大百科全書の「将棋の用語」で、飛車・角・香の王手に対し、そのきき筋に打って防ぐ駒と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["王手を合駒で受けて、なんとか粘った。", "ここは合駒を打つしかない場面だね。"],
+        "negativeExamples": ["相性の合う服を探した。", "合鍵を作ってもらった。"],
+        "notes": "表記ゆれ（合い駒）は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "居玉",
+        "explanation": "玉が最初の位置から動かないままの状態。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "いぎょく",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "玉が原位置のままでいる状態と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["序盤から居玉のまま戦うのは危ないよ。", "彼はずっと居玉で指している。"],
+        "negativeExamples": ["居間でお茶を飲んだ。", "玉ねぎを切った。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "封じ手",
+        "explanation": "対局を中断するとき、次の手を紙に書いて封じておく決まり。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ふうじて",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "決着がつかないとき休止して次回を約すのが指し掛け、次の手を指さずに紙に書いて封じるのが封じ手と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["二日制の対局では封じ手を書くんだよ。", "封じ手の用紙を立会人が預かった。"],
+        "negativeExamples": ["手を洗ってから食べよう。", "封印を解いた。"],
+        "notes": "囲碁など他競技でも使われるが、出典は将棋の用語として説明している。"
+      }
+    },
+    {
+      "entry": {
+        "term": "持ち駒",
+        "explanation": "将棋で、取った相手の駒など手元にあり使える駒。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "もちごま",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "交換するか取るかして手持ちにした駒と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["持ち駒に飛車があるから、まだ逆転できる。", "終盤は持ち駒の使い方が大事だ。"],
+        "negativeExamples": ["お持ち帰りでお願いします。", "駒込駅で乗り換えた。"],
+        "notes": "「いつでも使える人やもの」という比喩用法もあるため、将棋以外の会話で出る場合は誤反応の確認が必要。"
+      }
+    },
+    {
+      "entry": {
+        "term": "歩切れ",
+        "explanation": "持ち駒に歩が一枚もなくなること。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ふぎれ",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "持ち駒に歩がなくなることと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["歩切れになると攻めが続かないね。", "歩切れを避けて、歩を取らずにおいた。"],
+        "negativeExamples": ["歩いて帰ろう。", "品切れで買えなかった。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "端攻め",
+        "explanation": "盤の端の1筋か9筋から攻めること。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "はしぜめ",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "1筋または9筋から攻めることと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ここは端攻めで一気に勝負をかけよう。", "端攻めを狙って、端歩を突いた。"],
+        "negativeExamples": ["端っこの席に座った。", "攻めの姿勢を忘れない。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "腰掛銀",
+        "explanation": "銀を5筋の歩の上に出す、将棋の駒組みの形。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "こしかけぎん",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "銀を5筋の歩の上に繰り出した形の駒組と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["先手は腰掛銀の形で戦った。", "腰掛銀は昔から定番の戦法だ。"],
+        "negativeExamples": ["椅子に腰掛けて休んだ。", "銀行に寄ってきた。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "筋違い角",
+        "explanation": "角を交換し、元の位置に戻れない筋に打つ攻め方。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "すじちがいかく",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "角を交換して、原位置には戻れない角筋に打つ攻め筋と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["筋違い角を打たれて慌てた。", "筋違い角は奇襲として知られている。"],
+        "negativeExamples": ["道を間違えて遠回りした。", "角の店でパンを買った。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "遊び駒",
+        "explanation": "攻めにも守りにも働いていない駒。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "あそびごま",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "攻防いずれにも働きのない駒と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["あの香は遊び駒になっているね。", "遊び駒を作らないよう気をつけた。"],
+        "negativeExamples": ["遊び場で子どもと走った。", "駒込で降りた。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "即詰み",
+        "explanation": "王手を続けて、最後まで詰みに持ち込めること。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "そくづみ",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "王手の連続によって詰むことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["この局面は即詰みがあるよ。", "即詰みを見逃して負けてしまった。"],
+        "negativeExamples": ["即座に返事をした。", "詰め込み学習は苦手だ。"],
+        "notes": "出典はニッポニカ（コトバンク経由）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "とん死",
+        "explanation": "自玉の詰みの見落としなどで、詰まされてしまうこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "とんし",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "自玉の詰みを見落とすか、逃げ方を誤って詰まされてしまうことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["終盤でとん死してしまって悔しい。", "とん死だけは避けたいと思って慎重に指した。"],
+        "negativeExamples": ["とんかつを食べに行った。", "死んだふりをしてみせた。"],
+        "notes": "漢字表記（頓死）は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "質駒",
+        "explanation": "取ろうと思えばいつでも取れる状態の駒。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "しちごま",
+          "sources": ["https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://kotobank.jp/word/%E5%B0%86%E6%A3%8B%E3%81%AE%E7%94%A8%E8%AA%9E-1614491",
+            "supports": "必要なときいつでも取れる状態にある駒と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["その銀は質駒だから注意して。", "質駒になっていることに気づかなかった。"],
+        "negativeExamples": ["質問がある人は手を挙げて。", "質屋に行ってきた。"],
+        "notes": "日常会話での頻度は低い語。不要ならCodex側で除外してよい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "入れ食い",
+        "explanation": "仕掛けを入れるたびに魚が釣れる好調な状態。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "いれぐい",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "DAIWA D.Y.F.Cの釣り用語辞典。投入するたびに魚が釣れる状態と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日は朝から入れ食いで、手が止まらなかった。", "入れ食いのポイントを見つけたよ。"],
+        "negativeExamples": ["食い入るように見つめた。", "入れ歯を直してもらった。"],
+        "notes": "出典は釣具メーカーが運営する子ども向け釣り教室のサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ボウズ",
+        "explanation": "釣りで、一匹も魚が釣れないこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぼうず",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["empathy", "humor"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "1尾も魚が釣れないことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["一日粘ったけど結局ボウズだった。", "ボウズだけは避けたいね。"],
+        "negativeExamples": ["ボウズ頭にして気分を変えた。", "坊主めくりで遊んだ。"],
+        "notes": "カタカナ表記のみ登録。「坊主」とは別語だが、ボウズ頭など別の意味の用例で誤反応する可能性がある。"
+      }
+    },
+    {
+      "entry": {
+        "term": "時合",
+        "explanation": "魚がエサに積極的に食いつく時間帯。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "じあい",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "魚がエサに積極的に食いつく時間帯と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["時合が来たら一気に釣れ始めた。", "夕方の時合を逃さないようにしよう。"],
+        "negativeExamples": ["時間を合わせて集合しよう。", "合図が出たら走ってね。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "釣果",
+        "explanation": "釣れた魚の量や大きさなど、釣りの成果。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ちょうか",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "釣った魚の量や大きさなどの成果と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日の釣果は大小合わせて五匹だった。", "釣果を写真に撮って報告した。"],
+        "negativeExamples": ["成果を発表する日だ。", "結果は来週わかる。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "釣行",
+        "explanation": "釣りをするために、釣り場へ出かけること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ちょうこう",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "釣りに行くことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["週末の釣行が楽しみだ。", "先月の釣行ではアジが好調だった。"],
+        "negativeExamples": ["旅行の計画を立てた。", "銀行に行ってから出かける。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ツ抜け",
+        "explanation": "釣れた魚が10匹以上になること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "つぬけ",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "humor"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "10尾以上を釣ること。数え方で10だけ「つ」が付かず「ツが抜ける」ことが由来と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ついにツ抜けして満足して帰った。", "ツ抜けを目標に朝から通った。"],
+        "negativeExamples": ["ツナ缶を開けた。", "気を抜けないレースだった。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "根掛かり",
+        "explanation": "仕掛けが水底の岩などに引っ掛かること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ねがかり",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "仕掛けが底の障害物に引っ掛かる状態と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["根掛かりでルアーを失くしてしまった。", "根掛かりしにくい場所を探した。"],
+        "negativeExamples": ["根菜を煮込んだ。", "引っ掛かりのない説明だった。"],
+        "notes": "表記ゆれ（根がかり）は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "納竿",
+        "explanation": "その日の釣りを終えて、道具を片付けること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "のうかん",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "その日の釣りを終えること、釣具を片付けることと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["日が暮れたので、そろそろ納竿にしよう。", "納竿して道具を洗った。"],
+        "negativeExamples": ["納期に間に合わせたい。", "竿竹屋が通った。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "朝マヅメ",
+        "explanation": "魚がよく釣れるとされる、日の出前後の時間帯。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "あさまづめ",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "朝マヅメは日の出前後の時間帯。間詰めの項で、魚がよく釣れる時間帯でもあると説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["朝マヅメを狙って早起きした。", "朝マヅメは反応が良かった。"],
+        "negativeExamples": ["朝ごはんは食べた？", "夕方の散歩が好きだ。"],
+        "notes": "表記ゆれ（朝まずめ）は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "オマツリ",
+        "explanation": "釣り人どうしの仕掛けや糸が絡み合ってしまうこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "おまつり",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "自分の仕掛けと他人の仕掛けがからみ合う状態と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["隣の人とオマツリして大変だった。", "オマツリしないよう間隔をあけた。"],
+        "negativeExamples": ["夏祭りに浴衣で出かけた。", "お祭り騒ぎだった。"],
+        "notes": "ひらがな「おまつり」は祭りと衝突するため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "竿頭",
+        "explanation": "乗合船などで、一番多く魚を釣った人のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さおがしら",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "humor"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "乗合の船などで、一番多く対象魚を釣った釣り人と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日の船は私が竿頭だったよ。", "竿頭になれてうれしい。"],
+        "negativeExamples": ["竿燈まつりを見に行った。", "頭が痛い。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "五目釣り",
+        "explanation": "いろいろな種類の魚を釣ること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ごもくつり",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "いろいろな魚を釣ることと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["初心者は五目釣りから始めるといい。", "五目釣りでいろんな魚が釣れた。"],
+        "negativeExamples": ["五目並べで遊んだ。", "五目ごはんを炊いた。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "疑似餌",
+        "explanation": "本物ではなく、エサに似せて作った釣り用の餌。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぎじえ",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "ideas"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "本物のエサではなく人工的にエサに似せたもので、ルアーや毛ばり、フライ、エギなどを含むと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日は疑似餌だけで勝負するつもり。", "疑似餌にも種類がたくさんある。"],
+        "negativeExamples": ["疑似体験ができるゲームだ。", "餌をあげた。"],
+        "notes": "「擬似餌」の表記は出典に見出しとして出ていないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "撒き餌",
+        "explanation": "魚を寄せ集めるために、まいて使うエサ。",
+        "aliases": ["撒きエサ"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "まきえ",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "魚を寄せるために撒くエサと説明。コマセの項に「撒きエサ」の表記もある。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["撒き餌をして魚を寄せた。", "撒き餌が足りなくなってきた。"],
+        "negativeExamples": ["撒き散らした書類を拾った。", "餌やりを忘れた。"],
+        "notes": "コマセ・寄せ餌は同義語のため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "キャッチ&リリース",
+        "explanation": "釣った魚を生かしたまま、その場で放すこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きゃっちあんどりりーす",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "釣った魚を生かしたまま、その場で放すことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ここはキャッチ&リリースのルールだよ。", "釣れた魚はキャッチ&リリースした。"],
+        "negativeExamples": ["キャッチボールをした。", "リリースが明日に決まった。"],
+        "notes": "記号「&」を含む見出し。音声認識では「キャッチアンドリリース」と出る可能性があるが、出典にない表記のため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "エサ取り",
+        "explanation": "狙う魚以外で、エサだけを取っていく魚のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "えさとり",
+          "sources": ["https://www.daiwa.com/dyfc/manabu/word"]
+        },
+        "conversationTags": ["expertise", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.daiwa.com/dyfc/manabu/word",
+            "supports": "釣ろうと思う対象魚以外がエサだけを取っていく魚たちと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["エサ取りばかりで本命が釣れない。", "エサ取りにやられてエサが空だ。"],
+        "negativeExamples": ["エサをあげた。", "取り皿を用意して。"],
+        "notes": "出典は釣具メーカーのサイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "インフレーターマット",
+        "explanation": "芯材入りで、バルブを開けると自然に膨らむ寝具用マット。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "いんふれーたーまっと",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["expertise", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "ウォーカープラスのキャンプ用語集。空気を入れて使う寝具で、ウレタンなどの芯材入り。バルブを開けて放置すると自動的に膨らむと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["インフレーターマットは寝心地がいいよ。", "インフレーターマットを広げて待った。"],
+        "negativeExamples": ["インフレのニュースを見た。", "マットを洗濯した。"],
+        "notes": "出典は報道系ポータルの記事で、一次資料ではない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ウォータージャグ",
+        "explanation": "手洗いなどに使う水を、ためておくための容器。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "うぉーたーじゃぐ",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "主に水を入れる容器で、手洗いや食器のすすぎに利用できると説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ウォータージャグに水を汲んでおこう。", "ウォータージャグを車から降ろして。"],
+        "negativeExamples": ["ウォーターサーバーを替えた。", "ジャグリングの練習をした。"],
+        "notes": "出典は報道系ポータルの記事。単に「ジャグ」と呼ばれることもあるが別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "オートキャンプ",
+        "explanation": "車でテントサイトまで乗り入れてするキャンプ。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "おーときゃんぷ",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["planning", "relaxation"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "自動車を利用したキャンプで、テントサイトまで車を乗り入れられるキャンプ場をオートキャンプ場と呼ぶと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["家族でオートキャンプに行ってきた。", "オートキャンプ場は荷物が楽だね。"],
+        "negativeExamples": ["オートロックのマンションだ。", "キャンプファイヤーを囲んだ。"],
+        "notes": "出典は報道系ポータルの記事。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ガイロープ",
+        "explanation": "テントやタープを支え、固定するために張るロープ。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "がいろーぷ",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "テントやタープを支える際に使うロープで、多くのテントに付属すると説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["夜はガイロープに足を引っかけやすい。", "ガイロープをペグで固定した。"],
+        "negativeExamples": ["ガイドブックを読んだ。", "ロープウェイに乗った。"],
+        "notes": "ガイライン・張り綱は同義語のため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "クッカー",
+        "explanation": "持ち運びしやすい、キャンプ用の鍋やフライパン。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "くっかー",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["expertise", "ideas"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "持ち運びに優れた鍋やフライパンといった調理器具と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["クッカーでお湯を沸かして朝食にした。", "軽いクッカーを買い足した。"],
+        "negativeExamples": ["クッキーを焼いた。", "炊飯器で炊いた。"],
+        "notes": "出典は報道系ポータルの記事。"
+      }
+    },
+    {
+      "entry": {
+        "term": "グラウンドシート",
+        "explanation": "テントの底を保護するため、本体の下に敷くシート。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぐらうんどしーと",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "テント本体の下に敷き、地面と直に接するシートで、テントの底部を保護すると説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["グラウンドシートをテントの下に敷いた。", "グラウンドシートで底が汚れにくい。"],
+        "negativeExamples": ["グラウンドで野球をした。", "シートベルトを締めた。"],
+        "notes": "「グランドシート」の表記は開いた出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "コット",
+        "explanation": "テント内などで使う、折り畳み式の簡易ベッド。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "こっと",
+          "sources": ["https://www.walkerplus.com/article/1036595/"]
+        },
+        "conversationTags": ["relaxation", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.walkerplus.com/article/1036595/",
+            "supports": "テント内などで使用できる折り畳みベッドと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["コットで寝ると底冷えしにくい。", "テント内にコットを置いた。"],
+        "negativeExamples": ["コットン素材のシャツを買った。", "コーヒーを淹れた。"],
+        "notes": "短い語のため、コットン等の前方一致による誤反応に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ガレ場",
+        "explanation": "崩れた岩のかけらが積み重なった、不安定な場所。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "がれば",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "山と溪谷オンラインの登山入門。岩屑がガラガラと積み重なった場所で、沢の源頭や高山の稜線に多く、落石の危険があると説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["この先はガレ場なので気をつけて。", "ガレ場では落石に注意しよう。"],
+        "negativeExamples": ["ガレージに車を入れた。", "場所を変えよう。"],
+        "notes": "出典は山と溪谷社の公式サイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ザレ",
+        "explanation": "ガレ場より細かい、小石や砂が広がる場所。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ざれ",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "ガレ場より岩屑が細かく、小石や砂を敷いたような場所と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ザレの道は砂利で滑りやすい。", "ザレで足を滑らせそうになった。"],
+        "negativeExamples": ["ザルそばを注文した。", "ザラザラした手触りだ。"],
+        "notes": "短い語のため誤反応に注意。砂礫地は同義語のため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ヤセ尾根",
+        "explanation": "両側が急斜面で、幅の狭い尾根。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "やせおね",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "両側が急な斜面で、幅の狭い尾根と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["ヤセ尾根は風が強くて怖かった。", "ヤセ尾根では足元に集中した。"],
+        "negativeExamples": ["痩せたい気持ちが強い。", "尾根筋の道を歩いた。"],
+        "notes": "漢字まじりの「痩せ尾根」は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "渡渉",
+        "explanation": "橋のない沢を、歩いて渡ること。",
+        "aliases": ["徒渉"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "としょう",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "沢に橋がなく、飛び石伝いや水流に踏み込んで渡ること。同ページ内に「徒渉」の表記も出ている。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["雨のあとは渡渉が危ないよ。", "小さな渡渉を二回こなした。"],
+        "negativeExamples": ["渡り鳥を見かけた。", "交渉が長引いた。"],
+        "notes": "出典は山と溪谷社の公式サイト。「徒渉」は同じ意味の表記違いとして別名にした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "雪渓",
+        "explanation": "夏まで消えずに、谷を埋めて残っている雪。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "せっけい",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "残雪、特に夏まで消えずに残る雪で、谷を埋めるものと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["夏でも雪渓が残っている山だよ。", "雪渓を渡るときはアイゼンが要る。"],
+        "negativeExamples": ["雪景色がきれいだった。", "渓流釣りに行った。"],
+        "notes": "出典は山と溪谷社の公式サイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "クサリ場",
+        "explanation": "岩場にクサリが取り付けられ、登り下りを助ける場所。",
+        "aliases": ["鎖場"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "くさりば",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "クサリのかかった岩場をクサリ場（鎖場）という、と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["クサリ場は三点確保で登ろう。", "クサリ場の前で順番を待った。"],
+        "negativeExamples": ["鎖骨を痛めてしまった。", "場所取りをしておく。"],
+        "notes": "出典は山と溪谷社の公式サイト。「鎖場」は出典に併記された表記違い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "巻き道",
+        "explanation": "険しい場所やピークを避け、斜面を横切って進む道。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "まきみち",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "通過が困難な地形を迂回したり、小さなピークに登らず斜面を横切って通過するような道と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["難所はあえて巻き道を選んだ。", "巻き道で小さなピークをかわした。"],
+        "negativeExamples": ["巻き寿司を作った。", "道に迷って遠回りした。"],
+        "notes": "出典は山と溪谷社の公式サイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "3点確保",
+        "explanation": "岩場で手足4点のうち1点だけを動かす基本技術。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さんてんかくほ",
+          "sources": ["https://www.yamakei-online.com/beginners/step05_3.php"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.yamakei-online.com/beginners/step05_3.php",
+            "supports": "手足の4点がいずれも岩をとらえた状態から、いずれか1点だけを動かす岩登りの基本技術と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["岩場では3点確保を忘れないで。", "3点確保で慎重に下った。"],
+        "negativeExamples": ["3点セットを買った。", "確保した席に座った。"],
+        "notes": "3点支持は同義語のため別名にしていない。漢数字表記（三点確保）は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "堆肥",
+        "explanation": "有機物を発酵させた、土づくりに使う資材。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "たいひ",
+          "sources": ["https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html",
+            "supports": "サントリーフラワーズの園芸用語辞典。有機物を積み上げて発酵・腐熟させたもので、土づくりに欠かせない土壌改良材と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["花壇に堆肥をたっぷりすき込んだ。", "堆肥を入れると土がふかふかになる。"],
+        "negativeExamples": ["堆積した落ち葉を掃いた。", "肥満に気をつけたい。"],
+        "notes": "出典は花苗メーカーの公式サイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "追肥",
+        "explanation": "植えた後、育ち具合を見ながら足していく肥料。",
+        "aliases": ["追い肥"],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ついひ",
+          "sources": ["https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html",
+            "supports": "元肥に対し、その後の生育の具合を見ながら肥料切れを起こさないように施す肥料。「追い肥」ともいうと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["夏の前に追肥をしておこう。", "追肥のタイミングを間違えないで。"],
+        "negativeExamples": ["追加の注文をお願いします。", "肥料の袋を見た。"],
+        "notes": "「追い肥」は出典に併記された表記違い。"
+      }
+    },
+    {
+      "entry": {
+        "term": "定植",
+        "explanation": "育てた苗を、花壇や鉢などに最終的に植えつけること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ていしょく",
+          "sources": ["https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html",
+            "supports": "育苗ポットなどで育てた苗を、最終的に鑑賞するため花壇やコンテナに植えつけることと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["苗が育ったので定植した。", "定植は曇りの日が向いている。"],
+        "negativeExamples": ["定食を注文した。", "植物園に行った。"],
+        "notes": "出典は花苗メーカーの公式サイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "摘芯",
+        "explanation": "先端の芽を摘み取り、わき芽の成長を促す作業。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "てきしん",
+          "sources": ["https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html"]
+        },
+        "conversationTags": ["expertise", "ideas"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html",
+            "supports": "ピンチともいう。成育の旺盛な頂芽を摘み取り、腋芽の発育をよくして側枝の発生を促すと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["わき芽を増やすために摘芯した。", "摘芯のあと、枝が増えた。"],
+        "negativeExamples": ["芯のある人だと思う。", "摘み取った野菜を洗った。"],
+        "notes": "ピンチは同義語のため別名にしていない。「摘心」の表記は出典にないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "徒長",
+        "explanation": "日光や風通しの不足などで、茎や葉がひょろ長く伸びること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "とちょう",
+          "sources": ["https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html"]
+        },
+        "conversationTags": ["expertise", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html",
+            "supports": "日光不足や通風不足、窒素肥料の過多などで、茎葉が軟弱に長く伸びてしまうことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["日照不足で苗が徒長してしまった。", "徒長を防ぐために風通しをよくした。"],
+        "negativeExamples": ["徒歩で駅まで行った。", "長い坂道を登った。"],
+        "notes": "出典は花苗メーカーの公式サイト。"
+      }
+    },
+    {
+      "entry": {
+        "term": "トレリス",
+        "explanation": "木材を格子状に組んだ、つる植物をからませる柵。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "とれりす",
+          "sources": ["https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html"]
+        },
+        "conversationTags": ["ideas", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.suntory.co.jp/flower/gardening/howto/dictionary/ta.html",
+            "supports": "細長い木材を縦横または斜めに組んだもので、フェンスに使われ、つる性植物をからませるのに最適と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["つるバラをトレリスに誘引した。", "トレリスにアサガオを這わせた。"],
+        "negativeExamples": ["トレーニングジムに通う。", "テラスで食事をした。"],
+        "notes": "出典は花苗メーカーの公式サイト。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "必至", "reason": "将棋用語としての意味は確認したが、「値上げは必至」など一般の用法と会話から区別できないため保留。"},
+    {"term": "アタリ", "reason": "釣り（魚の反応）・囲碁（取られる一手前）・一般語で意味が分かれ、会話から判別できないため保留。"},
+    {"term": "外道", "reason": "釣りでは狙い以外の魚を指すが、仏教語や罵りの意味と区別できないため保留。"},
+    {"term": "寄せ／仕掛け／縛り", "reason": "ニッポニカの将棋用語には載っているが、一般語としての意味と区別できないため保留。"},
+    {"term": "空焼き", "reason": "ウォーカープラスの用語集ではランタンのマントルとダッチオーブンの2つの意味が説明されており、1語1義にできないため保留。"},
+    {"term": "ペグ／タープ／焚き火台／シュラフ／メスティン", "reason": "検索結果の抜粋には出たが、語義を裏付けるページを開いて確認できなかったため候補にしていない。"},
+    {"term": "囲碁用語（コウ、ハマなど）", "reason": "確認できたのはWikipedia系の転載ページのみで、一次資料を開けていないため保留。"},
+    {"term": "写真用語（被写界深度・露出補正など）", "reason": "メーカーの説明書や雑誌記事は検索で見つかったが、用語の定義を裏付けるページを開けていないため保留。"},
+    {"term": "大潮／小潮／潮目など潮の用語", "reason": "DAIWAの用語辞典には載っているが、趣味というより自然・科学の分野に近いため今回の担当範囲から外した。"}
+  ]
+}

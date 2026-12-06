@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "batchId": "gemini-yojijukugo-001",
+  "producer": "Gemini",
+  "scope": "四字熟語（日常・ビジネス・故事成語）",
+  "candidates": [
+    {
+      "entry": {
+        "term": "臨機応変",
+        "explanation": "その場の状況に合わせて適切に対応すること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "りんきおうへん",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "その時々の状況の変化に応じて適切に対応することを指すと確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "予定が変わったから、ここは臨機応変に動こう。",
+          "トラブル時も臨機応変に対応できて助かったよ。"
+        ],
+        "negativeExamples": [
+          "新しい機種に変更する手続きを済ませた。",
+          "今夜の夕食はカレーにしようと思う。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "試行錯誤",
+        "explanation": "試みと失敗を重ねながら解決策を探すこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しこうさくご",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "ideas",
+          "analysis",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "試みと失敗を繰り返しながら解決策に近づくことであると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "焼き加減を何度も試行錯誤してレシピを決めた。",
+          "最初はうまくいかなくても、試行錯誤が大切だね。"
+        ],
+        "negativeExamples": [
+          "計算の途中で大きな誤りに気がついた。",
+          "明日は朝から雨が降る予報になっている。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "切磋琢磨",
+        "explanation": "仲間と励まし合い競いながら互いに高めること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "せっさたくま",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "仲間同士で励まし合い競い合いながら互いに向上することであると確認。",
+            "checkedAt": "2026-12-04"
+          },
+          {
+            "url": "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo",
+            "supports": "『詩経』に由来し、元は骨や玉を加工する工程を指したことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "同期のみんなと切磋琢磨してここまで成長できた。",
+          "ライバルと切磋琢磨できる環境はありがたいね。"
+        ],
+        "negativeExamples": [
+          "包丁を研ぎ石で丁寧に磨いておいた。",
+          "週末に図書館で本を借りてきたよ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "初志貫徹",
+        "explanation": "最初に立てた目標や志を最後までやり抜くこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょしかんてつ",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "最初に決めた志を最後まで貫き通すことであると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "迷ったけれど、初志貫徹で今の道を選んだよ。",
+          "今年の目標は初志貫徹を合言葉に続けよう。"
+        ],
+        "negativeExamples": [
+          "初心者向けの講座に申し込んでみた。",
+          "駅前のパン屋で食パンを買ってきた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "有言実行",
+        "explanation": "口に出して宣言したことを必ずやり遂げること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ゆうげんじっこう",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "言ったことを必ず実行し、宣言した目標を成し遂げる姿勢を表すことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "彼は言ったことを必ずやる有言実行の人だね。",
+          "今年は資格を取ると決めたから有言実行でいくよ。"
+        ],
+        "negativeExamples": [
+          "無言で作業を続けていたら夕方に終わった。",
+          "新しい手帳を文房具店で買ってきた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "創意工夫",
+        "explanation": "新しい発想を生み出し、より良くしようと試みること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "そういくふう",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "ideas",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "これまでにない新しい考えを生み出し、より良くするために工夫することと確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "限られた予算の中で創意工夫してイベントを作った。",
+          "毎日の料理も少しの創意工夫で楽しくなるよ。"
+        ],
+        "negativeExamples": [
+          "夏休みの工作を子どもと一緒に作った。",
+          "電車の乗り換え案内をアプリで調べた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "温故知新",
+        "explanation": "昔の事柄を学び直し、新しい知恵や見解を得ること。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "おんこちしん",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "ideas",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "昔のことをよく学び、そこから新しい知識や考え方を得ることで論語に由来すると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "古い資料を読み返すのも温故知新で発見があるね。",
+          "伝統の技に現代の感覚を足すのが温故知新だ。"
+        ],
+        "negativeExamples": [
+          "温泉でゆっくり温まって疲れが取れた。",
+          "来週の会議の日程を調整しておこう。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "日進月歩",
+        "explanation": "日ごと月ごとに絶え間なく進歩し続けること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "にっしんげっぽ",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "日ごと月ごとに絶え間なく進歩することであると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "この分野の技術は日進月歩で変化が速いね。",
+          "少しずつでも日進月歩で前に進んでいこう。"
+        ],
+        "negativeExamples": [
+          "毎日少しずつ散歩の距離を伸ばしている。",
+          "来月のカレンダーに予定を書き込んだ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "一期一会",
+        "explanation": "生涯に一度だけの出会いと考え、大切にすること。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いちごいちえ",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "一生に一度しかない出会いを大切にすることであり、茶道の心得に由来すると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "旅先での出会いはまさに一期一会だよね。",
+          "お客さんとの関わりを一期一会の気持ちで大事にしたい。"
+        ],
+        "negativeExamples": [
+          "一階の会議室で打ち合わせを行う予定だ。",
+          "週末にスーパーでいちごを買ってきた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、読みが一部重なる無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "一致団結",
+        "explanation": "多くの人が心をひとつにしてまとまること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いっちだんけつ",
+          "sources": [
+            "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "https://www.mottainaihonpo.com/kaitori/contents/cat07/yojijukugo.html"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://enrich-academy.net/business-yojijukugo-ichiran/",
+            "supports": "多くの人が心を一つにしてまとまることであると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "チームで一致団結して大きな案件を乗り切ろう。",
+          "文化祭の準備でクラスが一致団結したよ。"
+        ],
+        "negativeExamples": [
+          "アンケート結果と元の予想が一致した。",
+          "荷物をひもでしっかり結んでまとめた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "四面楚歌",
+        "explanation": "周囲が敵や反対者ばかりで孤立している状態。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しめんそか",
+          "sources": [
+            "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "analysis"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo",
+            "supports": "周りが敵ばかりで味方がいない状態であり、『史記』項羽本紀に由来することを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "会議で全員に反対されて四面楚歌の状態だったよ。",
+          "誰も味方がいないと四面楚歌のような気分になる。"
+        ],
+        "negativeExamples": [
+          "四面を壁に囲まれた静かな部屋で作業した。",
+          "合唱コンクールで好きな歌を歌った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "臥薪嘗胆",
+        "explanation": "目的を果たすため、長い間つらい苦労に耐えること。",
+        "aliases": [],
+        "metadata": {
+          "category": "history",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "がしんしょうたん",
+          "sources": [
+            "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo",
+            "supports": "目的を遂げるために長い間つらい苦労に耐えることで、呉越の争いに由来すると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "去年の悔しさをばねに臥薪嘗胆で練習してきた。",
+          "成功の裏には長い臥薪嘗胆の時期があったんだね。"
+        ],
+        "negativeExamples": [
+          "キャンプ場で薪を割って焚き火の準備をした。",
+          "体調を整えるために早寝早起きを心がけている。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "朝三暮四",
+        "explanation": "目先の違いにとらわれ結果が同じだと気づかないこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ちょうさんぼし",
+          "sources": [
+            "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo",
+            "supports": "目先の違いにとらわれて結果が同じであることに気づかないことで『荘子』『列子』に載る話と確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "手数料と本体価格を分けても総額が同じなら朝三暮四だよ。",
+          "目先の変更に喜ぶのは朝三暮四にならないよう注意しよう。"
+        ],
+        "negativeExamples": [
+          "朝は三時に起きて市場へ向かう予定だ。",
+          "夕暮れ時に公園のベンチで休んだ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "画竜点睛",
+        "explanation": "物事を仕上げるうえで最後に加える肝心な一手間。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "がりょうてんせい",
+          "sources": [
+            "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo"
+          ]
+        },
+        "conversationTags": [
+          "ideas",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo",
+            "supports": "物事を仕上げるうえで最後に加える肝心な仕上げであり、『歴代名画記』に由来すると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "最後にこの一文を加えたのがまさに画竜点睛だったね。",
+          "全体の出来は良いけれど、まだ画竜点睛を欠く気がする。"
+        ],
+        "negativeExamples": [
+          "美術館で竜の絵が描かれた掛け軸を見た。",
+          "点眼薬をさしてから少し目を閉じた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "五里霧中",
+        "explanation": "状況がつかめず、どうすべきか見当がつかない様子。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ごりむちゅう",
+          "sources": [
+            "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://web-highlights.com/ja/learning/kotoba/yojijukugo/kojiseigo",
+            "supports": "事情がつかめずどうしてよいか見当がつかないことで、『後漢書』張楷伝に由来すると確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "手がかりが少なくて、まだ五里霧中の状態だよ。",
+          "初めてのことばかりで五里霧中になりそうだった。"
+        ],
+        "negativeExamples": [
+          "好きなゲームに五時間ほど夢中になっていた。",
+          "山の頂上は濃い霧に包まれていた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、誤字混同しやすい語と無関係な文を否定例とした。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "落花流水",
+      "reason": "春の景色・衰え・男女の仲など複数の意味に分かれるうえ、出典ページを直接ブラウズして確認していないため保留。"
+    }
+  ]
+}

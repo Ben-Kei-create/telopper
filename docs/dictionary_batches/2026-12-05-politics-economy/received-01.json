@@ -1,0 +1,1611 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-politics-economy-001",
+  "producer": "Claude",
+  "scope": "政治経済／初級",
+  "candidates": [
+    {
+      "entry": {
+        "term": "三権分立",
+        "explanation": "国の権力を立法・行政・司法に分けて均衡を保つ仕組み。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さんけんぶんりつ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "国の権力を立法権・行政権・司法権に分け、互いに抑制し均衡を保つ考え方であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["三権分立って中学で習ったよね。", "日本は三権分立の国だと説明された。"],
+        "negativeExamples": ["三つに分けて配ろう。", "権利の話は難しいね。"],
+        "notes": "否定例は混同しやすい長い語が見当たらず、無関係な会話文とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "二院制",
+        "explanation": "国会を衆議院と参議院の二つの議院で成り立たせる制度。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "にいんせい",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "国会は衆議院と参議院の二つの議院で構成され、これを二院制と呼ぶことを確認（憲法第42条）",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["日本は二院制を採っているんだ。", "二院制のメリットって何だろう。"],
+        "negativeExamples": ["二階の部屋が空いている。", "病院の制服が新しくなった。"],
+        "notes": "否定例は混同しやすい長い語が見当たらず、無関係な会話文とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "議院内閣制",
+        "explanation": "内閣が国会の信任に基づいて成立し存続する仕組み。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぎいんないかくせい",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "国会が内閣総理大臣を指名し、国会の信任のもとに内閣が成り立つ仕組みを議院内閣制と呼ぶことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["議院内閣制だから首相は国会で選ばれる。", "議院内閣制と大統領制の違いを調べた。"],
+        "negativeExamples": ["内閣府の見学に行ってきた。", "病院の閣議室みたいな部屋だった。"],
+        "notes": "否定例の1つ目は内閣を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "通常国会",
+        "explanation": "毎年1月に開かれ、次年度予算などを審議する国会。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "つうじょうこっかい",
+          "sources": [
+            "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"
+          ]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "supports": "常会は年1回1月中に召集され、次年度の総予算などを審議し、会期は150日であることを確認",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "常会(通常国会)の召集時期と会期150日を確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["通常国会は来月から始まるらしい。", "通常国会で予算案が審議される。"],
+        "negativeExamples": ["通常営業は夜九時までです。", "国会図書館に行ってみたい。"],
+        "notes": "正式名は常会。短い別名「常会」は町内会などと混同しやすいため登録しない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "臨時国会",
+        "explanation": "災害対策の補正予算など必要なときに召集される国会。",
+        "aliases": ["臨時会"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "りんじこっかい",
+          "sources": [
+            "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"
+          ]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "supports": "臨時会は臨時の必要があるとき（例：災害対策の補正予算）に召集され、4分の1以上の要求があれば召集義務があることを確認",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "臨時会の召集条件を確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["秋の臨時国会で補正予算が議論される。", "臨時国会の会期はどのくらいかな。"],
+        "negativeExamples": ["臨時休業のお知らせが届いた。", "臨時収入があって助かった。"],
+        "notes": "否定例は「臨時」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "特別国会",
+        "explanation": "衆議院の解散による総選挙後に開かれ、首相を指名する国会。",
+        "aliases": ["特別会"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "とくべつこっかい",
+          "sources": [
+            "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"
+          ]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["計"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "supports": "特別会は衆議院解散による総選挙後に召集され、召集とともに内閣が総辞職し、内閣総理大臣の指名が行われることを確認",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "総選挙の日から30日以内に召集されることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["総選挙のあとに特別国会が開かれる。", "特別会で首相が指名されるんだよね。"],
+        "negativeExamples": ["特別会計の仕組みを調べている。", "特別な日にはケーキを焼く。"],
+        "notes": "別名「特別会」は「特別会計」と衝突するため、excludedSuffixesに「計」を提案。"
+      }
+    },
+    {
+      "entry": {
+        "term": "会期",
+        "explanation": "国会が活動を行うと決められた期間のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "かいき",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "国会が開かれ活動する期間を会期と呼ぶことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["会期が終わる前に法案を通したいらしい。", "今国会の会期は延長されるのかな。"],
+        "negativeExamples": ["開会式が長くて眠くなった。", "来期の目標を立てよう。"],
+        "notes": "展覧会などの会期も同系統の意味（開催期間）だが、国会に限定した説明になる点に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "衆議院の優越",
+        "explanation": "衆参の議決が食い違うとき衆議院の判断を優先する仕組み。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "しゅうぎいんのゆうえつ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "両院の意思が一致しないとき、予算・条約・首相指名などで衆議院の議決が国会の議決となる衆議院の優越を確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["予算は衆議院の優越が働くんだって。", "衆議院の優越の根拠は憲法にあるよ。"],
+        "negativeExamples": ["参議院の見学ツアーに参加した。", "優越感に浸るのは良くないよ。"],
+        "notes": "否定例の2つ目は「優越」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "両院協議会",
+        "explanation": "衆参で意見が分かれたとき調整を図る話合いの場。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "りょういんきょうぎかい",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "両院の意思が異なった場合に意見の一致を図る話合いの場で、予算・条約・首相指名では必ず開かれることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["両院協議会でも意見がまとまらなかった。", "両院協議会って10人ずつ出るんだ。"],
+        "negativeExamples": ["協議会の資料を印刷しておいて。", "両手がふさがっている。"],
+        "notes": "否定例の1つ目は「協議会」を含む一般的な語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "内閣不信任決議",
+        "explanation": "衆議院が内閣を信任しないと示す決議のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ないかくふしんにんけつぎ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "衆議院は内閣の信任・不信任の決議ができ、不信任決議案が可決されると内閣は衆議院を解散しない限り総辞職することを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["内閣不信任決議が可決されたらどうなる？", "野党が内閣不信任決議を出すらしい。"],
+        "negativeExamples": ["内閣官房の仕事について調べた。", "不信感を持たれてしまった。"],
+        "notes": "「決議案」と続く形も部分一致で照合される想定。"
+      }
+    },
+    {
+      "entry": {
+        "term": "国政調査権",
+        "explanation": "国会が政治全般を調べ、証人を呼べる権限。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "こくせいちょうさけん",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "両院に国政全般を調査する権限があり、証人を呼んで証言させたり記録を提出させたりできることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["国政調査権で証人が呼ばれたんだね。", "国政調査権は憲法に基づく権限だよ。"],
+        "negativeExamples": ["国勢調査の用紙が届いた。", "調査結果をまとめておいて。"],
+        "notes": "「国勢調査」は読みが同じ（こくせいちょうさ）で別の語。照合上の混同に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "参議院の緊急集会",
+        "explanation": "衆議院の解散中に緊急の問題で参議院だけが集まる会。",
+        "aliases": ["緊急集会"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さんぎいんのきんきゅうしゅうかい",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "衆議院の解散中に国に緊急の問題が起こった場合に、内閣が求めて参議院だけで集まる集会であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["解散中は参議院の緊急集会が開かれることがある。", "緊急集会って過去に何回あったのかな。"],
+        "negativeExamples": ["緊急連絡網を見直そう。", "住民の集会に出席した。"],
+        "notes": "別名「緊急集会」は町内の緊急集会などと混同する可能性がある。不安なら別名を外してよい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "暫定予算",
+        "explanation": "年度内に予算が成立しないとき組む一時的な予算。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ざんていよさん",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "年度内に予算が成立しないときに暫定予算（一時的な予算）が組まれることがあると確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["予算が間に合わず暫定予算を組むことになった。", "暫定予算ってどのくらい続くのかな。"],
+        "negativeExamples": ["暫定的に私が担当します。", "今月の予算は少なめだ。"],
+        "notes": "否定例は「暫定」「予算」それぞれを含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "条約",
+        "explanation": "国が外国と文書で交わし、国会の承認を要する約束。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "じょうやく",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "内閣が外国と結ぶ約束を文書にしたものが条約で、締結には国会の承認が必要であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["その条約は国会で承認されたらしい。", "条約と法律ってどう違うんだろう。"],
+        "negativeExamples": ["規約を読んでから同意してね。", "約束の時間に遅れそうだ。"],
+        "notes": "否定例は「約」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "憲法改正の発議",
+        "explanation": "国会が3分の2以上の賛成で憲法改正案を提案すること。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "けんぽうかいせいのはつぎ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "憲法改正は各議院の総議員の3分の2以上の賛成で国会が発議し、その後国民投票で承認される必要があることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["憲法改正の発議には3分の2が必要なんだ。", "憲法改正の発議のニュースを見たよ。"],
+        "negativeExamples": ["憲法記念日は五月にある。", "会議で発言する準備をした。"],
+        "notes": "賛否や是非には触れず、手続きの事実だけを説明した。"
+      }
+    },
+    {
+      "entry": {
+        "term": "常任委員会",
+        "explanation": "国会法で定められ分野ごとに置かれる常設の委員会。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "じょうにんいいんかい",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "常任委員会は国会法で定められた常設の委員会で、分野ごとに設けられ、議員は少なくとも一つに所属することを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["法案はまず常任委員会で審査される。", "予算委員会も常任委員会の一つだよ。"],
+        "negativeExamples": ["町内会の委員を引き受けた。", "常連のお客さんが来店した。"],
+        "notes": "「委員会」単独は実行委員会などと混同するため登録せず、常任委員会に絞った。"
+      }
+    },
+    {
+      "entry": {
+        "term": "本会議",
+        "explanation": "議員全員が出席し議院の意思を決める会議のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ほんかいぎ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "本会議は議員全員が出席する会議で、議院の意思がここで決定されることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["委員会のあと本会議で採決されるよ。", "今日の本会議で法案が可決された。"],
+        "negativeExamples": ["会議の資料を送っておいて。", "定例会議は来週に延期だ。"],
+        "notes": "地方議会の本会議も同様の意味だが、国会の説明に限定している。"
+      }
+    },
+    {
+      "entry": {
+        "term": "付託",
+        "explanation": "議長が法律案の審査を担当の委員会に任せること。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ふたく",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "本会議で審議する前に、議長が担当の委員会に法律案の審査を任せることを付託と呼ぶと確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["法案は内閣委員会に付託された。", "付託されてから審査が始まるんだ。"],
+        "negativeExamples": ["託児所を探している。", "付箋を貼っておこう。"],
+        "notes": "否定例は「付」「託」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "会派",
+        "explanation": "国会で行動を共にする議員のグループのこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "かいは",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "会派は国会の中で行動を共にする議員のグループで、多くは政党を中心に作られることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["その議員は別の会派に移ったらしい。", "各会派が代表質問を行うんだ。"],
+        "negativeExamples": ["会社の派遣社員の話だよ。", "流派が違うと作法も変わる。"],
+        "notes": "否定例は「会」「派」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "議員立法",
+        "explanation": "議員が法律案を提案して成立させる立法のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ぎいんりっぽう",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "議員が法律案を提案（発議）して行う立法、または成立した法律そのものを議員立法と呼ぶことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["この法律は議員立法で成立したんだ。", "議員立法は内閣提出の法案と何が違う？"],
+        "negativeExamples": ["議員宿舎の話を聞いた。", "立法の歴史を調べてみたい。"],
+        "notes": "否定例は「議員」「立法」それぞれを含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "公聴会",
+        "explanation": "委員会が利害関係者などから意見を聴くために開く会。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "こうちょうかい",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "多くの人が関心を持つ案件で、委員会が利害関係者や専門知識を持つ人から意見を聴くために開く会が公聴会であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["法案について公聴会が開かれるらしい。", "公聴会で専門家が意見を述べた。"],
+        "negativeExamples": ["公共料金が値上がりした。", "聴講生として参加した。"],
+        "notes": "自治体や企業の公聴会も類似の意味を持つが、国会の説明に限定している。"
+      }
+    },
+    {
+      "entry": {
+        "term": "参考人",
+        "explanation": "委員会が意見を聴くために招く専門家などのこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さんこうにん",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "法律案の審査や調査で、委員会が意見を聴くために招く大学教授・弁護士など専門知識を持つ人や影響を受ける人を参考人と呼ぶことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["参考人として大学教授が呼ばれた。", "参考人質疑の中継を見たよ。"],
+        "negativeExamples": ["参考書を買ってきた。", "参加人数を確認しておいて。"],
+        "notes": "警察の事件の参考人（別の意味）と衝突しうるため、会話から国会の文脈が読める場合のみ有効。"
+      }
+    },
+    {
+      "entry": {
+        "term": "公布",
+        "explanation": "成立した法律を天皇が公にして広く知らせること。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "こうふ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "成立した法律を広く知らせることを公布と呼び、天皇が行い官報に掲載されることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["法律は成立のあと公布される。", "公布から施行まで半年あるんだって。"],
+        "negativeExamples": ["頒布会のチラシを配った。", "公園で散歩してきた。"],
+        "notes": "否定例の1つ目は読みが近い別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "施行",
+        "explanation": "成立した法律の効力を実際に発生させること。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "しこう",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "法律が実際の社会で運用を始め、効力を発生させることを施行と呼び、通常は公布後一定期間をおくことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["その法律は来月から施行される。", "公布と施行の違いがよく分からない。"],
+        "negativeExamples": ["試行錯誤を重ねている。", "実施の時期はまだ決まっていない。"],
+        "notes": "否定例は読みや字形が近い別の語。仏教用語の「施行（せぎょう）」とは別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "与党",
+        "explanation": "内閣を組織し政権を支える政党のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "よとう",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "与党は内閣を組織し政権を支える政党で、議院内閣制では多くが議会で多数を占めることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["与党の中でも意見が割れているらしい。", "与党と連立するかどうかが焦点だね。"],
+        "negativeExamples": ["与えた影響は大きいと思う。", "党首討論の中継を見た。"],
+        "notes": "特定の政党名や評価には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "野党",
+        "explanation": "内閣に加わらず政権を批判する立場の政党のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "やとう",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "野党は内閣に加わらず政権を批判する立場にある政党で、良い提案には賛成することもあると確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["野党が追及の場を設けるそうだ。", "野党にも賛成する法案はあるんだね。"],
+        "negativeExamples": ["野良猫に餌をやらないでね。", "政党のパンフレットをもらった。"],
+        "notes": "特定の政党名や評価には触れていない。「野党」は一般に政治文脈で使われる語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "代表質問",
+        "explanation": "首相らの演説に対し各会派が代表して行う質疑のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "だいひょうしつもん",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "内閣総理大臣や関係大臣の演説に対し、衆参で各会派が行う質疑を代表質問と呼ぶことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日は国会で代表質問があるらしい。", "代表質問の答弁が注目されている。"],
+        "negativeExamples": ["代表取締役にご挨拶した。", "質問があれば後で聞くよ。"],
+        "notes": "否定例は「代表」「質問」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "衆議院の解散",
+        "explanation": "衆議院議員の任期を途中で終わらせ総選挙につなげること。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "しゅうぎいんのかいさん",
+          "sources": [
+            "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html"
+          ]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "衆議院には解散があり、解散されると任期途中でも議員の地位を失うことを確認（参議院は解散なし）",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.sangiin.go.jp/japanese/aramashi/syousyu_kaiki.html",
+            "supports": "衆議院の解散による総選挙後に特別会が召集されることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["衆議院の解散はいつになるのかな。", "衆議院の解散で総選挙が行われる。"],
+        "negativeExamples": ["バンドの解散ライブに行った。", "現地で解散して各自帰宅した。"],
+        "notes": "「解散」単独は多義のため、「衆議院の解散」を見出しにした。解散の時期予想や評価には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "政府四演説",
+        "explanation": "通常国会で首相と大臣が行う施政方針など四つの演説。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "せいふよんえんぜつ",
+          "sources": ["https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.sangiin.go.jp/jpn/shiryo/d_contents/pdf/202609taiken.pdf",
+            "supports": "常会で首相の施政方針演説に加え、関係大臣の外交演説・財政演説・経済演説があり、政府四演説と呼ばれることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["通常国会が開幕して政府四演説が行われた。", "政府四演説のあと代表質問が始まるよ。"],
+        "negativeExamples": ["演説会場の席を確保した。", "政府関係者に会ってきた。"],
+        "notes": "否定例は「演説」「政府」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "財政",
+        "explanation": "国などが税金を集めて公共サービスなどに使う活動。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ざいせい",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "国などが公共サービスを提供するため、国民が出し合った税金を役立つことに使っていく活動を財政と呼ぶと確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["日本の財政について勉強している。", "財政が厳しいという話をよく聞くね。"],
+        "negativeExamples": ["財産の整理をしている。", "政治の話題は少し苦手だ。"],
+        "notes": "家計の財政という使い方もあるが、国の財政に限定して説明した。"
+      }
+    },
+    {
+      "entry": {
+        "term": "歳入",
+        "explanation": "国の一年間の収入で、税収や国債などを合わせたもの。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さいにゅう",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "国の1年間の収入を歳入と呼び、所得税・消費税・法人税などの税収と新たな借金（国債）などで構成されると確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["歳入の約3分の1は借金で賄っているそうだ。", "歳入と歳出のバランスが大切だね。"],
+        "negativeExamples": ["最初の入力は間違えやすい。", "歳末セールに行ってみよう。"],
+        "notes": "否定例は「歳」「入」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "歳出",
+        "explanation": "国の一年間の支出で、社会保障や教育、防衛などに充てる。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "さいしゅつ",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "国の1年間の支出を歳出と呼び、社会保障・地方交付税交付金・防衛・公共事業・教育などの内訳があると確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["歳出の中で社会保障が一番大きいんだ。", "歳出を減らすのは簡単ではないよね。"],
+        "negativeExamples": ["歳末の出費が心配だ。", "最初の出だしが肝心だね。"],
+        "notes": "否定例は「歳」「出」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "社会保障",
+        "explanation": "病気や老後などの生活リスクを社会全体で支える仕組み。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しゃかいほしょう",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "病気・障害・失業・老後などの個人で備えにくいリスクに、社会全体で助け合い支える仕組みを社会保障と呼ぶと確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["社会保障の費用は年々増えているらしい。", "社会保障のしくみを学び直したい。"],
+        "negativeExamples": ["社会人として働き始めた。", "品質保証の資料を確認した。"],
+        "notes": "負担のあり方などの評価には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "地方交付税交付金",
+        "explanation": "自治体の財政を補うため国が調整して配分するお金。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "ちほうこうふぜいこうふきん",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["expertise", "analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "地方公共団体の財政を補うため国が調整して必要な費用を配分する交付金であり、歳出の大きな項目であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["地方交付税交付金で自治体の財源が補われる。", "地方交付税交付金の額は毎年変わるのかな。"],
+        "negativeExamples": ["地方の特産品を取り寄せた。", "交付された書類を確認しよう。"],
+        "notes": "略称「地方交付税」は資料に表記がないため別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "GDP",
+        "explanation": "国の一年間の経済活動の規模を表す指標。",
+        "aliases": ["国内総生産", "ＧＤＰ"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "じーでぃーぴー",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["R"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "GDP（国内総生産）は国の1年間の経済活動の規模を表し、借金の国際比較で使われることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["日本のGDPは世界でも上位だよ。", "国内総生産の推移を調べている。"],
+        "negativeExamples": ["GDPRに対応した規約に改めた。", "GPSの位置情報をオンにした。"],
+        "notes": "GDPR（EUの個人データ保護規則）と衝突するためexcludedSuffixesに「R」を提案。順位や好不調の評価には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "消費税",
+        "explanation": "買い物などの際に払う税金で、国の主な税収の一つ。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しょうひぜい",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "消費税は買い物をするときなどに払う税で、所得税・法人税と並ぶ代表的な税であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["消費税が含まれた価格を確認したよ。", "消費税は国の税収の柱の一つだね。"],
+        "negativeExamples": ["消費期限が切れていた。", "消耗品を買い足しておいた。"],
+        "notes": "税率の是非には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "所得税",
+        "explanation": "個人の給料などの所得にかかる国の税金。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しょとくぜい",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "所得税は個人の給料などから払う税で、代表的な税の一つであることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["給与から所得税が引かれている。", "所得税の仕組みを調べてみた。"],
+        "negativeExamples": ["取得した資格を履歴書に書く。", "税込み価格か確認しておいて。"],
+        "notes": "税率や控除額などの数値は載せていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "法人税",
+        "explanation": "会社が得た利益にかかる国の税金。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ほうじんぜい",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "法人税は会社が利益から払う税で、所得税・消費税と並ぶ代表的な税であることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["法人税は企業の利益に課されるんだね。", "法人税の収入は歳入の一部になる。"],
+        "negativeExamples": ["法律の相談を受けた。", "人材の採用を検討している。"],
+        "notes": "税率の引き上げ・引き下げの是非には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "国債",
+        "explanation": "国が資金を借りるために発行する債券のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "こくさい",
+          "sources": [
+            "https://www.mof.go.jp/jgbs/summary/kokusai.html",
+            "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"
+          ]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["費"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/jgbs/summary/kokusai.html",
+            "supports": "国債は国の発行する債券で、普通国債と財投債に大別されることを確認",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "歳入の一部が新たな借金（国債）で賄われていることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["国債を発行して歳入の不足を補っている。", "個人向けの国債もあるらしい。"],
+        "negativeExamples": ["国債費の割合が高いと聞いた。", "国際会議の準備に追われている。"],
+        "notes": "「国債費」（過去の借金の返済と利息）は別の項目のためexcludedSuffixesに「費」を提案。「国際」は字形・読みが近い別語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "赤字国債",
+        "explanation": "歳入不足を補うため特別な法律で発行する国債。",
+        "aliases": ["特例国債"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "あかじこくさい",
+          "sources": ["https://www.mof.go.jp/jgbs/summary/kokusai.html"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/jgbs/summary/kokusai.html",
+            "supports": "特例国債（赤字国債）は、建設国債を発行してもなお歳入が不足する場合に、特別の法律に基づき発行されることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["赤字国債の発行には特別な法律が必要なんだ。", "特例国債は公共事業以外の支出に充てられるそうだ。"],
+        "negativeExamples": ["赤字の店を立て直したい。", "国際線の予約を取った。"],
+        "notes": "資料が「特例国債（赤字国債）」と併記しているため、同義の別名として登録。"
+      }
+    },
+    {
+      "entry": {
+        "term": "社会保険料",
+        "explanation": "病気や失業などに備え、人々があらかじめ出し合うお金。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "しゃかいほけんりょう",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "社会保険は病気や失業などのリスクに備え、人々があらかじめ出し合うお金（社会保険料）で給付を受ける仕組みであると確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["給料から社会保険料が引かれている。", "社会保険料の使い道を調べてみた。"],
+        "negativeExamples": ["生命保険の見直しを考えている。", "社会科の宿題が終わった。"],
+        "notes": "保険料の具体的な金額・料率は載せていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "高齢化率",
+        "explanation": "人口全体のうち65歳以上が占める比率のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "こうれいかりつ",
+          "sources": ["https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/budget/fiscal_condition/related_data/202404_zaisei.pdf",
+            "supports": "高齢化率は総人口に占める65歳以上人口の割合と定義されていることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["この町は高齢化率が高めらしい。", "高齢化率の推移をグラフで見た。"],
+        "negativeExamples": ["高齢の祖母に会いに行った。", "合格率を確認してみよう。"],
+        "notes": "否定例は「高齢」「率」を含む別の語。具体的な数値は載せていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "円高",
+        "explanation": "外国の通貨に対して円の価値が上がること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "えんだか",
+          "sources": ["https://www.zenginkyo.or.jp/article/tag-g/3826/"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.zenginkyo.or.jp/article/tag-g/3826/",
+            "supports": "円を外貨に換える需要が外貨を円に換える需要より少ないとき円が買われて円高になり、輸入品が安くなる一方、輸出品が値上がりすることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["円高が進むと海外旅行が楽になるね。", "円高だと輸入品は安くなりやすい。"],
+        "negativeExamples": ["円周率を覚えるのは得意だ。", "高い買い物は迷ってしまう。"],
+        "notes": "為替の将来予想や投資助言は含めていない。否定例は「円」「高」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "円安",
+        "explanation": "外国の通貨に対して円の価値が下がること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "えんやす",
+          "sources": ["https://www.zenginkyo.or.jp/article/tag-g/3826/"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.zenginkyo.or.jp/article/tag-g/3826/",
+            "supports": "円安は外貨建ての資産価値が高まり輸出が好調になる一方、外国製品が高くなるという影響を確認（円高の裏返しとして定義）",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["円安で輸入品の値段が上がっているね。", "円安だと輸出企業には追い風になるらしい。"],
+        "negativeExamples": ["円満に解決できてよかった。", "安心して任せられるよ。"],
+        "notes": "為替の将来予想や投資助言は含めていない。否定例は「円」「安」を含む別の語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "為替相場",
+        "explanation": "円と外国通貨を交換するときの比率のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "かわせそうば",
+          "sources": ["https://www.zenginkyo.or.jp/article/tag-g/3826/"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.zenginkyo.or.jp/article/tag-g/3826/",
+            "supports": "円を外国の通貨に換える際の交換比率が為替相場で、需要と供給の関係で決まり変動することを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["為替相場は毎日動いているんだね。", "為替相場のニュースを聞き流していた。"],
+        "negativeExamples": ["郵便為替を窓口で買った。", "相場より安い値段で買えた。"],
+        "notes": "「為替」「相場」を含む別の語（郵便為替など）との混同に注意。将来予想は含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "金融緩和",
+        "explanation": "金利を下げて景気を上向かせる金融政策のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きんゆうかんわ",
+          "sources": ["https://www.boj.or.jp/about/education/oshiete/seisaku/b28.htm"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.boj.or.jp/about/education/oshiete/seisaku/b28.htm",
+            "supports": "金利の低下を通じて景気を上向かせるために行う金融政策を金融緩和政策と呼ぶことを確認（日本銀行）",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["金融緩和で借り入れしやすくなると聞いた。", "金融緩和の効果について議論されている。"],
+        "negativeExamples": ["規制緩和が進むと便利になるかも。", "金額の確認をお願いします。"],
+        "notes": "「規制緩和」は別の概念。効果の評価や投資助言には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "金融引締め",
+        "explanation": "金利を上げて景気の過熱を抑える金融政策のこと。",
+        "aliases": ["金融引き締め"],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きんゆうひきしめ",
+          "sources": ["https://www.boj.or.jp/about/education/oshiete/seisaku/b28.htm"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.boj.or.jp/about/education/oshiete/seisaku/b28.htm",
+            "supports": "金利の上昇を通じて景気の過熱を抑えるために行う金融政策を金融引締め政策と呼ぶことを確認（日本銀行）",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["金融引締めで景気の過熱を抑えるらしい。", "金融引き締めが家計に与える影響を調べた。"],
+        "negativeExamples": ["気持ちを引き締めて取り組もう。", "金融機関の窓口は混んでいた。"],
+        "notes": "効果の評価や投資助言には触れていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "株式",
+        "explanation": "会社に出資した持分で、値上がり益や配当が期待できる。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "かぶしき",
+          "sources": ["https://www.zenginkyo.or.jp/article/tag-g/3825/"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": ["会社"]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.zenginkyo.or.jp/article/tag-g/3825/",
+            "supports": "株式は会社に対する出資持分で、値上がり益や配当金が期待できる一方、元本や配当が保証されないことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["株式は預金と違って元本が保証されないんだ。", "株式を保有すると会社に出資したことになる。"],
+        "negativeExamples": ["株式会社の設立手続きを調べている。", "雑株が庭に生えてきた。"],
+        "notes": "「株式会社」と衝突するためexcludedSuffixesに「会社」を提案。銘柄推奨や投資助言は含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "債券",
+        "explanation": "国や企業がお金を借りるために発行する証券のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "さいけん",
+          "sources": ["https://www.zenginkyo.or.jp/article/tag-g/3825/"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.zenginkyo.or.jp/article/tag-g/3825/",
+            "supports": "債券は国や企業などが投資家から資金を集める際に発行する有価証券で、利率と償還日があらかじめ決まっていることを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["債券は満期まで持てば額面が戻るらしい。", "国や企業が債券を発行して資金を集める。"],
+        "negativeExamples": ["債権者への連絡は済ませた。", "券売機の前に並んだ。"],
+        "notes": "「債権」は読みが同じ別語。投資助言は含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "配当金",
+        "explanation": "会社が利益の一部を株主に分配するお金のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "はいとうきん",
+          "sources": ["https://www.zenginkyo.or.jp/article/tag-g/3825/"]
+        },
+        "conversationTags": ["analysis", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.zenginkyo.or.jp/article/tag-g/3825/",
+            "supports": "企業が稼いだ利益や剰余金の中から株主に配当金が支払われることがあり、保証はされないことを確認",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["配当金が年に一度振り込まれるらしい。", "配当金が出るかどうかは会社次第なんだ。"],
+        "negativeExamples": ["配達の時間を指定しておいた。", "お金の使い道を家族で話した。"],
+        "notes": "否定例は「配」「金」を含む別の語。銘柄推奨や投資助言は含めていない。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "予算", "reason": "国の予算と家計・個人の予算で意味が分かれ、会話から判別できないため保留。"},
+    {"term": "決算", "reason": "国の決算と企業の決算で意味が分かれ、会話から判別できないため保留。"},
+    {"term": "金利", "reason": "開いた資料（全銀協・日銀）は金利の決まり方や影響の説明のみで、語の定義文を確認できなかったため保留。"},
+    {"term": "補正予算", "reason": "開いた資料は臨時国会で審議される例として言及するのみで、定義の記述を確認できなかったため保留。"},
+    {"term": "施政方針演説", "reason": "開いた資料は首相が行う演説として名称を挙げるのみで、内容の定義を確認できなかったため保留（政府四演説の中で扱った）。"},
+    {"term": "国民投票", "reason": "憲法改正以外の投票と意味が分かれうるため保留（憲法改正の手続きは「憲法改正の発議」で扱った）。"},
+    {"term": "インフレ", "reason": "定義を述べた一次資料を本文まで開けていない（検索結果の断片のみ）。"},
+    {"term": "デフレ", "reason": "開いた全銀協ページは物価下落の状態に触れるのみで、定義文を確認できなかったため保留。"},
+    {"term": "景気", "reason": "景気の定義を述べた資料を本文まで開けていないため保留。"},
+    {"term": "政策金利", "reason": "検索結果で見たのは証券会社コラムの断片のみで、一次資料の本文を開けていないため保留。"},
+    {"term": "委員会", "reason": "実行委員会など日常語と混同しやすく、国会限定の照合が難しいため保留（常任委員会に絞った）。"}
+  ]
+}

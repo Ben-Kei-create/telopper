@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-people-001",
+  "producer": "Claude",
+  "scope": "歴史・人物／偉人の名前",
+  "candidates": [
+    {
+      "entry": {
+        "term": "福沢諭吉",
+        "explanation": "明治の啓蒙思想家で、慶応義塾を創立した人物。",
+        "aliases": ["福澤諭吉"],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "ふくざわゆきち",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm"]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm",
+            "supports": "福沢諭吉（1835〜1901）を明治の啓蒙思想家、慶応義塾の創立者と記載。主著に『学問のすゝめ』など。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "一万円札といえば福沢諭吉の顔が浮かぶよね。",
+          "福沢諭吉の『学問のすゝめ』を授業で習った。"
+        ],
+        "negativeExamples": [
+          "福沢諭吉記念館という名前の店は知らない。",
+          "今日は福沢さんと打ち合わせがある。"
+        ],
+        "notes": "否定例は人名の一部だけを使う文を想定。別名の「福澤諭吉」は旧字体の表記違いのみ。"
+      }
+    },
+    {
+      "entry": {
+        "term": "樋口一葉",
+        "explanation": "『たけくらべ』などで知られる明治の小説家。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "ひぐちいちよう",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm"]
+        },
+        "conversationTags": ["curiosity", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm",
+            "supports": "樋口一葉（1872〜1896）を明治の小説家、歌人と記載。主著に『たけくらべ』『大つごもり』『にごりえ』。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "樋口一葉の作品を国語の教科書で読んだ。",
+          "五千円札の樋口一葉は小説家だったんだね。"
+        ],
+        "negativeExamples": [
+          "樋口さんは一葉の写真を撮るのが好きだ。",
+          "樋口先輩に資料を渡しておいたよ。"
+        ],
+        "notes": "否定例は「樋口」「一葉」を別の文脈で使う文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "野口英世",
+        "explanation": "黄熱病の研究で知られる明治から昭和の細菌学者。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "のぐちひでよ",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm"]
+        },
+        "conversationTags": ["curiosity", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm",
+            "supports": "野口英世（1876〜1928）を明治末から昭和初期の細菌学者と記載。黄熱病、梅毒病原スピロヘータの研究で知られる。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "野口英世は黄熱病の研究に人生を捧げたんだよ。",
+          "千円札の野口英世って、もう新札じゃないんだね。"
+        ],
+        "negativeExamples": [
+          "野口さんは英語の先生だと聞いた。",
+          "野口英世記念会館の場所を調べておいて。"
+        ],
+        "notes": "「野口英世記念会館」は見出し語を含む別の長い語。照合時に誤反応しないか要確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "渋沢栄一",
+        "explanation": "約500の企業設立に関わったとされる実業家。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "しぶさわえいいち",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/20190409.html"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/20190409.html",
+            "supports": "渋沢栄一（1840〜1931）が第一国立銀行、東京株式取引所など生涯に約500もの企業の設立等に関わったといわれ、実業界で活躍し、教育・社会事業・民間外交にも尽力したと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "新一万円札の渋沢栄一ってどんな人だったの？",
+          "渋沢栄一が作った会社は今も残っているらしい。"
+        ],
+        "negativeExamples": [
+          "渋沢さんは栄養士の資格を持っている。",
+          "渋谷で栄一くんと待ち合わせた。"
+        ],
+        "notes": "「約500」は資料の「といわれ」に合わせて断定を避けた表現。否定例は部分一致の確認用。"
+      }
+    },
+    {
+      "entry": {
+        "term": "津田梅子",
+        "explanation": "女子英学塾を創立し、女子高等教育に尽力した人物。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "つだうめこ",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/20190409.html"]
+        },
+        "conversationTags": ["empathy", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/20190409.html",
+            "supports": "津田梅子（1864〜1929）を、1871年に岩倉使節団に随行した最初の女子留学生の一人、1900年に女子英学塾（現 津田塾大学）を創立し近代的な女子高等教育に尽力した人物と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "五千円札の津田梅子は津田塾大学の創立者だよ。",
+          "津田梅子は幼いころにアメリカへ留学したんだって。"
+        ],
+        "negativeExamples": [
+          "津田さんは梅干しが苦手らしい。",
+          "梅子ちゃんと津田沼で会う約束をした。"
+        ],
+        "notes": "否定例は「津田」「梅子」を別の文脈で使う文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "北里柴三郎",
+        "explanation": "破傷風の血清療法を確立し、ペスト菌も発見した人物。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "meijiTaisho",
+          "reading": "きたさとしばさぶろう",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/20190409.html"]
+        },
+        "conversationTags": ["expertise", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/20190409.html",
+            "supports": "北里柴三郎（1853〜1931）が世界で初めて破傷風菌の純粋培養に成功し、破傷風血清療法を確立、ペスト菌を発見、私立伝染病研究所・私立北里研究所を創立したと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "新千円札の北里柴三郎は医学者なんだって。",
+          "北里柴三郎の研究が血清療法につながったらしい。"
+        ],
+        "negativeExamples": [
+          "北里大学の学園祭に行ってきたよ。",
+          "北里さんは三郎くんの担任の先生だ。"
+        ],
+        "notes": "「北里大学」は見出し語の一部だけを含む別の語。部分一致に注意。"
+      }
+    },
+    {
+      "entry": {
+        "term": "坂本龍馬",
+        "explanation": "薩長同盟に立ち会った、幕末の土佐出身の志士。",
+        "aliases": ["坂本竜馬"],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "さかもとりょうま",
+          "sources": ["https://www.nippon.com/ja/articles/-/1091"]
+        },
+        "conversationTags": ["ideas", "curiosity"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.nippon.com/ja/articles/-/1091",
+            "supports": "坂本龍馬が1835年に土佐国（現・高知市）で生まれ、土佐藩郷士の家に育ち、1866年1月の薩長同盟の成立に立ち会い、その裏書きをしたと記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "坂本龍馬って幕末の土佐出身だったよね。",
+          "坂本龍馬の裏書きが残っているって聞いたよ。"
+        ],
+        "negativeExamples": [
+          "坂本さんは龍の置物を集めている。",
+          "馬の話をしていたら坂本くんが来た。"
+        ],
+        "notes": "同盟の仲介者かどうかは研究者の間で評価が分かれるため、説明は「立ち会った」にとどめた。別名の「坂本竜馬」は表記違いのみ。"
+      }
+    },
+    {
+      "entry": {
+        "term": "葛飾北斎",
+        "explanation": "「神奈川沖浪裏」で知られる江戸時代の浮世絵師。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "かつしかほくさい",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/20190409.html"]
+        },
+        "conversationTags": ["curiosity", "ideas"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/20190409.html",
+            "supports": "富嶽三十六景「神奈川沖浪裏」を江戸時代の浮世絵師・葛飾北斎の代表作と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "葛飾北斎の絵が千円札の裏に使われているんだ。",
+          "葛飾北斎の展覧会を観に行きたいな。"
+        ],
+        "negativeExamples": [
+          "葛飾区の北側にある斎場へ向かった。",
+          "北斎さんというお客様から電話があった。"
+        ],
+        "notes": "出典は財務省ページの記述。人物の没年などの生涯情報は確認していないため、説明には含めていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "尾形光琳",
+        "explanation": "『紅白梅図屏風』などを残した江戸中期の画家。",
+        "aliases": [],
+        "metadata": {
+          "category": "people",
+          "tags": ["standard"],
+          "era": "earlyModern",
+          "reading": "おがたこうりん",
+          "sources": ["https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm"]
+        },
+        "conversationTags": ["curiosity", "ideas"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mof.go.jp/policy/currency/bill/issued/ks140802a.htm",
+            "supports": "尾形光琳（1658〜1716）を江戸中期の画家と記載。主な作品として『紅白梅図屏風』『八橋蒔絵螺鈿硯箱』を挙げ、『燕子花図』の筆者としても紹介。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "尾形光琳の燕子花図は五千円札の裏の絵だよ。",
+          "尾形光琳の屏風を美術館で観たことがある。"
+        ],
+        "negativeExamples": [
+          "尾形さんは光る琳の字を名前に持つ。",
+          "尾形先輩が今日のリハーサルを仕切る。"
+        ],
+        "notes": "否定例は姓だけを使う文。「光琳」だけ・「尾形」だけの別名登録は避けた。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "聖徳太子",
+      "reason": "日本銀行のページで旧一万円券・五千円券の肖像であることは確認できたが、人物の業績を裏付ける資料は開いて確認できていない。"
+    },
+    {
+      "term": "伊藤博文",
+      "reason": "日本銀行のページで旧千円券の肖像であることは確認できたが、人物の業績を裏付ける資料は開いて確認できていない。"
+    },
+    {
+      "term": "岩倉具視",
+      "reason": "日本銀行のページで旧五百円券の肖像であることは確認できたが、人物の業績を裏付ける資料は開いて確認できていない。"
+    },
+    {
+      "term": "二宮尊徳",
+      "reason": "旧紙幣の肖像だったことを示す教科書会社の資料の抜粋は見たが、人物の業績を確認できる一次資料までは開けていない。"
+    }
+  ]
+}

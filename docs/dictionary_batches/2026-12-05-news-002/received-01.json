@@ -1,0 +1,367 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-news-002",
+  "producer": "Claude",
+  "scope": "ニュースによく出ることば／物価・避難情報",
+  "candidates": [
+    {
+      "entry": {
+        "term": "消費者物価指数",
+        "explanation": "家庭が買う商品やサービスの価格の動きを示す指数。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "しょうひしゃぶっかしすう",
+          "sources": [
+            "https://www.jil.go.jp/kokunai/statistics/yougo/d17.html",
+            "https://www.jil.go.jp/kokunai/statistics/shozai/html/s13.html"
+          ]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jil.go.jp/kokunai/statistics/yougo/d17.html",
+            "supports": "JILPTの労働統計用語解説。全国の世帯が購入する財及びサービスの価格変動を総合的に測定し、物価の変動を時系列で測るための指数と説明。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.jil.go.jp/kokunai/statistics/shozai/html/s13.html",
+            "supports": "同機構の統計所在案内。実施機関は総務省統計局で、家計の消費支出を対象にする旨を記載（平成25年11月更新の版）。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["消費者物価指数が前年より上がったと報じられた。", "消費者物価指数の発表を待っている。"],
+        "negativeExamples": ["企業物価指数は企業間取引の価格の指数だ。", "消費者センターに電話で相談した。"],
+        "notes": "別名の「CPI」は他分野の略語と衝突するため入れない。総務省の最新の解説での再確認を推奨。"
+      }
+    },
+    {
+      "entry": {
+        "term": "企業物価指数",
+        "explanation": "企業間で取引される商品の価格の動きを示す指数。",
+        "aliases": [],
+        "metadata": {
+          "category": "specialist",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きぎょうぶっかしすう",
+          "sources": ["https://www.jil.go.jp/kokunai/statistics/yougo/d17.html"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jil.go.jp/kokunai/statistics/yougo/d17.html",
+            "supports": "JILPTの労働統計用語解説。企業間で取引される財に関する物価の変動を示す指数で、サービスは別の指数（企業向けサービス価格指数）になると説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["企業物価指数の上昇が続いている。", "企業物価指数は消費者物価より先に動くことがある。"],
+        "negativeExamples": ["消費者物価指数は家庭向けの指数だ。", "企業の新製品発表会に行った。"],
+        "notes": "旧名称の「卸売物価指数」は別名にしていない（出典では名称変更の経緯のみ記載）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "避難指示",
+        "explanation": "危険な場所の全員に避難を求める警戒レベル4の情報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "ひなんしじ",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。警戒レベル4避難指示は、災害のおそれが高い状況で市町村長が発令し、危険な場所から全員が避難する情報と説明。避難勧告と避難指示（緊急）は避難指示に一本化。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["市から避難指示が出たので移動した。", "避難指示が出る前に準備しておこう。"],
+        "negativeExamples": ["避難訓練を学校で行った。", "高齢者等避難は警戒レベル3の情報だ。"],
+        "notes": "防災情報のため、公開前に内閣府の最新版ガイドラインでの再確認を推奨。"
+      }
+    },
+    {
+      "entry": {
+        "term": "高齢者等避難",
+        "explanation": "避難に時間がかかる人などに避難を促す警戒レベル3の情報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "こうれいしゃとうひなん",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。警戒レベル3は災害のおそれがある状況で、高齢者等（避難に時間を要する人や支援者を含む）が危険な場所から避難する情報。高齢者等以外も必要に応じ準備や自主避難を考えるタイミング。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["高齢者等避難が出たので祖母を迎えに行った。", "高齢者等避難の段階で荷物をまとめた。"],
+        "negativeExamples": ["高齢者向けの旅行プランを探した。", "避難指示は警戒レベル4の情報だ。"],
+        "notes": "旧名称の「避難準備・高齢者等避難開始」は別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "緊急安全確保",
+        "explanation": "避難が遅れ危険が切迫したときの警戒レベル5の情報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "きんきゅうあんぜんかくほ",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。警戒レベル5は災害が発生又は切迫している状況で、立退き避難が危険な場合に、直ちに身の安全を確保するよう促す情報。必ず発令されるとは限らない。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["緊急安全確保が発令された地域がある。", "緊急安全確保は必ず出るとは限らないと聞いた。"],
+        "negativeExamples": ["安全確保のために保険を見直した。", "警戒レベル3で早めに避難しよう。"],
+        "notes": "既に提出済みの「警戒レベル5」とは別項目。重複とみなすか、レビューで判断してほしい。"
+      }
+    },
+    {
+      "entry": {
+        "term": "立退き避難",
+        "explanation": "危険な区域の外の安全な場所へ移動する避難。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "たちのきひなん",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。災害リスクのある区域等の居住者が、命が脅かされるおそれがあるためその場を離れ、安全な場所に移動することが立退き避難で、避難行動の基本と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["立退き避難は避難行動の基本だと習った。", "立退き避難が必要な地域か確認した。"],
+        "negativeExamples": ["屋内安全確保は自宅の上階で身を守る行動だ。", "立ち退き料の相談をした。"],
+        "notes": "表記ゆれ「立ち退き避難」を別名にするかはレビューで判断してほしい（出典の表記は「立退き」）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "屋内安全確保",
+        "explanation": "自宅の浸水しない上階などで身の安全を確保する行動。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "おくないあんぜんかくほ",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。浸水しない上階への移動や上層階にとどまることで安全を確保する行動で、ハザードマップ等を確認して自ら判断して行う。家屋倒壊等氾濫想定区域外であることなどの条件がある。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["自宅が安全なら屋内安全確保も選べる。", "屋内安全確保をする前にハザードマップを確認した。"],
+        "negativeExamples": ["室内の安全対策として家具を固定した。", "立退き避難は安全な場所へ移動する避難だ。"],
+        "notes": "条件付きの行動であり、誰にでも当てはまるわけではない点は説明文に入れていない（文字数制約）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "指定緊急避難場所",
+        "explanation": "身を守る避難先として市町村があらかじめ指定した施設。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "していきんきゅうひなんばしょ",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。災害の危険から身の安全を確保するために避難する場所として、あらかじめ市町村が指定した施設・場所（小中学校、公民館、高台、津波避難ビル等）と説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["近所の指定緊急避難場所を家族で確認した。", "指定緊急避難場所は小学校だった。"],
+        "negativeExamples": ["避難所での生活について調べた。", "緊急連絡先を登録した。"],
+        "notes": "「避難所」とは別の概念のため、別名にしていない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "早期注意情報",
+        "explanation": "警戒レベル1にあたる、災害への心構えを高めるための情報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "そうきちゅういじょうほう",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。警戒レベル1は今後気象状況悪化のおそれがある段階で、気象庁が発表する早期注意情報により、災害への心構えを高める。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["早期注意情報が出たので天気を気にかけた。", "早期注意情報は警戒レベル1にあたる。"],
+        "negativeExamples": ["大雨注意報は警戒レベル2にあたる。", "早起きして散歩に出かけた。"],
+        "notes": "気象庁の最新の運用との整合は未確認。"
+      }
+    },
+    {
+      "entry": {
+        "term": "避難勧告",
+        "explanation": "令和3年に避難指示へ一本化された、かつての避難の呼びかけ。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "reiwa",
+          "reading": "ひなんかんこく",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。警戒レベル4の避難勧告と避難指示（緊急）を避難指示に一本化し、避難指示は令和3年の災対法改正前の避難勧告のタイミングで発令すると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["以前は避難勧告という言葉がよく使われた。", "避難勧告は今の避難指示にまとめられた。"],
+        "negativeExamples": ["避難指示が出た地域に向かった。", "避難訓練の日程を決めた。"],
+        "notes": "旧用語。現行の運用では使われないため、採用するかはレビューで判断してほしい。年代は令和3年の制度変更を根拠にしている。"
+      }
+    },
+    {
+      "entry": {
+        "term": "垂直避難",
+        "explanation": "浸水しない上階へ移動して身を守る避難のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "すいちょくひなん",
+          "sources": ["https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf"]
+        },
+        "conversationTags": ["planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.bousai.go.jp/oukyu/hinankankoku/pdf/220616_hinan_guideline_2.pdf",
+            "supports": "内閣府（防災担当）資料。自宅・施設等の浸水しない上階への移動を「垂直避難と呼称されることもある」と記載。近隣の建物の上階への移動も含むと注記。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["浸水が予想されるので垂直避難を考えた。", "マンションの上階への垂直避難を確認した。"],
+        "negativeExamples": ["水平方向の移動は立退き避難にあたる。", "垂直跳びの記録を測った。"],
+        "notes": "出典では公式用語ではなく「呼称されることもある」扱い。屋内安全確保との関係はレビューで確認してほしい。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "リードタイム", "reason": "資料では避難に要する時間の意味で定義されているが、ビジネス用語など別の意味と会話から判別できないため保留。"},
+    {"term": "大雨特別警報", "reason": "警戒レベル5相当情報として表に出てくるのみで、定義を確認できていない。"},
+    {"term": "土砂災害警戒情報", "reason": "同様に表に出てくるのみで、定義を確認できていない。"},
+    {"term": "完全失業率", "reason": "統計局資料の抜粋では数値のみで、定義の本文を確認できていない。"},
+    {"term": "有効求人倍率", "reason": "同様に数値の記載のみで、定義の本文を確認できていない。"},
+    {"term": "最低賃金", "reason": "厚生労働省の資料を未開封。"},
+    {"term": "政策金利", "reason": "民間記事の抜粋のみで、日本銀行の資料を未開封。"},
+    {"term": "酷暑日", "reason": "気象庁のアンケート発表は確認したが、正式な決定の一次資料を未開封。"}
+  ]
+}

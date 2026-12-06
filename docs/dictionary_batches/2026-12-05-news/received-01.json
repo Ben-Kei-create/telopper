@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-news-001",
+  "producer": "Claude",
+  "scope": "ニュースによく出ることば／気温・為替",
+  "candidates": [
+    {
+      "entry": {
+        "term": "夏日",
+        "explanation": "最高気温が25℃以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "なつび",
+          "sources": ["https://www.jma.go.jp/jma/press/2602/27a/20260227_40degree.html"]
+        },
+        "conversationTags": ["analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/press/2602/27a/20260227_40degree.html",
+            "supports": "気象庁の報道発表（令和8年2月27日）。最高気温25℃以上の日を「夏日」と定め、予報用語として使用していると記載。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.mlit.go.jp/common/001182472.pdf",
+            "supports": "気象庁気候情報課の講演資料。最高気温25℃以上の日を夏日と表示。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日は夏日になるそうだ。", "5月でも夏日になる日がある。"],
+        "negativeExamples": ["真夏日は最高気温が30℃以上の日だ。", "夏の日の思い出を話した。"],
+        "notes": "「真夏日」が「夏日」を含むため、照合は長い語を優先する必要がある（excludedSuffixesでは前方の「真」を除外できない）。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真夏日",
+        "explanation": "最高気温が30℃以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "まなつび",
+          "sources": ["https://www.jma.go.jp/jma/press/2602/27a/20260227_40degree.html"]
+        },
+        "conversationTags": ["analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/press/2602/27a/20260227_40degree.html",
+            "supports": "気象庁の報道発表（令和8年2月27日）。最高気温30℃以上の日を「真夏日」と定め、予報用語として使用していると記載。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.mlit.go.jp/common/001182472.pdf",
+            "supports": "気象庁気候情報課の講演資料。最高気温30℃以上の日を真夏日と表示。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["明日は真夏日になる見込みだ。", "真夏日が続いて体がだるい。"],
+        "negativeExamples": ["夏日は最高気温が25℃以上の日だ。", "真夏の夜の夢を観に行った。"],
+        "notes": "5月下旬など夏以外でも使う語。"
+      }
+    },
+    {
+      "entry": {
+        "term": "猛暑日",
+        "explanation": "最高気温が35℃以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "もうしょび",
+          "sources": ["https://www.jma.go.jp/jma/press/2602/27a/20260227_40degree.html"]
+        },
+        "conversationTags": ["analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/press/2602/27a/20260227_40degree.html",
+            "supports": "気象庁の報道発表（令和8年2月27日）。最高気温35℃以上の日を「猛暑日」と定め、予報用語として使用していると記載。",
+            "checkedAt": "2026-12-05"
+          },
+          {
+            "url": "https://www.mlit.go.jp/common/001182472.pdf",
+            "supports": "気象庁気候情報課の講演資料。最高気温35℃以上の日を猛暑日と表示。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今日は全国で猛暑日が相次いだ。", "猛暑日は外出を控えたほうがいい。"],
+        "negativeExamples": ["猛烈な暑さに驚いた。", "酷暑日という新しい名称が話題だ。"],
+        "notes": "40℃以上の日の名称（酷暑日）は、気象庁の確定発表を確認できていないため、本バッチでは扱わない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "熱帯夜",
+        "explanation": "夜間の最低気温が25℃以上になること。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ねったいや",
+          "sources": ["https://www.mlit.go.jp/common/001182472.pdf"]
+        },
+        "conversationTags": ["analysis", "empathy"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mlit.go.jp/common/001182472.pdf",
+            "supports": "気象庁気候情報課の講演資料。最低気温25℃以上の日を熱帯夜と表示し、本来は日最低気温ではなく夜間の最低気温が25℃以上のことと注記。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["熱帯夜が続いて眠りが浅い。", "今夜も熱帯夜になりそうだ。"],
+        "negativeExamples": ["熱帯魚の水槽を掃除した。", "夜は涼しくて過ごしやすい。"],
+        "notes": "出典は国土交通省サイト上の気象庁職員の講演資料（古い版）。気象庁の予報用語集での再確認を推奨。"
+      }
+    },
+    {
+      "entry": {
+        "term": "冬日",
+        "explanation": "最低気温が0℃未満になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "ふゆび",
+          "sources": ["https://www.mlit.go.jp/common/001182472.pdf"]
+        },
+        "conversationTags": ["analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mlit.go.jp/common/001182472.pdf",
+            "supports": "気象庁気候情報課の講演資料。最低気温0℃未満の日を冬日と表示。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["今朝は冬日で水たまりが凍った。", "冬日の日数が減っているそうだ。"],
+        "negativeExamples": ["真冬日は最高気温が0℃未満の日だ。", "冬の日差しが心地よかった。"],
+        "notes": "「真冬日」が「冬日」を含むため、長い語優先で照合する必要がある。出典は古い版の講演資料。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真冬日",
+        "explanation": "最高気温が0℃未満の日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "まふゆび",
+          "sources": ["https://www.mlit.go.jp/common/001182472.pdf"]
+        },
+        "conversationTags": ["analysis"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.mlit.go.jp/common/001182472.pdf",
+            "supports": "気象庁気候情報課の講演資料。最高気温0℃未満の日を真冬日と表示。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["北海道では真冬日が続いている。", "一日中氷点下の真冬日だった。"],
+        "negativeExamples": ["冬日は最低気温が0℃未満の日だ。", "真冬の海を見に行った。"],
+        "notes": "出典は古い版の講演資料。予報用語集での再確認を推奨。"
+      }
+    },
+    {
+      "entry": {
+        "term": "円高",
+        "explanation": "円の価値が他の通貨に比べて相対的に高い状態。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "えんだか",
+          "sources": ["https://www.boj.or.jp/about/education/oshiete/intl/g18.htm"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.boj.or.jp/about/education/oshiete/intl/g18.htm",
+            "supports": "日本銀行「教えて！にちぎん」。円高とは、円1単位で交換できる他通貨の単位数が相対的に多い状態のことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["円高で海外旅行が安くなった。", "円高のニュースが流れていた。"],
+        "negativeExamples": ["円安は円の価値が低い状態だ。", "円盤投げの練習をした。"],
+        "notes": "投資の助言ではなく、語の意味のみ。為替水準の評価は含めない。"
+      }
+    },
+    {
+      "entry": {
+        "term": "円安",
+        "explanation": "円の価値が他の通貨に比べて相対的に低い状態。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": ["standard"],
+          "era": "unspecified",
+          "reading": "えんやす",
+          "sources": ["https://www.boj.or.jp/about/education/oshiete/intl/g18.htm"]
+        },
+        "conversationTags": ["analysis", "expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.boj.or.jp/about/education/oshiete/intl/g18.htm",
+            "supports": "日本銀行「教えて！にちぎん」。円安とは、円1単位で交換できる他通貨の単位数が相対的に少ない状態のことと説明。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["円安で輸入品の値段が上がっている。", "円安の影響が話題になった。"],
+        "negativeExamples": ["円高は円の価値が高い状態だ。", "円満な解決を目指した。"],
+        "notes": "投資の助言ではなく、語の意味のみ。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "酷暑日", "reason": "40℃以上の日の名称。気象庁のアンケート発表は確認したが、正式決定の一次資料は未開封（報道記事のみ）。"},
+    {"term": "政策金利", "reason": "民間記事の抜粋のみで、日本銀行の資料は未開封。"},
+    {"term": "消費者物価指数", "reason": "未着手。総務省統計局の資料を確認していない。"},
+    {"term": "最低賃金", "reason": "未着手。厚生労働省の資料を確認していない。"},
+    {"term": "有効求人倍率", "reason": "未着手。厚生労働省の資料を確認していない。"},
+    {"term": "特別警報", "reason": "未着手。気象庁の資料を確認していない。"}
+  ]
+}

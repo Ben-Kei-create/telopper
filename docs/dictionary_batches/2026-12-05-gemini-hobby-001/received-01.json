@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "batchId": "gemini-hobby-001",
+  "producer": "Gemini",
+  "scope": "趣味（ゲーム・アウトドア・観察・模型・推し活・サウナ）",
+  "candidates": [
+    {
+      "entry": {
+        "term": "アーケードゲーム",
+        "explanation": "ゲームセンターなどに置かれる業務用ゲーム機のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "あーけーどげーむ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%BC%E3%82%B1%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+            "supports": "業務用ゲーム機（アーケードゲーム機）によるゲームであり、ゲームセンターや遊園地などに設置されることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "休日に駅前のゲームセンターでアーケードゲームを遊んだ。",
+          "昔よく遊んでいたアーケードゲームが家庭用に移植されたらしい。"
+        ],
+        "negativeExamples": [
+          "商店街のアーケード街を通って駅まで歩いた。",
+          "週末は家で映画を見ながらゆっくり過ごす予定だ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "コンシューマーゲーム",
+        "explanation": "一般家庭向けの専用機で遊ぶテレビゲームなどの総称。",
+        "aliases": [
+          "コンスーマーゲーム"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こんしゅーまーげーむ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B2%E3%83%BC%E3%83%A0",
+            "supports": "市販されている家庭用ゲーム機でのプレイを前提に作られるゲームを指し、「コンスーマーゲーム」とも表記されることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "スマホのアプリよりコンシューマーゲームのほうがじっくり遊べる。",
+          "年末の新作コンシューマーゲームを予約してきたよ。"
+        ],
+        "negativeExamples": [
+          "消費者向けのコンシューマー製品を展示会で紹介した。",
+          "今夜の夕食は駅前の定食屋で済ませよう。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "レトロゲーム",
+        "explanation": "発売から年数が経った古いコンピュータゲームのこと。",
+        "aliases": [
+          "レゲー"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "れとろげーむ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%88%E3%83%AD%E3%82%B2%E3%83%BC%E3%83%A0"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%AC%E3%83%88%E3%83%AD%E3%82%B2%E3%83%BC%E3%83%A0",
+            "supports": "古いゲームや昔のゲームを意味する言葉で、略称として「レゲー」とも呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "中古ショップで懐かしいレトロゲームのソフトを見つけたよ。",
+          "最近は子どもの頃に遊んだレゲーをやり直しているんだ。"
+        ],
+        "negativeExamples": [
+          "近所にレトロな雰囲気の喫茶店が新しくできた。",
+          "好きな音楽のジャンルはレゲエやジャズだよ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語や同音異義語を含む文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "オープンワールド",
+        "explanation": "広大な仮想世界を自由に移動し探索できるゲーム設計。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "おーぷんわーるど",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity",
+          "ideas"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89",
+            "supports": "直線的な設計とは異なり、プレイヤーが自由に世界を移動・探索し目的への到達方法を選べるゲームデザインであることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "この新作はオープンワールドだから、寄り道ばかりして進まないよ。",
+          "広いマップを自由に歩けるオープンワールドのゲームが好きだ。"
+        ],
+        "negativeExamples": [
+          "来週から駅前のショッピングモールがグランドオープンする。",
+          "ワールドカップの試合を家族みんなで観戦した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "リアルタイムアタック",
+        "explanation": "現実の経過時間でゲームの最速クリアを競う遊び方。",
+        "aliases": [
+          "RTA"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "technical",
+            "slang"
+          ],
+          "era": "unspecified",
+          "reading": "りあるたいむあたっく",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A2%E3%82%BF%E3%83%83%E3%82%AF_(%E3%82%B2%E3%83%BC%E3%83%A0)"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A2%E3%82%BF%E3%83%83%E3%82%AF_(%E3%82%B2%E3%83%BC%E3%83%A0)",
+            "supports": "ゲーム内時間ではなく現実の経過時間を計測して開始からクリアまでの速さを競う遊び方で、略称がRTAであることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "休みの日に配信でゲームのRTAを見るのが楽しみなんだ。",
+          "何度も練習して、ようやくリアルタイムアタックの自己記録を更新した。"
+        ],
+        "negativeExamples": [
+          "陸上のタイムアタック競技で好記録が出たそうだ。",
+          "来週の会議の開始時間をカレンダーに登録した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、類似表現を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "プライズゲーム",
+        "explanation": "景品を獲得することを目的にした業務用ゲームのこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ぷらいずげーむ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA%E3%82%B2%E3%83%BC%E3%83%A0"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA%E3%82%B2%E3%83%BC%E3%83%A0",
+            "supports": "景品（プライズ）を獲得することを主目的としたアーケードゲームで、クレーンゲームなどが代表例であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "子どもと一緒にプライズゲームでぬいぐるみを狙ってみた。",
+          "最近は食品が景品のプライズゲームも増えているよね。"
+        ],
+        "negativeExamples": [
+          "今年の文学賞で最優秀プライズを受賞したそうだ。",
+          "明日の天気は午後から晴れる見込みだ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "トレーディングカードゲーム",
+        "explanation": "集めた専用カードでデッキを組み対戦する遊びのこと。",
+        "aliases": [
+          "TCG"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "とれーでぃんぐかーどげーむ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "analysis",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AC%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+            "supports": "収集した専用カードをデッキに組んで対戦するカードゲームで、略称がTCGであることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "週末に友達とトレーディングカードゲームの大会に参加するんだ。",
+          "新しいパックを買ったからTCGのデッキを組み直してみよう。"
+        ],
+        "negativeExamples": [
+          "駅前のカードショップの営業時間を確認した。",
+          "ポイントカードの残高をレジで確かめてもらった。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ボードゲーム",
+        "explanation": "専用の盤上で駒や石を動かして勝敗を競う遊びの総称。",
+        "aliases": [
+          "ボドゲ"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ぼーどげーむ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "relaxation",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0",
+            "supports": "盤上で駒や石を操作して局面を操るゲームの総称で、略称として「ボドゲ」とも呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "今度の連休にみんなで集まってボードゲームをやろうよ。",
+          "最近近所にできたボドゲカフェがすごく居心地がいいんだ。"
+        ],
+        "negativeExamples": [
+          "冬休みに雪山へスノーボードをしに行く予定だ。",
+          "冷蔵庫のドアにメモ用のホワイトボードを貼った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "プラモデル",
+        "explanation": "プラスチック製の部品を組み立てて作る模型のこと。",
+        "aliases": [
+          "プラモ"
+        ],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ぷらもでる",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%A2%E3%83%87%E3%83%AB"
+          ]
+        },
+        "conversationTags": [
+          "ideas",
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%97%E3%83%A9%E3%83%A2%E3%83%87%E3%83%AB",
+            "supports": "成形されたプラスチック製部品と説明書などがセットになった組み立て式模型で、プラモとも呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "雨の日に部屋でじっくりプラモデルを組み立てるのが好きだ。",
+          "このプラモは接着剤がいらないから初心者でも作りやすいよ。"
+        ],
+        "negativeExamples": [
+          "住宅展示場で新しいモデルルームを見学した。",
+          "資源ごみの日にプラスチック容器を出してきた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ガンプラ",
+        "explanation": "アニメ『機動戦士ガンダム』に登場する機体の模型。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "がんぷら",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%97%E3%83%A9"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "ideas"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%AC%E3%83%B3%E3%83%97%E3%83%A9",
+            "supports": "『機動戦士ガンダム』およびガンダムシリーズに登場するモビルスーツや艦船などのプラモデルの総称であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "棚に飾るために週末に新しいガンプラを塗装したよ。",
+          "子どもと一緒に初めてのガンプラを作ってみようと思う。"
+        ],
+        "negativeExamples": [
+          "日曜大工でベランダにプランターを並べた。",
+          "新しいパソコンのプランを比較して契約した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、音の一部が重なる無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ソロキャンプ",
+        "explanation": "他の人と同行せず、ひとりで行うキャンプのこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard",
+            "trending"
+          ],
+          "era": "reiwa",
+          "reading": "そろきゃんぷ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AD%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%AD%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97",
+            "supports": "一人で行うキャンプを指し、2018年から2020年頃に一般のレジャーとして普及・流行したことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "自分のペースでのんびりできるからソロキャンプにハマっている。",
+          "ソロキャンプ用に軽量でコンパクトなテントを買ったんだ。"
+        ],
+        "negativeExamples": [
+          "週末は家族みんなでオートキャンプ場へ行く予定だ。",
+          "吹奏楽部の定期演奏会でソロパートを担当した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "グランピング",
+        "explanation": "自然の中でホテル並みの設備や食事を楽しむキャンプ。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ぐらんぴんぐ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%94%E3%83%B3%E3%82%B0"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%94%E3%83%B3%E3%82%B0",
+            "supports": "グラマラスとキャンピングを掛け合わせた造語で、ホテル並みのサービスを野外で楽しむキャンプを指すことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "道具を持っていないから、最初はグランピングから試してみよう。",
+          "湖の見えるグランピング施設でバーベキューを楽しんだ。"
+        ],
+        "negativeExamples": [
+          "運動不足解消のために毎朝ジョギングを続けている。",
+          "駅前のホテルに1泊して観光地を巡った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "バードウォッチング",
+        "explanation": "野鳥の声や姿を自然の中で観察して記録する趣味。",
+        "aliases": [
+          "野鳥観察"
+        ],
+        "metadata": {
+          "category": "nature",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ばーどうぉっちんぐ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A9%E3%83%83%E3%83%81%E3%83%B3%E3%82%B0",
+            "supports": "野鳥を観察する趣味であり、野鳥観察やバードウォッチングと呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "双眼鏡を持って干潟へバードウォッチングに出かけた。",
+          "朝の公園で野鳥観察をするのが週末の日課になったよ。"
+        ],
+        "negativeExamples": [
+          "新しいスマートウォッチの使い方を調べている。",
+          "動物園のバードケージでインコを見た。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "図鑑",
+        "explanation": "生物や鉱物などの正確な図と解説を並べた書籍のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ずかん",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E5%9B%B3%E9%91%91"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E5%9B%B3%E9%91%91",
+            "supports": "生物・鉱物などの自然物や乗り物などの正確な図（絵画・写真）と解説文を対にして並べた書籍であることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "散歩で見つけた草花の名前を家に帰ってから図鑑で調べた。",
+          "野外に持ち出せるポケットサイズの野鳥図鑑を買ったよ。"
+        ],
+        "negativeExamples": [
+          "図書館の館内案内図を見ながら書架を探した。",
+          "歴史の年表と地図が載った資料集を開いた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分漢字を含む無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "御朱印",
+        "explanation": "神社や寺院で参拝の証として授与される印影や墨書。",
+        "aliases": [
+          "朱印"
+        ],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ごしゅいん",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%9C%B1%E5%8D%B0"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E5%BE%A1%E6%9C%B1%E5%8D%B0",
+            "supports": "日本の神社や寺院で参拝者向けに押印される印章や印影、墨書を指し、敬称として御朱印と呼ばれることを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "旅行の記念に神社を巡って御朱印を集めているんだ。",
+          "参拝の前に専用の御朱印帳をカバンに入れたか確認した。"
+        ],
+        "negativeExamples": [
+          "戦国時代の朱印船貿易について歴史の本で読んだ。",
+          "契約書の所定の位置に実印を押して提出した。"
+        ],
+        "notes": "否定例の1つ目は別名を含む歴史用語「朱印船」、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "推し活",
+        "explanation": "応援したい対象に時間や費用を注いで楽しむ活動。",
+        "aliases": [],
+        "metadata": {
+          "category": "culture",
+          "tags": [
+            "newWord",
+            "trending",
+            "slang"
+          ],
+          "era": "reiwa",
+          "reading": "おしかつ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E6%8E%A8%E3%81%97"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E6%8E%A8%E3%81%97",
+            "supports": "推しを応援する行為・活動全般を指し、2021年新語・流行語大賞ノミネートおよび令和4年版消費者白書に記載されたことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "ライブ遠征やグッズ集めなど、休日の推し活が毎日の励みになる。",
+          "友達とカフェで推し活の思い出を語り合った。"
+        ],
+        "negativeExamples": [
+          "来月から始まる就職活動に向けて履歴書を準備した。",
+          "駅前の商業施設で新しい生活用品を買い揃えた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、類似構成語を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ロウリュ",
+        "explanation": "熱したサウナ石に水をかけて蒸気を発生させること。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "ろうりゅ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%83%8A"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%83%8A",
+            "supports": "熱せられたサウナストーンに水をかけて蒸気を出し湿度を上げる行為、またはその蒸気そのものを指すことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "この施設は自分のタイミングでロウリュができるから気に入っている。",
+          "アロマ水を使ったロウリュでサウナ室がいい香りになった。"
+        ],
+        "negativeExamples": [
+          "川の河口付近で水鳥が休んでいるのを見かけた。",
+          "明日の会議で使うプロジェクターの動作を確認した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ととのう",
+        "explanation": "サウナと水風呂、外気浴の後に得る深い爽快感のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "slang",
+            "trending"
+          ],
+          "era": "reiwa",
+          "reading": "ととのう",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%83%8A"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%A6%E3%83%8A",
+            "supports": "サウナ・水風呂・外気浴の後に得られる多幸感やリフレッシュした気分を指し、2021年新語・流行語大賞にノミネートされたことを確認。",
+            "checkedAt": "2026-12-04"
+          }
+        ],
+        "positiveExamples": [
+          "外気浴で風に当たっていたら、すごく気持ちよくととのうことができた。",
+          "仕事終わりにサウナへ行ってととのうのが最高のリフレッシュだ。"
+        ],
+        "negativeExamples": [
+          "旅行の準備がようやくすべてととのうところだ。",
+          "部屋の中を片付けてすっきりした気分になった。"
+        ],
+        "notes": "ひらがな表記では一般動詞「整う」と混同し得るため、一般動詞としての用法を否定例1つ目に配置し、2つ目を無関係な会話文とした。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "ガチャ",
+      "reason": "カプセルトイの略称とデジタルゲームのランダム排出型課金アイテムという複数の意味に分かれるうえ、単独記事を直接ブラウズして確認していないため保留。"
+    },
+    {
+      "term": "インディーゲーム",
+      "reason": "ジャンル一覧ページでの記載はあるが、単独の解説ページを直接ブラウズして定義を確認していないため保留。"
+    }
+  ]
+}

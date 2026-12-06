@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-news-003",
+  "producer": "Claude",
+  "scope": "ニュースによく出ることば／特別警報・津波警報",
+  "candidates": [
+    {
+      "entry": {
+        "term": "特別警報",
+        "explanation": "警報の基準をはるかに超える現象が予想されるときの情報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["standard", "technical"],
+          "era": "unspecified",
+          "reading": "とくべつけいほう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/tokubetsu-keiho"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/tokubetsu-keiho",
+            "supports": "気象庁の解説ページ。警報の発表基準をはるかに超える大雨や大津波等が予想され、重大な災害のおそれが著しく高まっている場合に発表し、最大級の警戒を呼びかける情報と説明。平成25年8月30日から運用。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["特別警報が出たので直ちに身を守ろう。", "特別警報が発表される前に避難を始めた。"],
+        "negativeExamples": ["特別な警報音が鳴ったので驚いた。", "大雨警報は特別警報より低い段階だ。"],
+        "notes": "「大雨特別警報」など複合語は別項目の可能性があるが、今回は単独語のみ提出。"
+      }
+    },
+    {
+      "entry": {
+        "term": "大津波警報",
+        "explanation": "予想される津波が高いところで3mを超えるときの警報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "おおつなみけいほう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+            "supports": "気象庁の解説ページ。予想される津波の最大波の高さが高いところで3mを超える場合に発表し、特別警報に位置づけられていると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["大津波警報が出たら高台へ逃げる。", "大津波警報は特別警報にあたる。"],
+        "negativeExamples": ["津波注意報は小さな津波への情報だ。", "大きな波の警報を聞いた気がする。"],
+        "notes": "「津波警報」が「大津波警報」に含まれるため、長い語を優先して照合する必要がある。"
+      }
+    },
+    {
+      "entry": {
+        "term": "津波警報",
+        "explanation": "津波が1mを超え3m以下と予想されるときの警報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "つなみけいほう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+            "supports": "気象庁の解説ページ。予想される津波の最大波の高さが高いところで1mを超え3m以下の場合に発表する警報と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["津波警報が出たので海岸から離れた。", "津波警報が解除されるまで避難を続けた。"],
+        "negativeExamples": ["大津波警報は3mを超える津波の警報だ。", "津波注意報が出ている海岸だった。"],
+        "notes": "「大津波警報」を含む文では、長い語を優先して「大津波警報」側にだけ反応させる前提。"
+      }
+    },
+    {
+      "entry": {
+        "term": "津波注意報",
+        "explanation": "津波が0.2m以上1m以下と予想されるときの注意報。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "つなみちゅういほう",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html"]
+        },
+        "conversationTags": ["expertise", "planning"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+            "supports": "気象庁の解説ページ。予想される津波の最大波の高さが高いところで0.2m以上1m以下で、津波による災害のおそれがある場合に発表する注意報と記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["津波注意報が出たので海から上がった。", "津波注意報でも海に近づかないでください。"],
+        "negativeExamples": ["津波警報は1mを超える津波の警報だ。", "台風の注意報を確認した。"],
+        "notes": "出典では「災害のおそれがある場合」との条件付き。説明文の字数制限により省略している。"
+      }
+    },
+    {
+      "entry": {
+        "term": "津波予報区",
+        "explanation": "津波の警報などを発表する単位として全国を分けた区域。",
+        "aliases": [],
+        "metadata": {
+          "category": "nature",
+          "tags": ["technical"],
+          "era": "unspecified",
+          "reading": "つなみよほうく",
+          "sources": ["https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html"]
+        },
+        "conversationTags": ["expertise"],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html",
+            "supports": "気象庁の解説ページ。全国を66区域に分けた津波予報区に対して、津波警報・注意報、津波情報、津波予報を発表すると記載。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": ["津波予報区ごとに到達予想時刻が示される。", "自分の地域の津波予報区を調べておいた。"],
+        "negativeExamples": ["予報区が違うので天気予報も別だ。", "津波の高さを確認した。"],
+        "notes": "会話での使用頻度は低めの専門語。採否はレビューで判断してほしい。"
+      }
+    }
+  ],
+  "unverified": [
+    {"term": "大雨特別警報", "reason": "特別警報のページで、大雨の場合は警戒レベル5に相当すると確認したが、大雨特別警報そのものの定義は未確認。"},
+    {"term": "緊急地震速報", "reason": "特別警報の発表基準に位置づけられる旨の抜粋のみで、定義を確認できていない。"},
+    {"term": "キキクル", "reason": "特別警報ページで名称は確認したが、説明のページは未開封。"},
+    {"term": "土砂災害警戒情報", "reason": "避難情報の資料で名称のみ確認。定義は未確認。"},
+    {"term": "完全失業率", "reason": "統計局資料の抜粋では数値のみで、定義の本文を確認できていない。"},
+    {"term": "有効求人倍率", "reason": "同様に数値の記載のみで、定義の本文を確認できていない。"},
+    {"term": "最低賃金", "reason": "厚生労働省の資料を未開封。"},
+    {"term": "政策金利", "reason": "民間記事の抜粋のみで、日本銀行の資料を未開封。"},
+    {"term": "酷暑日", "reason": "気象庁のアンケート発表は確認したが、正式な決定の一次資料を未開封。"}
+  ]
+}

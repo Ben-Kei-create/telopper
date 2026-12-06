@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "batchId": "chatgpt-daily-001",
+  "producer": "ChatGPT",
+  "scope": "日常会話・暮らし",
+  "provenance": "ユーザーの会話本文に直接貼られた4候補のentryを転記。原文ファイルではない。",
+  "candidates": [
+    {
+      "entry": {
+        "term": "手持ち無沙汰",
+        "explanation": "することがなく、時間を持て余して退屈な状態。",
+        "aliases": [
+          "手持無沙汰"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "てもちぶさた",
+          "sources": [
+            "https://kotobank.jp/word/手持ち無沙汰-2065395"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "notes": "ユーザーが会話本文へ直接貼った候補。出典の確認は後回し。"
+      }
+    },
+    {
+      "entry": {
+        "term": "水入らず",
+        "explanation": "親しい身内だけで集まり、ほかの人を交えないこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "みずいらず",
+          "sources": [
+            "https://kotobank.jp/word/水入らず-637783"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "notes": "ユーザーが会話本文へ直接貼った候補。出典の確認は後回し。"
+      }
+    },
+    {
+      "entry": {
+        "term": "肩の荷が下りる",
+        "explanation": "責任や負担から解放されて、気持ちが楽になること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "かたのにがおりる",
+          "sources": [
+            "https://kotobank.jp/word/肩の荷が下りる-463205"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "notes": "ユーザーが会話本文へ直接貼った候補。出典の確認は後回し。"
+      }
+    },
+    {
+      "entry": {
+        "term": "行き当たりばったり",
+        "explanation": "前もって計画せず、その場の成り行きに任せること。",
+        "aliases": [
+          "いきあたりばったり"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ゆきあたりばったり",
+          "sources": [
+            "https://kotobank.jp/word/行き当たりばったり-3207151"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "humor"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "notes": "ユーザーが会話本文へ直接貼った候補。出典の確認は後回し。"
+      }
+    }
+  ],
+  "unverified": []
+}

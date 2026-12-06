@@ -1,0 +1,1091 @@
+{
+  "schemaVersion": 1,
+  "batchId": "gemini-everyday-lifestyle-001",
+  "producer": "Gemini",
+  "scope": "日常会話・暮らし",
+  "candidates": [
+    {
+      "entry": {
+        "term": "雑談",
+        "explanation": "特定の目的を定めず、気楽に交わす会話のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ざつだん",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%AB%87"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%AB%87",
+            "supports": "特にテーマを定めないで気楽に会話することである旨を確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "会議の前に少し雑談してから本題に入ろう。",
+          "休憩時間に同僚と雑談して気分転換した。"
+        ],
+        "negativeExamples": [
+          "雑談誌の特集記事を読み終えた。",
+          "駅前のスーパーで牛乳を買ってきた。"
+        ],
+        "notes": "否定例の1つ目は見出し語を含む別語、2つ目は無関係な日常会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "井戸端会議",
+        "explanation": "近所の人たちが集まって交わす世間話のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いどばたかいぎ",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E7%AB%AF%E4%BC%9A%E8%AD%B0"
+          ]
+        },
+        "conversationTags": [
+          "empathy",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E7%AB%AF%E4%BC%9A%E8%AD%B0",
+            "supports": "長屋の共同井戸に集まった世間話に由来し、主婦同士などの世間話を指すことを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "ゴミ出しのあとに近所で井戸端会議が始まった。",
+          "夕方の公園で保護者たちが井戸端会議をしている。"
+        ],
+        "negativeExamples": [
+          "来週の定例会議の資料を準備しよう。",
+          "古い井戸を埋めて庭を広げた。"
+        ],
+        "notes": "見出し語全体を含む別の長い語が乏しいため、構成語を含む無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "とりあえずビール",
+        "explanation": "宴会の最初の一杯としてビールを頼む慣用句。",
+        "aliases": [
+          "とりビー"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "とりあえずびーる",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%82%8A%E3%81%82%E3%81%88%E3%81%9A%E3%83%93%E3%83%BC%E3%83%AB"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%81%A8%E3%82%8A%E3%81%82%E3%81%88%E3%81%9A%E3%83%93%E3%83%BC%E3%83%AB",
+            "supports": "日本の宴会で最初の一杯を注文する際の慣用句であり、略称が「とりビー」であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "席に着いたらとりあえずビールで乾杯しようか。",
+          "幹事が「とりビーでいい人」と声をかけた。"
+        ],
+        "negativeExamples": [
+          "とりあえずビール工場の見学予約だけ確認した。",
+          "今日はお茶を飲みながらゆっくり話そう。"
+        ],
+        "notes": "否定例の1つ目は見出し語を含む別の文脈、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "コストパフォーマンス",
+        "explanation": "支払った費用に対して得られる効果の度合い。",
+        "aliases": [
+          "コスパ"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こすとぱふぉーまんす",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%83%88%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%B9%E3%83%88%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9",
+            "supports": "費用と効果を対比させた度合いを指す和製英語で、コスパと略されることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "この定食は量が多くてコスパが高いね。",
+          "コストパフォーマンスを比べて家電を選んだ。"
+        ],
+        "negativeExamples": [
+          "ライブのパフォーマンスが素晴らしかった。",
+          "今月の電気代をノートに記録した。"
+        ],
+        "notes": "否定例は一部語を含む別の会話文と無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "タイムパフォーマンス",
+        "explanation": "かけた時間に対して得られる効果や満足度の度合い。",
+        "aliases": [
+          "タイパ"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "newWord",
+            "trending"
+          ],
+          "era": "reiwa",
+          "reading": "たいむぱふぉーまんす",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9",
+            "supports": "かけた時間に対する効果・満足度を指し、タイパと略され2022年今年の新語大賞に選ばれたことを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "動画の倍速視聴はタイパを重視する人に多い。",
+          "家事のタイムパフォーマンスを上げる工夫をしている。"
+        ],
+        "negativeExamples": [
+          "マラソン大会のタイムテーブルを確認した。",
+          "明日の朝は7時に家を出る予定だ。"
+        ],
+        "notes": "「タイム」を含む別語と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "本末転倒",
+        "explanation": "大切なことと重要でないことを取り違えること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ほんまつてんとう",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E6%9C%AC%E6%9C%AB%E8%BB%A2%E5%80%92"
+          ]
+        },
+        "conversationTags": [
+          "analysis",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E6%9C%AB%E8%BB%A2%E5%80%92",
+            "supports": "重要なことと重要でないことを取り違えている状態を指すことを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "節約のために遠くの店へ車で行くのは本末転倒だ。",
+          "体調を崩してまで働くのは本末転倒だと思う。"
+        ],
+        "negativeExamples": [
+          "道で転倒しないように靴ひもを結び直した。",
+          "本棚の整理がようやく終わった。"
+        ],
+        "notes": "見出し語全体を含む別の長い語がないため、部分語を含む文と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "以心伝心",
+        "explanation": "言葉を使わずに心から心へ思いが伝わること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "いしんでんしん",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E4%BB%A5%E5%BF%83%E4%BC%9D%E5%BF%83"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E4%BB%A5%E5%BF%83%E4%BC%9D%E5%BF%83",
+            "supports": "禅宗用語に由来し、言葉を介さずに相手に伝えられる意味でも使われることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "長く一緒にいると以心伝心で考えがわかることがある。",
+          "何も言わなくてもお茶が出てきて以心伝心だと思った。"
+        ],
+        "negativeExamples": [
+          "新しい伝言板の使い方を説明してもらった。",
+          "明日の天気予報は晴れだった。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "ら抜き言葉",
+        "explanation": "「食べられる」などを「食べれる」と略す表現。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "らぬきことば",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E3%82%89%E6%8A%9C%E3%81%8D%E8%A8%80%E8%91%89"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E3%82%89%E6%8A%9C%E3%81%8D%E8%A8%80%E8%91%89",
+            "supports": "可能表現の「られる」から「ら」が脱落し「見れる」「食べれる」などになる表現であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "会話ではつい、ら抜き言葉を使ってしまうことがある。",
+          "原稿を書くときはら抜き言葉に気をつけている。"
+        ],
+        "negativeExamples": [
+          "さ入れ言葉についてニュースで取り上げていた。",
+          "庭の雑草を抜く作業を週末にやろう。"
+        ],
+        "notes": "類似の言語用語と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "口語",
+        "explanation": "日常の会話で用いられる話し言葉のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "こうご",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%AA%9E"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E5%8F%A3%E8%AA%9E",
+            "supports": "普通の日常的な生活の中での会話で用いられる言葉遣いであることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "この文章は口語に近い表現で書かれていて読みやすい。",
+          "口語では語尾が短くなることが多い。"
+        ],
+        "negativeExamples": [
+          "古典の口語訳をノートに書き写した。",
+          "玄関の鍵を閉めたか確認しよう。"
+        ],
+        "notes": "否定例の1つ目は見出し語を含む複合語「口語訳」、2つ目は無関係な文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "テンパる",
+        "explanation": "余裕がなくなり、焦ったり慌てたりすること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "slang"
+          ],
+          "era": "unspecified",
+          "reading": "てんぱる",
+          "sources": [
+            "https://manabest.jp/blog/29235/"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://manabest.jp/blog/29235/",
+            "supports": "麻雀用語に由来し、現在は「焦る」「パニックになる」といった意味で使われることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "締め切りが重なって朝からテンパっている。",
+          "人前に出ると緊張してテンパるタイプなんだ。"
+        ],
+        "negativeExamples": [
+          "テンパりやすい性格を直したいわけではない。",
+          "電車の時刻表をスマホで調べた。"
+        ],
+        "notes": "活用形を含む文と無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "阿吽の呼吸",
+        "explanation": "二人以上が言葉を交わさず息を合わせること。",
+        "aliases": [],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "あうんのこきゅう",
+          "sources": [
+            "https://manabest.jp/blog/29235/"
+          ]
+        },
+        "conversationTags": [
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://manabest.jp/blog/29235/",
+            "supports": "サンスクリット語に由来し、二人以上が息を合わせて行動することを指すのを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "あの二人は長年組んでいるから阿吽の呼吸で動ける。",
+          "引っ越しの荷運びを阿吽の呼吸で済ませた。"
+        ],
+        "negativeExamples": [
+          "深呼吸をして気持ちを落ち着かせた。",
+          "神社の入り口で狛犬の写真を撮った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "駄弁る",
+        "explanation": "くだらないおしゃべりや雑談をすること。",
+        "aliases": [
+          "ダベる"
+        ],
+        "metadata": {
+          "category": "everyday",
+          "tags": [
+            "slang"
+          ],
+          "era": "unspecified",
+          "reading": "だべる",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%AB%87"
+          ]
+        },
+        "conversationTags": [
+          "relaxation",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%AB%87",
+            "supports": "無駄なおしゃべりを意味する「駄弁」を動詞化した表現であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "放課後にファミレスで友達とダベるのが楽しい。",
+          "休日に喫茶店で何時間も駄弁ってしまった。"
+        ],
+        "negativeExamples": [
+          "弁当の中身を温め直して食べた。",
+          "図書館で静かに本を読んだ。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "消費期限",
+        "explanation": "未開封で保存したとき安全に食べられる期限。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょうひきげん",
+          "sources": [
+            "https://www.maff.go.jp/j/syokuiku/kodomo_navi/featured/abc2.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/featured/abc2.html",
+            "supports": "未開封かつ指定の保存方法を守った場合に安全に食べられる期限であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "このお弁当は消費期限が今日までだから早めに食べよう。",
+          "傷みやすい総菜は消費期限を確認して買っている。"
+        ],
+        "negativeExamples": [
+          "クレジットカードの有効期限が来月で切れる。",
+          "冷蔵庫の野菜室を掃除した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、類似表現と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "賞味期限",
+        "explanation": "未開封で保存したときおいしく食べられる期限。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "しょうみきげん",
+          "sources": [
+            "https://www.maff.go.jp/j/syokuiku/kodomo_navi/featured/abc2.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/featured/abc2.html",
+            "supports": "未開封かつ指定の保存方法を守った場合においしく食べられる期限であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "缶詰の賞味期限がまだ半年以上残っていた。",
+          "賞味期限が近い食品から順番に使っていこう。"
+        ],
+        "negativeExamples": [
+          "図書館の返却期限は今週の金曜日だ。",
+          "新しいフライパンをネットで買った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、類似表現と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "クーリング・オフ",
+        "explanation": "契約後でも一定期間なら無条件で解約できる制度。",
+        "aliases": [
+          "クーリングオフ"
+        ],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard",
+            "technical"
+          ],
+          "era": "unspecified",
+          "reading": "くーりんぐおふ",
+          "sources": [
+            "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "planning"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.kokusen.go.jp/soudan_now/data/coolingoff.html",
+            "supports": "契約の申し込みや締結後、一定期間であれば無条件で撤回・解除できる制度であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "訪問販売で契約したけれどクーリング・オフの手続きをした。",
+          "クーリングオフは電子メールでも通知できるそうだ。"
+        ],
+        "negativeExamples": [
+          "運動のあとにクールダウンのストレッチをした。",
+          "郵便局から書留で書類を送った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、似たカタカナ語と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "地産地消",
+        "explanation": "地域で生産された農産物などをその地域で使うこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ちさんちしょう",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%94%A3%E5%9C%B0%E6%B6%88"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E5%9C%B0%E7%94%A3%E5%9C%B0%E6%B6%88",
+            "supports": "地域生産・地域消費の略で、地域で生産された農産物や水産物などをその地域で消費することを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "直売所で地産地消の新鮮な野菜を買ってきた。",
+          "学校給食でも地産地消の取り組みが進んでいる。"
+        ],
+        "negativeExamples": [
+          "地域の特産品をネット通販で取り寄せた。",
+          "今夜は鍋料理にしようか。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "断捨離",
+        "explanation": "不要な物を減らし、物への執着から離れる考え方。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard",
+            "trending"
+          ],
+          "era": "heisei",
+          "reading": "だんしゃり",
+          "sources": [
+            "https://ja.wikipedia.org/wiki/%E6%96%AD%E6%8D%A8%E9%9B%A2"
+          ]
+        },
+        "conversationTags": [
+          "planning",
+          "relaxation"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://ja.wikipedia.org/wiki/%E6%96%AD%E6%8D%A8%E9%9B%A2",
+            "supports": "不要な物を断ち捨てて物への執着から離れる思想で、2009年の著書ヒットと2010年流行語大賞ノミネートを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "週末にクローゼットの服を断捨離してすっきりした。",
+          "引っ越しをきっかけに本や食器の断捨離を始めた。"
+        ],
+        "negativeExamples": [
+          "断捨離アンという呼び方もあるらしい。",
+          "粗大ごみの収集日をカレンダーにメモした。"
+        ],
+        "notes": "否定例の1つ目は見出し語を含む派生語、2つ目は無関係な会話文。"
+      }
+    },
+    {
+      "entry": {
+        "term": "夏日",
+        "explanation": "一日の最高気温が25度以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "なつび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": [],
+        "excludedPrefixes": [
+          "真"
+        ]
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の定義で日最高気温が25度以上の日であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "まだ5月なのに今日は夏日になるらしいよ。",
+          "夏日が増えたから半袖のシャツを出した。"
+        ],
+        "negativeExamples": [
+          "明日は気温が上がって真夏日になる見込みだ。",
+          "週末は家族で水族館に行く予定だ。"
+        ],
+        "notes": "直前に「真」が付く「真夏日」は別項目のためexcludedPrefixesで除外。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真夏日",
+        "explanation": "一日の最高気温が30度以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "まなつび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の定義で日最高気温が30度以上の日であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今週は3日連続で真夏日になって外が暑い。",
+          "真夏日の外出はこまめに水分を取ろう。"
+        ],
+        "negativeExamples": [
+          "明日は真冬日のような寒さになるそうだ。",
+          "エアコンのフィルターを掃除した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、対義語を含む文と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "猛暑日",
+        "explanation": "一日の最高気温が35度以上になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "もうしょび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の定義で日最高気温が35度以上の日であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "今年の8月は猛暑日が何日も続いて大変だった。",
+          "猛暑日の予報が出たから日傘を持っていこう。"
+        ],
+        "negativeExamples": [
+          "厳しい残暑が9月に入っても続いている。",
+          "洗濯物をベランダに干してきた。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "熱帯夜",
+        "explanation": "夜間の最低気温が25度以上になる夜のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "ねったいや",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の定義で夜間の最低気温が25度以上のことであると確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "昨夜は熱帯夜で寝苦しかったから冷房をつけた。",
+          "今週はずっと熱帯夜が続く予報だよ。"
+        ],
+        "negativeExamples": [
+          "植物園の熱帯植物コーナーを見学した。",
+          "深夜のラジオ番組を聴きながら寝た。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "真冬日",
+        "explanation": "一日の最高気温が0度未満になる日のこと。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "まふゆび",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "expertise",
+          "curiosity"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の定義で日最高気温が0度未満の日であることを確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "北海道では日中も氷点下の真冬日が続いている。",
+          "明日は真冬日になりそうだから厚手のコートを出そう。"
+        ],
+        "negativeExamples": [
+          "今日は冬日だったけれど昼は暖かかった。",
+          "こたつでみかんを食べて温まった。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、類似語「冬日」と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "寒の戻り",
+        "explanation": "春先に暖かくなった後で再び寒くなる現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "かんのもどり",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "empathy"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の用語解説で3〜4月に再び寒くなることであると確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "桜が咲いたのに寒の戻りで冬みたいに冷えるね。",
+          "来週は寒の戻りがあるから冬物をまだしまえない。"
+        ],
+        "negativeExamples": [
+          "夕方までには家に戻るつもりだ。",
+          "春物のジャケットをクリーニングに出した。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、部分語を含む文と無関係な文を否定例とした。"
+      }
+    },
+    {
+      "entry": {
+        "term": "三寒四温",
+        "explanation": "冬に寒い日と暖かい日が数日おきに繰り返す現象。",
+        "aliases": [],
+        "metadata": {
+          "category": "lifestyle",
+          "tags": [
+            "standard"
+          ],
+          "era": "unspecified",
+          "reading": "さんかんしおん",
+          "sources": [
+            "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+          ]
+        },
+        "conversationTags": [
+          "curiosity",
+          "expertise"
+        ],
+        "settingTag": null,
+        "periodTag": null,
+        "excludedSuffixes": []
+      },
+      "review": {
+        "status": "needsReview",
+        "sourceChecks": [
+          {
+            "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html",
+            "supports": "気象庁の用語解説で冬期に3日間くらい寒い日が続き、次の4日間くらい暖かく、これが繰り返されることであると確認。",
+            "checkedAt": "2026-12-05"
+          }
+        ],
+        "positiveExamples": [
+          "2月に入って三寒四温の天気が続いているね。",
+          "三寒四温で気温差が大きいから体調に気をつけよう。"
+        ],
+        "negativeExamples": [
+          "お風呂の温度を40度に設定した。",
+          "今週は3日続けて雨が降った。"
+        ],
+        "notes": "見出し語全体を含む別語がないため、無関係な会話文を否定例とした。"
+      }
+    }
+  ],
+  "unverified": [
+    {
+      "term": "日常茶飯事",
+      "reason": "Wikipedia（https://ja.wikipedia.org/wiki/%E6%97%A5%E5%B8%B8%E8%8C%B6%E9%A3%AF%E4%BA%8B）を閲覧したが、ウィクショナリーへのソフトリダイレクトのみで本文の語釈が確認できなかったため保留。"
+    },
+    {
+      "term": "三日坊主",
+      "reason": "Wikipedia（https://ja.wikipedia.org/wiki/%E4%B8%89%E6%97%A5%E5%9D%8A%E4%B8%BB）を閲覧したが404でページが存在せず、本文を確認できなかったため保留。"
+    },
+    {
+      "term": "ふるさと納税",
+      "reason": "総務省ページ（https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/furusato/about/）を閲覧したが文字化けにより本文の正確な内容を確認できなかったため保留。"
+    }
+  ]
+}
