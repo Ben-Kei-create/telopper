@@ -23,16 +23,31 @@ final class VocabularyTimelineTests: XCTestCase {
         XCTAssertEqual(VocabularyTimeline.generationDistance(for: recent, birthDecade: 2010, currentYear: 2026), 1)
         XCTAssertNil(VocabularyTimeline.generationDistance(for: old, birthDecade: 0, currentYear: 2026))
         XCTAssertNil(VocabularyTimeline.generationDistance(for: old, birthDecade: 1995, currentYear: 2026))
+
+        let unknown = GlossaryTerm(term: "年未確認", explanation: "説明")
+        let entries = [unknown, old, recent].map { WordEntry(term: $0, sessions: []) }
+        for seed: UInt64 in 0..<40 {
+            let older = VocabularyTimeline.discoveryOrder(entries, birthDecade: 1960, currentYear: 2026, seed: seed)
+            let younger = VocabularyTimeline.discoveryOrder(entries, birthDecade: 2010, currentYear: 2026, seed: seed)
+            XCTAssertEqual(older.first?.id, old.id)
+            XCTAssertEqual(younger.first?.id, recent.id)
+            XCTAssertEqual(Set(younger.map(\.id)), Set(entries.map(\.id)))
+        }
     }
 
-    func testRandomPagesStayStableUntilExplicitReshuffle() {
-        let ids = (0..<500).map { "ことば\($0)" }
-        func order(_ seed: UInt64) -> [String] {
-            ids.sorted { VocabularyTimeline.randomKey(for: $0, seed: seed) < VocabularyTimeline.randomKey(for: $1, seed: seed) }
+    func testRandomOrderStaysStableWhenFilteringTheSamePresentation() {
+        let entries = (0..<500).map {
+            WordEntry(term: GlossaryTerm(term: "ことば\($0)", explanation: "説明"), sessions: [])
         }
-        XCTAssertEqual(order(7), order(7))
-        XCTAssertNotEqual(order(7), order(22))
-        XCTAssertEqual(Set(order(7)), Set(ids))
+        func order(_ entries: [WordEntry], seed: UInt64) -> [String] {
+            VocabularyTimeline.discoveryOrder(entries, birthDecade: 0, currentYear: 2026, seed: seed).map(\.id)
+        }
+        let first = order(entries, seed: 7)
+        let filtered = entries.filter { $0.id.hasSuffix("5") }
+        XCTAssertEqual(first, order(Array(entries.reversed()), seed: 7))
+        XCTAssertEqual(first.filter { $0.hasSuffix("5") }, order(filtered, seed: 7))
+        XCTAssertNotEqual(first, order(entries, seed: 22))
+        XCTAssertEqual(Set(first), Set(entries.map(\.id)))
     }
 
     func testTimelineFieldsRoundTripAndLegacyMetadataDecodes() throws {

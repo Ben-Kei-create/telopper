@@ -9,6 +9,7 @@
 | SF Symbols | https://developer.apple.com/sf-symbols/ | OS標準のsystemImageをアプリUIで使用。シンボルデータの再配布なし | SwiftUI Image/Label |
 | 配色・カード・テロップ装飾 | 本アプリ独自のSwiftUI描画 | 他番組のロゴ・レイアウト・映像は使用しない | App/Views/TVTheme.swift、StudioView.swift |
 | アイコン・語彙力スタンプ・図鑑の表紙と空状態・結果の飾り | 2026-12-06のオーナー依頼で本アプリ用に生成。[OpenAI利用規約](https://openai.com/policies/terms-of-use/) | 2026-12-06に出力の帰属条項を確認。外部素材集や既存の番組ロゴは使用していない。最高位スタンプは独自の紋章 | App/Assets.xcassets。通常・ダークのアイコンと透過素材14点 |
+| ことばの解説のタグ絵 | 2026-12-06のオーナー依頼で本アプリ用に生成。[OpenAI利用規約](https://openai.com/policies/terms-of-use/) | 2026-12-06に出力の帰属条項を確認。顕微鏡・砂時計などを独自の配色と輪郭で制作 | App/Assets.xcassets。会話の特徴8点・時代1点・場面1点の透過PNG |
 
 アプリアイコンの仕様と素材名は `visual_asset_brief.md` を参照。フォント失敗時はOSのfallbackとなるが、Macで両フォントのPostScript名と収録語の表示を最終確認する。
 

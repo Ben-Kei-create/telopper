@@ -18,17 +18,9 @@ struct HomeView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 24) {
-                    HStack(alignment: .firstTextBaseline) {
-                        Text("テロッパー")
-                            .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
-                            .rotationEffect(.degrees(-2))
-                        Spacer(minLength: 8)
-                        Text("日本語")
-                            .font(TVTheme.font(11, relativeTo: .caption).weight(.bold))
-                            .padding(.horizontal, 12).padding(.vertical, 7)
-                            .background(TVTheme.lime, in: Capsule())
-                            .overlay(Capsule().stroke(TVTheme.ink, lineWidth: 2))
-                    }
+                    Text("テロッパー")
+                        .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
+                        .rotationEffect(.degrees(-2))
                     if history.ignoredFileCount > 0 || history.errorMessage != nil {
                         Text("一部の履歴を確認できません。ランキングと図鑑は読み込めた会話から集計しています。")
                             .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
@@ -49,15 +41,10 @@ struct HomeView: View {
             }
             .background(PopBackdrop())
             .safeAreaInset(edge: .bottom, spacing: 0) {
-                VStack(spacing: 8) {
-                    Button { showingOptions = true } label: {
-                        Label("収録スタート", systemImage: "mic.fill")
-                    }
-                    .buttonStyle(PrimaryButtonStyle())
-                    Text("1回の会話は10分まで · 音声保存なし")
-                        .font(TVTheme.font(10, relativeTo: .caption2))
-                        .foregroundStyle(TVTheme.secondary)
+                Button { showingOptions = true } label: {
+                    Label("収録スタート", systemImage: "mic.fill")
                 }
+                .buttonStyle(PrimaryButtonStyle())
                 .padding(.horizontal, 22).padding(.top, 14).padding(.bottom, 10)
                 .frame(maxWidth: .infinity)
                 .background(TVTheme.background)
@@ -231,7 +218,7 @@ struct HomeView: View {
     private var ranking: some View {
         let maximum = history.wordRanking.first?.count ?? 0
         return VStack(alignment: .leading, spacing: 12) {
-            sectionHeading("よく出ることば TOP10", symbol: "chart.bar.fill")
+            sectionHeading("よく出ることば TOP10")
             TVPanel {
                 VStack(spacing: 0) {
                     ForEach(0..<history.wordRanking.count, id: \.self) { index in
@@ -248,9 +235,6 @@ struct HomeView: View {
                     }
                 }
             }
-            Text("保存した会話全体の字幕に出た登録語を、登場回数で集計しています。")
-                .font(TVTheme.font(11, relativeTo: .caption))
-                .foregroundStyle(TVTheme.secondary)
         }
     }
 
@@ -311,7 +295,7 @@ struct HomeView: View {
         let encyclopedia = history.encyclopedia
         let current = VocabularyStamp(usedCount: encyclopedia.usedCount, totalCount: encyclopedia.totalCount)
         return VStack(alignment: .leading, spacing: 12) {
-            sectionHeading("語彙力スタンプ", symbol: "seal.fill")
+            sectionHeading("語彙力スタンプ")
             NavigationLink { WordEncyclopediaView() } label: {
                 TVPanel {
                     VStack(alignment: .leading, spacing: 16) {
@@ -324,14 +308,6 @@ struct HomeView: View {
                         Text("ことば図鑑 \(encyclopedia.completionPercentage)% · \(encyclopedia.usedCount) / \(encyclopedia.totalCount)語")
                             .font(TVTheme.font(13).weight(.bold))
                         ProgressView(value: encyclopedia.completionFraction).tint(TVTheme.pink)
-                        if let goal = [3, 10, 30, 50].first(where: { $0 > encyclopedia.usedCount }) {
-                            Text("\(goal)語コレクションまで、あと\(goal - encyclopedia.usedCount)語")
-                                .font(TVTheme.font(13).weight(.bold))
-                        }
-                        if let next = current.next {
-                            Text(current == .starting ? "次は「\(next.title)」 · まずは1語" : "次は「\(next.title)」 · 図鑑\(next.rawValue)%から")
-                                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                        }
                         Label("ことば図鑑を見る", systemImage: "arrow.up.right")
                             .font(TVTheme.font(13).weight(.bold))
                     }
@@ -343,8 +319,8 @@ struct HomeView: View {
         }
     }
 
-    private func sectionHeading(_ title: String, symbol: String) -> some View {
-        Label(title, systemImage: symbol)
+    private func sectionHeading(_ title: String) -> some View {
+        Text(title)
             .font(TVTheme.displayFont(17, relativeTo: .headline))
     }
 
@@ -362,7 +338,10 @@ struct HomeView: View {
         case .wordContext: WordUsageContextView(term: GlossaryCatalog.defaultTerms[0], session: PreviewFixtures.sessions[0])
         case .historyManager: HistoryView()
         case .encyclopedia: WordEncyclopediaView()
-        case .wordDetail: WordDetailView(term: GlossaryCatalog.defaultTerms[0])
+        case .wordDetail:
+            if let term = GlossaryCatalog.defaultTerms.first(where: { $0.id == "VHS" }) {
+                WordDetailView(term: term)
+            }
         case .sessionWords: WordEncyclopediaView(session: PreviewFixtures.sessions[0])
         case .sessionDetail: SessionDetailView(session: PreviewFixtures.sessions[0])
         case .suggestion: WordSuggestionView()

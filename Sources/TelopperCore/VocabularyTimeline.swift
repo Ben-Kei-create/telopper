@@ -1,18 +1,5 @@
 import Foundation
 
-public enum WordBrowseMode: String, CaseIterable, Identifiable, Sendable {
-    case generation, unused, random, kana
-    public var id: String { rawValue }
-    public var title: String {
-        switch self {
-        case .generation: return "世代のことば"
-        case .unused: return "未使用"
-        case .random: return "ランダム"
-        case .kana: return "五十音順"
-        }
-    }
-}
-
 public enum VocabularyTimeline {
     /// Unknown years stay unknown; never infer an exact trend year from Showa/Heisei/Reiwa.
     public static func trendYears(in term: GlossaryTerm) -> [Int] {
@@ -24,9 +11,22 @@ public enum VocabularyTimeline {
         let years = (term.metadata?.associatedYears ?? []) + trendYears(in: term)
         return years.filter { (1800...currentYear).contains($0) }.map { abs($0 - youthYear) }.min()
     }
-    /// Stable across pagination and history refreshes; only the explicit shuffle changes it.
+    /// Shuffle both groups, with words from within a decade of the listener's youth first.
+    public static func discoveryOrder(_ entries: [WordEntry], birthDecade: Int, currentYear: Int, seed: UInt64) -> [WordEntry] {
+        let ranked = entries.map { entry in
+            let distance = generationDistance(for: entry.term, birthDecade: birthDecade, currentYear: currentYear)
+            let group = (distance ?? Int.max) <= 10 ? 0 : 1
+            return (entry: entry, key: (group, randomKey(for: entry.id, seed: seed), entry.id))
+        }
+        return ranked.sorted { $0.key < $1.key }.map(\.entry)
+    }
+
+    /// A fixed seed holds the order steady while filtering and paging in the same presentation.
     public static func randomKey(for id: String, seed: UInt64) -> UInt64 {
-        id.utf8.reduce(14_695_981_039_346_656_037 ^ seed) { ($0 ^ UInt64($1)) &* 1_099_511_628_211 }
+        var hasher = Hasher()
+        hasher.combine(seed)
+        hasher.combine(id)
+        return UInt64(truncatingIfNeeded: hasher.finalize())
     }
 }
 

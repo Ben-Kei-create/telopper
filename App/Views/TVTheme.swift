@@ -47,6 +47,10 @@ struct TVIllustration: View {
     }
 }
 
+extension ConversationAxis {
+    var illustrationName: String { "word_trait_\(rawValue)" }
+}
+
 extension VocabularyStamp {
     var illustrationName: String {
         switch self {
