@@ -78,4 +78,17 @@ final class GlossaryTests: XCTestCase {
             XCTAssertTrue((15...30).contains(term.explanation.count), "Wrong length: \(term.term)")
         }
     }
+
+    func testRuntimeKeepsFirstEntryAndDoesNotIndexASpellingUnderTwoTerms() {
+        let initial = GlossaryTerm(term: "暖簾", explanation: "店先に垂らす布。", aliases: ["のれん"])
+        let repeatEntry = GlossaryTerm(term: "暖簾", explanation: "店の信用。")
+        let aliasEntry = GlossaryTerm(term: "のれん", explanation: "店の信用。")
+        let newEntry = GlossaryTerm(term: "屋号", explanation: "店の呼び名。", aliases: ["のれん", "店名"])
+
+        let terms = GlossaryCatalog.preferredSpellings(in: [initial, repeatEntry, aliasEntry, newEntry])
+        XCTAssertEqual(terms.map(\.id), ["暖簾", "屋号"])
+        XCTAssertEqual(terms.last?.aliases, ["店名"])
+        let catalog = GlossaryCatalog(terms: terms)
+        XCTAssertEqual(catalog.candidates(in: "のれんを掛ける"), [initial])
+    }
 }

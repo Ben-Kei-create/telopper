@@ -1,0 +1,1233 @@
+{
+  "schemaVersion": 1,
+  "batchId": "aozora-004-more",
+  "entries": [
+    {
+      "term": "人魂",
+      "explanation": "亡くなった人の魂が、火の玉として見えるとする伝承。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひとだま",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000064/files/387_15293.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "功徳",
+      "explanation": "人のためになる仏教上の善い行いと、そこから得られる利益。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くどく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "化物",
+      "explanation": "人や動物などが、怪しい姿に変わったとされるもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばけもの",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "余所",
+      "explanation": "自分がいる場所や属する仲間とは離れた場所や人々。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よそ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html",
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "骨折り",
+      "explanation": "物事を成し遂げるため、手間や力をかけて苦労すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほねおり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+          "https://www.aozora.gr.jp/cards/000129/files/673_23255.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "往来",
+      "explanation": "道を行き来すること。また、人の行き交う道をいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おうらい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "微塵",
+      "explanation": "非常に細かなかけら。わずかな量を強調するときにも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みじん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/789_14547.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仕掛け",
+      "explanation": "物が動く仕組みや、ある反応を狙ってあらかじめ設けた工夫。",
+      "aliases": [
+        "仕掛"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しかけ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人影",
+      "explanation": "遠くや暗がりに見える人の姿。人がいた形跡も指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひとかげ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+          "https://www.aozora.gr.jp/cards/000879/files/24453_47037.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仰山",
+      "explanation": "量が目立って多いことや、振る舞いが大げさなこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょうさん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "傲然",
+      "explanation": "人を見下したような、思い上がった様子を見せるさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごうぜん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+          "https://www.aozora.gr.jp/cards/000879/files/69_14933.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三途の川",
+      "explanation": "亡くなった人があの世へ行く途中で渡るとされる川。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんずのかわ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000129/files/673_23255.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中空",
+      "explanation": "地面や空の端から離れた、宙の中ほどにあたる場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なかぞら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000879/files/61_15130.html",
+          "https://www.aozora.gr.jp/cards/000879/files/43015_17432.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "砂利",
+      "explanation": "地面や川底にある、砂より粒の大きな小石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000081/files/462_15405.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水面",
+      "explanation": "池や川などの、空気に接して見えている水の表面。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みなも",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000879/files/55_14824.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水際",
+      "explanation": "川や池などの水が、陸に触れているぎりぎりの場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずぎわ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真昼",
+      "explanation": "太陽の高い、昼のさなかの時間帯を指す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まひる",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000050/files/43466_26099.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白昼",
+      "explanation": "日の明るい真っ昼間。暗い夜ではないことを強調する語。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくちゅう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+          "https://www.aozora.gr.jp/cards/000129/files/673_23255.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薄暮",
+      "explanation": "日が落ちたあと、空にまだ明るさが残っているころ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくぼ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000879/files/43016_16836.html",
+          "https://www.aozora.gr.jp/cards/000879/files/69_14933.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "夜更け",
+      "explanation": "夜が深まり、辺りが静まった遅い時間帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よふけ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000879/files/61_15130.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宵闇",
+      "explanation": "日が沈んだあとの、夜の早い時間に広がる暗さ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よいやみ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "夜明け",
+      "explanation": "夜が終わって朝になり、空が明るくなり始めるころ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よあけ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000129/files/673_23255.html",
+          "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "影法師",
+      "explanation": "日なたや明かりで、地面や壁に映った人の影。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かげぼうし",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小春日和",
+      "explanation": "晩秋から初冬にかけての、春のように暖かな晴れの日。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こはるびより",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/56923_66719.html",
+          "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霜柱",
+      "explanation": "土の水分が地表付近で凍って、柱の形になった氷。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しもばしら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/56923_66719.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "夕立",
+      "explanation": "夏の午後から夕方に、急に降って短い間でやむ雨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうだち",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000081/files/462_15405.html",
+          "https://www.aozora.gr.jp/cards/000129/files/2078_15963.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霧雨",
+      "explanation": "霧のような小さな粒のまま、静かに落ちてくる雨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きりさめ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薄氷",
+      "explanation": "水面などに張った、踏むと割れそうな薄い氷。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うすごおり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000035/files/301_14912.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "草いきれ",
+      "explanation": "暑い時期、草が茂る場所から立ち上るむっとしたにおい。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くさいきれ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000050/files/43466_26099.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熊笹",
+      "explanation": "縁が白くなった葉が目を引く、山地などに生える笹。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くまざさ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "竹藪",
+      "explanation": "竹がたくさん生えそろって密になったところ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たけやぶ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/56923_66719.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "銀杏",
+      "explanation": "扇形の葉をつけ、秋に葉が黄色く色づく木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+          "https://www.aozora.gr.jp/cards/000148/files/799_14972.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "銀杏の木",
+        "銀杏の葉",
+        "銀杏並木",
+        "銀杏の街路樹"
+      ]
+    },
+    {
+      "term": "牡丹",
+      "explanation": "春の終わりごろに大きな花をつける、木質の低木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼたん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/56923_66719.html",
+          "https://www.aozora.gr.jp/cards/000879/files/43015_17432.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "芭蕉",
+      "explanation": "大きな葉を広げる、バナナと同じ仲間の植物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばしょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "芭蕉の葉",
+        "芭蕉の木",
+        "庭に芭蕉",
+        "芭蕉の株"
+      ]
+    },
+    {
+      "term": "白樺",
+      "explanation": "白い樹皮を持ち、冷涼な地域によく見られる木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しらかば",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000879/files/69_14933.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "野薔薇",
+      "explanation": "野山に自然に生え、小さな花を咲かせるバラの類。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のばら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "棕櫚",
+      "explanation": "手のひらのように広がる葉を持つ、ヤシの仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅろ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蒲公英",
+      "explanation": "黄色などの花を咲かせ、綿毛で種を飛ばす草。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんぽぽ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "山吹",
+      "explanation": "春に黄色い花をつける、バラの仲間の低木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やまぶき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000879/files/128_15261.html",
+          "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "夕顔",
+      "explanation": "夕方に白い花を開く、ウリ科のつる植物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうがお",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000035/files/1565_8559.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "山茶花",
+      "explanation": "晩秋から冬にかけて花をつける、ツバキの仲間の木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さざんか",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/789_14547.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "落葉",
+      "explanation": "枝や茎を離れて、地面などに落ちた葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おちば",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000879/files/24454_47036.html",
+          "https://www.aozora.gr.jp/cards/000050/files/43466_26099.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "若葉",
+      "explanation": "春などに芽から開き始めたばかりの、新しい葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わかば",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/56923_66719.html",
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "深山",
+      "explanation": "人里から遠く離れた、奥まった山や山深い土地。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みやま",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000879/files/43015_17432.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "岐路",
+      "explanation": "道が分かれる場所。判断の分かれ目にもたとえる語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きろ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000129/files/2078_15963.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "辻",
+      "explanation": "いくつかの道が交わる、人が行き交う場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つじ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html",
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "辻に立つ",
+        "辻を曲がる",
+        "辻に出る",
+        "町の辻"
+      ]
+    },
+    {
+      "term": "辻褄",
+      "explanation": "話の前後や、説明の各部分が合うかどうかの筋道。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つじつま",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+          "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "往還",
+      "explanation": "人や荷が行き来すること。また、そのために通る道。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おうかん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000035/files/270_14914.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "関所",
+      "explanation": "昔の街道などに設けられ、人や物の通行を調べた場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せきしょ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html",
+          "https://www.aozora.gr.jp/cards/000035/files/2282_15074.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "停車場",
+      "explanation": "昔の言い方で、列車などが止まって客を乗せ降ろす場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ていしゃば",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "汽車",
+      "explanation": "蒸気機関車が客車や貨車を引いて走る列車。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きしゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "車窓",
+      "explanation": "汽車や自動車などに座って、外を見るための窓。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゃそう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000035/files/270_14914.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "切符",
+      "explanation": "代金を払って列車に乗ったり会場に入ったりする券。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きっぷ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人力車",
+      "explanation": "客を乗せた二輪の車を、人が前で引いて走る乗り物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じんりきしゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000148/files/799_14972.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "車夫",
+      "explanation": "人力車を引いて、客を目的の場所まで運んだ人。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "しゃふ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "荷車",
+      "explanation": "荷物を積んで、人や動物が引いて運ぶ車。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にぐるま",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html",
+          "https://www.aozora.gr.jp/cards/000050/files/43466_26099.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "馬車",
+      "explanation": "人や荷物を載せ、馬が引いて進む車。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばしゃ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+          "https://www.aozora.gr.jp/cards/000148/files/58842_76759.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "川舟",
+      "explanation": "川で人や荷物を運ぶのに使う、比較的小さな船。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かわぶね",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+          "https://www.aozora.gr.jp/cards/000158/files/1502_24633.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

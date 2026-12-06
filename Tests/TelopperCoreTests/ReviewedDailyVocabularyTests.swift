@@ -5,20 +5,11 @@ import XCTest
 final class ReviewedDailyVocabularyTests: XCTestCase {
     private let catalog = GlossaryCatalog()
 
-    func testAcceptedBatchHasSourcesReadingsAndNoCanonicalOrAliasCollisions() {
+    func testAcceptedBatchHasSourcesAndReadings() {
         let words = GlossaryCatalog.reviewedDailyVocabulary
         XCTAssertEqual(words.count, 128)
-        XCTAssertEqual(catalog.terms.count, 861)
         XCTAssertTrue(words.allSatisfy { !($0.metadata?.reading.isEmpty ?? true) })
         XCTAssertTrue(words.allSatisfy { !($0.metadata?.sources.isEmpty ?? true) })
-        var owner: [String: String] = [:]
-        for term in catalog.terms {
-            for spelling in [term.term] + term.aliases {
-                let key = spelling.precomposedStringWithCompatibilityMapping.lowercased()
-                if let original = owner[key] { XCTAssertEqual(original, term.id, spelling) }
-                owner[key] = term.id
-            }
-        }
         XCTAssertFalse(catalog.terms.contains { $0.term == "だし" })
     }
 
@@ -104,7 +95,7 @@ final class ReviewedDailyVocabularyTests: XCTestCase {
         XCTAssertEqual(Set(results.newWords.map(\.id)), ["真夏日", "おせち"])
         XCTAssertEqual(results.afterCount, 2)
         let encyclopedia = WordEncyclopedia(sessions: [session])
-        XCTAssertEqual(encyclopedia.totalCount, 861)
+        XCTAssertEqual(encyclopedia.totalCount, catalog.terms.count)
         XCTAssertEqual(encyclopedia.usedCount, 2)
     }
 }

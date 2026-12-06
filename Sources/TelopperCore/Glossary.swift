@@ -110,8 +110,23 @@ public struct GlossaryCatalog: Sendable {
         }
     }
 
-    /// Original short descriptions, intentionally limited to non-person concepts.
-    public static let defaultTerms: [GlossaryTerm] = ([
+    /// Use the first registered meaning at runtime while keeping later raw entries for editorial review.
+    static func preferredSpellings(in terms: [GlossaryTerm]) -> [GlossaryTerm] {
+        func key(_ spelling: String) -> String {
+            spelling.precomposedStringWithCompatibilityMapping.lowercased()
+        }
+        var registered: Set<String> = []
+        var result: [GlossaryTerm] = []
+        for var term in terms {
+            guard registered.insert(key(term.term)).inserted else { continue }
+            term.aliases = term.aliases.filter { registered.insert(key($0)).inserted }
+            result.append(term)
+        }
+        return result
+    }
+
+    /// Original short descriptions, in order of registration.
+    public static let defaultTerms: [GlossaryTerm] = preferredSpellings(in: ([
         .init(term: "サウナ", conversationTags: [.curiosity, .relaxation], explanation: "高温の室内で体を温める温浴の一種。"),
         .init(term: "整う", conversationTags: [.relaxation, .empathy], explanation: "サウナなどの後に感じる心地よい状態。", aliases: ["整った", "ととのう", "ととのった"]),
         .init(term: "エモい", conversationTags: [.empathy, .humor, .relaxation], explanation: "懐かしさや感動で心が動くこと。", aliases: ["エモかった"]),
@@ -158,5 +173,5 @@ public struct GlossaryCatalog: Sendable {
         .init(term: "カフェイン", conversationTags: [.expertise, .analysis, .curiosity], explanation: "コーヒーや茶などに含まれる成分の一つ。"),
         .init(term: "発酵", conversationTags: [.expertise, .analysis, .curiosity], explanation: "微生物の働きを生かして物質を変化させること。"),
         .init(term: "うま味", conversationTags: [.expertise, .analysis, .curiosity, .relaxation], explanation: "甘味などと並ぶ、基本的な味の一つ。", aliases: ["旨味", "旨み", "うまみ"])
-    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary + retroVocabulary + reviewedDailyVocabulary + contextVocabulary + reviewedHistoryTrendAnimals + bundledVocabulary).map(categorized).map(applyingReviewedReading).map(applyingVocabularyTimeline)
+    ] + expansion + everydayVocabulary + schoolVocabulary + trendVocabulary + retroVocabulary + reviewedDailyVocabulary + contextVocabulary + reviewedHistoryTrendAnimals + bundledVocabulary).map(categorized).map(applyingReviewedReading).map(applyingVocabularyTimeline))
 }

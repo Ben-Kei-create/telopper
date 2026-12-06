@@ -5,13 +5,15 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 492)
-        XCTAssertEqual(catalog.terms.count, 861)
-        XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, 861)
+        XCTAssertEqual(words.count, 824)
+        XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
             XCTAssertFalse(term.metadata?.sources.isEmpty ?? true, term.id)
             XCTAssertTrue((15...30).contains(term.explanation.count), term.id)
+        }
+        let bundledIDs = Set(words.map(\.id))
+        for term in catalog.terms where bundledIDs.contains(term.id) {
             let example = term.requiresContext == true ? term.contextPhrases!.first! : "「\(term.term)」の話をした。"
             XCTAssertTrue(catalog.candidates(in: example).contains { $0.id == term.id }, term.id)
         }
@@ -87,5 +89,14 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertEqual(quotation, ["心にうつりゆくよしなし事"])
         XCTAssertTrue(catalog.candidates(in: "よしなしごとを、あれこれ書く。").contains { $0.id == "よしなし事" })
         XCTAssertFalse(catalog.candidates(in: "お菓子を食べよう。").contains { $0.id == "をかし" })
+    }
+
+    func testAozoraEntriesUseTheSameDictionaryAndProtectAmbiguousReadings() {
+        let catalog = GlossaryCatalog()
+        let caption = "畳の部屋に蚊帳をつるした。戸棚には更紗と硯箱があった。"
+        XCTAssertTrue(Set(catalog.candidates(in: caption).map(\.id)).isSuperset(of: ["蚊帳", "更紗", "硯箱"]))
+        XCTAssertTrue(catalog.candidates(in: "銀杏の葉が落ちた。").contains { $0.id == "銀杏" })
+        XCTAssertFalse(catalog.candidates(in: "銀杏を煎って食べよう。").contains { $0.id == "銀杏" })
+        XCTAssertFalse(catalog.candidates(in: "松尾芭蕉の句を読んだ。").contains { $0.id == "芭蕉" })
     }
 }
