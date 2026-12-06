@@ -269,6 +269,35 @@ final class RecordingControllerTests: XCTestCase {
         XCTAssertEqual(controller.session?.telops.count, 2)
     }
 
+    func testChallengePassAndRoundPauseKeepRecordingAndPreserveOnlyUsedWords() async throws {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        controller.start(style: .variety, challengeEnabled: true) { _ in true }
+        await waitForStart(controller)
+        let passed = try XCTUnwrap(controller.challenge?.current)
+        controller.passChallengeWord()
+        XCTAssertNotEqual(controller.challenge?.current?.id, passed.id)
+        XCTAssertEqual(controller.challenge?.completed.count, 0)
+        XCTAssertEqual(controller.state, .recording)
+        for _ in 0..<3 {
+            let target = try XCTUnwrap(controller.challenge?.current)
+            speech.onUpdate?(target.term, true)
+            for _ in 0..<5 { await Task.yield() }
+        }
+        XCTAssertTrue(controller.challenge?.isBetweenRounds == true)
+        XCTAssertNil(controller.challenge?.current)
+        XCTAssertEqual(controller.state, .recording)
+        controller.enterBackground()
+        XCTAssertEqual(controller.state, .recording)
+        controller.continueChallengeRound()
+        XCTAssertNotNil(controller.challenge?.current)
+        controller.stop()
+        XCTAssertEqual(controller.challengeProgress?.completed, 3)
+        XCTAssertEqual(controller.challengeProgress?.total, 15)
+        XCTAssertEqual(controller.session?.telops.count, 3)
+        XCTAssertFalse(controller.session?.telops.contains { $0.term == passed.id } ?? true)
+    }
+
     func testChallengeShowsOnlyPromptedDefinitionsAndStopsAtFifteen() async throws {
         let speech = SpeechStub()
         let controller = RecordingController(speech: speech)
@@ -278,6 +307,7 @@ final class RecordingControllerTests: XCTestCase {
         speech.onUpdate?("サウナ", false)
         XCTAssertTrue(controller.activeTelops.isEmpty)
         for _ in 0..<15 {
+            controller.continueChallengeRound()
             let target = try XCTUnwrap(controller.challenge?.current)
             speech.onUpdate?(target.term, true)
             for _ in 0..<5 { await Task.yield() }

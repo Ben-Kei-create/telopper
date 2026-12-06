@@ -4,7 +4,7 @@ import TelopperCore
 struct AboutView: View {
     @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
 
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
 
     var body: some View {
         ScrollView {

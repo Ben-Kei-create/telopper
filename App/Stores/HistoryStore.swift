@@ -8,7 +8,7 @@ struct RecordingChallengeProgress: Codable {
 
     init(_ challenge: WordChallenge) {
         completed = challenge.completed.count
-        total = challenge.targets.count
+        total = challenge.goalCount
     }
 
     var isComplete: Bool { total > 0 && completed == total }
@@ -54,7 +54,7 @@ final class HistoryStore: ObservableObject {
     static func makeForLaunch() -> HistoryStore {
         #if DEBUG
         let arguments = ProcessInfo.processInfo.arguments
-        let previewRoutes = ["-TELOPPER_RESULTS", "-TELOPPER_SCENES", "-TELOPPER_PERIOD_RECAP", "-TELOPPER_HOME_DATA", "-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
+        let previewRoutes = ["-TELOPPER_RECOVERY", "-TELOPPER_RESULTS", "-TELOPPER_SCENES", "-TELOPPER_PERIOD_RECAP", "-TELOPPER_HOME_DATA", "-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
                              "-TELOPPER_SESSION_WORDS", "-TELOPPER_SESSION_DETAIL"]
         if arguments.contains("-SCREENSHOT_MODE"), previewRoutes.contains(where: arguments.contains) {
             return HistoryStore(previewSessions: PreviewFixtures.sessions)

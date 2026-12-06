@@ -66,7 +66,8 @@ final class ConversationInsightsTests: XCTestCase {
 
     func testStampThresholdsDoNotPromoteEarlyAndClampToTheAvailableLevels() {
         let examples: [(Int, VocabularyStamp)] = [
-            (-1, .starting), (0, .starting), (1, .firstWord), (24, .firstWord),
+            (-1, .starting), (0, .starting), (1, .firstWord), (2, .firstWord), (3, .sprout), (9, .sprout),
+            (10, .collector), (24, .collector),
             (25, .explorer), (49, .explorer), (50, .storyteller), (74, .storyteller),
             (75, .author), (99, .author), (100, .ogai), (120, .ogai)
         ]

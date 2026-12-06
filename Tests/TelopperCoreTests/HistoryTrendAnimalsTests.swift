@@ -50,6 +50,7 @@ final class HistoryTrendAnimalsTests: XCTestCase {
         XCTAssertTrue(challenge.targets.allSatisfy { $0.requiresContext != true })
         var playable = challenge
         for target in challenge.targets {
+            playable.continueRound(in: "")
             playable.beginNewHypothesis()
             XCTAssertEqual(playable.recognize(in: target.term)?.id, target.id)
         }

@@ -3,37 +3,42 @@ import TelopperCore
 
 struct ConversationSummaryCard: View {
     let session: RecordingSession
-    var revealStage: Int = 4
+    @State private var showingChart = false
 
     var body: some View {
-        TVPanel {
-            VStack(alignment: .leading, spacing: 14) {
-                Label("会話のかたち", systemImage: "sparkles")
+        VStack(alignment: .leading, spacing: 18) {
+            if let summary = ConversationSummary.make(for: session) {
+                Text(summary.title)
+                    .font(TVTheme.displayFont(34, relativeTo: .largeTitle))
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("みたいな会話")
+                    .font(TVTheme.displayFont(23, relativeTo: .title2))
+                    .foregroundStyle(TVTheme.pink)
+                Text("※ " + summary.decisiveWords.map { "「\($0)」" }.joined(separator: "・"))
                     .font(TVTheme.font(14).weight(.bold))
-                if let summary = ConversationSummary.make(for: session) {
-                    ConversationProfileChart(summary: summary)
-                    if revealStage >= 2 {
-                        Text("\(summary.title)みたいな会話")
-                            .id(RecordingResultSection.title)
-                            .font(TVTheme.displayFont(25, relativeTo: .title2))
-                            .foregroundStyle(TVTheme.pink)
-                            .fixedSize(horizontal: false, vertical: true)
-                        let examples = summary.words.prefix(6).map { "「\($0)」" }.joined(separator: "・")
-                        Text(summary.words.count > 6 ? "\(examples) ほか" : examples)
-                            .font(TVTheme.font(13))
-                    }
-                } else if let scene = session.conversationScene {
-                    Text("\(scene)みたいな会話")
-                        .font(TVTheme.displayFont(25, relativeTo: .title2))
-                        .foregroundStyle(TVTheme.pink)
-                } else {
-                    Text("登録語が2種類必要です")
-                        .font(TVTheme.font(13))
-                        .foregroundStyle(TVTheme.secondary)
+                    .padding(.horizontal, 12).padding(.vertical, 10)
+                    .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 8))
+                    .accessibilityLabel("決め手のことば、" + summary.decisiveWords.joined(separator: "、"))
+                DisclosureGroup("会話のかたち", isExpanded: $showingChart) {
+                    ConversationProfileChart(summary: summary).padding(.top, 16)
+                    Text("字幕に出たことばの特徴です。話した人の能力を評価するものではありません。")
+                        .font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
                 }
+                .font(TVTheme.font(14).weight(.bold))
+                .tint(TVTheme.ink)
+                .padding(.top, 8)
+            } else if let scene = session.conversationScene {
+                Text("\(scene)みたいな会話")
+                    .font(TVTheme.displayFont(30, relativeTo: .largeTitle))
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                Text("会話の名前は、次のお楽しみ")
+                    .font(TVTheme.displayFont(25, relativeTo: .title2))
+                Text("登録語が2種類出ると、会話に名前が付きます。")
+                    .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
             }
-            .frame(maxWidth: .infinity, alignment: .leading)
         }
+        .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 

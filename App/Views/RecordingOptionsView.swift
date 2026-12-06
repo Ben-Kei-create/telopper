@@ -8,60 +8,61 @@ struct RecordingOptionsView: View {
     @AppStorage("showRemainingTime") private var showRemainingTime = true
     @AppStorage("includeKnownWords") private var includeKnownWords = true
     @AppStorage("challengeEnabled") private var challengeEnabled = false
-
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
+    @State private var showingDetails = false
 
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 22) {
-                    TVPanel {
-                        VStack(alignment: .leading, spacing: 20) {
+                VStack(alignment: .leading, spacing: 24) {
+                    if !isRecording {
+                        Text("今日は、どう話す？")
+                            .font(TVTheme.displayFont(25, relativeTo: .title))
+                        Picker("収録モード", selection: $challengeEnabled) {
+                            Text("通常").tag(false)
+                            Text("お題あり").tag(true)
+                        }
+                        .pickerStyle(.segmented)
+                        Text(challengeEnabled ? "まだ使っていないことばをお題に。まずは3語、合わないお題はパスできます。" : "いつもの会話を、そのままどうぞ。")
+                            .font(TVTheme.font(14))
+                            .fixedSize(horizontal: false, vertical: true)
+                        if let onStart {
+                            Button(action: onStart) { Label("同意画面へ", systemImage: "arrow.right") }
+                                .buttonStyle(PrimaryButtonStyle())
+                        }
+                    }
+                    DisclosureGroup(isExpanded: $showingDetails) {
+                        VStack(alignment: .leading, spacing: 18) {
                             if !isRecording {
-                                Toggle("チャレンジモード", isOn: $challengeEnabled)
-                                Text("図鑑に未登場のことばを1語ずつお題に。会話で使うと解説と次のお題が出ます。1回最大15語です。")
-                                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                                Divider()
-                                Toggle("図鑑に登場済みのことばも表示", isOn: $includeKnownWords)
+                                Toggle("登場済みのことばも表示", isOn: $includeKnownWords)
                                     .disabled(challengeEnabled)
-                                Text("会話相手が変わるときも、同じことばの解説を楽しめます。オフにすると未登場のことばだけを表示します。")
+                                Text(challengeEnabled ? "お題は未登場語から。3語ごとに区切り、最大15語です。" : "相手が変わっても同じ解説を楽しめます。オフにすると未登場語だけ。")
                                     .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                                if challengeEnabled {
-                                    Text("チャレンジ中は、未登場のことばだけが対象です。")
-                                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
-                                }
-                                Divider()
                             }
                             Toggle("残り時間を表示", isOn: $showRemainingTime)
-                            Divider()
                             Toggle("テロップが出たときに振動", isOn: $hapticsEnabled)
-                            Divider()
                             Toggle("クリア・結果発表で振動", isOn: $resultHapticsEnabled)
+                            Text("1回10分まで。効果音はありません。")
+                                .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
                         }
-                        .font(TVTheme.font(15)).tint(TVTheme.pink)
+                        .padding(.top, 16)
+                    } label: {
+                        Text("詳細設定").font(TVTheme.font(15).weight(.bold))
                     }
-                    Text("1回の会話は10分まで。時間を非表示にしても、10分で自動終了します。")
-                        .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
-                    Text("効果音はありません。設定は次回の収録にも引き継がれます。")
-                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
-                    if let onStart {
-                        Button(action: onStart) {
-                            Label("同意画面へ", systemImage: "arrow.right")
-                        }
-                        .buttonStyle(PrimaryButtonStyle())
-                    }
+                    .tint(TVTheme.ink)
+                    .font(TVTheme.font(15))
                 }
+                .tint(TVTheme.pink)
                 .padding(24)
             }
             .background(TVTheme.background)
             .foregroundStyle(TVTheme.ink)
-            .navigationTitle("収録オプション")
+            .navigationTitle(isRecording ? "収録中の設定" : "収録オプション")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .confirmationAction) {
-                    Button("閉じる") { dismiss() }
-                }
+                ToolbarItem(placement: .confirmationAction) { Button("閉じる") { dismiss() } }
             }
+            .onAppear { if isRecording { showingDetails = true } }
         }
     }
 }

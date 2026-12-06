@@ -32,21 +32,15 @@ struct HomeView: View {
                             .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
                         Button("履歴を再読み込み") { history.reload() }
                     }
-                    previousConversation
-                    NavigationLink { ConversationSceneEncyclopediaView() } label: {
-                        TVPanel {
-                            HStack {
-                                Label("会話図鑑", systemImage: "sparkles")
-                                    .font(TVTheme.displayFont(17, relativeTo: .headline))
-                                Spacer()
-                                Image(systemName: "chevron.right").accessibilityHidden(true)
-                            }
-                            .contentShape(Rectangle())
-                        }
+                    if history.sessions.isEmpty {
+                        firstConversation
+                    } else {
+                        previousConversation
+                        if !history.wordRanking.isEmpty { ranking }
                     }
-                    .buttonStyle(.plain)
-                    ranking
-                    stamp
+                    collectionLinks
+                    if !history.sessions.isEmpty { stamp }
+
                 }
                 .padding(22)
                 .frame(maxWidth: 680)
@@ -130,7 +124,10 @@ struct HomeView: View {
                 #if DEBUG
                 let arguments = ProcessInfo.processInfo.arguments
                 if arguments.contains("-SCREENSHOT_MODE") {
-                    if arguments.contains("-TELOPPER_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_DEMO") {
+                    if arguments.contains("-TELOPPER_RECOVERY") {
+                        recording = RecordingLaunch(isDemo: false, recoveredDraft: RecordingDraft(
+                            session: PreviewFixtures.sessions[0], knownTerms: [], challenge: nil))
+                    } else if arguments.contains("-TELOPPER_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_ROUND") {
                         recording = RecordingLaunch(isDemo: true)
                     } else if arguments.contains("-TELOPPER_CONSENT") {
                         showingConsent = true
@@ -158,6 +155,55 @@ struct HomeView: View {
             }
         }
         .foregroundStyle(TVTheme.ink)
+    }
+
+    private var firstConversation: some View {
+        VStack(alignment: .leading, spacing: 24) {
+            Text("いつもの会話を、どうぞ。")
+                .font(TVTheme.displayFont(24, relativeTo: .title2))
+                .fixedSize(horizontal: false, vertical: true)
+            VStack(alignment: .leading, spacing: 0) {
+                Text("※ サウナ")
+                    .font(TVTheme.displayFont(25, relativeTo: .title2))
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(14).background(TVTheme.lime)
+                Text("高温の室内で体を温める温浴の一種。")
+                    .font(TVTheme.font(16).weight(.bold))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+                    .padding(14).background(TVTheme.panel)
+            }
+            .clipShape(RoundedRectangle(cornerRadius: 12))
+            .overlay(RoundedRectangle(cornerRadius: 12).stroke(TVTheme.ink, lineWidth: 3))
+            Text("週末はサウナに行こうよ。")
+                .font(TVTheme.displayFont(24, relativeTo: .title2))
+                .foregroundStyle(.white)
+                .frame(maxWidth: .infinity, alignment: .leading)
+                .padding(16).background(TVTheme.ink, in: RoundedRectangle(cornerRadius: 12))
+            Text("字幕とテロップの表示例")
+                .font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
+        }
+        .padding(.vertical, 14)
+        .accessibilityElement(children: .combine)
+    }
+
+    private var collectionLinks: some View {
+        ViewThatFits(in: .horizontal) {
+            HStack(spacing: 16) { collectionDestinations }
+            VStack(alignment: .leading, spacing: 8) { collectionDestinations }
+        }
+        .font(TVTheme.font(15).weight(.bold))
+    }
+
+    @ViewBuilder private var collectionDestinations: some View {
+        NavigationLink { WordEncyclopediaView() } label: {
+            Label("ことば図鑑", systemImage: "book.closed")
+                .frame(maxWidth: .infinity, minHeight: 48)
+        }
+        NavigationLink { ConversationSceneEncyclopediaView() } label: {
+            Label("会話図鑑", systemImage: "sparkles")
+                .frame(maxWidth: .infinity, minHeight: 48)
+        }
     }
 
     private var previousConversation: some View {
@@ -203,7 +249,7 @@ struct HomeView: View {
             sectionHeading("よく出ることば TOP10", symbol: "chart.bar.fill")
             TVPanel {
                 VStack(spacing: 0) {
-                    ForEach(0..<10) { index in
+                    ForEach(0..<history.wordRanking.count, id: \.self) { index in
                         if index < history.wordRanking.count {
                             let word = history.wordRanking[index]
                             NavigationLink { WordDetailView(term: word.term) } label: {
@@ -213,7 +259,7 @@ struct HomeView: View {
                         } else {
                             rankingRow(index: index, word: nil, maximum: maximum)
                         }
-                        if index < 9 { Divider().overlay(TVTheme.ink.opacity(0.08)) }
+                        if index < history.wordRanking.count - 1 { Divider().overlay(TVTheme.ink.opacity(0.08)) }
                     }
                 }
             }
@@ -293,6 +339,10 @@ struct HomeView: View {
                         Text("ことば図鑑 \(encyclopedia.completionPercentage)% · \(encyclopedia.usedCount) / \(encyclopedia.totalCount)語")
                             .font(TVTheme.font(13).weight(.bold))
                         ProgressView(value: encyclopedia.completionFraction).tint(TVTheme.pink)
+                        if let goal = [3, 10, 30, 50].first(where: { $0 > encyclopedia.usedCount }) {
+                            Text("\(goal)語コレクションまで、あと\(goal - encyclopedia.usedCount)語")
+                                .font(TVTheme.font(13).weight(.bold))
+                        }
                         if let next = current.next {
                             Text(current == .starting ? "次は「\(next.title)」 · まずは1語" : "次は「\(next.title)」 · 図鑑\(next.rawValue)%から")
                                 .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
@@ -331,15 +381,9 @@ struct HomeView: View {
         case .scenes: ConversationSceneEncyclopediaView()
         case .periodRecap: SessionDetailView(session: PreviewFixtures.periodSession)
         case .results:
-            ScrollViewReader { proxy in
-                ScrollView {
-                    RecordingResultsView(session: PreviewFixtures.sessions[0], knownTerms: [], isSaved: true) { section in
-                        withAnimation(.easeInOut(duration: 0.25)) {
-                            proxy.scrollTo(section, anchor: section == .growth ? .center : .top)
-                        }
-                    }
+            ScrollView {
+                RecordingResultsView(session: PreviewFixtures.sessions[0], knownTerms: [], isSaved: true)
                     .padding(24)
-                }
             }
         }
         #else

@@ -4,6 +4,7 @@ import TelopperCore
 /// A view of the registered glossary, checked automatically against saved captions.
 struct WordEncyclopediaView: View {
     var session: RecordingSession? = nil
+    var knownTermsAtStart: Set<String>? = nil
     @EnvironmentObject private var history: HistoryStore
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var search = ""
@@ -11,6 +12,20 @@ struct WordEncyclopediaView: View {
     @State private var category: WordCategory?
     @State private var wordTag: WordTag?
     @State private var era: WordEra?
+
+    init(session: RecordingSession? = nil, knownTermsAtStart: Set<String>? = nil) {
+        self.session = session
+        self.knownTermsAtStart = knownTermsAtStart
+        _filter = State(initialValue: session == nil ? .all : .used)
+    }
+
+    private var newWordIDs: Set<String> {
+        guard let current = contextualSession else { return [] }
+        let known = knownTermsAtStart ?? Set(history.sessions.filter {
+            $0.id != current.id && $0.startedAt < current.startedAt
+        }.flatMap { WordEncyclopedia.usedTerms(in: $0).map(\.id) })
+        return Set(WordEncyclopedia.usedTerms(in: current).map(\.id)).subtracting(known)
+    }
 
     private var globalEncyclopedia: WordEncyclopedia {
         history.encyclopedia
@@ -52,11 +67,16 @@ struct WordEncyclopediaView: View {
 
     var body: some View {
         let entries = displayedEntries(in: globalEncyclopedia)
-        let visibleEntries = filteredEntries(in: entries)
+        let newIDs = newWordIDs
+        let visibleEntries = filteredEntries(in: entries).sorted {
+            if session != nil && newIDs.contains($0.id) != newIDs.contains($1.id) { return newIDs.contains($0.id) }
+            return $0.id < $1.id
+        }
         let usedCount = entries.filter(\.isUsed).count
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
-                heading
+                if session == nil { heading }
+                else { Text("今回のことば").font(TVTheme.displayFont(28, relativeTo: .largeTitle)) }
                 if history.ignoredFileCount > 0 || history.errorMessage != nil {
                     TVPanel {
                         VStack(alignment: .leading, spacing: 10) {
@@ -71,12 +91,13 @@ struct WordEncyclopediaView: View {
                         }
                     }
                 }
-                completionCard
+                if session == nil { completionCard }
                 if let session {
                     contextCard(session, totalCount: entries.count, usedCount: usedCount)
                 }
                 searchField
-                metadataFilters
+                DisclosureGroup("分野・表現・年代で絞り込む") { metadataFilters }
+                    .font(TVTheme.font(12)).tint(TVTheme.ink)
                 filterBar(totalCount: entries.count, usedCount: usedCount)
                 HStack {
                     Text(session == nil ? "登録されていることば" : "この会話での使用状況")
@@ -92,7 +113,7 @@ struct WordEncyclopediaView: View {
                     LazyVGrid(columns: columns, alignment: .leading, spacing: 12) {
                         ForEach(visibleEntries) { entry in
                             NavigationLink { WordDetailView(term: entry.term) } label: {
-                                wordCard(entry)
+                                wordCard(entry, isNew: session != nil && newIDs.contains(entry.id))
                             }
                             .buttonStyle(.plain)
                         }
@@ -215,7 +236,7 @@ struct WordEncyclopediaView: View {
 
     private func contextCard(_ originalSession: RecordingSession, totalCount: Int, usedCount: Int) -> some View {
         VStack(alignment: .leading, spacing: 10) {
-            Label("チェックは、この会話だけ", systemImage: "text.bubble.fill")
+            Label("この会話に出たことば", systemImage: "text.bubble.fill")
                 .font(TVTheme.font(14, relativeTo: .headline).weight(.bold))
             Text(originalSession.startedAt.formatted(date: .abbreviated, time: .shortened))
                 .font(TVTheme.font(11, relativeTo: .caption))
@@ -224,7 +245,7 @@ struct WordEncyclopediaView: View {
                 Text("この履歴は削除されました。使用状況も更新されています。")
                     .font(TVTheme.font(13))
             } else {
-                Text("この会話で使ったのは、登録\(totalCount)語のうち\(usedCount)語。上の使用率は全履歴の集計です。")
+                Text("\(usedCount)語を発見 · うち初登場は\(newWordIDs.count)語")
                     .font(TVTheme.font(13))
             }
         }
@@ -239,7 +260,7 @@ struct WordEncyclopediaView: View {
         HStack(spacing: 10) {
             Image(systemName: "magnifyingglass")
                 .foregroundStyle(TVTheme.secondary)
-            TextField("ことば・意味を検索", text: $search)
+            TextField("ことば・意味を検索", text: $search, prompt: Text("ことば・意味を検索").foregroundStyle(TVTheme.secondary))
                 .font(TVTheme.font(14))
                 .textInputAutocapitalization(.never)
                 .autocorrectionDisabled()
@@ -278,7 +299,7 @@ struct WordEncyclopediaView: View {
     private func filterButton(_ item: WordUsageFilter, count: Int) -> some View {
         Button { filter = item } label: {
             HStack(spacing: 5) {
-                Text(item.rawValue)
+                Text(session != nil && item == .used ? "今回出た語" : item.rawValue)
                 Text("\(count)")
                     .font(TVTheme.number(11, relativeTo: .caption).weight(.bold))
             }
@@ -303,7 +324,7 @@ struct WordEncyclopediaView: View {
         }
     }
 
-    private func wordCard(_ entry: WordEntry) -> some View {
+    private func wordCard(_ entry: WordEntry, isNew: Bool) -> some View {
         VStack(alignment: .leading, spacing: 12) {
             HStack(alignment: .top) {
                 Image(systemName: entry.isUsed ? "checkmark.circle.fill" : "circle.dashed")
@@ -311,7 +332,7 @@ struct WordEncyclopediaView: View {
                     .foregroundStyle(entry.isUsed ? TVTheme.cyan : TVTheme.secondary.opacity(0.6))
                     .accessibilityHidden(true)
                 Spacer(minLength: 4)
-                Text(entry.isUsed ? "使用済み" : "未使用")
+                Text(isNew ? "NEW · 初登場" : (entry.isUsed ? "使用済み" : "未使用"))
                     .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
                     .foregroundStyle(entry.isUsed ? TVTheme.cyan : TVTheme.secondary)
             }

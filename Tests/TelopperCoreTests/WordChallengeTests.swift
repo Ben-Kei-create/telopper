@@ -17,6 +17,7 @@ final class WordChallengeTests: XCTestCase {
     func testCompletesAtFifteenAndNeverCreatesASixteenthTarget() {
         var challenge = WordChallenge(terms: terms, knownTerms: [])
         for _ in 0..<15 {
+            challenge.continueRound(in: "")
             let word = challenge.current!.term
             XCTAssertNotNil(challenge.recognize(in: word))
             challenge.beginNewHypothesis()
@@ -65,4 +66,45 @@ final class WordChallengeTests: XCTestCase {
         XCTAssertNil(none.current)
         XCTAssertFalse(none.isComplete)
     }
+    func testThreeWordsPauseWithoutAutoCreditingTheNextPrompt() {
+        var challenge = WordChallenge(terms: terms, knownTerms: [])
+        for word in terms.prefix(3) {
+            challenge.beginNewHypothesis()
+            XCTAssertEqual(challenge.recognize(in: word.term)?.id, word.id)
+        }
+        XCTAssertTrue(challenge.isBetweenRounds)
+        XCTAssertNil(challenge.current)
+        XCTAssertFalse(challenge.isComplete)
+        XCTAssertNil(challenge.recognize(in: terms[3].term))
+        challenge.continueRound(in: terms[3].term)
+        XCTAssertEqual(challenge.current?.id, terms[3].id)
+        XCTAssertNil(challenge.recognize(in: terms[3].term))
+        challenge.beginNewHypothesis()
+        XCTAssertNotNil(challenge.recognize(in: terms[3].term))
+    }
+
+    func testPassingReplacesWithoutAwardingAndCannotCreditAnEarlierMention() {
+        var challenge = WordChallenge(terms: terms, knownTerms: [])
+        XCTAssertTrue(challenge.pass(in: terms[15].term))
+        XCTAssertEqual(challenge.current?.id, terms[15].id)
+        XCTAssertEqual(challenge.passedCount, 1)
+        XCTAssertTrue(challenge.completed.isEmpty)
+        XCTAssertNil(challenge.recognize(in: terms[15].term))
+        challenge.beginNewHypothesis()
+        XCTAssertNotNil(challenge.recognize(in: terms[15].term))
+        XCTAssertEqual(challenge.targets.count, 15)
+        XCTAssertFalse(challenge.targets.contains { $0.id == terms[0].id })
+    }
+
+    func testExhaustingPassesNeverClaimsAClearOrRepeatsAPassedWord() {
+        var challenge = WordChallenge(terms: Array(terms.prefix(2)), knownTerms: [])
+        _ = challenge.recognize(in: terms[0].term)
+        XCTAssertTrue(challenge.pass(in: ""))
+        XCTAssertNil(challenge.current)
+        XCTAssertFalse(challenge.isComplete)
+        XCTAssertEqual(challenge.completed.count, 1)
+        XCTAssertEqual(challenge.goalCount, 2)
+        XCTAssertFalse(challenge.pass(in: ""))
+    }
+
 }

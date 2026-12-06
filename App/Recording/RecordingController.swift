@@ -170,6 +170,15 @@ final class RecordingController: ObservableObject {
         beginClock()
         state = .recording
         startTimer()
+        #if DEBUG
+        if ProcessInfo.processInfo.arguments.contains("-SCREENSHOT_MODE"),
+           ProcessInfo.processInfo.arguments.contains("-TELOPPER_CHALLENGE_ROUND") {
+            for _ in 0..<3 {
+                if let target = challenge?.current { receive(text: target.term, isFinal: true) }
+            }
+            demoIndex = demoLines.count
+        }
+        #endif
     }
 
     func stop() {
@@ -191,6 +200,20 @@ final class RecordingController: ObservableObject {
 
     func updateHapticsEnabled(_ enabled: Bool) {
         speech.hapticsEnabled = enabled
+    }
+
+    func passChallengeWord() {
+        guard state == .recording, var challenge else { return }
+        _ = challenge.pass(in: partialText)
+        self.challenge = challenge
+        checkpoint()
+    }
+
+    func continueChallengeRound() {
+        guard state == .recording, var challenge else { return }
+        challenge.continueRound(in: partialText)
+        self.challenge = challenge
+        checkpoint()
     }
 
     private func reset(style: ProgramStyle, demo: Bool) {

@@ -23,6 +23,7 @@ public enum ConversationAxis: String, CaseIterable, Codable, Identifiable, Senda
 public struct ConversationSummary: Equatable, Sendable {
     public let title: String
     public let words: [String]
+    public let decisiveWords: [String]
     public let tagCounts: [ConversationAxis: Int]
     public let periodClueFraction: Double
 
@@ -57,24 +58,48 @@ public struct ConversationSummary: Equatable, Sendable {
             .prefix(2)
             .map(\.element)
         let words = terms.map(\.term)
+        let setting = ConversationSetting.strongest(in: terms)
+        let period = ConversationPeriod.strongest(in: terms)
+        let saunaWords = terms.filter { ["サウナ", "整う", "ロウリュ", "外気浴"].contains($0.id) }
         let title: String
+        let evidence: [GlossaryTerm]
         if let saved = session.conversationScene {
             title = saved
-        } else {
-            let setting = ConversationSetting.strongest(in: terms)
-            let settingTitle = strongest.first.flatMap { axis in setting?.recap(for: axis) }
-            if let period = ConversationPeriod.strongest(in: terms) {
-                title = period.recap(settingTitle: settingTitle)
-            } else if let settingTitle {
-                title = settingTitle
-            } else if let generic = ConversationScenes.title(for: Set(strongest), words: words) {
-                title = generic
+            if let period, saved.hasPrefix(period.title) {
+                evidence = terms.filter { $0.periodTag != nil }
+            } else if let setting, saved.hasPrefix(setting.title) {
+                evidence = terms.filter { $0.settingTag == setting }
+            } else if saved == "湯上がりの休憩室", saunaWords.count >= 2 {
+                evidence = saunaWords
             } else {
-                return nil
+                evidence = terms.sorted {
+                    let left = Set($0.conversationTags ?? []).intersection(strongest).count
+                    let right = Set($1.conversationTags ?? []).intersection(strongest).count
+                    return left == right ? $0.id < $1.id : left > right
+                }
             }
+        } else if let period {
+            let settingTitle = strongest.first.flatMap { axis in setting?.recap(for: axis) }
+            title = period.recap(settingTitle: settingTitle)
+            evidence = terms.filter { $0.periodTag != nil }
+        } else if let setting, let axis = strongest.first {
+            title = setting.recap(for: axis)
+            evidence = terms.filter { $0.settingTag == setting }
+        } else if saunaWords.count >= 2 && saunaWords.count * 2 >= terms.count {
+            title = "湯上がりの休憩室"
+            evidence = saunaWords
+        } else if let generic = ConversationScenes.title(for: Set(strongest), words: words) {
+            title = generic
+            evidence = terms.sorted { left, right in
+                let leftScore = Set(left.conversationTags ?? []).intersection(strongest).count
+                let rightScore = Set(right.conversationTags ?? []).intersection(strongest).count
+                return leftScore == rightScore ? left.id < right.id : leftScore > rightScore
+            }
+        } else {
+            return nil
         }
         let periodClueCount = terms.filter { $0.periodTag != nil }.count
-        return Self(title: title, words: words, tagCounts: tagCounts,
+        return Self(title: title, words: words, decisiveWords: Array(evidence.prefix(2)).map(\.term), tagCounts: tagCounts,
                     periodClueFraction: Double(periodClueCount) / Double(terms.count))
     }
 }

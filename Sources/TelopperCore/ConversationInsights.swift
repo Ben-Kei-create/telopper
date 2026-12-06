@@ -25,7 +25,7 @@ public struct WordFrequency: Identifiable, Sendable {
 
 /// A playful collection milestone, not an assessment of a person's language ability.
 public enum VocabularyStamp: Int, CaseIterable, Sendable {
-    case starting = 0, firstWord = 1, explorer = 25, storyteller = 50, author = 75, ogai = 100
+    case starting = 0, firstWord = 1, sprout = 3, collector = 10, explorer = 25, storyteller = 50, author = 75, ogai = 100
 
     public init(completionPercentage: Int) {
         self = Self.allCases.last { $0.rawValue <= completionPercentage } ?? .starting
@@ -43,6 +43,8 @@ public enum VocabularyStamp: Int, CaseIterable, Sendable {
         switch self {
         case .starting: return "最初の一語から"
         case .firstWord: return "ことばの芽"
+        case .sprout: return "ことばの若葉"
+        case .collector: return "ことばの収集家"
         case .explorer: return "ことばの探検家"
         case .storyteller: return "ことばの語り部"
         case .author: return "ことばの文豪"

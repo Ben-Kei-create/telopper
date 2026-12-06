@@ -8,18 +8,18 @@ struct ConsentView: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                VStack(alignment: .leading, spacing: 24) {
+                VStack(alignment: .leading, spacing: 20) {
                     Image(systemName: "person.2.wave.2.fill")
                         .font(.system(size: 42)).foregroundStyle(TVTheme.ink)
                     Text("この画面を、\n全員に見せてください。")
                         .font(TVTheme.displayFont(27, relativeTo: .title))
-                    Text("この会話に字幕と解説テロップをつけます。")
+                    Text("全員の同意がそろったら、収録を始めます。")
                         .font(TVTheme.font(17, relativeTo: .headline))
                     TVPanel {
                         VStack(alignment: .leading, spacing: 18) {
                             Label("音声は端末内で認識し、保存しません。", systemImage: "mic.badge.xmark")
-                            Label("ホームや別のアプリに切り替えても、収録は続きます。", systemImage: "mic.fill")
-                            Label("字幕とテロップは、この端末の履歴に残ります。履歴はあとから削除できます。", systemImage: "text.book.closed")
+                            Label("別のアプリに切り替えても収録は続きます。終了ボタンで止めてください。", systemImage: "mic.fill")
+                            Label("字幕と解説はこのiPhoneに保存します。履歴から削除できます。", systemImage: "text.book.closed")
                             Label("周りの人の声も拾うことがあります。同意のない場所では始めないでください。", systemImage: "person.2")
                         }
                         .font(TVTheme.font(14))

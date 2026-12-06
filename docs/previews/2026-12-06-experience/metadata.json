@@ -1,0 +1,140 @@
+{
+  "capturedAt": "2026-12-06T09:04:02.216168+00:00",
+  "baseCommit": "a234692f45ab66f862300cf0d00cc6b4dc31a00f",
+  "workingTreeChanges": true,
+  "nativeScreenshots": true,
+  "imagesModified": false,
+  "microphoneUsed": false,
+  "note": "Actual Debug app screens. Sample histories and recovery fixture stay in memory. Not a real microphone or VoiceOver session.",
+  "screenshots": [
+    {
+      "file": "01-home.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE"
+      ],
+      "sha256": "3297f315bf84d63d7c4b74909c1dbdd58897c67902c906e727708c0e6d2d4e8b"
+    },
+    {
+      "file": "02-options.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_OPTIONS"
+      ],
+      "sha256": "22cc157bcec4692e537958e625a9a14c150738a5e8df2f7769bdac5d75a6b07a"
+    },
+    {
+      "file": "03-consent.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CONSENT"
+      ],
+      "sha256": "8f19198867a3d656e2fa7ea51b863af49b215172041665301d19fd892aa1c974"
+    },
+    {
+      "file": "04-recording.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_DEMO"
+      ],
+      "sha256": "6f49d38760d0be00764f6f236eeb078bc08dddd9c35e01488c895aa87ba036f5"
+    },
+    {
+      "file": "05-challenge.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CHALLENGE_DEMO"
+      ],
+      "sha256": "3df8436f4a8032c81e89b9dfaefb8f0698dc34a3031bd0d7bcae211644627588"
+    },
+    {
+      "file": "06-results.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_RESULTS"
+      ],
+      "sha256": "35c04a28b6bcb21859f7147b367a0ef98bd5cd83ee0c0dc99f89e03a9eae3614"
+    },
+    {
+      "file": "07-session-words.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_WORDS"
+      ],
+      "sha256": "7d7f09c45b07ea58fcc89ae0a9e2cbbe1cbf683e3a148398f4729e76e43d9ede"
+    },
+    {
+      "file": "08-home-history.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_HOME_DATA"
+      ],
+      "sha256": "2bad64ffc03380012b9479fbd82ef76bd57d0891dd8ea27cd755a7db9119374c"
+    },
+    {
+      "file": "09-recovery.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_RECOVERY"
+      ],
+      "sha256": "07123b9bc630081f24c175943c2b24943448820e31277214bdff59c4bdaaf7ac"
+    },
+    {
+      "file": "10-words-largest.png",
+      "device": "iPhone 17e",
+      "size": "largest",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_SESSION_WORDS"
+      ],
+      "sha256": "c0abd872e80dc5fe63aac8ac9dbf34eb1d4bfed46fa87d4a0411caf809966a02"
+    },
+    {
+      "file": "11-recording-largest.png",
+      "device": "iPhone 17e",
+      "size": "largest",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_DEMO"
+      ],
+      "sha256": "f13542fd94c3e2747737fa3e76096bb4c78aee4c9f07970ba26d2e987f43b809"
+    },
+    {
+      "file": "12-results-large-phone.png",
+      "device": "iPhone 18 Pro Max",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_RESULTS"
+      ],
+      "sha256": "ae254c4f8b747c4eadf02f79431b85c199b03988397fea6040089e4a5fb99023"
+    },
+    {
+      "file": "13-challenge-round.png",
+      "device": "iPhone 17e",
+      "size": "large",
+      "arguments": [
+        "-SCREENSHOT_MODE",
+        "-TELOPPER_CHALLENGE_ROUND"
+      ],
+      "sha256": "11dc47236240e7d9063b71a3958d5ba07ac4e22b3aa152194c4a3df49a60ef1d"
+    }
+  ]
+}

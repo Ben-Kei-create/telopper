@@ -113,7 +113,7 @@ enum ConversationScenes {
             "相席で趣味談義", "旅の宿の朝食"
         ],
         [.empathy, .relaxation]: [
-            "ソファのお茶会", "夕飯あとの台所",
+            "ソファのお茶会", "近況報告の寄り道",
             "ゆっくり話す帰り道", "湯上がりの近況報告"
         ],
         [.humor, .curiosity]: [

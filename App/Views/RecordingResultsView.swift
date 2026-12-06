@@ -2,26 +2,21 @@ import SwiftUI
 import TelopperCore
 import UIKit
 
-enum RecordingResultSection: Hashable { case chart, title, counts, growth }
-
 struct RecordingResultsView: View {
     let session: RecordingSession
     let results: RecordingResults
     let isSaved: Bool
     var challenge: RecordingChallengeProgress?
-    let onReveal: (RecordingResultSection) -> Void
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var revealStage = 0
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+    @State private var revealStage = 1
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
     @Environment(\.scenePhase) private var scenePhase
 
-    init(session: RecordingSession, knownTerms: Set<String>, isSaved: Bool, challenge: RecordingChallengeProgress? = nil,
-         onReveal: @escaping (RecordingResultSection) -> Void = { _ in }) {
+    init(session: RecordingSession, knownTerms: Set<String>, isSaved: Bool, challenge: RecordingChallengeProgress? = nil) {
         self.session = session
         results = RecordingResults(session: session, knownTerms: knownTerms)
         self.isSaved = isSaved
         self.challenge = challenge
-        self.onReveal = onReveal
     }
 
     var body: some View {
@@ -29,29 +24,26 @@ struct RecordingResultsView: View {
             Text("結果発表！")
                 .font(TVTheme.displayFont(30, relativeTo: .largeTitle))
             if revealStage >= 1 {
-                ConversationSummaryCard(session: session, revealStage: revealStage)
-                    .id(RecordingResultSection.chart)
+                ConversationSummaryCard(session: session)
+                    .transition(.opacity.combined(with: .scale(scale: 0.97)))
+            }
+            if revealStage >= 2 {
+                statistics
                     .transition(.opacity.combined(with: .scale(scale: 0.97)))
             }
             if revealStage >= 3 {
-                statistics
-                    .id(RecordingResultSection.counts)
-                    .transition(.opacity.combined(with: .scale(scale: 0.97)))
-            }
-            if revealStage >= 4 {
                 VocabularyGrowthView(results: results, isSaved: isSaved, challengeCleared: challenge?.isComplete == true)
-                    .id(RecordingResultSection.growth)
                     .transition(.opacity)
             }
         }
         .task(id: reduceMotion) {
             if reduceMotion || UIAccessibility.isVoiceOverRunning {
-                revealStage = 4
+                revealStage = 3
                 return
             }
             do {
-                for stage in 1...4 where stage > revealStage {
-                    if stage > 1 { try await Task.sleep(for: .milliseconds(stage == 2 ? 300 : stage == 3 ? 600 : 500)) }
+                for stage in 1...3 where stage > revealStage {
+                    if stage > 1 { try await Task.sleep(for: .milliseconds(stage == 2 ? 350 : 650)) }
                     try Task.checkCancellation()
                     withAnimation(.spring(response: 0.25, dampingFraction: 0.85)) { revealStage = stage }
                 }
@@ -59,17 +51,10 @@ struct RecordingResultsView: View {
         }
         .onChange(of: revealStage) { _, stage in
             if resultHapticsEnabled, scenePhase == .active, !reduceMotion,
-               !UIAccessibility.isVoiceOverRunning, stage == 2 || stage == 3 {
+               !UIAccessibility.isVoiceOverRunning, stage == 2 {
                 UIImpactFeedbackGenerator(style: .light).impactOccurred(intensity: 0.6)
             }
-            guard !reduceMotion, !UIAccessibility.isVoiceOverRunning else { return }
-            switch stage {
-            case 1: onReveal(.chart)
-            case 2: onReveal(.title)
-            case 3: onReveal(.counts)
-            case 4: onReveal(.growth)
-            default: break
-            }
+
         }
     }
 
@@ -79,6 +64,12 @@ struct RecordingResultsView: View {
                 ViewThatFits(in: .horizontal) {
                     HStack(alignment: .top, spacing: 24) { wordCounts }
                     VStack(alignment: .leading, spacing: 16) { wordCounts }
+                }
+                if !results.newWords.isEmpty {
+                    Text(results.newWords.map(\.term).joined(separator: "・"))
+                        .font(TVTheme.font(14).weight(.bold))
+                        .foregroundStyle(TVTheme.pink)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
                 if let challenge {
                     Label("チャレンジ \(challenge.completed) / \(challenge.total)語", systemImage: "flag.fill")
@@ -106,7 +97,7 @@ private struct VocabularyGrowthView: View {
     let results: RecordingResults
     let isSaved: Bool
     let challengeCleared: Bool
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = true
+    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var progress: Double
@@ -146,8 +137,17 @@ private struct VocabularyGrowthView: View {
                 .frame(height: 18)
                 .accessibilityLabel("ことば図鑑の達成率")
                 .accessibilityValue("\(advanced ? results.afterPercentage : results.beforePercentage)パーセント")
-                Text("図鑑 \(results.beforeCount) → \(advanced ? results.afterCount : results.beforeCount) / \(results.totalWords)語")
+                Text("集めたことば \(results.beforeCount) → \(advanced ? results.afterCount : results.beforeCount)語")
                     .font(TVTheme.font(13)).contentTransition(.numericText())
+                ForEach([3, 10, 30, 50].filter { results.beforeCount < $0 && results.afterCount >= $0 }, id: \.self) { goal in
+                    Text("\(goal)語コレクション達成！")
+                        .font(TVTheme.font(14).weight(.bold))
+                        .padding(8).background(TVTheme.lime, in: Capsule())
+                }
+                if let goal = [3, 10, 30, 50].first(where: { $0 > results.afterCount }) {
+                    Text("\(goal)語コレクションまで、あと\(goal - results.afterCount)語")
+                        .font(TVTheme.font(12)).foregroundStyle(TVTheme.secondary)
+                }
                 if advanced && results.afterLevel > results.beforeLevel {
                     Text("LEVEL UP!").font(TVTheme.number(18, relativeTo: .headline).weight(.black))
                         .foregroundStyle(TVTheme.pink)

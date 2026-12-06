@@ -146,4 +146,16 @@ final class ConversationSummaryTests: XCTestCase {
         let rich = session("ガチで大喜利のオチを考える。APIと生成AI。")
         XCTAssertEqual(ConversationSummary.make(for: rich), ConversationSummary.make(for: rich))
     }
+    func testSaunaConversationHasGroundedTitleAndTwoDecisiveWords() throws {
+        let summary = try XCTUnwrap(ConversationSummary.make(for: session("サウナで整う。推しとコスパの話。")))
+        XCTAssertEqual(summary.title, "湯上がりの休憩室")
+        XCTAssertEqual(Set(summary.decisiveWords), ["サウナ", "整う"])
+        let period = try XCTUnwrap(ConversationSummary.make(for: session("ファミコンと写ルンです。")))
+        XCTAssertEqual(Set(period.decisiveWords), ["ファミコン", "写ルンです"])
+        XCTAssertEqual(period.title, "1980年代の放課後")
+        var saved = session("黒板と黒板消し。ファミコンと写ルンです。")
+        saved.conversationScene = "1980年代の学校での理科の質問タイム"
+        XCTAssertEqual(Set(try XCTUnwrap(ConversationSummary.make(for: saved)).decisiveWords), ["ファミコン", "写ルンです"])
+    }
+
 }
