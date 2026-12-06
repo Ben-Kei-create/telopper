@@ -8,7 +8,7 @@ final class HistoryTrendAnimalsTests: XCTestCase {
     func testBatchIntegrityAndEditorialHolds() {
         let words = GlossaryCatalog.reviewedHistoryTrendAnimals
         XCTAssertEqual(words.count, 67)
-        XCTAssertEqual(Set(catalog.terms.map(\.id)).count, 500)
+        XCTAssertEqual(Set(catalog.terms.map(\.id)).count, 701)
         for word in words {
             XCTAssertTrue((15...30).contains(word.explanation.count), word.id)
             XCTAssertFalse(word.metadata?.sources.isEmpty ?? true, word.id)

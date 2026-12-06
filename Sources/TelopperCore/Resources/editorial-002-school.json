@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-002-school",
+  "entries": [
+    {
+      "term": "出席簿",
+      "explanation": "学校で児童や生徒の出席状況を記録する帳簿。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅっせきぼ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "日直",
+      "explanation": "その日の連絡や教室の仕事などを担当する当番。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にっちょく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "板書",
+      "explanation": "授業の要点などを、黒板や白板に書いて示すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばんしょ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "昇降口",
+      "explanation": "学校などの建物で、靴を履き替えて出入りする場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうこうぐち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "生徒会",
+      "explanation": "生徒が自分たちで学校生活をよりよくする組織。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいとかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "通知表",
+      "explanation": "学期などの区切りに、学習や生活の様子を知らせる書類。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つうちひょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "連絡帳",
+      "explanation": "学校と家庭の間で、予定や用件などを伝えるノート。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れんらくちょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "修学旅行",
+      "explanation": "学校の学習活動として行う、見学などを伴う旅行。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうがくりょこう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "遠足",
+      "explanation": "学校などで、みんなで遠くへ出かける行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんそく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "教科書",
+      "explanation": "授業で学ぶ内容が、順にまとめられた本。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうかしょ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "参考書",
+      "explanation": "理解を深めたり疑問を解いたりするために使う学習書。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんこうしょ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小テスト",
+      "explanation": "授業などで、理解した内容を短時間で確かめる試験。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうてすと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定期試験",
+      "explanation": "学期の中間や終わりなど、決まった時期に行う試験。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていきしけん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "追試験",
+      "explanation": "本来の試験を受けられなかった人などのための試験。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ついしけん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由研究",
+      "explanation": "自分で選んだ題材を、観察や調査で掘り下げる課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゆうけんきゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "学芸会",
+      "explanation": "児童などが、練習した劇や音楽を披露する学校行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がくげいかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "校外学習",
+      "explanation": "学校の外に出て、見学や体験を通して学ぶ活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうがいがくしゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "授業参観",
+      "explanation": "保護者などが学校で、授業中の子どもの様子を見ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅぎょうさんかん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "理科室",
+      "explanation": "理科の実験や観察をするための設備がある教室。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りかしつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    },
+    {
+      "term": "運動会",
+      "explanation": "かけっこや体操などを行う、学校や地域の行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うんどうかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "百葉箱",
+      "explanation": "風通しを保ち、直射日光を避けて温度計などを置く箱。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひゃくようばこ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "視聴覚室",
+      "explanation": "映像や音声を使った学習ができるよう設備を備えた教室。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しちょうかくしつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "school"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-06",
-  "count": 500,
+  "count": 701,
   "terms": [
     {
       "term": "サウナ",
@@ -2231,6 +2231,815 @@
     {
       "term": "テニス",
       "aliases": []
+    },
+    {
+      "term": "臨機応変",
+      "aliases": []
+    },
+    {
+      "term": "一期一会",
+      "aliases": []
+    },
+    {
+      "term": "十人十色",
+      "aliases": []
+    },
+    {
+      "term": "異口同音",
+      "aliases": []
+    },
+    {
+      "term": "自画自賛",
+      "aliases": []
+    },
+    {
+      "term": "以心伝心",
+      "aliases": []
+    },
+    {
+      "term": "大器晩成",
+      "aliases": []
+    },
+    {
+      "term": "有言実行",
+      "aliases": []
+    },
+    {
+      "term": "公明正大",
+      "aliases": []
+    },
+    {
+      "term": "起承転結",
+      "aliases": []
+    },
+    {
+      "term": "晴耕雨読",
+      "aliases": []
+    },
+    {
+      "term": "取捨選択",
+      "aliases": []
+    },
+    {
+      "term": "前代未聞",
+      "aliases": []
+    },
+    {
+      "term": "独立独歩",
+      "aliases": []
+    },
+    {
+      "term": "自由自在",
+      "aliases": []
+    },
+    {
+      "term": "暗中模索",
+      "aliases": []
+    },
+    {
+      "term": "五里霧中",
+      "aliases": []
+    },
+    {
+      "term": "半信半疑",
+      "aliases": []
+    },
+    {
+      "term": "一進一退",
+      "aliases": []
+    },
+    {
+      "term": "一長一短",
+      "aliases": []
+    },
+    {
+      "term": "一石二鳥",
+      "aliases": []
+    },
+    {
+      "term": "一喜一憂",
+      "aliases": []
+    },
+    {
+      "term": "一念発起",
+      "aliases": []
+    },
+    {
+      "term": "一意専心",
+      "aliases": []
+    },
+    {
+      "term": "意気投合",
+      "aliases": []
+    },
+    {
+      "term": "意気消沈",
+      "aliases": []
+    },
+    {
+      "term": "順風満帆",
+      "aliases": []
+    },
+    {
+      "term": "心機一転",
+      "aliases": []
+    },
+    {
+      "term": "四面楚歌",
+      "aliases": []
+    },
+    {
+      "term": "一触即発",
+      "aliases": []
+    },
+    {
+      "term": "危機一髪",
+      "aliases": []
+    },
+    {
+      "term": "急転直下",
+      "aliases": []
+    },
+    {
+      "term": "予測不能",
+      "aliases": []
+    },
+    {
+      "term": "空前絶後",
+      "aliases": []
+    },
+    {
+      "term": "奇想天外",
+      "aliases": []
+    },
+    {
+      "term": "縦横無尽",
+      "aliases": []
+    },
+    {
+      "term": "森羅万象",
+      "aliases": []
+    },
+    {
+      "term": "花鳥風月",
+      "aliases": []
+    },
+    {
+      "term": "山紫水明",
+      "aliases": []
+    },
+    {
+      "term": "風光明媚",
+      "aliases": []
+    },
+    {
+      "term": "千差万別",
+      "aliases": []
+    },
+    {
+      "term": "千変万化",
+      "aliases": []
+    },
+    {
+      "term": "百花繚乱",
+      "aliases": []
+    },
+    {
+      "term": "新進気鋭",
+      "aliases": []
+    },
+    {
+      "term": "切磋琢磨",
+      "aliases": []
+    },
+    {
+      "term": "日進月歩",
+      "aliases": []
+    },
+    {
+      "term": "不言実行",
+      "aliases": []
+    },
+    {
+      "term": "初志貫徹",
+      "aliases": []
+    },
+    {
+      "term": "粉骨砕身",
+      "aliases": []
+    },
+    {
+      "term": "悪戦苦闘",
+      "aliases": []
+    },
+    {
+      "term": "奮励努力",
+      "aliases": []
+    },
+    {
+      "term": "適材適所",
+      "aliases": []
+    },
+    {
+      "term": "優柔不断",
+      "aliases": []
+    },
+    {
+      "term": "用意周到",
+      "aliases": []
+    },
+    {
+      "term": "本末転倒",
+      "aliases": []
+    },
+    {
+      "term": "支離滅裂",
+      "aliases": []
+    },
+    {
+      "term": "二転三転",
+      "aliases": []
+    },
+    {
+      "term": "右往左往",
+      "aliases": []
+    },
+    {
+      "term": "付和雷同",
+      "aliases": []
+    },
+    {
+      "term": "我田引水",
+      "aliases": []
+    },
+    {
+      "term": "馬耳東風",
+      "aliases": []
+    },
+    {
+      "term": "因果応報",
+      "aliases": []
+    },
+    {
+      "term": "意味深長",
+      "aliases": []
+    },
+    {
+      "term": "興味津々",
+      "aliases": []
+    },
+    {
+      "term": "意気揚々",
+      "aliases": []
+    },
+    {
+      "term": "得意満面",
+      "aliases": []
+    },
+    {
+      "term": "天真爛漫",
+      "aliases": []
+    },
+    {
+      "term": "喜怒哀楽",
+      "aliases": []
+    },
+    {
+      "term": "無我夢中",
+      "aliases": []
+    },
+    {
+      "term": "無念無想",
+      "aliases": []
+    },
+    {
+      "term": "平穏無事",
+      "aliases": []
+    },
+    {
+      "term": "明鏡止水",
+      "aliases": []
+    },
+    {
+      "term": "清廉潔白",
+      "aliases": []
+    },
+    {
+      "term": "質実剛健",
+      "aliases": []
+    },
+    {
+      "term": "威風堂々",
+      "aliases": []
+    },
+    {
+      "term": "電光石火",
+      "aliases": []
+    },
+    {
+      "term": "神出鬼没",
+      "aliases": []
+    },
+    {
+      "term": "変幻自在",
+      "aliases": []
+    },
+    {
+      "term": "融通無碍",
+      "aliases": []
+    },
+    {
+      "term": "泰然自若",
+      "aliases": []
+    },
+    {
+      "term": "悠々自適",
+      "aliases": []
+    },
+    {
+      "term": "閑話休題",
+      "aliases": []
+    },
+    {
+      "term": "画竜点睛",
+      "aliases": []
+    },
+    {
+      "term": "破顔一笑",
+      "aliases": []
+    },
+    {
+      "term": "抱腹絶倒",
+      "aliases": []
+    },
+    {
+      "term": "満場一致",
+      "aliases": []
+    },
+    {
+      "term": "満身創痍",
+      "aliases": []
+    },
+    {
+      "term": "絶体絶命",
+      "aliases": []
+    },
+    {
+      "term": "孤軍奮闘",
+      "aliases": []
+    },
+    {
+      "term": "東奔西走",
+      "aliases": []
+    },
+    {
+      "term": "古今東西",
+      "aliases": []
+    },
+    {
+      "term": "荒唐無稽",
+      "aliases": []
+    },
+    {
+      "term": "老舗",
+      "aliases": []
+    },
+    {
+      "term": "暖簾",
+      "aliases": []
+    },
+    {
+      "term": "土産",
+      "aliases": []
+    },
+    {
+      "term": "御馳走",
+      "aliases": []
+    },
+    {
+      "term": "御節介",
+      "aliases": []
+    },
+    {
+      "term": "気風",
+      "aliases": []
+    },
+    {
+      "term": "言伝",
+      "aliases": []
+    },
+    {
+      "term": "杓子定規",
+      "aliases": []
+    },
+    {
+      "term": "四方山話",
+      "aliases": []
+    },
+    {
+      "term": "出鱈目",
+      "aliases": []
+    },
+    {
+      "term": "出納",
+      "aliases": []
+    },
+    {
+      "term": "咄嗟",
+      "aliases": []
+    },
+    {
+      "term": "土壇場",
+      "aliases": []
+    },
+    {
+      "term": "間一髪",
+      "aliases": []
+    },
+    {
+      "term": "金輪際",
+      "aliases": []
+    },
+    {
+      "term": "杞憂",
+      "aliases": []
+    },
+    {
+      "term": "詭弁",
+      "aliases": []
+    },
+    {
+      "term": "忌憚",
+      "aliases": []
+    },
+    {
+      "term": "概ね",
+      "aliases": []
+    },
+    {
+      "term": "俄か",
+      "aliases": []
+    },
+    {
+      "term": "可笑しい",
+      "aliases": []
+    },
+    {
+      "term": "訝しい",
+      "aliases": []
+    },
+    {
+      "term": "甚だしい",
+      "aliases": []
+    },
+    {
+      "term": "夥しい",
+      "aliases": []
+    },
+    {
+      "term": "疎ら",
+      "aliases": []
+    },
+    {
+      "term": "拙い",
+      "aliases": []
+    },
+    {
+      "term": "悴む",
+      "aliases": []
+    },
+    {
+      "term": "囀る",
+      "aliases": []
+    },
+    {
+      "term": "和む",
+      "aliases": []
+    },
+    {
+      "term": "綻ぶ",
+      "aliases": []
+    },
+    {
+      "term": "醸す",
+      "aliases": []
+    },
+    {
+      "term": "趣",
+      "aliases": []
+    },
+    {
+      "term": "風情",
+      "aliases": []
+    },
+    {
+      "term": "余韻",
+      "aliases": []
+    },
+    {
+      "term": "面影",
+      "aliases": []
+    },
+    {
+      "term": "名残",
+      "aliases": []
+    },
+    {
+      "term": "黄昏",
+      "aliases": []
+    },
+    {
+      "term": "時雨",
+      "aliases": []
+    },
+    {
+      "term": "五月雨",
+      "aliases": []
+    },
+    {
+      "term": "霰",
+      "aliases": []
+    },
+    {
+      "term": "霙",
+      "aliases": []
+    },
+    {
+      "term": "蜃気楼",
+      "aliases": []
+    },
+    {
+      "term": "陽炎",
+      "aliases": []
+    },
+    {
+      "term": "朔日",
+      "aliases": []
+    },
+    {
+      "term": "如月",
+      "aliases": []
+    },
+    {
+      "term": "皐月",
+      "aliases": []
+    },
+    {
+      "term": "水無月",
+      "aliases": []
+    },
+    {
+      "term": "神無月",
+      "aliases": []
+    },
+    {
+      "term": "師走",
+      "aliases": []
+    },
+    {
+      "term": "山葵",
+      "aliases": []
+    },
+    {
+      "term": "蕗",
+      "aliases": []
+    },
+    {
+      "term": "牛蒡",
+      "aliases": []
+    },
+    {
+      "term": "蓮根",
+      "aliases": []
+    },
+    {
+      "term": "慈姑",
+      "aliases": []
+    },
+    {
+      "term": "独活",
+      "aliases": []
+    },
+    {
+      "term": "紫蘇",
+      "aliases": []
+    },
+    {
+      "term": "蕨",
+      "aliases": []
+    },
+    {
+      "term": "木耳",
+      "aliases": []
+    },
+    {
+      "term": "鰹",
+      "aliases": []
+    },
+    {
+      "term": "秋刀魚",
+      "aliases": []
+    },
+    {
+      "term": "鰈",
+      "aliases": []
+    },
+    {
+      "term": "鮃",
+      "aliases": []
+    },
+    {
+      "term": "鱈",
+      "aliases": []
+    },
+    {
+      "term": "鯖",
+      "aliases": []
+    },
+    {
+      "term": "海月",
+      "aliases": []
+    },
+    {
+      "term": "海胆",
+      "aliases": []
+    },
+    {
+      "term": "海鼠",
+      "aliases": []
+    },
+    {
+      "term": "海星",
+      "aliases": []
+    },
+    {
+      "term": "海豚",
+      "aliases": []
+    },
+    {
+      "term": "海豹",
+      "aliases": []
+    },
+    {
+      "term": "土竜",
+      "aliases": []
+    },
+    {
+      "term": "蝙蝠",
+      "aliases": []
+    },
+    {
+      "term": "栗鼠",
+      "aliases": []
+    },
+    {
+      "term": "梟",
+      "aliases": []
+    },
+    {
+      "term": "雲雀",
+      "aliases": []
+    },
+    {
+      "term": "時鳥",
+      "aliases": []
+    },
+    {
+      "term": "徒然",
+      "aliases": []
+    },
+    {
+      "term": "出席簿",
+      "aliases": []
+    },
+    {
+      "term": "日直",
+      "aliases": []
+    },
+    {
+      "term": "板書",
+      "aliases": []
+    },
+    {
+      "term": "昇降口",
+      "aliases": []
+    },
+    {
+      "term": "生徒会",
+      "aliases": []
+    },
+    {
+      "term": "通知表",
+      "aliases": []
+    },
+    {
+      "term": "連絡帳",
+      "aliases": []
+    },
+    {
+      "term": "修学旅行",
+      "aliases": []
+    },
+    {
+      "term": "遠足",
+      "aliases": []
+    },
+    {
+      "term": "教科書",
+      "aliases": []
+    },
+    {
+      "term": "参考書",
+      "aliases": []
+    },
+    {
+      "term": "小テスト",
+      "aliases": []
+    },
+    {
+      "term": "定期試験",
+      "aliases": []
+    },
+    {
+      "term": "追試験",
+      "aliases": []
+    },
+    {
+      "term": "自由研究",
+      "aliases": []
+    },
+    {
+      "term": "学芸会",
+      "aliases": []
+    },
+    {
+      "term": "校外学習",
+      "aliases": []
+    },
+    {
+      "term": "授業参観",
+      "aliases": []
+    },
+    {
+      "term": "理科室",
+      "aliases": []
+    },
+    {
+      "term": "運動会",
+      "aliases": []
+    },
+    {
+      "term": "百葉箱",
+      "aliases": []
+    },
+    {
+      "term": "視聴覚室",
+      "aliases": []
+    },
+    {
+      "term": "冷笑",
+      "aliases": []
+    },
+    {
+      "term": "冷笑学校",
+      "aliases": []
+    },
+    {
+      "term": "ドパい",
+      "aliases": []
+    },
+    {
+      "term": "ボンドロネイル",
+      "aliases": []
+    },
+    {
+      "term": "オルンニョジャメイク",
+      "aliases": []
+    },
+    {
+      "term": "バンビコア",
+      "aliases": []
+    },
+    {
+      "term": "ゲーム＆ウオッチ",
+      "aliases": [
+        "ゲーム＆ウォッチ",
+        "ゲームアンドウォッチ"
+      ]
+    },
+    {
+      "term": "スーパーマリオブラザーズ",
+      "aliases": []
+    },
+    {
+      "term": "ゲームボーイ",
+      "aliases": []
+    },
+    {
+      "term": "スーパーファミコン",
+      "aliases": [
+        "スーファミ"
+      ]
     }
   ]
 }

@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-002-era-trends",
+  "entries": [
+    {
+      "term": "冷笑",
+      "explanation": "あざけり笑うこと。SNSでは、熱中する人を茶化す態度。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "れいしょう",
+        "sources": [
+          "https://simeji.me/blog/details/16125"
+        ],
+        "trendYears": [
+          2026
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedSuffixes": [
+        "学校"
+      ]
+    },
+    {
+      "term": "冷笑学校",
+      "explanation": "気まずい相づちや冷めた反応をネタにするネット上の表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "newWord",
+          "slang"
+        ],
+        "era": "reiwa",
+        "reading": "れいしょうがっこう",
+        "sources": [
+          "https://simeji.me/blog/details/16125"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドパい",
+      "explanation": "強い刺激や楽しさで、気分が大きく高ぶること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "newWord",
+          "slang"
+        ],
+        "era": "reiwa",
+        "reading": "どぱい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/monthlytrendsurvey/4622/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボンドロネイル",
+      "explanation": "立体的なシールを爪に貼り、ぷっくり仕上げるネイル。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "newWord"
+        ],
+        "era": "reiwa",
+        "reading": "ぼんどろねいる",
+        "sources": [
+          "https://shibuya-trendresearch.jp/monthlytrendsurvey/4622/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オルンニョジャメイク",
+      "explanation": "大人っぽく洗練された雰囲気を意識する韓国風の化粧。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "newWord"
+        ],
+        "era": "reiwa",
+        "reading": "おるんにょじゃめいく",
+        "sources": [
+          "https://shibuya-trendresearch.jp/monthlytrendsurvey/4622/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バンビコア",
+      "explanation": "子鹿の模様や色を取り入れたファッションの系統。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "newWord"
+        ],
+        "era": "reiwa",
+        "reading": "ばんびこあ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/monthlytrendsurvey/4622/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲーム＆ウオッチ",
+      "explanation": "任天堂が1980年に発売した小型の液晶ゲーム機。",
+      "aliases": [
+        "ゲーム＆ウォッチ",
+        "ゲームアンドウォッチ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "showa",
+        "reading": "げーむあんどうおっち",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          1980
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "periodTag": "eighties"
+    },
+    {
+      "term": "スーパーマリオブラザーズ",
+      "explanation": "1985年に発売された、マリオが進む家庭用ゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "showa",
+        "reading": "すーぱーまりおぶらざーず",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          1985
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "periodTag": "eighties",
+      "excludedSuffixes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    {
+      "term": "ゲームボーイ",
+      "explanation": "任天堂が1989年に発売した、ソフト交換式の携帯ゲーム機。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "げーむぼーい",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          1989
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スーパーファミコン",
+      "explanation": "任天堂が1990年に発売した家庭用のテレビゲーム機。",
+      "aliases": [
+        "スーファミ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "すーぱーふぁみこん",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          1990
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}
