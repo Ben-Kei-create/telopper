@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-003-stories",
+  "entries": [
+    {
+      "term": "寿限無",
+      "explanation": "長すぎる名前を子どもにつけたことから騒動になる落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅげむ",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_sa",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "時そば",
+      "explanation": "夜鳴きそばの屋台で、代金の勘定をめぐって展開する噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ときそば",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ta_na",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "芝浜",
+      "explanation": "拾った財布をめぐり、魚屋の夫と妻の暮らしを描く落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しばはま",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_sa",
+          "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic/entry.php?entryid=1300",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の芝浜",
+        "芝浜を聴く",
+        "芝浜を聞く",
+        "芝浜を演じる"
+      ]
+    },
+    {
+      "term": "饅頭こわい",
+      "explanation": "好物の饅頭を怖いと言い、仲間を出し抜く古典落語。",
+      "aliases": [
+        "まんじゅうこわい",
+        "饅頭怖い",
+        "まんじゅう怖い",
+        "饅頭恐い"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんじゅうこわい",
+        "sources": [
+          "https://columbia.jp/artist-info/shinsho/discography/COCJ-38926.html",
+          "https://www.geikyo.com/beginner/repertoire_ha_wa",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目黒のさんま",
+      "explanation": "目黒で食べた焼きさんまを忘れられない殿様の落語。",
+      "aliases": [
+        "目黒のサンマ",
+        "目黒の秋刀魚"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めぐろのさんま",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ha_wa",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "子ほめ",
+      "explanation": "教わった褒め方を使うたびに、見当違いになる落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こほめ",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ka",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転失気",
+      "explanation": "聞き慣れない言葉をめぐり、和尚と小僧がやり取りする噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんしき",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ta_na",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "千両みかん",
+      "explanation": "真夏にみかんを欲しがる若旦那のため、番頭が探す噺。",
+      "aliases": [
+        "千両蜜柑"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんりょうみかん",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku/s5.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大山詣り",
+      "explanation": "大山参りの旅に出た仲間たちが騒動を起こす落語。",
+      "aliases": [
+        "大山参り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおやままいり",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku/s7.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の大山詣り",
+        "落語の大山参り",
+        "大山詣りを聴く",
+        "大山参りを聴く"
+      ]
+    },
+    {
+      "term": "ちりとてちん",
+      "explanation": "食べ物にうるさい男に、珍味だと偽って食べさせる噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちりとてちん",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ta_na",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語のちりとてちん",
+        "ちりとてちんを演じる",
+        "ちりとてちんという噺"
+      ]
+    },
+    {
+      "term": "火焔太鼓",
+      "explanation": "古道具屋が仕入れた太鼓をめぐって展開する落語。",
+      "aliases": [
+        "火炎太鼓"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かえんだいこ",
+        "sources": [
+          "https://columbia.jp/artist-info/shinsho/discography/COCJ-38926.html",
+          "https://www.geikyo.com/beginner/repertoire_ka"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ねずみ穴",
+      "explanation": "苦労して店を持った弟が、兄と再会する人情噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねずみあな",
+        "sources": [
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語のねずみ穴",
+        "ねずみ穴を聴く",
+        "ねずみ穴を聞く"
+      ]
+    },
+    {
+      "term": "初天神",
+      "explanation": "天神詣りに来た親子が、買い食いなどをめぐり騒ぐ噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつてんじん",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ha_wa",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の初天神",
+        "初天神を聴く",
+        "初天神を聞く",
+        "初天神を演じる"
+      ]
+    },
+    {
+      "term": "道具屋",
+      "explanation": "古道具を売り慣れていない若者が、客に振り回される噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうぐや",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_detail_ka",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の道具屋",
+        "道具屋を聴く",
+        "道具屋を演じる"
+      ]
+    },
+    {
+      "term": "堀の内",
+      "explanation": "そそっかしさを直そうと、お参りに出かける男の落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほりのうち",
+        "sources": [
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の堀の内",
+        "堀の内を聴く",
+        "堀の内を演じる"
+      ]
+    },
+    {
+      "term": "粗忽長屋",
+      "explanation": "そそっかしい長屋の男たちが、人違いをする落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そこつながや",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_sa",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天狗裁き",
+      "explanation": "見た夢を言えとせがまれ、騒動が大きくなっていく落語。",
+      "aliases": [
+        "天狗さばき"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんぐさばき",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_ta_na",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文七元結",
+      "explanation": "困っている若者に、左官職人が大事な金を差し出す人情噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんしちもっとい",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/modules/kabuki_dic/entry.php?entryid=1300",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三方一両損",
+      "explanation": "拾った金の受け取りを争う二人を、奉行が裁く落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんぽういちりょうぞん",
+        "sources": [
+          "https://www.geikyo.com/beginner/repertoire_sa",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猫の皿",
+      "explanation": "店先の猫が使う皿をめぐり、客と店主が駆け引きする噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねこのさら",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/plays/view_detail?class=engei_taishu&did=1400867&division=plays&lstart=all&sid=67&trace=detail&type=series",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の猫の皿",
+        "猫の皿を聴く",
+        "猫の皿という噺"
+      ]
+    },
+    {
+      "term": "竹の水仙",
+      "explanation": "旅の職人が、宿代の代わりに竹で水仙を作る落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たけのすいせん",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rokyoku/enmoku/s1.html",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "井戸の茶碗",
+      "explanation": "古い仏像と茶碗をめぐり、正直者たちが譲り合う落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いどのちゃわん",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/plays/search_result?class=engei_taishu&did=33325484&division=plays&mid=500148&seq=2&trace=result&type=prog",
+          "https://wagei.deci.jp/wordpress/rakugo-enmoku-list/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の井戸の茶碗",
+        "井戸の茶碗を聴く",
+        "井戸の茶碗を演じる"
+      ]
+    }
+  ]
+}

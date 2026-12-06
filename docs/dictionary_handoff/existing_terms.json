@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-06",
-  "count": 701,
+  "count": 861,
   "terms": [
     {
       "term": "サウナ",
@@ -3039,6 +3039,737 @@
       "term": "スーパーファミコン",
       "aliases": [
         "スーファミ"
+      ]
+    },
+    {
+      "term": "落語",
+      "aliases": []
+    },
+    {
+      "term": "寄席",
+      "aliases": []
+    },
+    {
+      "term": "高座",
+      "aliases": []
+    },
+    {
+      "term": "前座",
+      "aliases": []
+    },
+    {
+      "term": "二ツ目",
+      "aliases": []
+    },
+    {
+      "term": "真打",
+      "aliases": []
+    },
+    {
+      "term": "出囃子",
+      "aliases": []
+    },
+    {
+      "term": "寄席囃子",
+      "aliases": []
+    },
+    {
+      "term": "メクリ",
+      "aliases": []
+    },
+    {
+      "term": "マクラ",
+      "aliases": []
+    },
+    {
+      "term": "サゲ",
+      "aliases": []
+    },
+    {
+      "term": "仲入り",
+      "aliases": []
+    },
+    {
+      "term": "主任",
+      "aliases": []
+    },
+    {
+      "term": "色物",
+      "aliases": []
+    },
+    {
+      "term": "古典落語",
+      "aliases": []
+    },
+    {
+      "term": "新作落語",
+      "aliases": []
+    },
+    {
+      "term": "上方落語",
+      "aliases": []
+    },
+    {
+      "term": "人情噺",
+      "aliases": []
+    },
+    {
+      "term": "滑稽噺",
+      "aliases": []
+    },
+    {
+      "term": "旅噺",
+      "aliases": []
+    },
+    {
+      "term": "前座噺",
+      "aliases": []
+    },
+    {
+      "term": "見台",
+      "aliases": []
+    },
+    {
+      "term": "鳴り物",
+      "aliases": []
+    },
+    {
+      "term": "口演",
+      "aliases": []
+    },
+    {
+      "term": "小咄",
+      "aliases": []
+    },
+    {
+      "term": "定席",
+      "aliases": []
+    },
+    {
+      "term": "襲名",
+      "aliases": []
+    },
+    {
+      "term": "名跡",
+      "aliases": []
+    },
+    {
+      "term": "講談",
+      "aliases": []
+    },
+    {
+      "term": "浪曲",
+      "aliases": []
+    },
+    {
+      "term": "寿限無",
+      "aliases": []
+    },
+    {
+      "term": "時そば",
+      "aliases": []
+    },
+    {
+      "term": "芝浜",
+      "aliases": []
+    },
+    {
+      "term": "饅頭こわい",
+      "aliases": [
+        "まんじゅうこわい",
+        "饅頭怖い",
+        "まんじゅう怖い",
+        "饅頭恐い"
+      ]
+    },
+    {
+      "term": "目黒のさんま",
+      "aliases": [
+        "目黒のサンマ",
+        "目黒の秋刀魚"
+      ]
+    },
+    {
+      "term": "子ほめ",
+      "aliases": []
+    },
+    {
+      "term": "転失気",
+      "aliases": []
+    },
+    {
+      "term": "千両みかん",
+      "aliases": [
+        "千両蜜柑"
+      ]
+    },
+    {
+      "term": "大山詣り",
+      "aliases": [
+        "大山参り"
+      ]
+    },
+    {
+      "term": "ちりとてちん",
+      "aliases": []
+    },
+    {
+      "term": "火焔太鼓",
+      "aliases": [
+        "火炎太鼓"
+      ]
+    },
+    {
+      "term": "ねずみ穴",
+      "aliases": []
+    },
+    {
+      "term": "初天神",
+      "aliases": []
+    },
+    {
+      "term": "道具屋",
+      "aliases": []
+    },
+    {
+      "term": "堀の内",
+      "aliases": []
+    },
+    {
+      "term": "粗忽長屋",
+      "aliases": []
+    },
+    {
+      "term": "天狗裁き",
+      "aliases": [
+        "天狗さばき"
+      ]
+    },
+    {
+      "term": "文七元結",
+      "aliases": []
+    },
+    {
+      "term": "三方一両損",
+      "aliases": []
+    },
+    {
+      "term": "猫の皿",
+      "aliases": []
+    },
+    {
+      "term": "竹の水仙",
+      "aliases": []
+    },
+    {
+      "term": "井戸の茶碗",
+      "aliases": []
+    },
+    {
+      "term": "長屋",
+      "aliases": []
+    },
+    {
+      "term": "裏長屋",
+      "aliases": []
+    },
+    {
+      "term": "店子",
+      "aliases": []
+    },
+    {
+      "term": "九尺二間",
+      "aliases": []
+    },
+    {
+      "term": "木戸銭",
+      "aliases": []
+    },
+    {
+      "term": "番頭",
+      "aliases": []
+    },
+    {
+      "term": "手代",
+      "aliases": []
+    },
+    {
+      "term": "丁稚",
+      "aliases": []
+    },
+    {
+      "term": "若旦那",
+      "aliases": []
+    },
+    {
+      "term": "大家さん",
+      "aliases": []
+    },
+    {
+      "term": "おかみさん",
+      "aliases": []
+    },
+    {
+      "term": "質屋",
+      "aliases": []
+    },
+    {
+      "term": "棒手振り",
+      "aliases": []
+    },
+    {
+      "term": "振売",
+      "aliases": [
+        "振り売り"
+      ]
+    },
+    {
+      "term": "湯屋",
+      "aliases": []
+    },
+    {
+      "term": "湯銭",
+      "aliases": []
+    },
+    {
+      "term": "岡持ち",
+      "aliases": [
+        "岡持"
+      ]
+    },
+    {
+      "term": "提灯",
+      "aliases": []
+    },
+    {
+      "term": "行灯",
+      "aliases": []
+    },
+    {
+      "term": "火鉢",
+      "aliases": []
+    },
+    {
+      "term": "手拭い",
+      "aliases": [
+        "手ぬぐい",
+        "手拭"
+      ]
+    },
+    {
+      "term": "風呂敷",
+      "aliases": []
+    },
+    {
+      "term": "羽織",
+      "aliases": []
+    },
+    {
+      "term": "袢纏",
+      "aliases": [
+        "半纏"
+      ]
+    },
+    {
+      "term": "草鞋",
+      "aliases": []
+    },
+    {
+      "term": "草履",
+      "aliases": []
+    },
+    {
+      "term": "外套",
+      "aliases": []
+    },
+    {
+      "term": "小判",
+      "aliases": []
+    },
+    {
+      "term": "銭勘定",
+      "aliases": []
+    },
+    {
+      "term": "掛け売り",
+      "aliases": [
+        "掛売り"
+      ]
+    },
+    {
+      "term": "勘定場",
+      "aliases": []
+    },
+    {
+      "term": "大店",
+      "aliases": []
+    },
+    {
+      "term": "奉公",
+      "aliases": []
+    },
+    {
+      "term": "暖簾分け",
+      "aliases": []
+    },
+    {
+      "term": "宵越しの銭は持たない",
+      "aliases": [
+        "宵越しの金は持たない"
+      ]
+    },
+    {
+      "term": "粗忽",
+      "aliases": []
+    },
+    {
+      "term": "野暮",
+      "aliases": []
+    },
+    {
+      "term": "洒落",
+      "aliases": []
+    },
+    {
+      "term": "無粋",
+      "aliases": []
+    },
+    {
+      "term": "啖呵",
+      "aliases": []
+    },
+    {
+      "term": "べらぼう",
+      "aliases": []
+    },
+    {
+      "term": "よござんす",
+      "aliases": []
+    },
+    {
+      "term": "おあいそ",
+      "aliases": [
+        "お愛想"
+      ]
+    },
+    {
+      "term": "おあとがよろしいようで",
+      "aliases": [
+        "お後がよろしいようで"
+      ]
+    },
+    {
+      "term": "春はあけぼの",
+      "aliases": [
+        "春は曙"
+      ]
+    },
+    {
+      "term": "やうやう白くなりゆく",
+      "aliases": [
+        "ようよう白くなりゆく"
+      ]
+    },
+    {
+      "term": "月のころはさらなり",
+      "aliases": [
+        "月の頃はさらなり"
+      ]
+    },
+    {
+      "term": "あはれなり",
+      "aliases": [
+        "あわれなり"
+      ]
+    },
+    {
+      "term": "をかし",
+      "aliases": []
+    },
+    {
+      "term": "つれづれなるままに",
+      "aliases": []
+    },
+    {
+      "term": "心にうつりゆくよしなし事",
+      "aliases": [
+        "心に移りゆくよしなし事",
+        "心にうつりゆくよしなしごと",
+        "心に移りゆくよしなしごと"
+      ]
+    },
+    {
+      "term": "あやしうこそものぐるほしけれ",
+      "aliases": []
+    },
+    {
+      "term": "ゆく河の流れ",
+      "aliases": [
+        "ゆく川の流れ",
+        "行く河の流れ",
+        "行く川のながれ",
+        "行く川の流れ"
+      ]
+    },
+    {
+      "term": "もとの水にあらず",
+      "aliases": [
+        "本の水にあらず",
+        "元の水にあらず"
+      ]
+    },
+    {
+      "term": "うたかた",
+      "aliases": []
+    },
+    {
+      "term": "祇園精舎の鐘の声",
+      "aliases": []
+    },
+    {
+      "term": "諸行無常",
+      "aliases": []
+    },
+    {
+      "term": "盛者必衰",
+      "aliases": []
+    },
+    {
+      "term": "沙羅双樹の花の色",
+      "aliases": []
+    },
+    {
+      "term": "おごれる人も久しからず",
+      "aliases": []
+    },
+    {
+      "term": "今は昔",
+      "aliases": []
+    },
+    {
+      "term": "竹取の翁",
+      "aliases": []
+    },
+    {
+      "term": "いづれの御時にか",
+      "aliases": [
+        "いずれの御時にか"
+      ]
+    },
+    {
+      "term": "昔、男ありけり",
+      "aliases": [
+        "昔男ありけり",
+        "昔、をとこありけり",
+        "昔をとこありけり"
+      ]
+    },
+    {
+      "term": "歌よみに与ふる書",
+      "aliases": []
+    },
+    {
+      "term": "あくがる",
+      "aliases": []
+    },
+    {
+      "term": "なまめかし",
+      "aliases": []
+    },
+    {
+      "term": "ゆかし",
+      "aliases": []
+    },
+    {
+      "term": "ゆゆし",
+      "aliases": []
+    },
+    {
+      "term": "ありがたし",
+      "aliases": []
+    },
+    {
+      "term": "やむごとなし",
+      "aliases": [
+        "やんごとなし",
+        "やんごとない"
+      ]
+    },
+    {
+      "term": "いとけなし",
+      "aliases": [
+        "幼けなし",
+        "いとけなき"
+      ]
+    },
+    {
+      "term": "いとほし",
+      "aliases": [
+        "いとほしく"
+      ]
+    },
+    {
+      "term": "わびし",
+      "aliases": []
+    },
+    {
+      "term": "さうざうし",
+      "aliases": []
+    },
+    {
+      "term": "うるはし",
+      "aliases": []
+    },
+    {
+      "term": "つきづきし",
+      "aliases": [
+        "つきづきしく"
+      ]
+    },
+    {
+      "term": "つれなし",
+      "aliases": []
+    },
+    {
+      "term": "かたはらいたし",
+      "aliases": []
+    },
+    {
+      "term": "やうやう",
+      "aliases": []
+    },
+    {
+      "term": "漸く",
+      "aliases": []
+    },
+    {
+      "term": "おぼつかなし",
+      "aliases": []
+    },
+    {
+      "term": "おほかた",
+      "aliases": []
+    },
+    {
+      "term": "なべて",
+      "aliases": []
+    },
+    {
+      "term": "心ばせ",
+      "aliases": []
+    },
+    {
+      "term": "心づくし",
+      "aliases": []
+    },
+    {
+      "term": "よしなし事",
+      "aliases": [
+        "由無し事",
+        "よしなき事",
+        "よしなしごと"
+      ]
+    },
+    {
+      "term": "いはんや",
+      "aliases": [
+        "況んや"
+      ]
+    },
+    {
+      "term": "いかで",
+      "aliases": []
+    },
+    {
+      "term": "おほせ",
+      "aliases": []
+    },
+    {
+      "term": "御簾",
+      "aliases": []
+    },
+    {
+      "term": "几帳",
+      "aliases": []
+    },
+    {
+      "term": "十二単",
+      "aliases": []
+    },
+    {
+      "term": "狩衣",
+      "aliases": []
+    },
+    {
+      "term": "烏帽子",
+      "aliases": []
+    },
+    {
+      "term": "垂髪",
+      "aliases": []
+    },
+    {
+      "term": "小袿",
+      "aliases": []
+    },
+    {
+      "term": "御幸",
+      "aliases": []
+    },
+    {
+      "term": "歌合",
+      "aliases": [
+        "歌合せ",
+        "歌合わせ"
+      ]
+    },
+    {
+      "term": "本歌取り",
+      "aliases": [
+        "本歌取"
+      ]
+    },
+    {
+      "term": "掛詞",
+      "aliases": [
+        "掛け詞",
+        "懸詞"
+      ]
+    },
+    {
+      "term": "縁語",
+      "aliases": []
+    },
+    {
+      "term": "枕詞",
+      "aliases": [
+        "枕言葉"
+      ]
+    },
+    {
+      "term": "序詞",
+      "aliases": []
+    },
+    {
+      "term": "係り結び",
+      "aliases": [
+        "係結び"
+      ]
+    },
+    {
+      "term": "体言止め",
+      "aliases": []
+    },
+    {
+      "term": "物の怪",
+      "aliases": [
+        "物の気"
+      ]
+    },
+    {
+      "term": "逢坂の関",
+      "aliases": [
+        "逢坂の関所"
       ]
     }
   ]

@@ -73,7 +73,7 @@ extension HistoryInsightsTests {
 
 extension HistoryInsightsTests {
     func testPublishedResourcesAndLicenseAreInTheIPhoneApp() throws {
-        XCTAssertEqual(GlossaryCatalog().terms.count, 701)
+        XCTAssertEqual(GlossaryCatalog().terms.count, 861)
         let url = try XCTUnwrap(Bundle.main.url(forResource: "JapaneseWordNet-LICENSE", withExtension: "txt"))
         let license = try String(contentsOf: url, encoding: .utf8)
         XCTAssertTrue(license.contains("Francis Bond"))

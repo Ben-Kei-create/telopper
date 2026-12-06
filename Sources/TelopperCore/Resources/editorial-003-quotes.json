@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-003-quotes",
+  "entries": [
+    {
+      "term": "春はあけぼの",
+      "explanation": "『枕草子』の書き出し。春は明け方がよいと語る。",
+      "aliases": [
+        "春は曙"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "はるはあけぼの",
+        "sources": [
+          "https://kotenlibrary.jp/makura/001/hinshi/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "やうやう白くなりゆく",
+      "explanation": "『枕草子』で、山ぎわが次第に白む様子を描く言葉。",
+      "aliases": [
+        "ようよう白くなりゆく"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "ようようしろくなりゆく",
+        "sources": [
+          "https://kotenlibrary.jp/makura/001/hinshi/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "月のころはさらなり",
+      "explanation": "『枕草子』で、夏の月夜は言うまでもなくよいという言葉。",
+      "aliases": [
+        "月の頃はさらなり"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "つきのころはさらなり",
+        "sources": [
+          "https://kotenlibrary.jp/makura/001/hinshi/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "あはれなり",
+      "explanation": "古文で、しみじみ心を動かされるという気持ち。",
+      "aliases": [
+        "あわれなり"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "あわれなり",
+        "sources": [
+          "https://kotenlibrary.jp/makura/001/hinshi/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "をかし",
+      "explanation": "古文で、ものに魅力やおもしろさを感じるときの言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "おかし",
+        "sources": [
+          "https://kotenlibrary.jp/makura/001/hinshi/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "いとをかし",
+        "をかしきこと",
+        "をかしかりけり"
+      ]
+    },
+    {
+      "term": "つれづれなるままに",
+      "explanation": "『徒然草』の書き出し。手持ちぶさたに任せて、の意。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "つれづれなるままに",
+        "sources": [
+          "https://ja.wikisource.org/wiki/%E5%BE%92%E7%84%B6%E8%8D%89_(%E5%9C%8B%E6%96%87%E5%A4%A7%E8%A7%80)"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心にうつりゆくよしなし事",
+      "explanation": "『徒然草』で、心に次々と浮かぶとりとめのない事柄。",
+      "aliases": [
+        "心に移りゆくよしなし事",
+        "心にうつりゆくよしなしごと",
+        "心に移りゆくよしなしごと"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "こころにうつりゆくよしなしごと",
+        "sources": [
+          "https://ja.wikisource.org/wiki/%E5%BE%92%E7%84%B6%E8%8D%89_(%E5%9C%8B%E6%96%87%E5%A4%A7%E8%A7%80)"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "あやしうこそものぐるほしけれ",
+      "explanation": "『徒然草』の序段で、書くうち妙な心地になると語る。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "あやしゅうこそものぐるおしけれ",
+        "sources": [
+          "https://ja.wikisource.org/wiki/%E5%BE%92%E7%84%B6%E8%8D%89_(%E5%9C%8B%E6%96%87%E5%A4%A7%E8%A7%80)"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゆく河の流れ",
+      "explanation": "『方丈記』の冒頭。絶えず入れ替わる世を思わせる流れ。",
+      "aliases": [
+        "ゆく川の流れ",
+        "行く河の流れ",
+        "行く川のながれ",
+        "行く川の流れ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "ゆくかわのながれ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000196/files/975_15935.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "もとの水にあらず",
+      "explanation": "『方丈記』で、同じ川でも流れる水は違うと述べる言葉。",
+      "aliases": [
+        "本の水にあらず",
+        "元の水にあらず"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "もとのみずにあらず",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000196/files/975_15935.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "うたかた",
+      "explanation": "水の上にでき、すぐに消える泡。はかない物事のたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "うたかた",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000196/files/975_15935.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "祇園精舎の鐘の声",
+      "explanation": "『平家物語』の冒頭で、世の無常を伝える寺の鐘の音。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "ぎおんしょうじゃのかねのこえ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001529/files/60756_74787.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "諸行無常",
+      "explanation": "世の中のものは、同じ姿のままであり続けないという考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "しょぎょうむじょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001529/files/60756_74787.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "盛者必衰",
+      "explanation": "どれほど栄えたものも、やがて衰えるという考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "じょうしゃひっすい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001529/files/60756_74787.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "沙羅双樹の花の色",
+      "explanation": "『平家物語』で、栄えたものが衰える姿を重ねた花の色。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "さらそうじゅのはなのいろ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001529/files/60756_74787.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "おごれる人も久しからず",
+      "explanation": "『平家物語』で、栄華とおごりは長く続かないと語る言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "medieval",
+        "reading": "おごれるひともひさしからず",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001529/files/60756_74787.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "今は昔",
+      "explanation": "今となっては昔のことだ、と物語を始める古い言い回し。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "いまはむかし",
+        "sources": [
+          "https://koten.atawi.link/taketori/01-taketori/1/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "今は昔、竹取の翁",
+        "今は昔竹取の翁",
+        "今は昔、竹取の翁という"
+      ]
+    },
+    {
+      "term": "竹取の翁",
+      "explanation": "竹を取って暮らし、かぐや姫を見つけた物語の老人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "たけとりのおきな",
+        "sources": [
+          "https://koten.atawi.link/taketori/01-taketori/1/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "いづれの御時にか",
+      "explanation": "『源氏物語』の冒頭で、いつの帝の時代かと語り始める言葉。",
+      "aliases": [
+        "いずれの御時にか"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "いずれのおおんときにか",
+        "sources": [
+          "https://ja.wikisource.org/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E/%E6%A1%90%E5%A3%BA"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "昔、男ありけり",
+      "explanation": "『伊勢物語』で繰り返される、ある男の話の書き出し。",
+      "aliases": [
+        "昔男ありけり",
+        "昔、をとこありけり",
+        "昔をとこありけり"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "ancient",
+        "reading": "むかしおとこありけり",
+        "sources": [
+          "https://ja.wikisource.org/wiki/%E4%BC%8A%E5%8B%A2%E7%89%A9%E8%AA%9E"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歌よみに与ふる書",
+      "explanation": "正岡子規が和歌のあり方を論じた、明治時代の文章。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "meijiTaisho",
+        "reading": "うたよみにあたうるしょ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000305/files/2533_16281.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -5,9 +5,9 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 332)
-        XCTAssertEqual(catalog.terms.count, 701)
-        XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, 701)
+        XCTAssertEqual(words.count, 492)
+        XCTAssertEqual(catalog.terms.count, 861)
+        XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, 861)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
             XCTAssertFalse(term.metadata?.sources.isEmpty ?? true, term.id)
@@ -60,5 +60,32 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(VocabularyTimeline.trendYears(in: retro).isEmpty)
         let slang = try XCTUnwrap(catalog.terms.first { $0.id == "冷笑" })
         XCTAssertEqual(VocabularyTimeline.trendYears(in: slang), [2026])
+    }
+
+    func testRakugoTermsRequireStageContextWhenTheSpellingIsAmbiguous() {
+        let catalog = GlossaryCatalog()
+        let unrelated = "マクラを買い替えた。主任に報告した。前座のバンドを聴いた。猫の皿を洗った。"
+        let unrelatedIDs = Set(catalog.candidates(in: unrelated).map(\.id))
+        XCTAssertTrue(unrelatedIDs.isDisjoint(with: ["マクラ", "主任", "前座", "猫の皿"]))
+
+        let performance = "落語のマクラ、寄席の主任、前座修業、落語の猫の皿。お後がよろしいようで。"
+        let performanceIDs = Set(catalog.candidates(in: performance).map(\.id))
+        XCTAssertTrue(performanceIDs.isSuperset(of: ["マクラ", "主任", "前座", "猫の皿", "おあとがよろしいようで"]))
+        XCTAssertTrue(catalog.candidates(in: "まんじゅう怖い").contains { $0.id == "饅頭こわい" })
+    }
+
+    func testClassicalQuotationsMatchVariantTranscriptsWithoutCountingTheGlossTwice() {
+        let catalog = GlossaryCatalog()
+        for (caption, expected) in [
+            ("春は曙。", "春はあけぼの"),
+            ("今は昔、竹取の翁というものありけり。", "今は昔"),
+            ("いとをかし。", "をかし")
+        ] {
+            XCTAssertTrue(catalog.candidates(in: caption).contains { $0.id == expected }, caption)
+        }
+        let quotation = catalog.candidates(in: "心にうつりゆくよしなしごとを。").map(\.id)
+        XCTAssertEqual(quotation, ["心にうつりゆくよしなし事"])
+        XCTAssertTrue(catalog.candidates(in: "よしなしごとを、あれこれ書く。").contains { $0.id == "よしなし事" })
+        XCTAssertFalse(catalog.candidates(in: "お菓子を食べよう。").contains { $0.id == "をかし" })
     }
 }

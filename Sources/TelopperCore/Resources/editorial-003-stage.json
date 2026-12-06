@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-003-stage",
+  "entries": [
+    {
+      "term": "落語",
+      "explanation": "一人の演者が語りと身振りで人物を演じ分ける話芸。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らくご",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寄席",
+      "explanation": "落語や漫才、講談などの演芸を続けて見られる場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よせ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/yougo/yo.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高座",
+      "explanation": "寄席などで、落語家や講談師が座って演じる舞台。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうざ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前座",
+      "explanation": "東京の落語で、楽屋仕事をしながら修業を積む階級。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんざ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/syugyo1.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "前座の落語家",
+        "落語の前座",
+        "寄席の前座",
+        "前座修業"
+      ]
+    },
+    {
+      "term": "二ツ目",
+      "explanation": "東京の落語で、前座を終えた次の階級。羽織も着られる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふたつめ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/syugyo1.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "二ツ目に昇進",
+        "落語の二ツ目",
+        "二つ目に昇進",
+        "二ツ目の落語家"
+      ]
+    },
+    {
+      "term": "真打",
+      "explanation": "東京の落語で二ツ目の次の階級。主任を務めることもある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんうち",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/syugyo1.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "真打に昇進",
+        "真打昇進",
+        "落語の真打",
+        "真打の落語家"
+      ]
+    },
+    {
+      "term": "出囃子",
+      "explanation": "落語家などが舞台に出るときに流れる、三味線などの曲。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でばやし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/syoutai/hairu/index5.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "寄席囃子",
+      "explanation": "演者の登場や場面の変化に合わせて寄席で奏でる音楽。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よせばやし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/syoutai/hairu/index5.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "メクリ",
+      "explanation": "寄席の高座脇で、演者が替わるごとにめくる名前札。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めくり",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/syugyo2.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "メクリをめくる",
+        "寄席のめくり",
+        "高座のメクリ"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "マクラ",
+      "explanation": "落語の本題に入る前に語る、世間話や短い小話。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まくら",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "話のマクラ",
+        "落語のマクラ",
+        "落語のまくら",
+        "噺のマクラ",
+        "噺の枕"
+      ]
+    },
+    {
+      "term": "サゲ",
+      "explanation": "落語の最後で話を締めくくる、気の利いた結末。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さげ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語のサゲ",
+        "落語の下げ",
+        "噺のサゲ",
+        "噺の下げ"
+      ]
+    },
+    {
+      "term": "仲入り",
+      "explanation": "寄席の番組の途中に設けられる、短い休憩時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なかいり",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/syoutai/hairu/index3.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主任",
+      "explanation": "寄席で通常、番組の最後に出て一日の高座を締める演者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅにん",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/syoutai/hairu/index3.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "寄席の主任",
+        "主任を務める落語家",
+        "落語の主任"
+      ]
+    },
+    {
+      "term": "色物",
+      "explanation": "落語中心の寄席で、漫才や奇術などに当たる別の芸。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いろもの",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/syoutai/hairu/index3.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "寄席の色物",
+        "落語と色物",
+        "色物の出番",
+        "色物芸"
+      ]
+    },
+    {
+      "term": "古典落語",
+      "explanation": "昔から演じ継がれてきた、落語の演目やその語り。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こてんらくご",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku1.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "新作落語",
+      "explanation": "落語家や作家が新たに作った題材や筋書きによる落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんさくらくご",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku1.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上方落語",
+      "explanation": "大阪や京都を中心に受け継がれてきた落語の系統。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かみがたらくご",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人情噺",
+      "explanation": "登場人物の心情や、人との絆をじっくりと描く落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんじょうばなし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku2.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "滑稽噺",
+      "explanation": "おかしな会話や行き違いなどで、笑いを誘う落語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こっけいばなし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku2.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "旅噺",
+      "explanation": "旅先での出会いや騒動を題材にした落語の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たびばなし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/enmoku2.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前座噺",
+      "explanation": "落語の修業中に覚え、前座が高座でかけることの多い噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんざばなし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/syugyo2.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見台",
+      "explanation": "上方落語などで、演者の前に置いて使う低い台。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんだい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "鳴り物",
+      "explanation": "舞台で効果音をつける太鼓や鐘などの楽器とその演奏。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なりもの",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "口演",
+      "explanation": "落語や講談などを、観客の前で声に出して演じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうえん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小咄",
+      "explanation": "短く語って笑わせる小話。落語の導入にも使われる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こばなし",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/tokucyo1.html"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定席",
+      "explanation": "寄席などで、定期的に演芸が行われる常設の場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうせき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の定席",
+        "寄席の定席",
+        "定席の寄席"
+      ]
+    },
+    {
+      "term": "襲名",
+      "explanation": "落語家などが、先人の芸名や名跡を受け継ぐこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうめい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名跡",
+      "explanation": "芸能などで代々継がれてきた、由緒のある名前。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みょうせき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "講談",
+      "explanation": "歴史上の出来事や人物の話などを、調子をつけて語る話芸。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうだん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "浪曲",
+      "explanation": "三味線の伴奏に合わせて、節とせりふで物語を語る芸能。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろうきょく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

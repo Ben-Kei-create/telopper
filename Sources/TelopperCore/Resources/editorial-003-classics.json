@@ -1,0 +1,940 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-003-classics",
+  "entries": [
+    {
+      "term": "あくがる",
+      "explanation": "古文で、心が体から離れたように落ち着かなくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "あくがる",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%82%E3%81%8F%E3%81%8C%E3%82%8B"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なまめかし",
+      "explanation": "古文で、若々しく上品で、優雅な感じがすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "なまめかし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%AA%E3%81%BE%E3%82%81%E3%81%8B%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゆかし",
+      "explanation": "古文で、気になるものを見たい、知りたいと思うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ゆかし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%82%86%E3%81%8B%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "いとゆかし",
+        "ゆかしきこと"
+      ]
+    },
+    {
+      "term": "ゆゆし",
+      "explanation": "古文で、不吉だと感じることや、並外れて甚だしいこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ゆゆし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%82%86%E3%82%86%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "いとゆゆし",
+        "ゆゆしきこと"
+      ]
+    },
+    {
+      "term": "ありがたし",
+      "explanation": "古文で、めったになく、珍しいと感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ありがたし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%82%E3%82%8A%E3%81%8C%E3%81%9F%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "やむごとなし",
+      "explanation": "古文で、身分が高いことや、格別に大事なこと。",
+      "aliases": [
+        "やんごとなし",
+        "やんごとない"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "やむごとなし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%82%84%E3%82%80%E3%81%94%E3%81%A8%E3%81%AA%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "いとけなし",
+      "explanation": "年が幼く、まだあどけないさまを表す古文の言葉。",
+      "aliases": [
+        "幼けなし",
+        "いとけなき"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "いとけなし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%84%E3%81%A8%E3%81%91%E3%81%AA%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "いとほし",
+      "explanation": "古文で、気の毒に思ったり、いたわしく感じたりすること。",
+      "aliases": [
+        "いとほしく"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "いとおし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%84%E3%81%A8%E3%81%BB%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "わびし",
+      "explanation": "古文で、つらかったり、心細く寂しかったりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "わびし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%82%8F%E3%81%B3%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "いとわびし",
+        "わびしきこと"
+      ]
+    },
+    {
+      "term": "さうざうし",
+      "explanation": "古文で、何かが足りず、寂しく物足りないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "そうぞうし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%95%E3%81%86%E3%81%96%E3%81%86%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "うるはし",
+      "explanation": "古文で、整ってきちんとしていることや、美しいこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "うるわし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%86%E3%82%8B%E3%81%AF%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "つきづきし",
+      "explanation": "古文で、ものごとがその場や相手によく似合うこと。",
+      "aliases": [
+        "つきづきしく"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "つきづきし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%A4%E3%81%8D%E3%81%A5%E3%81%8D%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "つれなし",
+      "explanation": "古文で、そ知らぬ顔をすることや、冷淡な様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "つれなし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%A4%E3%82%8C%E3%81%AA%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "かたはらいたし",
+      "explanation": "古文で、そばの目が気になり、きまりが悪いこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "かたわらいたし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%8B%E3%81%9F%E3%81%AF%E3%82%89%E3%81%84%E3%81%9F%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "やうやう",
+      "explanation": "古文で、少しずつ、しだいに変わっていくさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ようよう",
+        "sources": [
+          "https://kotenlibrary.jp/makura/001/hinshi/"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "やうやう明けゆく",
+        "やうやう暮れゆく"
+      ]
+    },
+    {
+      "term": "漸く",
+      "explanation": "長く待った末など、やっとその時に至ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ようやく",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E6%BC%B8%E3%81%8F"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "おぼつかなし",
+      "explanation": "古文で、様子がはっきりせず、気がかりなこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "おぼつかなし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%8A%E3%81%BC%E3%81%A4%E3%81%8B%E3%81%AA%E3%81%97"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "おほかた",
+      "explanation": "古文にも出る、大部分やおおよそを表す言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "おおかた",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%8A%E3%81%BB%E3%81%8B%E3%81%9F"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なべて",
+      "explanation": "いろいろなものをまとめて、すべてと捉える言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "なべて",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%AA%E3%81%B9%E3%81%A6"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "なべてのもの",
+        "なべての人",
+        "なべて世の中"
+      ]
+    },
+    {
+      "term": "心ばせ",
+      "explanation": "人がもともと備えている性質や、気立てのこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "こころばせ",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%BF%83%E3%81%B0%E3%81%9B"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心づくし",
+      "explanation": "相手のために気を配り、力を尽くすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こころづくし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "よしなし事",
+      "explanation": "気の向くままに思い浮かぶ、とりとめもない事柄。",
+      "aliases": [
+        "由無し事",
+        "よしなき事",
+        "よしなしごと"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "よしなしごと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "心にうつりゆく",
+        "心に移りゆく"
+      ]
+    },
+    {
+      "term": "いはんや",
+      "explanation": "程度を重ねて、ましてそうだと述べる古い言い方。",
+      "aliases": [
+        "況んや"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "いわんや",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%84%E3%81%AF%E3%82%93%E3%82%84"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "いかで",
+      "explanation": "古文で、どうやってと尋ねたり、なんとかと願ったりする言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "いかで",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%84%E3%81%8B%E3%81%A7"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "いかでか",
+        "いかで見ばや",
+        "いかで知らまし"
+      ]
+    },
+    {
+      "term": "おほせ",
+      "explanation": "身分の高い人が下の者に伝えた言葉や命令。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "おおせ",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E3%81%8A%E3%81%BB%E3%81%9B"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "御簾",
+      "explanation": "宮中などで、部屋を仕切るために垂らしたすだれ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "みす",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%BE%A1%E7%B0%BE"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "几帳",
+      "explanation": "宮中の室内などで、布を掛けて目隠しに用いる道具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "きちょう",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%87%A0%E5%B8%B3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "十二単",
+      "explanation": "宮中の女性が、何枚もの衣を重ねて着る装い。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうにひとえ",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%8D%81%E4%BA%8C%E5%8D%98"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狩衣",
+      "explanation": "平安時代の公家などが、普段に着用したゆったりした衣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "かりぎぬ",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E7%8B%A9%E8%A1%A3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "烏帽子",
+      "explanation": "昔の男子が成人後などにかぶった、黒い帽子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "えぼし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E7%83%8F%E5%B8%BD%E5%AD%90"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "垂髪",
+      "explanation": "昔の宮中の女性が、長く垂らした髪を整え結う髪形。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "すべらかし",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%9E%82%E9%AB%AA"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小袿",
+      "explanation": "唐衣や裳を着ないとき、重ねた袿の上に着た礼服。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "こうちぎ",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%B0%8F%E8%A2%BF"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "御幸",
+      "explanation": "昔、上皇や法皇、女院が御殿の外に出かけること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "みゆき",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%BE%A1%E5%B9%B8"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "上皇の御幸",
+        "法皇の御幸",
+        "女院の御幸"
+      ]
+    },
+    {
+      "term": "歌合",
+      "explanation": "左右の組に分かれ、同じ題で詠んだ和歌を競う催し。",
+      "aliases": [
+        "歌合せ",
+        "歌合わせ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "うたあわせ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本歌取り",
+      "explanation": "昔の和歌の一部を取り入れ、新たな和歌を詠む技法。",
+      "aliases": [
+        "本歌取"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ほんかどり",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E6%9C%AC%E6%AD%8C%E5%8F%96%E3%82%8A"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "掛詞",
+      "explanation": "同じ音に別々の意味を重ね、和歌に奥行きを出す技法。",
+      "aliases": [
+        "掛け詞",
+        "懸詞"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "かけことば",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "縁語",
+      "explanation": "和歌などで、ある語と意味につながりのある語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "えんご",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E7%B8%81%E8%AA%9E"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "枕詞",
+      "explanation": "和歌で、決まった語を導く五音ほどの伝統的な語句。",
+      "aliases": [
+        "枕言葉"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "まくらことば",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E6%9E%95%E8%A9%9E"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "序詞",
+      "explanation": "和歌で、ある語を導くため、その前に置くまとまった表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "じょことば",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E5%BA%8F%E8%A9%9E"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "係り結び",
+      "explanation": "古文で、文中の助詞に応じて文末の活用形が変わること。",
+      "aliases": [
+        "係結び"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "かかりむすび",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体言止め",
+      "explanation": "文を名詞などで終え、余韻や強い印象を残す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいげんどめ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "物の怪",
+      "explanation": "人に災いや病を起こすと、昔の人が考えた霊的な存在。",
+      "aliases": [
+        "物の気"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "もののけ",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E7%89%A9%E3%81%AE%E6%80%AA"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逢坂の関",
+      "explanation": "京都と近江の境近くにあった関所。和歌にも詠まれた。",
+      "aliases": [
+        "逢坂の関所"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "おうさかのせき",
+        "sources": [
+          "https://kobun.weblio.jp/content/%E9%80%A2%E5%9D%82%E3%81%AE%E9%96%A2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
