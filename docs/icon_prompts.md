@@ -1,4 +1,6 @@
-# アイコンの依頼文（未生成）
+# 初期のアイコン依頼文
+
+2026-12-06更新。採用した通常版とダーク版は `App/Assets.xcassets/AppIcon.appiconset` に登録済み。以下は制作前の記録。
 
 貼る先：ChatGPTの画像生成。添付：このファイルと `design_brief.md`。生成画像はまだなく、現在のアプリ用アイコンが完成した記録ではない。サイズ：1024×1024 PNG、保存先候補：`docs/references/icon_01.png` または `icon_02.png`。使用先：将来のAppIcon。採用・実機確認・書き出しは別工程。
 

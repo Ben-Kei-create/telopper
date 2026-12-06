@@ -32,6 +32,36 @@ enum TVTheme {
     }
 }
 
+struct TVIllustration: View {
+    let name: String
+
+    init(_ name: String) { self.name = name }
+
+    var body: some View {
+        Image(name)
+            .renderingMode(.original)
+            .resizable()
+            .scaledToFit()
+            .accessibilityHidden(true)
+            .allowsHitTesting(false)
+    }
+}
+
+extension VocabularyStamp {
+    var illustrationName: String {
+        switch self {
+        case .starting: return "stamp_starting"
+        case .firstWord: return "stamp_first_word"
+        case .sprout: return "stamp_sprout"
+        case .collector: return "stamp_collector"
+        case .explorer: return "stamp_explorer"
+        case .storyteller: return "stamp_storyteller"
+        case .author: return "stamp_author"
+        case .ogai: return "stamp_ogai"
+        }
+    }
+}
+
 struct TVPanel<Content: View>: View {
     @ViewBuilder var content: Content
 

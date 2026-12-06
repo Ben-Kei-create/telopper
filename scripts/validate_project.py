@@ -7,6 +7,7 @@ from pathlib import Path
 import json
 import plistlib
 import re
+import struct
 import sys
 import xml.etree.ElementTree as ET
 
@@ -118,6 +119,7 @@ def validate():
     config_list = objects[target['buildConfigurationList']]
     for ref in config_list['buildConfigurations']:
         settings = objects[ref]['buildSettings']
+        require(settings.get('ASSETCATALOG_COMPILER_APPICON_NAME') == 'AppIcon', 'Missing AppIcon build setting')
         require(settings['INFOPLIST_FILE'] == 'App/Info.plist', 'Wrong Info.plist build setting')
         require(settings['TARGETED_DEVICE_FAMILY'] == '1', 'Expected iPhone-only support')
         for key in ('SUPPORTS_MACCATALYST', 'SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD',
@@ -135,7 +137,19 @@ def validate():
     require(set(info.get('UIAppFonts', [])) == {'NotoSansJP.ttf', 'NotoSansJPBlack.ttf', 'Inter.ttf'},
             'Expected bundled Japanese body/display and Latin fonts')
     for path in (ROOT / 'App/Assets.xcassets').rglob('Contents.json'):
-        json.loads(path.read_text())
+        catalog_entry = json.loads(path.read_text())
+        for image in catalog_entry.get('images', []):
+            if 'filename' in image:
+                require((path.parent / image['filename']).is_file(), f'Missing asset image: {image["filename"]}')
+    app_icons = ROOT / 'App/Assets.xcassets/AppIcon.appiconset'
+    icons = json.loads((app_icons / 'Contents.json').read_text())['images']
+    require({image['filename'] for image in icons} == {'app_icon.png', 'app_icon_dark.png'},
+            'Expected both default and dark app icons')
+    for icon in icons:
+        header = (app_icons / icon['filename']).read_bytes()[:26]
+        require(len(header) == 26 and header[:8] == b'\x89PNG\r\n\x1a\n'
+                and struct.unpack('>IIBB', header[16:26]) == (1024, 1024, 8, 2),
+                f'Expected a 1024 × 1024 RGB PNG for {icon["filename"]}')
     scheme = ET.parse(ROOT / 'Telopper.xcodeproj/xcshareddata/xcschemes/Telopper.xcscheme')
     test_targets = {key for key, value in objects.items()
                     if value.get('productType') == 'com.apple.product-type.bundle.unit-test'}

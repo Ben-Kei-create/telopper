@@ -187,10 +187,9 @@ struct WordEncyclopediaView: View {
                             .foregroundStyle(TVTheme.secondary)
                     }
                     Spacer(minLength: 0)
-                    Image(systemName: "checkmark.seal.fill")
-                        .font(.title)
-                        .foregroundStyle(TVTheme.cyan)
-                        .accessibilityHidden(true)
+                    if globalEncyclopedia.usedCount == 0 {
+                        TVIllustration("empty_words").frame(width: 76, height: 57)
+                    }
                 }
                 ViewThatFits(in: .horizontal) {
                     HStack(alignment: .firstTextBaseline, spacing: 12) {

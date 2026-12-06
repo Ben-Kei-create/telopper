@@ -244,6 +244,9 @@ struct StudioView: View {
         VStack(alignment: .leading, spacing: 8) {
             HStack {
                 Text(challenge.isBetweenRounds ? "3語クリア！" : "お題のことば")
+                if challenge.isBetweenRounds && !dynamicTypeSize.isAccessibilitySize {
+                    TVIllustration("challenge_clear").frame(width: 76, height: 30)
+                }
                 Spacer(minLength: 8)
                 Text("\(challenge.completed.count) / \(challenge.isBetweenRounds ? challenge.completed.count : challenge.roundGoal)語")
             }

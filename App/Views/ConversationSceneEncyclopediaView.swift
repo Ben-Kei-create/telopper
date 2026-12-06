@@ -21,10 +21,17 @@ struct ConversationSceneEncyclopediaView: View {
                 }
                 if history.conversationScenes.isEmpty {
                     TVPanel {
-                        Text(history.errorMessage != nil || history.ignoredFileCount > 0
-                             ? "表示できる総括はありません。履歴を再読み込みしてください。"
-                             : "まだ総括がありません。収録後に出た総括がここに並びます。")
-                            .font(TVTheme.font(14))
+                        if history.errorMessage != nil || history.ignoredFileCount > 0 {
+                            Text("表示できる総括はありません。履歴を再読み込みしてください。")
+                                .font(TVTheme.font(14))
+                        } else {
+                            VStack(spacing: 10) {
+                                TVIllustration("empty_conversations").frame(width: 180, height: 135)
+                                Text("まだ会話名がありません")
+                                    .font(TVTheme.font(14).weight(.bold))
+                            }
+                            .frame(maxWidth: .infinity)
+                        }
                     }
                 }
                 ForEach(history.conversationScenes) { scene in

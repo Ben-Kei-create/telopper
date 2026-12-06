@@ -8,8 +8,9 @@
 | Inter 可変フォント | https://github.com/google/fonts/tree/main/ofl/inter | 公式配布のOFL.txtを取得。同じくSIL OFL1.1、変更なし | App/Resources/Fonts/Inter.ttf とLicenses/Inter-OFL.txt。数値表示に使用 |
 | SF Symbols | https://developer.apple.com/sf-symbols/ | OS標準のsystemImageをアプリUIで使用。シンボルデータの再配布なし | SwiftUI Image/Label |
 | 配色・カード・テロップ装飾 | 本アプリ独自のSwiftUI描画 | 他番組のロゴ・レイアウト・映像は使用しない | App/Views/TVTheme.swift、StudioView.swift |
+| アイコン・語彙力スタンプ・図鑑の表紙と空状態・結果の飾り | 2026-12-06のオーナー依頼で本アプリ用に生成。[OpenAI利用規約](https://openai.com/policies/terms-of-use/) | 2026-12-06に出力の帰属条項を確認。外部素材集や既存の番組ロゴは使用していない。最高位スタンプは独自の紋章 | App/Assets.xcassets。通常・ダークのアイコンと透過素材14点 |
 
-Appアイコンは未作成。生成プロンプトはdocs/icon_prompts.md。フォント失敗時はOSのfallbackとなるが、Macで両フォントのPostScript名と収録語の表示を最終確認する。
+アプリアイコンの仕様と素材名は `visual_asset_brief.md` を参照。フォント失敗時はOSのfallbackとなるが、Macで両フォントのPostScript名と収録語の表示を最終確認する。
 
 2026-12-02: オーナーが選んだカメラOFFのポップ案（Canvaの参考 https://www.canva.com/M/MAHckWoZJhM ）を、SwiftUIの色・線・角丸・影で実装。生成画像そのものや人物画像はアプリに組み込んでいない。
 

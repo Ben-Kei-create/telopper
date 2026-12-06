@@ -197,13 +197,20 @@ struct HomeView: View {
 
     @ViewBuilder private var collectionDestinations: some View {
         NavigationLink { WordEncyclopediaView() } label: {
-            Label("ことば図鑑", systemImage: "book.closed")
-                .frame(maxWidth: .infinity, minHeight: 48)
+            collectionLabel("ことば図鑑", illustration: "word_book")
         }
         NavigationLink { ConversationSceneEncyclopediaView() } label: {
-            Label("会話図鑑", systemImage: "sparkles")
-                .frame(maxWidth: .infinity, minHeight: 48)
+            collectionLabel("会話図鑑", illustration: "conversation_book")
         }
+    }
+
+    private func collectionLabel(_ title: String, illustration: String) -> some View {
+        HStack(spacing: 8) {
+            TVIllustration(illustration).frame(width: 42, height: 56)
+            Text(title).fixedSize(horizontal: false, vertical: true)
+        }
+        .frame(maxWidth: .infinity, minHeight: 56)
+        .contentShape(Rectangle())
     }
 
     private var previousConversation: some View {
@@ -330,12 +337,12 @@ struct HomeView: View {
             NavigationLink { WordEncyclopediaView() } label: {
                 TVPanel {
                     VStack(alignment: .leading, spacing: 16) {
-                        Image(systemName: current == .starting ? "seal" : "seal.fill")
-                            .font(.system(size: 54)).foregroundStyle(TVTheme.pink)
-                            .accessibilityHidden(true)
-                        Text(current.title)
-                            .font(TVTheme.displayFont(23, relativeTo: .title2))
-                            .fixedSize(horizontal: false, vertical: true)
+                        HStack(spacing: 10) {
+                            TVIllustration(current.illustrationName).frame(width: 80, height: 80)
+                            Text(current.title)
+                                .font(TVTheme.displayFont(23, relativeTo: .title2))
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
                         Text("ことば図鑑 \(encyclopedia.completionPercentage)% · \(encyclopedia.usedCount) / \(encyclopedia.totalCount)語")
                             .font(TVTheme.font(13).weight(.bold))
                         ProgressView(value: encyclopedia.completionFraction).tint(TVTheme.pink)

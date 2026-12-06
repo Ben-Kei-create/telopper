@@ -24,7 +24,7 @@ struct RecordingResultsView: View {
             Text("結果発表！")
                 .font(TVTheme.displayFont(30, relativeTo: .largeTitle))
             if revealStage >= 1 {
-                ConversationSummaryCard(session: session)
+                ConversationSummaryCard(session: session, showsReveal: true)
                     .transition(.opacity.combined(with: .scale(scale: 0.97)))
             }
             if revealStage >= 2 {
@@ -105,6 +105,8 @@ private struct VocabularyGrowthView: View {
     @State private var celebrated = false
     @State private var showBurst = false
 
+    private var stamp: VocabularyStamp { advanced ? results.afterStamp : results.beforeStamp }
+
     init(results: RecordingResults, isSaved: Bool, challengeCleared: Bool) {
         self.results = results
         self.isSaved = isSaved
@@ -122,11 +124,18 @@ private struct VocabularyGrowthView: View {
                 }
                 Label("語彙力レベル", systemImage: "seal.fill")
                     .font(TVTheme.displayFont(17, relativeTo: .headline))
-                Text("Lv.\(advanced ? results.afterLevel : results.beforeLevel)")
-                    .font(TVTheme.number(32, relativeTo: .largeTitle).weight(.black))
-                    .contentTransition(.numericText())
-                Text(advanced ? results.afterStamp.title : results.beforeStamp.title)
-                    .font(TVTheme.font(14).weight(.bold))
+                HStack(spacing: 12) {
+                    VStack(alignment: .leading, spacing: 4) {
+                        Text("Lv.\(advanced ? results.afterLevel : results.beforeLevel)")
+                            .font(TVTheme.number(32, relativeTo: .largeTitle).weight(.black))
+                            .contentTransition(.numericText())
+                        Text(stamp.title)
+                            .font(TVTheme.font(14).weight(.bold))
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
+                    Spacer(minLength: 0)
+                    TVIllustration(stamp.illustrationName).frame(width: 80, height: 80)
+                }
                 GeometryReader { geometry in
                     ZStack(alignment: .leading) {
                         Capsule().fill(TVTheme.ink.opacity(0.1))

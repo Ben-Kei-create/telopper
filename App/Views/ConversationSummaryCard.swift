@@ -3,17 +3,27 @@ import TelopperCore
 
 struct ConversationSummaryCard: View {
     let session: RecordingSession
+    var showsReveal = false
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var showingChart = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 18) {
             if let summary = ConversationSummary.make(for: session) {
-                Text(summary.title)
-                    .font(TVTheme.displayFont(34, relativeTo: .largeTitle))
-                    .fixedSize(horizontal: false, vertical: true)
-                Text("みたいな会話")
-                    .font(TVTheme.displayFont(23, relativeTo: .title2))
-                    .foregroundStyle(TVTheme.pink)
+                if showsReveal && !dynamicTypeSize.isAccessibilitySize {
+                    VStack(spacing: 4) {
+                        title(summary.title)
+                    }
+                    .multilineTextAlignment(.center)
+                    .padding(.horizontal, 56)
+                    .padding(.vertical, 10)
+                    .frame(maxWidth: .infinity)
+                    .background {
+                        TVIllustration("conversation_reveal").frame(maxWidth: 360)
+                    }
+                } else {
+                    title(summary.title)
+                }
                 Text("※ " + summary.decisiveWords.map { "「\($0)」" }.joined(separator: "・"))
                     .font(TVTheme.font(14).weight(.bold))
                     .padding(.horizontal, 12).padding(.vertical, 10)
@@ -39,6 +49,15 @@ struct ConversationSummaryCard: View {
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    @ViewBuilder private func title(_ name: String) -> some View {
+        Text(name)
+            .font(TVTheme.displayFont(34, relativeTo: .largeTitle))
+            .fixedSize(horizontal: false, vertical: true)
+        Text("みたいな会話")
+            .font(TVTheme.displayFont(23, relativeTo: .title2))
+            .foregroundStyle(TVTheme.pink)
     }
 }
 
