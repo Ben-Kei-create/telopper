@@ -1,0 +1,1024 @@
+{
+  "schemaVersion": 1,
+  "batchId": "aozora-006-material",
+  "entries": [
+    {
+      "term": "格子戸",
+      "explanation": "細い木を縦や横に組み、すき間を作った戸。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうしど",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "紫檀",
+      "explanation": "赤紫がかった色の硬い木材で、家具などに用いられる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "したん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小袖",
+      "explanation": "袖の手を出す開きが小さい、今の着物のもとになった服。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こそで",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/000051/files/3557_10264.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "繃帯",
+      "explanation": "傷の手当てに使う布や固定具などを巻き留める細長い布。",
+      "aliases": [
+        "包帯"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうたい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/000076/files/1281_14477.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蝙蝠傘",
+      "explanation": "開いた傘をコウモリの翼に見立てた、洋傘の古い呼び名。",
+      "aliases": [
+        "こうもり傘"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうもりがさ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49636_69858.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雑巾",
+      "explanation": "床や台などを拭くために、布を折って縫い合わせたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうきん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "唐草",
+      "explanation": "つるが曲がり伸びる姿を繰り返し描いた模様。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からくさ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/000291/files/1814_24391.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "四辻",
+      "explanation": "道が四方へ伸びている、二本の道が交わる地点。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よつつじ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "布巾",
+      "explanation": "水分や汚れを拭き取るための、台所などで使う布。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふきん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1016_19596.html",
+          "https://www.aozora.gr.jp/cards/000291/files/52236_58934.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手蔓",
+      "explanation": "問題を解いたり人を探したりするのに頼れる手がかり。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てづる",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/000051/files/1436_29428.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "技倆",
+      "explanation": "学んだ技を使い、作業などをうまく進める力。",
+      "aliases": [
+        "技量"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎりょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/000076/files/1281_14477.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "抽斗",
+      "explanation": "机やたんすなどで、手前に引き出して使う収納部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひきだし",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "挿絵",
+      "explanation": "本や文章に添えて、場面などを伝えるための絵。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さしえ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "梶棒",
+      "explanation": "人力車などの前につき、手で持って引く左右の棒。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かじぼう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000129/files/695_22806.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "母屋",
+      "explanation": "同じ敷地のいくつかの建物のうち、中心になる家屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おもや",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/447_19592.html",
+          "https://www.aozora.gr.jp/cards/001383/files/58093_62049.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "沓脱",
+      "explanation": "玄関や縁側で履物を脱ぎ、室内に上がるための所。",
+      "aliases": [
+        "沓脱ぎ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "くつぬぎ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000129/files/2522_5002.html",
+          "https://www.aozora.gr.jp/cards/000148/files/761_14485.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "灰吹",
+      "explanation": "煙管でたばこを吸ったあと、灰を落として入れる容器。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいふき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000148/files/761_14485.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猪口",
+      "explanation": "酒などを少しずつ飲むときに使う、小ぶりな器。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょこ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000051/files/43289_16904.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "酒を猪口に",
+        "酒を猪口で",
+        "猪口に酒",
+        "猪口を傾け",
+        "お猪口"
+      ]
+    },
+    {
+      "term": "眼瞼",
+      "explanation": "目を開け閉めするために動き、眼球を守るまぶた。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がんけん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1281_14477.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56698_59488.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "筋違",
+      "explanation": "四角い骨組みを支え、ゆがみにくくするための斜めの材。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すじかい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html",
+          "https://www.aozora.gr.jp/cards/000148/files/761_14485.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "算盤",
+      "explanation": "枠の中で珠を上下に動かし、数を表して計算する道具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そろばん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緑青",
+      "explanation": "銅や銅を含む金属の表面に生じる、緑色のさび。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろくしょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/1436_29428.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56643_58931.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "肌理",
+      "explanation": "皮膚や物の表面に見える、細かな目のそろい方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きめ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/43289_16904.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56643_58931.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "葭簀",
+      "explanation": "アシの茎を束ね、日差しや視線をさえぎる大きなすだれ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よしず",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蟇口",
+      "explanation": "口金を広げて開く、小銭などを入れる小さな袋。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がまぐち",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/001383/files/58093_62049.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "襤褸",
+      "explanation": "傷みが激しく、破れやほつれが目立つ衣類や布。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ぼろ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "振袖",
+      "explanation": "袖の下側が長く垂れ下がる、華やかな和服。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふりそで",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56698_59488.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56867_58205.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天鵞絨",
+      "explanation": "表面に細かな毛が立ち、手触りのなめらかな織物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "びろうど",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/58093_62049.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金盥",
+      "explanation": "水を張って洗い物などをする、大きい金属製のたらい。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かなだらい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html",
+          "https://www.aozora.gr.jp/cards/001383/files/58093_62049.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長火鉢",
+      "explanation": "灰を入れて炭火を使う、横に長い形の火鉢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ながひばち",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+          "https://www.aozora.gr.jp/cards/000291/files/59364_69760.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "友禅",
+      "explanation": "着物などの布に、絵を描くように模様を染める技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうぜん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反古",
+      "explanation": "不要になった書き物の紙。約束などを無効にするときにも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "ほご",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手水",
+      "explanation": "手を洗うことやその水。神社で身を清める際などに使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうず",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html",
+          "https://www.aozora.gr.jp/cards/000129/files/695_22806.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "桟橋",
+      "explanation": "船に乗り降りしたり荷物を積んだりする、岸から伸びた設備。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんばし",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "浄瑠璃",
+      "explanation": "三味線の伴奏などに合わせ、節をつけて物語を語る芸能。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうるり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "燈籠",
+      "explanation": "灯りを供えたり周囲を照らしたりする、囲い付きの灯具。",
+      "aliases": [
+        "灯籠",
+        "灯篭"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうろう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暖炉",
+      "explanation": "壁際などに設け、火をたいて室内を暖める設備。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんろ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "紋付",
+      "explanation": "家紋などを染め抜いた着物や羽織。礼装にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんつき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000148/files/761_14485.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緞子",
+      "explanation": "つやのある地に模様を出す、厚手の絹織物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "どんす",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/3557_10264.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56643_58931.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "羽二重",
+      "explanation": "なめらかで光沢がある、軽い平織りの絹織物。",
+      "aliases": [
+        "はぶたえ織り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はぶたえ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html",
+          "https://www.aozora.gr.jp/cards/001383/files/57349_60032.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "菅笠",
+      "explanation": "スゲの葉を編んで作る、日差しや雨を防ぐ笠。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すげがさ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "菅笠をかぶ",
+        "菅笠を被",
+        "菅笠を編",
+        "菅笠のひも"
+      ]
+    },
+    {
+      "term": "褞袍",
+      "explanation": "布地の間に綿を厚く入れ、寒いときに羽織る衣。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "どてら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "角帯",
+      "explanation": "主に男性の和服に使う、細くて張りのある帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かくおび",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+          "https://www.aozora.gr.jp/cards/000148/files/1746_18325.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "辻占",
+      "explanation": "道の交わる所で人の言葉を聞くなどして吉凶を占うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つじうら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/000291/files/1814_24391.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "衣桁",
+      "explanation": "着物や衣服を掛けて置くための、横木のある道具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いこう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "籐椅子",
+      "explanation": "ヤシ科のつる植物の茎を編むなどして作った椅子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とういす",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "藁葺き",
+      "explanation": "乾かしたワラを何層か重ね、屋根を覆う造り方。",
+      "aliases": [
+        "藁葺",
+        "わら葺き"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わらぶき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/448_19598.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "batchId": "aozora-006-landscape",
+  "entries": [
+    {
+      "term": "夕靄",
+      "explanation": "夕暮れどきに辺りをうっすら包む、霧より薄いもや。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうもや",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "驟雨",
+      "explanation": "急に降り出し、長く続かずにやむ雨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "潺湲",
+      "explanation": "浅い水が、せせらぐ音を立てながら流れるさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "せんかん",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "灌木",
+      "explanation": "根元近くからいくつも枝が分かれる、背の低い木。",
+      "aliases": [
+        "かん木"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんぼく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56698_59488.html",
+          "https://www.aozora.gr.jp/cards/001030/files/4812_14384.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緋鯉",
+      "explanation": "体の赤い色のコイで、池などで観賞用に飼われることもある。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひごい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56698_59488.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "珊瑚",
+      "explanation": "海にすみ、多くは石のような骨格を作る小さな動物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんご",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/984_19594.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56867_58205.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雉子",
+      "explanation": "野原などにすむ鳥。雄は長い尾や顔の赤い部分が目立つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きじ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/000051/files/3556_10336.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鶺鴒",
+      "explanation": "水辺などにすみ、細長い尾を上下によく振る鳥。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せきれい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鸚鵡",
+      "explanation": "曲がったくちばしを持ち、音や声をまねるものもいる鳥。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おうむ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "百合",
+      "explanation": "細長い茎の上に大きな花をつける、球根を持つ植物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "躑躅",
+      "explanation": "春から初夏ごろ、枝先に花をいくつも付ける低木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つつじ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1016_19596.html",
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "女郎花",
+      "explanation": "夏から秋ごろ、黄色い小花がまとまって咲く秋の七草。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おみなえし",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/984_19594.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49636_69858.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "渓流",
+      "explanation": "山の深い谷間などを流れる、岩の多い川の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいりゅう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "溜池",
+      "explanation": "田畑などで使う水をためるために設ける池。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ためいけ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/49636_69858.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "堀端",
+      "explanation": "城や町などの周りに掘られた水路の、すぐそば。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほりばた",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水嵩",
+      "explanation": "川や池にたまっている水の量や、増減する高さ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずかさ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1281_14477.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水底",
+      "explanation": "川や池、海の水に覆われた、一番深いところ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みなそこ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/001383/files/57349_60032.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "出水",
+      "explanation": "大雨などで川の水が増し、周りへあふれる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でみず",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/1436_29428.html",
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "糠雨",
+      "explanation": "米ぬかの粒ほど細かい水滴が、かすかに降る雨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬかあめ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000291/files/52236_58934.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雨滴",
+      "explanation": "雨が降るとき空から落ちてくる、一粒ずつの水滴。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うてき",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001030/files/4812_14384.html",
+          "https://www.aozora.gr.jp/cards/000291/files/52236_58934.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "稲妻",
+      "explanation": "雷雲の放電で、空に一瞬だけ走って見える光。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いなずま",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000148/files/761_14485.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鬱蒼",
+      "explanation": "草木が重なるように盛んに茂り、辺りが薄暗い様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うっそう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1284_14476.html",
+          "https://www.aozora.gr.jp/cards/000051/files/1436_29428.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "茫々",
+      "explanation": "草や髪が伸び放題だったり、かすんで果てが見えないさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうぼう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "竹竿",
+      "explanation": "細長い竹を切り、物干しなどにも使えるようにした棒。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たけざお",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/361_47838.html",
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "草叢",
+      "explanation": "草がまとまって生い茂り、地面が見えにくい場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くさむら",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/000076/files/1016_19596.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "常磐木",
+      "explanation": "季節が冬になっても葉を保つ、常緑の樹木。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ときわぎ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html",
+          "https://www.aozora.gr.jp/cards/000129/files/2522_5002.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冬枯れ",
+      "explanation": "冬になると草が枯れ、木々の葉なども落ちたさま。",
+      "aliases": [
+        "冬枯"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふゆがれ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万年青",
+      "explanation": "冬も緑の葉を保ち、赤い実を付ける観賞用の草。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おもと",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/50556_37667.html",
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "石榴",
+      "explanation": "実が割れると中に赤い粒が並んで見える木とその実。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざくろ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html",
+          "https://www.aozora.gr.jp/cards/000291/files/1814_24391.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無花果",
+      "explanation": "花を実の中に包むように付け、熟すと甘くなる果物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちじく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/001341/files/52016_42178.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "羊歯",
+      "explanation": "花や種の代わりに胞子を作って増える植物の仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しだ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001030/files/4812_14384.html",
+          "https://www.aozora.gr.jp/cards/001030/files/4803_14204.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "糸瓜",
+      "explanation": "長い実がなり、乾いた実の繊維をたわしなどに使う植物。",
+      "aliases": [
+        "ヘチマ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へちま",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/3556_10336.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蝸牛",
+      "explanation": "陸上で暮らし、背にうず巻き状の殻を背負う貝。",
+      "aliases": [
+        "カタツムリ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたつむり",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/448_19598.html",
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "カタツムリ",
+        "蝸牛の殻",
+        "蝸牛が這"
+      ]
+    },
+    {
+      "term": "五位鷺",
+      "explanation": "夜や夕方に水辺へ出て、小魚などを捕るサギの一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごいさぎ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001341/files/52359_47397.html",
+          "https://www.aozora.gr.jp/cards/000091/files/522_77785.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "胡蝶",
+      "explanation": "ひらひらと飛ぶ蝶をいう、古くからある呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こちょう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1279_9311.html",
+          "https://www.aozora.gr.jp/cards/000051/files/3556_10336.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "烏賊",
+      "explanation": "海にすみ、十本の腕と体の脇にひれをもつ軟体動物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いか",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/1016_19596.html",
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "萌黄",
+      "explanation": "春に芽吹く草のような、黄色みを帯びた明るい緑色。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もえぎ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000076/files/448_19598.html",
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薄紅",
+      "explanation": "紅色を薄くしたような、淡い赤や桃色。",
+      "aliases": [
+        "薄くれない"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うすべに",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/2710_14020.html",
+          "https://www.aozora.gr.jp/cards/000051/files/3556_10336.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薄墨",
+      "explanation": "水分を多くして、黒より明るい灰色に見える墨。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うすずみ",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000051/files/361_47838.html",
+          "https://www.aozora.gr.jp/cards/001341/files/49658_70067.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真鍮",
+      "explanation": "銅に亜鉛を合わせた、黄みを帯びた金属。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんちゅう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://www.aozora.gr.jp/cards/000129/files/695_22806.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "瑪瑙",
+      "explanation": "細かな石英が集まり、色の重なりが見えることのある石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めのう",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html",
+          "https://www.aozora.gr.jp/cards/000168/files/4252_35181.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "琥珀",
+      "explanation": "木の樹脂が地中などで固まり、化石になったもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こはく",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56874_68504.html",
+          "https://www.aozora.gr.jp/cards/000148/files/761_14485.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "翡翠",
+      "explanation": "緑色などに見え、装飾品にも使われる硬い鉱物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひすい",
+        "sources": [
+          "https://www.aozora.gr.jp/cards/001383/files/56866_58169.html",
+          "https://www.aozora.gr.jp/cards/001383/files/58093_62049.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "翡翠の石",
+        "翡翠の指輪",
+        "翡翠の玉",
+        "翡翠の装飾",
+        "翡翠の首飾り"
+      ]
+    }
+  ]
+}

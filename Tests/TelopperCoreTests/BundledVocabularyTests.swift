@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 1042)
+        XCTAssertEqual(words.count, 1456)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -101,5 +101,14 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(catalog.candidates(in: "朋輩と働いた。話に含蓄がある。").contains { $0.id == "含蓄" })
         XCTAssertTrue(catalog.candidates(in: "何人たりとも立ち入れない。").contains { $0.id == "何人" })
         XCTAssertFalse(catalog.candidates(in: "今日は何人来る？").contains { $0.id == "何人" })
+    }
+
+    func testAozoraClothingAndSweetsMatchInContext() {
+        let catalog = GlossaryCatalog()
+        let caption = "着物の袂が揺れた。羽二重の手触りを確かめて、最中を食べた。"
+        XCTAssertTrue(Set(catalog.candidates(in: caption).map(\.id)).isSuperset(of: ["袂", "羽二重", "最中"]))
+        let otherwise = "橋の袂で工事の最中に、理想の色とマッチした。"
+        XCTAssertTrue(Set(catalog.candidates(in: otherwise).map(\.id)).isDisjoint(with: ["袂", "最中", "燐寸"]))
+        XCTAssertTrue(catalog.candidates(in: "マッチを擦った。").contains { $0.id == "燐寸" })
     }
 }

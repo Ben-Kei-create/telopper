@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-06",
-  "count": 1411,
+  "count": 1825,
   "terms": [
     {
       "term": "サウナ",
@@ -6054,6 +6054,1768 @@
       "aliases": [
         "龍頭蛇尾"
       ]
+    },
+    {
+      "term": "袂",
+      "aliases": []
+    },
+    {
+      "term": "裾",
+      "aliases": []
+    },
+    {
+      "term": "襟元",
+      "aliases": []
+    },
+    {
+      "term": "袖口",
+      "aliases": []
+    },
+    {
+      "term": "襟巻",
+      "aliases": [
+        "襟巻き"
+      ]
+    },
+    {
+      "term": "帯締め",
+      "aliases": []
+    },
+    {
+      "term": "胴着",
+      "aliases": []
+    },
+    {
+      "term": "袷",
+      "aliases": []
+    },
+    {
+      "term": "袴",
+      "aliases": []
+    },
+    {
+      "term": "絣",
+      "aliases": []
+    },
+    {
+      "term": "銘仙",
+      "aliases": []
+    },
+    {
+      "term": "金襴",
+      "aliases": []
+    },
+    {
+      "term": "羅紗",
+      "aliases": []
+    },
+    {
+      "term": "反物",
+      "aliases": []
+    },
+    {
+      "term": "綿入れ",
+      "aliases": [
+        "綿入"
+      ]
+    },
+    {
+      "term": "紬",
+      "aliases": []
+    },
+    {
+      "term": "緋縮緬",
+      "aliases": [
+        "緋ちりめん"
+      ]
+    },
+    {
+      "term": "裾模様",
+      "aliases": []
+    },
+    {
+      "term": "白足袋",
+      "aliases": []
+    },
+    {
+      "term": "雪駄",
+      "aliases": []
+    },
+    {
+      "term": "鼻緒",
+      "aliases": []
+    },
+    {
+      "term": "櫛",
+      "aliases": []
+    },
+    {
+      "term": "簪",
+      "aliases": []
+    },
+    {
+      "term": "笄",
+      "aliases": []
+    },
+    {
+      "term": "鬢",
+      "aliases": []
+    },
+    {
+      "term": "鬢付け油",
+      "aliases": []
+    },
+    {
+      "term": "手鏡",
+      "aliases": []
+    },
+    {
+      "term": "鏡台",
+      "aliases": []
+    },
+    {
+      "term": "髪結い",
+      "aliases": [
+        "髪結"
+      ]
+    },
+    {
+      "term": "寝巻",
+      "aliases": [
+        "寝巻き"
+      ]
+    },
+    {
+      "term": "肌襦袢",
+      "aliases": []
+    },
+    {
+      "term": "洋傘",
+      "aliases": []
+    },
+    {
+      "term": "番傘",
+      "aliases": []
+    },
+    {
+      "term": "団扇",
+      "aliases": []
+    },
+    {
+      "term": "扇子",
+      "aliases": []
+    },
+    {
+      "term": "文鎮",
+      "aliases": []
+    },
+    {
+      "term": "行灯",
+      "aliases": [
+        "行燈"
+      ]
+    },
+    {
+      "term": "雪洞",
+      "aliases": []
+    },
+    {
+      "term": "火屋",
+      "aliases": []
+    },
+    {
+      "term": "燭台",
+      "aliases": []
+    },
+    {
+      "term": "台所口",
+      "aliases": []
+    },
+    {
+      "term": "勝手口",
+      "aliases": []
+    },
+    {
+      "term": "板の間",
+      "aliases": []
+    },
+    {
+      "term": "庭石",
+      "aliases": []
+    },
+    {
+      "term": "飛石",
+      "aliases": []
+    },
+    {
+      "term": "玉砂利",
+      "aliases": []
+    },
+    {
+      "term": "水瓶",
+      "aliases": []
+    },
+    {
+      "term": "手水鉢",
+      "aliases": []
+    },
+    {
+      "term": "柄杓",
+      "aliases": []
+    },
+    {
+      "term": "鉄火箸",
+      "aliases": []
+    },
+    {
+      "term": "囲炉裏",
+      "aliases": []
+    },
+    {
+      "term": "湯沸かし",
+      "aliases": []
+    },
+    {
+      "term": "茶釜",
+      "aliases": []
+    },
+    {
+      "term": "急須",
+      "aliases": []
+    },
+    {
+      "term": "湯呑",
+      "aliases": [
+        "湯飲み",
+        "湯呑み"
+      ]
+    },
+    {
+      "term": "茶托",
+      "aliases": []
+    },
+    {
+      "term": "菓子鉢",
+      "aliases": []
+    },
+    {
+      "term": "重箱",
+      "aliases": []
+    },
+    {
+      "term": "塗物",
+      "aliases": []
+    },
+    {
+      "term": "食膳",
+      "aliases": []
+    },
+    {
+      "term": "土鍋",
+      "aliases": []
+    },
+    {
+      "term": "蒸籠",
+      "aliases": [
+        "蒸篭",
+        "セイロ"
+      ]
+    },
+    {
+      "term": "土瓶",
+      "aliases": []
+    },
+    {
+      "term": "湯豆腐",
+      "aliases": []
+    },
+    {
+      "term": "香の物",
+      "aliases": []
+    },
+    {
+      "term": "梅干",
+      "aliases": [
+        "梅干し"
+      ]
+    },
+    {
+      "term": "羊羹",
+      "aliases": []
+    },
+    {
+      "term": "最中",
+      "aliases": []
+    },
+    {
+      "term": "甘酒",
+      "aliases": []
+    },
+    {
+      "term": "氷水",
+      "aliases": []
+    },
+    {
+      "term": "番茶",
+      "aliases": []
+    },
+    {
+      "term": "他所行き",
+      "aliases": []
+    },
+    {
+      "term": "懐紙",
+      "aliases": []
+    },
+    {
+      "term": "巻煙草",
+      "aliases": []
+    },
+    {
+      "term": "煙草盆",
+      "aliases": []
+    },
+    {
+      "term": "火打石",
+      "aliases": []
+    },
+    {
+      "term": "燐寸",
+      "aliases": []
+    },
+    {
+      "term": "盥",
+      "aliases": []
+    },
+    {
+      "term": "湯殿",
+      "aliases": []
+    },
+    {
+      "term": "脱衣場",
+      "aliases": []
+    },
+    {
+      "term": "湯上がり",
+      "aliases": [
+        "湯上り"
+      ]
+    },
+    {
+      "term": "井筒",
+      "aliases": []
+    },
+    {
+      "term": "水汲み",
+      "aliases": []
+    },
+    {
+      "term": "螺鈿",
+      "aliases": []
+    },
+    {
+      "term": "蒔絵",
+      "aliases": [
+        "まき絵"
+      ]
+    },
+    {
+      "term": "印籠",
+      "aliases": []
+    },
+    {
+      "term": "鷹揚",
+      "aliases": []
+    },
+    {
+      "term": "剽軽",
+      "aliases": []
+    },
+    {
+      "term": "律義",
+      "aliases": []
+    },
+    {
+      "term": "怪訝",
+      "aliases": []
+    },
+    {
+      "term": "懺悔",
+      "aliases": [
+        "ざんげ"
+      ]
+    },
+    {
+      "term": "戦慄",
+      "aliases": []
+    },
+    {
+      "term": "朧気",
+      "aliases": [
+        "おぼろげ"
+      ]
+    },
+    {
+      "term": "気儘",
+      "aliases": [
+        "気まま"
+      ]
+    },
+    {
+      "term": "火照る",
+      "aliases": [
+        "火照って",
+        "火照った",
+        "ほてった"
+      ]
+    },
+    {
+      "term": "無沙汰",
+      "aliases": []
+    },
+    {
+      "term": "素振り",
+      "aliases": [
+        "素振"
+      ]
+    },
+    {
+      "term": "連想",
+      "aliases": []
+    },
+    {
+      "term": "屡々",
+      "aliases": []
+    },
+    {
+      "term": "一際",
+      "aliases": []
+    },
+    {
+      "term": "乃至",
+      "aliases": []
+    },
+    {
+      "term": "今宵",
+      "aliases": []
+    },
+    {
+      "term": "何卒",
+      "aliases": []
+    },
+    {
+      "term": "几帳面",
+      "aliases": []
+    },
+    {
+      "term": "卑怯",
+      "aliases": []
+    },
+    {
+      "term": "厄介",
+      "aliases": []
+    },
+    {
+      "term": "口籠もる",
+      "aliases": [
+        "口籠る",
+        "口ごもる",
+        "口ごもった",
+        "口籠もった"
+      ]
+    },
+    {
+      "term": "如何",
+      "aliases": []
+    },
+    {
+      "term": "嫌悪",
+      "aliases": []
+    },
+    {
+      "term": "平凡",
+      "aliases": []
+    },
+    {
+      "term": "怜悧",
+      "aliases": []
+    },
+    {
+      "term": "悠々",
+      "aliases": []
+    },
+    {
+      "term": "支度",
+      "aliases": []
+    },
+    {
+      "term": "日和",
+      "aliases": []
+    },
+    {
+      "term": "普請",
+      "aliases": []
+    },
+    {
+      "term": "身形",
+      "aliases": []
+    },
+    {
+      "term": "煌々",
+      "aliases": []
+    },
+    {
+      "term": "破綻",
+      "aliases": []
+    },
+    {
+      "term": "腑甲斐ない",
+      "aliases": []
+    },
+    {
+      "term": "鄭重",
+      "aliases": []
+    },
+    {
+      "term": "陰鬱",
+      "aliases": []
+    },
+    {
+      "term": "音沙汰",
+      "aliases": []
+    },
+    {
+      "term": "頻繁",
+      "aliases": []
+    },
+    {
+      "term": "一縷",
+      "aliases": []
+    },
+    {
+      "term": "兎角",
+      "aliases": []
+    },
+    {
+      "term": "判然",
+      "aliases": []
+    },
+    {
+      "term": "婉曲",
+      "aliases": []
+    },
+    {
+      "term": "屹立",
+      "aliases": []
+    },
+    {
+      "term": "幾重",
+      "aliases": []
+    },
+    {
+      "term": "揶揄",
+      "aliases": []
+    },
+    {
+      "term": "斡旋",
+      "aliases": []
+    },
+    {
+      "term": "無垢",
+      "aliases": []
+    },
+    {
+      "term": "無闇",
+      "aliases": []
+    },
+    {
+      "term": "突飛",
+      "aliases": []
+    },
+    {
+      "term": "迂闊",
+      "aliases": []
+    },
+    {
+      "term": "邪慳",
+      "aliases": []
+    },
+    {
+      "term": "頑丈",
+      "aliases": []
+    },
+    {
+      "term": "餞別",
+      "aliases": []
+    },
+    {
+      "term": "凄味",
+      "aliases": []
+    },
+    {
+      "term": "初々しい",
+      "aliases": []
+    },
+    {
+      "term": "初手",
+      "aliases": []
+    },
+    {
+      "term": "否応",
+      "aliases": []
+    },
+    {
+      "term": "唐突",
+      "aliases": []
+    },
+    {
+      "term": "場末",
+      "aliases": []
+    },
+    {
+      "term": "天晴",
+      "aliases": []
+    },
+    {
+      "term": "富貴",
+      "aliases": []
+    },
+    {
+      "term": "屈託",
+      "aliases": []
+    },
+    {
+      "term": "工面",
+      "aliases": []
+    },
+    {
+      "term": "平坦",
+      "aliases": []
+    },
+    {
+      "term": "慄然",
+      "aliases": []
+    },
+    {
+      "term": "所以",
+      "aliases": []
+    },
+    {
+      "term": "敏捷",
+      "aliases": []
+    },
+    {
+      "term": "敬虔",
+      "aliases": []
+    },
+    {
+      "term": "斯様",
+      "aliases": []
+    },
+    {
+      "term": "昂奮",
+      "aliases": []
+    },
+    {
+      "term": "朋友",
+      "aliases": []
+    },
+    {
+      "term": "気焔",
+      "aliases": []
+    },
+    {
+      "term": "流浪",
+      "aliases": []
+    },
+    {
+      "term": "滔々",
+      "aliases": []
+    },
+    {
+      "term": "濛々",
+      "aliases": []
+    },
+    {
+      "term": "猶予",
+      "aliases": []
+    },
+    {
+      "term": "甲高い",
+      "aliases": []
+    },
+    {
+      "term": "申訳",
+      "aliases": []
+    },
+    {
+      "term": "相好",
+      "aliases": []
+    },
+    {
+      "term": "真摯",
+      "aliases": []
+    },
+    {
+      "term": "緻密",
+      "aliases": []
+    },
+    {
+      "term": "翻弄",
+      "aliases": []
+    },
+    {
+      "term": "葛藤",
+      "aliases": []
+    },
+    {
+      "term": "行末",
+      "aliases": [
+        "行く末"
+      ]
+    },
+    {
+      "term": "覿面",
+      "aliases": []
+    },
+    {
+      "term": "諒解",
+      "aliases": [
+        "了解"
+      ]
+    },
+    {
+      "term": "諸共",
+      "aliases": []
+    },
+    {
+      "term": "跫音",
+      "aliases": []
+    },
+    {
+      "term": "辺鄙",
+      "aliases": []
+    },
+    {
+      "term": "述懐",
+      "aliases": []
+    },
+    {
+      "term": "遊山",
+      "aliases": []
+    },
+    {
+      "term": "道行き",
+      "aliases": []
+    },
+    {
+      "term": "遣り口",
+      "aliases": []
+    },
+    {
+      "term": "格子戸",
+      "aliases": []
+    },
+    {
+      "term": "紫檀",
+      "aliases": []
+    },
+    {
+      "term": "小袖",
+      "aliases": []
+    },
+    {
+      "term": "繃帯",
+      "aliases": [
+        "包帯"
+      ]
+    },
+    {
+      "term": "蝙蝠傘",
+      "aliases": [
+        "こうもり傘"
+      ]
+    },
+    {
+      "term": "雑巾",
+      "aliases": []
+    },
+    {
+      "term": "唐草",
+      "aliases": []
+    },
+    {
+      "term": "四辻",
+      "aliases": []
+    },
+    {
+      "term": "布巾",
+      "aliases": []
+    },
+    {
+      "term": "手蔓",
+      "aliases": []
+    },
+    {
+      "term": "技倆",
+      "aliases": [
+        "技量"
+      ]
+    },
+    {
+      "term": "抽斗",
+      "aliases": []
+    },
+    {
+      "term": "挿絵",
+      "aliases": []
+    },
+    {
+      "term": "梶棒",
+      "aliases": []
+    },
+    {
+      "term": "母屋",
+      "aliases": []
+    },
+    {
+      "term": "沓脱",
+      "aliases": [
+        "沓脱ぎ"
+      ]
+    },
+    {
+      "term": "灰吹",
+      "aliases": []
+    },
+    {
+      "term": "猪口",
+      "aliases": []
+    },
+    {
+      "term": "眼瞼",
+      "aliases": []
+    },
+    {
+      "term": "筋違",
+      "aliases": []
+    },
+    {
+      "term": "算盤",
+      "aliases": []
+    },
+    {
+      "term": "緑青",
+      "aliases": []
+    },
+    {
+      "term": "肌理",
+      "aliases": []
+    },
+    {
+      "term": "葭簀",
+      "aliases": []
+    },
+    {
+      "term": "蟇口",
+      "aliases": []
+    },
+    {
+      "term": "襤褸",
+      "aliases": []
+    },
+    {
+      "term": "振袖",
+      "aliases": []
+    },
+    {
+      "term": "天鵞絨",
+      "aliases": []
+    },
+    {
+      "term": "金盥",
+      "aliases": []
+    },
+    {
+      "term": "長火鉢",
+      "aliases": []
+    },
+    {
+      "term": "友禅",
+      "aliases": []
+    },
+    {
+      "term": "反古",
+      "aliases": []
+    },
+    {
+      "term": "手水",
+      "aliases": []
+    },
+    {
+      "term": "桟橋",
+      "aliases": []
+    },
+    {
+      "term": "浄瑠璃",
+      "aliases": []
+    },
+    {
+      "term": "燈籠",
+      "aliases": [
+        "灯籠",
+        "灯篭"
+      ]
+    },
+    {
+      "term": "暖炉",
+      "aliases": []
+    },
+    {
+      "term": "紋付",
+      "aliases": []
+    },
+    {
+      "term": "緞子",
+      "aliases": []
+    },
+    {
+      "term": "羽二重",
+      "aliases": [
+        "はぶたえ織り"
+      ]
+    },
+    {
+      "term": "菅笠",
+      "aliases": []
+    },
+    {
+      "term": "褞袍",
+      "aliases": []
+    },
+    {
+      "term": "角帯",
+      "aliases": []
+    },
+    {
+      "term": "辻占",
+      "aliases": []
+    },
+    {
+      "term": "衣桁",
+      "aliases": []
+    },
+    {
+      "term": "籐椅子",
+      "aliases": []
+    },
+    {
+      "term": "藁葺き",
+      "aliases": [
+        "藁葺",
+        "わら葺き"
+      ]
+    },
+    {
+      "term": "夕靄",
+      "aliases": []
+    },
+    {
+      "term": "驟雨",
+      "aliases": []
+    },
+    {
+      "term": "潺湲",
+      "aliases": []
+    },
+    {
+      "term": "灌木",
+      "aliases": [
+        "かん木"
+      ]
+    },
+    {
+      "term": "緋鯉",
+      "aliases": []
+    },
+    {
+      "term": "珊瑚",
+      "aliases": []
+    },
+    {
+      "term": "雉子",
+      "aliases": []
+    },
+    {
+      "term": "鶺鴒",
+      "aliases": []
+    },
+    {
+      "term": "鸚鵡",
+      "aliases": []
+    },
+    {
+      "term": "百合",
+      "aliases": []
+    },
+    {
+      "term": "躑躅",
+      "aliases": []
+    },
+    {
+      "term": "女郎花",
+      "aliases": []
+    },
+    {
+      "term": "渓流",
+      "aliases": []
+    },
+    {
+      "term": "溜池",
+      "aliases": []
+    },
+    {
+      "term": "堀端",
+      "aliases": []
+    },
+    {
+      "term": "水嵩",
+      "aliases": []
+    },
+    {
+      "term": "水底",
+      "aliases": []
+    },
+    {
+      "term": "出水",
+      "aliases": []
+    },
+    {
+      "term": "糠雨",
+      "aliases": []
+    },
+    {
+      "term": "雨滴",
+      "aliases": []
+    },
+    {
+      "term": "稲妻",
+      "aliases": []
+    },
+    {
+      "term": "鬱蒼",
+      "aliases": []
+    },
+    {
+      "term": "茫々",
+      "aliases": []
+    },
+    {
+      "term": "竹竿",
+      "aliases": []
+    },
+    {
+      "term": "草叢",
+      "aliases": []
+    },
+    {
+      "term": "常磐木",
+      "aliases": []
+    },
+    {
+      "term": "冬枯れ",
+      "aliases": [
+        "冬枯"
+      ]
+    },
+    {
+      "term": "万年青",
+      "aliases": []
+    },
+    {
+      "term": "石榴",
+      "aliases": []
+    },
+    {
+      "term": "無花果",
+      "aliases": []
+    },
+    {
+      "term": "羊歯",
+      "aliases": []
+    },
+    {
+      "term": "糸瓜",
+      "aliases": [
+        "ヘチマ"
+      ]
+    },
+    {
+      "term": "蝸牛",
+      "aliases": [
+        "カタツムリ"
+      ]
+    },
+    {
+      "term": "五位鷺",
+      "aliases": []
+    },
+    {
+      "term": "胡蝶",
+      "aliases": []
+    },
+    {
+      "term": "烏賊",
+      "aliases": []
+    },
+    {
+      "term": "萌黄",
+      "aliases": []
+    },
+    {
+      "term": "薄紅",
+      "aliases": [
+        "薄くれない"
+      ]
+    },
+    {
+      "term": "薄墨",
+      "aliases": []
+    },
+    {
+      "term": "真鍮",
+      "aliases": []
+    },
+    {
+      "term": "瑪瑙",
+      "aliases": []
+    },
+    {
+      "term": "琥珀",
+      "aliases": []
+    },
+    {
+      "term": "翡翠",
+      "aliases": []
+    },
+    {
+      "term": "思いの外",
+      "aliases": []
+    },
+    {
+      "term": "束の間",
+      "aliases": []
+    },
+    {
+      "term": "膝を打つ",
+      "aliases": []
+    },
+    {
+      "term": "目を見張る",
+      "aliases": [
+        "目を見張った",
+        "目を見張って"
+      ]
+    },
+    {
+      "term": "息を呑む",
+      "aliases": [
+        "息をのむ",
+        "息を呑んだ",
+        "息をのんだ",
+        "息を呑んで"
+      ]
+    },
+    {
+      "term": "胸を衝く",
+      "aliases": []
+    },
+    {
+      "term": "口を利く",
+      "aliases": []
+    },
+    {
+      "term": "手古摺る",
+      "aliases": [
+        "手こずる",
+        "手古摺った",
+        "手こずった"
+      ]
+    },
+    {
+      "term": "途方に暮れる",
+      "aliases": [
+        "途方に暮れた",
+        "途方に暮れて",
+        "途方にくれる"
+      ]
+    },
+    {
+      "term": "途方",
+      "aliases": []
+    },
+    {
+      "term": "差し障り",
+      "aliases": []
+    },
+    {
+      "term": "差し支え",
+      "aliases": [
+        "差支え",
+        "差支"
+      ]
+    },
+    {
+      "term": "余所目",
+      "aliases": []
+    },
+    {
+      "term": "俯く",
+      "aliases": []
+    },
+    {
+      "term": "俯目",
+      "aliases": []
+    },
+    {
+      "term": "気まずい",
+      "aliases": []
+    },
+    {
+      "term": "歯痒い",
+      "aliases": []
+    },
+    {
+      "term": "聞き捨て",
+      "aliases": []
+    },
+    {
+      "term": "引っ込み思案",
+      "aliases": []
+    },
+    {
+      "term": "思いやり",
+      "aliases": []
+    },
+    {
+      "term": "取り繕う",
+      "aliases": []
+    },
+    {
+      "term": "胸算用",
+      "aliases": []
+    },
+    {
+      "term": "無遠慮",
+      "aliases": []
+    },
+    {
+      "term": "大見得",
+      "aliases": []
+    },
+    {
+      "term": "相槌",
+      "aliases": []
+    },
+    {
+      "term": "独り言",
+      "aliases": []
+    },
+    {
+      "term": "相応",
+      "aliases": []
+    },
+    {
+      "term": "仮令",
+      "aliases": []
+    },
+    {
+      "term": "就中",
+      "aliases": []
+    },
+    {
+      "term": "最早",
+      "aliases": []
+    },
+    {
+      "term": "斯くして",
+      "aliases": []
+    },
+    {
+      "term": "爾来",
+      "aliases": []
+    },
+    {
+      "term": "永劫",
+      "aliases": []
+    },
+    {
+      "term": "三昧",
+      "aliases": []
+    },
+    {
+      "term": "気骨",
+      "aliases": []
+    },
+    {
+      "term": "気概",
+      "aliases": []
+    },
+    {
+      "term": "分別",
+      "aliases": []
+    },
+    {
+      "term": "座興",
+      "aliases": []
+    },
+    {
+      "term": "寸暇",
+      "aliases": []
+    },
+    {
+      "term": "稽古",
+      "aliases": []
+    },
+    {
+      "term": "如才",
+      "aliases": []
+    },
+    {
+      "term": "好悪",
+      "aliases": []
+    },
+    {
+      "term": "寂然",
+      "aliases": []
+    },
+    {
+      "term": "形骸",
+      "aliases": []
+    },
+    {
+      "term": "慚愧",
+      "aliases": []
+    },
+    {
+      "term": "憮然",
+      "aliases": []
+    },
+    {
+      "term": "懸隔",
+      "aliases": []
+    },
+    {
+      "term": "明晰",
+      "aliases": []
+    },
+    {
+      "term": "暗澹",
+      "aliases": []
+    },
+    {
+      "term": "鬱憤",
+      "aliases": [
+        "欝憤"
+      ]
+    },
+    {
+      "term": "波瀾",
+      "aliases": [
+        "波乱"
+      ]
+    },
+    {
+      "term": "流暢",
+      "aliases": []
+    },
+    {
+      "term": "清楚",
+      "aliases": []
+    },
+    {
+      "term": "渡世",
+      "aliases": []
+    },
+    {
+      "term": "燦爛",
+      "aliases": []
+    },
+    {
+      "term": "玲瓏",
+      "aliases": []
+    },
+    {
+      "term": "痩せ我慢",
+      "aliases": []
+    },
+    {
+      "term": "目送",
+      "aliases": []
+    },
+    {
+      "term": "磊落",
+      "aliases": []
+    },
+    {
+      "term": "祝儀",
+      "aliases": []
+    },
+    {
+      "term": "脆弱",
+      "aliases": []
+    },
+    {
+      "term": "臆測",
+      "aliases": []
+    },
+    {
+      "term": "茫漠",
+      "aliases": []
+    },
+    {
+      "term": "萌芽",
+      "aliases": []
+    },
+    {
+      "term": "解脱",
+      "aliases": []
+    },
+    {
+      "term": "詮索",
+      "aliases": []
+    },
+    {
+      "term": "諷刺",
+      "aliases": [
+        "風刺"
+      ]
+    },
+    {
+      "term": "賜物",
+      "aliases": []
+    },
+    {
+      "term": "迂回",
+      "aliases": []
+    },
+    {
+      "term": "遠慮",
+      "aliases": []
+    },
+    {
+      "term": "陳腐",
+      "aliases": []
+    },
+    {
+      "term": "頓狂",
+      "aliases": []
+    },
+    {
+      "term": "飄然",
+      "aliases": []
+    },
+    {
+      "term": "饒舌",
+      "aliases": []
+    },
+    {
+      "term": "齟齬",
+      "aliases": []
+    },
+    {
+      "term": "上機嫌",
+      "aliases": []
+    },
+    {
+      "term": "丹精",
+      "aliases": []
+    },
+    {
+      "term": "井戸端",
+      "aliases": []
+    },
+    {
+      "term": "修繕",
+      "aliases": []
+    },
+    {
+      "term": "具象",
+      "aliases": []
+    },
+    {
+      "term": "分明",
+      "aliases": []
+    },
+    {
+      "term": "向後",
+      "aliases": []
+    },
+    {
+      "term": "吝嗇",
+      "aliases": []
+    },
+    {
+      "term": "呻吟",
+      "aliases": []
+    },
+    {
+      "term": "咀嚼",
+      "aliases": []
+    },
+    {
+      "term": "哄笑",
+      "aliases": []
+    },
+    {
+      "term": "唖然",
+      "aliases": []
+    },
+    {
+      "term": "喝采",
+      "aliases": []
+    },
+    {
+      "term": "団欒",
+      "aliases": []
+    },
+    {
+      "term": "埠頭",
+      "aliases": []
+    },
+    {
+      "term": "塵埃",
+      "aliases": []
+    },
+    {
+      "term": "声音",
+      "aliases": []
+    },
+    {
+      "term": "夕栄",
+      "aliases": []
+    },
+    {
+      "term": "夕餉",
+      "aliases": []
+    },
+    {
+      "term": "夜半",
+      "aliases": []
+    },
+    {
+      "term": "夜寒",
+      "aliases": []
+    },
+    {
+      "term": "夜着",
+      "aliases": []
+    },
+    {
+      "term": "天蓋",
+      "aliases": []
+    },
+    {
+      "term": "天賦",
+      "aliases": []
+    },
+    {
+      "term": "奢侈",
+      "aliases": []
+    },
+    {
+      "term": "好事家",
+      "aliases": []
+    },
+    {
+      "term": "威丈高",
+      "aliases": [
+        "居丈高"
+      ]
+    },
+    {
+      "term": "嬉々",
+      "aliases": []
+    },
+    {
+      "term": "安穏",
+      "aliases": []
+    },
+    {
+      "term": "寂寥",
+      "aliases": []
+    },
+    {
+      "term": "寄生木",
+      "aliases": []
+    },
+    {
+      "term": "寝覚め",
+      "aliases": [
+        "寝覚"
+      ]
+    },
+    {
+      "term": "寸毫",
+      "aliases": []
+    },
+    {
+      "term": "山麓",
+      "aliases": []
+    },
+    {
+      "term": "幕間",
+      "aliases": []
+    },
+    {
+      "term": "幼馴染",
+      "aliases": []
+    },
+    {
+      "term": "建立",
+      "aliases": []
+    },
+    {
+      "term": "当惑",
+      "aliases": []
+    },
+    {
+      "term": "彷彿",
+      "aliases": []
+    },
+    {
+      "term": "御世辞",
+      "aliases": []
+    },
+    {
+      "term": "御意",
+      "aliases": []
+    },
+    {
+      "term": "御髪",
+      "aliases": []
+    },
+    {
+      "term": "心底",
+      "aliases": []
+    },
+    {
+      "term": "憔悴",
+      "aliases": []
+    },
+    {
+      "term": "懊悩",
+      "aliases": []
+    },
+    {
+      "term": "懐炉",
+      "aliases": [
+        "懐ろ"
+      ]
+    },
+    {
+      "term": "手筈",
+      "aliases": []
+    },
+    {
+      "term": "折々",
+      "aliases": []
+    },
+    {
+      "term": "折角",
+      "aliases": []
+    },
+    {
+      "term": "斟酌",
+      "aliases": []
+    },
+    {
+      "term": "断崖",
+      "aliases": []
+    },
+    {
+      "term": "日盛り",
+      "aliases": []
+    },
+    {
+      "term": "昵懇",
+      "aliases": []
+    },
+    {
+      "term": "書割",
+      "aliases": []
+    },
+    {
+      "term": "書肆",
+      "aliases": []
+    },
+    {
+      "term": "有明",
+      "aliases": []
+    },
+    {
+      "term": "有耶無耶",
+      "aliases": [
+        "うやむや"
+      ]
+    },
+    {
+      "term": "木札",
+      "aliases": []
+    },
+    {
+      "term": "検校",
+      "aliases": []
+    },
+    {
+      "term": "業腹",
+      "aliases": []
+    },
+    {
+      "term": "標榜",
+      "aliases": []
+    },
+    {
+      "term": "毛氈",
+      "aliases": []
+    },
+    {
+      "term": "河岸",
+      "aliases": []
+    },
+    {
+      "term": "洞窟",
+      "aliases": []
+    },
+    {
+      "term": "混沌",
+      "aliases": []
+    },
+    {
+      "term": "混淆",
+      "aliases": [
+        "混交"
+      ]
+    },
+    {
+      "term": "渦中",
+      "aliases": []
+    },
+    {
+      "term": "渾身",
+      "aliases": []
+    },
+    {
+      "term": "満腔",
+      "aliases": []
+    },
+    {
+      "term": "漆黒",
+      "aliases": []
+    },
+    {
+      "term": "漫然",
+      "aliases": []
     }
   ]
 }
