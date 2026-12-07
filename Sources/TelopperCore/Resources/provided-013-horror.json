@@ -1,0 +1,1812 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-013-horror",
+  "entries": [
+    {
+      "term": "心霊現象",
+      "explanation": "霊のしわざだと語られる、不思議な出来事の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんれいげんしょう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地縛霊",
+      "explanation": "特定の場所にとどまるとされる、怪談などの霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じばくれい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "浮遊霊",
+      "explanation": "場所に縛られずさまようとされる、怪談などの霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふゆうれい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "憑依",
+      "explanation": "霊などが人や物に乗り移るとされること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "降霊術",
+      "explanation": "霊を呼び出すとされる、信仰や創作上の技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうれいじゅつ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コックリさん",
+      "explanation": "文字盤などを使う占い遊び。民間では霊と結びつけて語る。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こっくりさん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "丑の刻参り",
+      "explanation": "丑の刻に行うと伝えられる、日本の呪いの伝承。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うしのこくまいり",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "犬神筋",
+      "explanation": "犬神の伝承を家系に結びつけ、差別に使われた呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いぬがみすじ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "祟り",
+      "explanation": "災いを神霊などの働きとして捉える民間の観念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たたり",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "障り",
+      "explanation": "物事の妨げ。怪談では霊などによるとされる害。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さわり",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "障りがある怪談",
+        "霊の障り",
+        "怪談の障り"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金縛り",
+      "explanation": "目が覚めた感覚があっても、しばらく体が動かない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かなしばり",
+        "sources": [
+          "https://www.msdmanuals.com/ja-jp/home/09-脳-脊髄-末梢神経の病気/睡眠障害/ナルコレプシー",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "臨死体験",
+      "explanation": "死の危険に直面した人などが語る主観的な体験。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りんしたいけん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "幽体離脱",
+      "explanation": "自分の体の外にいるように感じるとされる体験。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうたいりだつ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怪奇現象",
+      "explanation": "原因が見えず、奇妙だと受け止められる出来事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいきげんしょう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "事故物件",
+      "explanation": "人の死などの事情を持つ不動産を指す俗な呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じこぶっけん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心霊スポット",
+      "explanation": "怪談や霊のうわさが結びつけられた場所の俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんれいすぽっと",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霊道",
+      "explanation": "霊が通る道だと語られる、怪談や俗信の概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいどう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "廃病院",
+      "explanation": "病院としての運営を終え、使われなくなった建物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいびょういん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "廃村",
+      "explanation": "住民がいなくなるなどして、村として使われなくなった場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいそん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神隠し",
+      "explanation": "失踪を神や怪異のしわざと考えた伝承や言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かみかくし",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生き霊",
+      "explanation": "生きている人から離れて現れると語られる霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いきすだま",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "死霊",
+      "explanation": "死者の霊を指す、信仰や物語などでの呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しりょう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霊媒師",
+      "explanation": "霊と人とを取り次ぐとされる、信仰上の役割。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいばいし",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霊能者",
+      "explanation": "霊に関わる力があると称する、または伝えられる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいのうしゃ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霊視",
+      "explanation": "霊や見えない存在を見通せると称する行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいし",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラップ音",
+      "explanation": "怪談で、原因が分からないとされる短い打音。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らっぷおん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポルターガイスト現象",
+      "explanation": "物が動くなどの出来事を怪異として語る呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽるたーがいすとげんしょう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霊障",
+      "explanation": "霊によるものだとされる不調や災いの俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいしょう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ジャンプスケア",
+      "explanation": "突然の映像や大きな音で観客を驚かせる演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃんぷすけあ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ファウンド・フッテージ",
+      "explanation": "発見された記録映像を見せる体裁で進む作品の形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁうんどふってーじ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スプラッター",
+      "explanation": "身体損傷や流血を強調するホラー作品などの呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぷらったー",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ボディホラー",
+      "explanation": "体の異変や変化そのものに恐怖を感じさせる作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼでぃほらー",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Jホラー",
+      "explanation": "日本のホラー映画や、そこから影響を受けた作品の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じぇいほらー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ゴア表現",
+      "explanation": "流血や身体への損傷を強く示す映像・文章などの表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごあひょうげん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "人体破壊",
+      "explanation": "作品などで人体の損傷を強調する場面の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じんたいはかい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "呪いのビデオ",
+      "explanation": "見た人に呪いが及ぶという怪談や創作上の仕掛け。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のろいのびでお",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チェーンメール",
+      "explanation": "受信者に他の人への転送を求めるメール。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちぇーんめーる",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "呪いのアプリ",
+      "explanation": "使った人に災いが及ぶとされる創作上のアプリ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のろいのあぷり",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "呪いのWebサイト",
+      "explanation": "訪れた人に災いが起きるという創作上のウェブサイト。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のろいのうぇぶさいと",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "血しぶき",
+      "explanation": "血液が飛び散る様子や、それを示す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちしぶき",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "不安を煽るBGM",
+      "explanation": "緊張や違和感を強めるため、場面に重ねる音楽。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふあんをあおるびーじーえむ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悲鳴",
+      "explanation": "驚きや痛み、恐ろしさなどによって出る叫び声。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひめい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パニック",
+      "explanation": "予期しないことに驚き、冷静に対処できない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱにっく",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "惨劇の館",
+      "explanation": "恐ろしい出来事が起きる館というホラー作品の舞台設定。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんげきのかん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シリアルキラー",
+      "explanation": "複数の時期に殺人を繰り返した人を指す分類語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しりあるきらー",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "感染者",
+      "explanation": "感染症などにかかった人。ホラー作品でも使う言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんせんしゃ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "感染者が出てくる",
+        "感染者が出るホラー",
+        "ゾンビ映画の感染者"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "吸血鬼",
+      "explanation": "他者の血を吸うとされる、伝承や創作に登場する怪物。",
+      "aliases": [
+        "ヴァンパイア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうけつき",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狼男",
+      "explanation": "人間が狼の姿に変わるとされる伝承上の怪物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおかみおとこ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミイラ男",
+      "explanation": "ミイラの姿で動き回る、ホラー作品などの登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みいらおとこ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サキュバス",
+      "explanation": "西洋の伝承などで、女性の姿を取るとされる悪魔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さきゅばす",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "インキュバス",
+      "explanation": "西洋の伝承などで、男性の姿を取るとされる悪魔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんきゅばす",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブギーマン",
+      "explanation": "子どもを怖がらせる、英語圏などの民間伝承上の怪物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶぎーまん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "貞子",
+      "explanation": "小説や映画のシリーズ『リング』に登場する人物の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さだこ",
+        "sources": [
+          "https://www.kadokawa.co.jp/",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "リングの貞子",
+        "映画の貞子",
+        "貞子の怪談"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "伽椰子",
+      "explanation": "ホラー作品のシリーズ『呪怨』に登場する人物の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かやこ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "呪怨の伽椰子",
+        "映画の伽椰子",
+        "伽椰子の怪談"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "八尺様",
+      "explanation": "非常に背の高い姿で語られる、日本のネット怪談の怪異。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はっしゃくさま",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "くねくね",
+      "explanation": "遠くで体を揺らす姿で語られる、日本のネット怪談の怪異。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くねくね",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "怪談のくねくね",
+        "くねくねの怪談",
+        "くねくねの都市伝説"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "メリーさん",
+      "explanation": "電話の相手が徐々に近づく話で知られる都市伝説の怪異。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めりーさん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "メリーさんの電話",
+        "怪談のメリーさん",
+        "メリーさんの都市伝説"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "口裂け女",
+      "explanation": "口元を覆った女性の姿で語られる、日本の都市伝説。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くちさけおんな",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テケテケ",
+      "explanation": "奇妙な音とともに現れると語られる都市伝説の怪異。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てけてけ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "花子さん",
+      "explanation": "学校のトイレに現れると語られる、日本の学校怪談。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はなこさん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "トイレの花子さん",
+        "花子さんの怪談",
+        "花子さんの都市伝説"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "紫の鏡",
+      "explanation": "決まった年齢まで覚えていると災いがあるという怪談。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むらさきのかがみ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ひきこさん",
+      "explanation": "日本のネット怪談や映像作品に登場する怪異の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひきこさん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "赤マント",
+      "explanation": "赤い衣装の怪人を描く、日本の学校怪談などの呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あかまんと",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "怪談の赤マント",
+        "赤マントの怪談",
+        "赤マントの都市伝説"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人身御供",
+      "explanation": "人を神などへの生け贄としてささげるという伝承上の語。",
+      "aliases": [
+        "ひとみごく"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひとみごくう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "閉鎖空間",
+      "explanation": "外との出入りや交流が限られた、閉ざされた場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいさくうかん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クローズドサークル",
+      "explanation": "外部から隔絶された場所で事件が起こる物語の設定。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろーずどさーくる",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "脱出不能",
+      "explanation": "閉じ込められた場所などから出られない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だっしゅつふのう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不気味の谷",
+      "explanation": "人に似た対象が、ある程度似たところで不気味に感じる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶきみのたに",
+        "sources": [
+          "https://spectrum.ieee.org/the-uncanny-valley"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "静寂を破るノック",
+      "explanation": "静かな場面で突然の訪れを知らせ、不安を生む演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいじゃくをやぶるのっく",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ささやき声",
+      "explanation": "離れた相手まで届かないような、ごく小さい声。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ささやきごえ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歪んだ顔",
+      "explanation": "感情や異変で、普段とは異なる形に変わった顔の描写。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひずんだかお",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "血の手形",
+      "explanation": "血で染まった手の跡を用いる、ホラーなどの表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちのてがた",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "開かずの扉",
+      "explanation": "長く閉ざされ、奥への不安などを生む物語上の扉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひらかずのとびら",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地下室の怪",
+      "explanation": "地下室で起こる怪異や、そこにまつわる怪談の表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちかしつのかい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "屋根裏の足音",
+      "explanation": "屋根裏から音がすることで正体を想像させる恐怖演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やねうらのあしおと",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人形の視線",
+      "explanation": "人形の目が人物を追うように見せる恐怖演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんぎょうのしせん",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不穏な笑い声",
+      "explanation": "笑い声を使い、違和感や危険を感じさせる演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふおんなわらいこえ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精神崩壊",
+      "explanation": "精神状態が極度に悪化する描写などを指す非医学的な表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいしんほうかい",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "怪死",
+      "explanation": "原因や経緯がはっきりしない、不審とされる死。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいし",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "変死",
+      "explanation": "自然死と判断できないなど、通常と異なる状況での死。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんし",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "謎の失踪",
+      "explanation": "原因や行き先が分からないまま人が姿を消す出来事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なぞのしっそう",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異形化",
+      "explanation": "姿が本来と異なる、奇妙な形に変わる創作上の表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いぎょうか",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "侵食",
+      "explanation": "次第に他のものを削ったり、領域などへ広がること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんしょく",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悪夢",
+      "explanation": "眠っている間に見る恐ろしい夢。つらい経験の比喩にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくむ",
+        "sources": [
+          "https://www.nichibun.ac.jp/YoukaiDB/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

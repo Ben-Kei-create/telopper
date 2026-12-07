@@ -5,7 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 4324)
+        XCTAssertEqual(words.count, 5867)
+        XCTAssertEqual(catalog.terms.count, 6049)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -26,6 +27,16 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(catalog.candidates(in: "電車に乗った。人気があるね。").contains { $0.id == "電車" })
         XCTAssertFalse(catalog.candidates(in: "スーパーヒーロー").contains { $0.id == "スーパー" })
         XCTAssertTrue(catalog.candidates(in: "スーパーに寄ろう").contains { $0.id == "スーパー" })
+    }
+
+    func testGameAndFilmMeaningsRequireTheirOwnContext() {
+        let catalog = GlossaryCatalog()
+        let ambiguousTerms: Set<String> = ["HP", "天井", "パン", "透視図法", "テロップの座布団"]
+        let everyday = "HPに掲載した。天井を掃除して、パンを買った。哲学者パースの記号論を学んだ。座布団を敷いた。"
+        XCTAssertTrue(Set(catalog.candidates(in: everyday).map(\.id)).isDisjoint(with: ambiguousTerms))
+
+        let industry = "HPゲージが見えた。ガチャの天井まで引いた。カメラをパンした。漫画のパースを習った。テロップの座布団を置く。"
+        XCTAssertTrue(Set(catalog.candidates(in: industry).map(\.id)).isSuperset(of: ambiguousTerms))
     }
 
     func testHeiseiWordsUseReleaseAndTrendDatesInTheEncyclopedia() throws {

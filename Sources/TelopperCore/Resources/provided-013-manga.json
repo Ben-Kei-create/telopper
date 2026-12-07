@@ -1,0 +1,3622 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-013-manga",
+  "entries": [
+    {
+      "term": "ネーム",
+      "explanation": "漫画を描く前に、コマ割りや台詞をまとめた設計図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねーむ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画のネーム",
+        "ネームを描",
+        "ネーム原作",
+        "ネームを直",
+        "ネームのコマ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "コマ",
+      "explanation": "漫画のページを区切る、一場面を描くための枠。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こま",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画のコマ",
+        "コマを描",
+        "コマの枠",
+        "漫画の一コマ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "コマ割り",
+      "explanation": "漫画で、場面をどの大きさのコマにどう配置するか。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こまわり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フキダシ",
+      "explanation": "漫画などで、台詞や心の声を囲んで示す図形。",
+      "aliases": [
+        "吹き出し"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふきだし",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ベタ",
+      "explanation": "漫画の原稿などで、黒一色に塗りつぶした部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べた",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "ベタ塗り",
+        "ベタを塗",
+        "漫画のベタ",
+        "ベタ入れ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ツヤベタ",
+      "explanation": "黒塗りの中に白い光を残し、髪などのつやを示す方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つやべた",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "トーン",
+      "explanation": "漫画で、網点や模様を使い濃淡や質感を出す素材。",
+      "aliases": [
+        "スクリーントーン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とーん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "スクリーントーン",
+        "トーンを貼",
+        "漫画のトーン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "カケアミ",
+      "explanation": "細い線を重ねて、漫画などに影や濃淡を描く技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かけあみ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "タチキリ",
+      "explanation": "絵やコマをページの端まで広げて見せる配置。",
+      "aliases": [
+        "裁ち切り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たちきり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ノド",
+      "explanation": "本の見開きで、ページを綴じている内側の部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のど",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "本のノド",
+        "見開きのノド",
+        "ノドの余白"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "小口",
+      "explanation": "本のページの断面。一般に背と反対側を指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こぐち",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見開き",
+      "explanation": "本を開いた状態の、向かい合う二ページ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みひらき",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Gペン",
+      "explanation": "筆圧で線の太さを変えやすい、つけペンのペン先。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じーぺん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "丸ペン",
+      "explanation": "細かい線を描くのに向く、小さなつけペンのペン先。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるぺん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カブラペン",
+      "explanation": "比較的均一で柔らかい線を引けるつけペンのペン先。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かぶらぺん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ミリペン",
+      "explanation": "一定の太さの線を引ける、細い描画用のペン。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みりぺん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "墨汁",
+      "explanation": "書道や絵などに用いる、液状になった墨。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼくじゅう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホワイト",
+      "explanation": "漫画などで、修正や光の表現に使う白い画材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほわいと",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "ホワイトを塗",
+        "ホワイトを入",
+        "ホワイトで修正"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "効果線",
+      "explanation": "漫画などで、動きや衝撃を伝えるために添える線。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうかせん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "集中線",
+      "explanation": "視線を対象に集めるため、周りから中心に向けて引く線。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうちゅうせん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流線",
+      "explanation": "物体の動きや向き、速さの印象を伝える線。",
+      "aliases": [
+        "スピード線"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうせん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ウニフラッシュ",
+      "explanation": "鋭い線を放射状に伸ばした、漫画のフキダシや演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うにふらっしゅ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ベタフラッシュ",
+      "explanation": "黒い塗りつぶしを伴う放射状の漫画表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べたふらっしゅ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "擬音",
+      "explanation": "物音などを声や文字でまねた表現。漫画でも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎおん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "効果音",
+      "explanation": "場面を補ったり強調したりするために加える音。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうかおん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アイキャッチ",
+      "explanation": "漫画や番組などで、視線を引きつける短い演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいきゃっち",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "アオリ文",
+      "explanation": "作品への期待や興味を誘うために添える短い宣伝文。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あおりぶん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "柱",
+      "explanation": "漫画雑誌などで、ページの外側に添える案内や文章。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はしら",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画の柱",
+        "雑誌の柱",
+        "漫画の柱文",
+        "柱のアオリ"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャッチコピー",
+      "explanation": "商品や作品の魅力を伝え、注意を引く短い宣伝文。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっちこぴー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "単行本",
+      "explanation": "雑誌などの連載から独立して一冊にまとめた本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんこうぼん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コミックス",
+      "explanation": "漫画の単行本や漫画に特化した出版シリーズの呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こみっくす",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "新書判",
+      "explanation": "新書や漫画の単行本などに用いられる細長い判型。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんしょばん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "B6判",
+      "explanation": "B6サイズを基準にした書籍などの判型。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーろくばん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文庫判",
+      "explanation": "持ち運びやすい文庫本などに使う小さな判型。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんこばん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "愛蔵版",
+      "explanation": "装丁や印刷などを工夫し、保存や収集を意識した版。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいぞうばん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ウェブトゥーン",
+      "explanation": "ウェブ向けの漫画。縦スクロール形式がよく使われる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うぇぶとぅーん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "縦スクロール",
+      "explanation": "画面を上下に動かして続きを表示する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たてすくろーる",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カラーページ",
+      "explanation": "漫画や雑誌などで、カラーで印刷・表示されるページ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "からーぺーじ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "巻頭カラー",
+      "explanation": "雑誌などの最初の作品や企画に付くカラーページ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんとうからー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "センターカラー",
+      "explanation": "雑誌の巻頭以外に置かれる作品のカラーページ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんたーからー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "扉絵",
+      "explanation": "作品や章の冒頭に添える、題名などを含む絵。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とびらえ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カバー",
+      "explanation": "本などの外側を包み、保護や装飾をする紙など。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かばー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "本のカバー",
+        "ブックカバー",
+        "カバーを外",
+        "カバーのソデ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "帯",
+      "explanation": "本の外側に巻く、宣伝文などを載せた細長い紙。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おび",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "本の帯",
+        "単行本の帯",
+        "帯を巻",
+        "表紙の帯"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ソデ",
+      "explanation": "本のカバーなどで、表紙の内側へ折り返した部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そで",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "カバーのソデ",
+        "本のソデ",
+        "表紙のソデ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "裏表紙",
+      "explanation": "本や雑誌の後ろ側にある表紙。広告も掲載される。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うらびょうし",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目次",
+      "explanation": "本などの内容を順番に並べ、掲載位置を示す一覧。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もくじ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "奥付",
+      "explanation": "発行日や発行者など、本の刊行情報を記載する箇所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おくづけ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "話数",
+      "explanation": "連載作品などで、一話ごとの番号や総話数を示す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わすう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サブタイトル",
+      "explanation": "作品の題名に添える副題や各話につける題名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さぶたいとる",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "前編",
+      "explanation": "二つ以上に分けた作品のうち、前の部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんぺん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "後編",
+      "explanation": "前編などに続き、物語の後半を収める部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうへん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "読切",
+      "explanation": "連載せず、一回の掲載で完結する作品。",
+      "aliases": [
+        "読み切り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よみきり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "短期集中連載",
+      "explanation": "少ない回数など、短い期間を想定して載せる連載。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんきしゅうちゅうれんさい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長期連載",
+      "explanation": "雑誌やウェブなどで、長い期間続く作品の掲載。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうきれんさい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "休載",
+      "explanation": "連載している作品の掲載を一時的に休むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうさい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "減ページ",
+      "explanation": "漫画や記事などの掲載予定ページを減らすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんぺーじ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "打ち切り",
+      "explanation": "連載や番組などを、途中で終えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うちきり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "総集編",
+      "explanation": "これまでの話や見どころをまとめ直した版。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうしゅうへん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "番外編",
+      "explanation": "本筋とは別に、人物や別の出来事を描く補足の作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばんがいへん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アンソロジー",
+      "explanation": "複数の作家や作品から選んだものをまとめた作品集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんそろじー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "同人誌",
+      "explanation": "個人や同好のグループなどが自主制作する冊子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうじんし",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コミケ",
+      "explanation": "同人誌などを頒布する催し、コミックマーケットの略称。",
+      "aliases": [
+        "コミックマーケット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こみけ",
+        "sources": [
+          "https://www.comiket.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "漫画家",
+      "explanation": "漫画を作る職業の人。絵や物語の両方を担う場合もある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まんがか",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "原作者",
+      "explanation": "漫画などのもとになる文章や人物設定を作った人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんさくしゃ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "作画",
+      "explanation": "漫画やアニメなどで、画面を構成する絵を描く作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さくが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ネーム原作",
+      "explanation": "物語の内容を、漫画のコマ割りなどの形で渡す原作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねーむげんさく",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アシスタント",
+      "explanation": "漫画家を補助し、背景や仕上げなどを担当する人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あしすたんと",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画のアシスタント",
+        "漫画家のアシスタント",
+        "作画アシスタント"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "チーフアシ",
+      "explanation": "漫画家の助手たちをまとめる責任者の略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちーふあし",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "背景アシ",
+      "explanation": "漫画の制作で、背景を主に担当する助手の略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいけいあし",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トーン貼り",
+      "explanation": "決まった箇所にトーンの模様や濃淡を加える作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とーんはり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デジタル作画",
+      "explanation": "描画ソフトなどを使って漫画やアニメの絵を作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でじたるさくが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "液タブ",
+      "explanation": "画面にペンで直接描ける液晶ペンタブレットの略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えきたぶ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "板タブ",
+      "explanation": "板状の入力面でカーソルを動かすペンタブレットの略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いたたぶ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クリスタ",
+      "explanation": "作画ソフト「CLIP STUDIO PAINT」の通称。",
+      "aliases": [
+        "CLIP STUDIO PAINT"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりすた",
+        "sources": [
+          "https://www.clipstudio.net/ja/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "レイヤー",
+      "explanation": "作画や編集で、要素を独立して重ねられる層。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れいやー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "レイヤーを重ね",
+        "レイヤーを分け",
+        "作画レイヤー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "3D素材",
+      "explanation": "形や向きを変えて利用できる立体的なデジタル素材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すりーでぃーそざい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ペン入れ",
+      "explanation": "下描きに沿って、仕上げに使う線を描き入れる工程。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぺんいれ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "下描き",
+      "explanation": "完成の線を引く前に、おおまかな形を描いたもの。",
+      "aliases": [
+        "下書き"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "したがき",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラフ",
+      "explanation": "構図や全体の形を決めるために作る大まかな案。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らふ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "背景",
+      "explanation": "作品で、人物や主要な対象の背後に描く景色や空間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいけい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画の背景",
+        "背景を描",
+        "背景の下描き"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "透視図法",
+      "explanation": "距離による見え方の変化を描いて奥行きを出す方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうしずほう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画のパース",
+        "背景のパース",
+        "パースを描",
+        "パースを取",
+        "透視図法"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アイレベル",
+      "explanation": "透視図法で、見る人の目の高さに当たる水平線。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいれべる",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "消失点",
+      "explanation": "平行な線が、遠近法の図の上で集まるように見える点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうしつてん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アオリ",
+      "explanation": "対象を下から見上げる構図。漫画などで使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あおり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "アオリの構図",
+        "アオリ構図",
+        "下からのアオリ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "引き",
+      "explanation": "対象から距離を取り、周囲まで見せる撮影や構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひき",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "引きの構図",
+        "引きで映",
+        "引きで撮",
+        "カメラを引き"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寄り",
+      "explanation": "対象に近づき、表情や細部を見せる撮影や構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "より",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "寄りの構図",
+        "寄りで映",
+        "寄りで撮",
+        "カメラで寄り"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アップ",
+      "explanation": "人物の顔などを、画面に大きく映す撮影や構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あっぷ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "アップの構図",
+        "顔をアップで",
+        "アップで撮"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バストアップ",
+      "explanation": "人物の胸から上を描いたり映したりした構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばすとあっぷ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ロングショット",
+      "explanation": "人物などを遠くから映し、周囲も見せる構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろんぐしょっと",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "視線誘導",
+      "explanation": "配置や線を工夫して、読み手の目を順に導くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しせんゆうどう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "右開き",
+      "explanation": "本を正面に置いたとき、背が右にある開き方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みぎびらき",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "左開き",
+      "explanation": "本を正面に置いたとき、背が左にある開き方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひだりびらき",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "めくり",
+      "explanation": "漫画で、次のページを開く行為やそこで生まれる効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めくり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "見開きドカン",
+      "explanation": "見開き一面を一つの大きな絵で使う俗な呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みひらきどかん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "引きのページ",
+      "explanation": "続きが気になる場面で区切り、次へ誘うページ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひきのぺーじ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "決めコマ",
+      "explanation": "重要な見せ場として、構図や台詞を強調したコマ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きめこま",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大コマ",
+      "explanation": "重要な場面などを描く、ページ内の大きなコマ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おおごま",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "変形コマ",
+      "explanation": "長方形などの定型から外した形で区切る漫画のコマ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へんけいこま",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "重ねコマ",
+      "explanation": "一部を別のコマの上へ重ねて配置する構成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かさねこま",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "抜けコマ",
+      "explanation": "枠線の一部を省いて開放感などを出す漫画のコマ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぬけこま",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "枠線",
+      "explanation": "漫画のコマなどの外側を区切る輪郭の線。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わくせん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "枠外",
+      "explanation": "コマやページなどの、枠の外側に当たる部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わくがい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白抜き",
+      "explanation": "背景などを塗り、文字や対象の形を白く残す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しろぬき",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "影指定",
+      "explanation": "アニメや漫画などの絵で、影をつける位置を示す指示。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かげしてい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "指示線",
+      "explanation": "図や原稿にある、注記と対象の箇所を結ぶ線。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しじせん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "編集者",
+      "explanation": "文章や漫画などを企画し、掲載や出版までを整える人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へんしゅうしゃ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "担当編集",
+      "explanation": "特定の作者や作品を担当し、制作を支える編集者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんとうへんしゅう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ネームチェック",
+      "explanation": "漫画の設計段階で、コマの流れや台詞などを確認すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねーむちぇっく",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "原稿取り",
+      "explanation": "掲載や印刷に向け、完成した原稿を受け取ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんこうとり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "脱稿",
+      "explanation": "書きかけの原稿を仕上げて書き終えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だっこう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "落丁",
+      "explanation": "製本された本で、本来あるページが抜けていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らくちょう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "乱丁",
+      "explanation": "製本された本で、ページの順序などが乱れていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らんちょう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "重版出来",
+      "explanation": "書籍などの追加の印刷・刊行分が出来上がったこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうはんしゅったい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "初版",
+      "explanation": "新しい書籍などを最初に刊行したときの版。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょはん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帯コメント",
+      "explanation": "本に巻く帯に載せる、推薦や紹介の短い文章。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おびこめんと",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発行部数",
+      "explanation": "本や雑誌などを発行した冊数の合計。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっこうぶすう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アニメ化",
+      "explanation": "小説や漫画などをもとにアニメ作品を制作すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あにめか",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実写化",
+      "explanation": "漫画などをもとに、人や実物を撮った作品を作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じっしゃか",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メディアミックス",
+      "explanation": "一つの作品や企画を、異なる媒体にまたがって展開すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めでぃあみっくす",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "キャラ設定",
+      "explanation": "人物の性格や来歴など、作品内での属性を決めたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃらせってい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三面図",
+      "explanation": "立体の形を正面・側面・上面などから示す図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんめんず",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表情集",
+      "explanation": "人物の代表的な表情を一覧にして示した資料。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうじょうしゅう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "設定資料",
+      "explanation": "人物や道具、世界の決まりなどをまとめた制作資料。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せっていしりょう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "漫符",
+      "explanation": "感情や動きなどを記号で伝える、漫画の表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まんぷ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "汗マーク",
+      "explanation": "漫画などで、焦りや困惑を示す汗のしずく状の符号。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あせまーく",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青筋",
+      "explanation": "漫画で怒りなどを表す、浮いた血管を模した記号。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あおすじ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "縦線",
+      "explanation": "漫画では、落ち込みや緊張を示す縦の描線にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たてせん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ガーン",
+      "explanation": "漫画などで、ショックを受けたことを示す擬音。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がーん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ちびキャラ",
+      "explanation": "頭を大きめに、体を小さめに描いた人物表現。",
+      "aliases": [
+        "SDキャラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちびきゃら",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "デフォルメ",
+      "explanation": "特徴を誇張したり単純化したりして表現すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でふぉるめ",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "頭身",
+      "explanation": "頭の長さを単位として、身長との比を示す値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうしん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポーズ集",
+      "explanation": "人物の姿勢や動きの例をまとめた参考資料。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽーずしゅう",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アクション",
+      "explanation": "作品で、動きや対決を見せ場とする場面や演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくしょん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "アクションシーン",
+        "漫画のアクション",
+        "映像のアクション"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バトル漫画",
+      "explanation": "登場人物同士の対決を物語の中心に据えた漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばとるまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "日常系",
+      "explanation": "特別な事件より、登場人物の身近な暮らしを描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にちじょうけい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギャグ漫画",
+      "explanation": "台詞や行動などで読者を笑わせることを中心とする漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃぐまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学園もの",
+      "explanation": "学校生活や、その中での人物関係を中心に描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくえんもの",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異世界もの",
+      "explanation": "現実とは別の世界を舞台や主要設定とする作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いせかいもの",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ファンタジー",
+      "explanation": "魔法など、現実にない仕組みを物語の題材とする作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁんたじー",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ホラー漫画",
+      "explanation": "怪異や恐ろしい出来事などを中心に描く漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほらーまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヤンキー漫画",
+      "explanation": "不良と呼ばれる若者の仲間関係や対立などを描く漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やんきーまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スポーツ漫画",
+      "explanation": "競技や練習、選手の成長などを中心に描く漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すぽーつまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グルメ漫画",
+      "explanation": "料理や食事、食材などを物語の中心として描く漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐるめまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "医療漫画",
+      "explanation": "医療の現場や、そこに関わる人々を描く漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いりょうまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歴史漫画",
+      "explanation": "過去の出来事や人物を題材として描く漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れきしまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "少女漫画",
+      "explanation": "主に少女向けの雑誌やレーベルで展開する漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうじょまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "少年漫画",
+      "explanation": "主に少年向けの雑誌やレーベルで展開する漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうねんまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青年漫画",
+      "explanation": "主に青年層向けの雑誌やレーベルで展開する漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいねんまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "女性漫画",
+      "explanation": "主に成人女性向けの雑誌などに掲載される漫画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょせいまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "BL",
+      "explanation": "男性同士の恋愛や関係性を中心に描く創作の呼称。",
+      "aliases": [
+        "ボーイズラブ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーえる",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "TL",
+      "explanation": "主に女性向けの恋愛作品を指す出版上のジャンル。",
+      "aliases": [
+        "ティーンズラブ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てぃーえる",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "百合ジャンル",
+      "explanation": "女性同士の恋愛や親密な関係を扱う創作の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆりじゃんる",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "百合ジャンル",
+        "百合作品",
+        "百合もの",
+        "創作ジャンルの百合"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Webマンガ",
+      "explanation": "ウェブ上で掲載され、閲覧できる漫画。",
+      "aliases": [
+        "Web漫画"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うぇぶまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "無料マンガ",
+      "explanation": "購入手続きなしで閲覧できる漫画や配信分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むりょうまんが",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アプリ連載",
+      "explanation": "漫画などを、専用アプリ上で回を追って掲載すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あぷりれんさい",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "話売り",
+      "explanation": "漫画などを一冊単位ではなく、一話ごとに販売する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わうり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "巻売り",
+      "explanation": "漫画などを一話ずつではなく、一巻単位で販売する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まきうり",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コイン",
+      "explanation": "漫画アプリなどで、作品の購入に使うアプリ内通貨。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こいん",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "漫画コイン",
+        "アプリのコイン",
+        "漫画のコイン",
+        "コインで読む"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "チケット",
+      "explanation": "漫画アプリなどで、指定の話を開くための利用券。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちけっと",
+        "sources": [
+          "https://tips.clip-studio.com/ja-jp",
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "話をチケットで",
+        "漫画のチケット",
+        "チケットで読む"
+      ],
+      "requiresContext": true
+    }
+  ]
+}

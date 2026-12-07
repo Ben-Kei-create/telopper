@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "count": 4693,
+  "count": 6236,
   "terms": [
     {
       "term": "サウナ",
@@ -20738,6 +20738,6392 @@
     },
     {
       "term": "アイスクリーム",
+      "aliases": []
+    },
+    {
+      "term": "HP",
+      "aliases": []
+    },
+    {
+      "term": "MP",
+      "aliases": []
+    },
+    {
+      "term": "TP",
+      "aliases": []
+    },
+    {
+      "term": "AP",
+      "aliases": []
+    },
+    {
+      "term": "SP",
+      "aliases": []
+    },
+    {
+      "term": "パッシブスキル",
+      "aliases": []
+    },
+    {
+      "term": "アクティブスキル",
+      "aliases": []
+    },
+    {
+      "term": "必殺技",
+      "aliases": []
+    },
+    {
+      "term": "アルティメット",
+      "aliases": []
+    },
+    {
+      "term": "アビリティ",
+      "aliases": []
+    },
+    {
+      "term": "ステータス",
+      "aliases": []
+    },
+    {
+      "term": "レベルキャップ",
+      "aliases": []
+    },
+    {
+      "term": "カンスト",
+      "aliases": []
+    },
+    {
+      "term": "経験値",
+      "aliases": []
+    },
+    {
+      "term": "レベルアップ",
+      "aliases": []
+    },
+    {
+      "term": "ビルド",
+      "aliases": []
+    },
+    {
+      "term": "クラスチェンジ",
+      "aliases": []
+    },
+    {
+      "term": "ジョブ",
+      "aliases": []
+    },
+    {
+      "term": "二次職",
+      "aliases": []
+    },
+    {
+      "term": "限界突破",
+      "aliases": []
+    },
+    {
+      "term": "進化",
+      "aliases": []
+    },
+    {
+      "term": "強化",
+      "aliases": []
+    },
+    {
+      "term": "精錬",
+      "aliases": []
+    },
+    {
+      "term": "エンチャント",
+      "aliases": []
+    },
+    {
+      "term": "ソケット",
+      "aliases": []
+    },
+    {
+      "term": "ルーン",
+      "aliases": []
+    },
+    {
+      "term": "鍛冶",
+      "aliases": []
+    },
+    {
+      "term": "クラフト",
+      "aliases": []
+    },
+    {
+      "term": "分解",
+      "aliases": []
+    },
+    {
+      "term": "ドロップ",
+      "aliases": []
+    },
+    {
+      "term": "レアドロップ",
+      "aliases": []
+    },
+    {
+      "term": "ミミック",
+      "aliases": []
+    },
+    {
+      "term": "天井",
+      "aliases": []
+    },
+    {
+      "term": "ピックアップ",
+      "aliases": []
+    },
+    {
+      "term": "確定演出",
+      "aliases": []
+    },
+    {
+      "term": "リセマラ",
+      "aliases": []
+    },
+    {
+      "term": "フレンド枠",
+      "aliases": []
+    },
+    {
+      "term": "ギルド",
+      "aliases": []
+    },
+    {
+      "term": "クラン",
+      "aliases": []
+    },
+    {
+      "term": "パーティ",
+      "aliases": [
+        "パーティー"
+      ]
+    },
+    {
+      "term": "ソロ",
+      "aliases": []
+    },
+    {
+      "term": "マルチ",
+      "aliases": []
+    },
+    {
+      "term": "Co-op",
+      "aliases": [
+        "Coop"
+      ]
+    },
+    {
+      "term": "PvP",
+      "aliases": []
+    },
+    {
+      "term": "PvE",
+      "aliases": []
+    },
+    {
+      "term": "GvG",
+      "aliases": []
+    },
+    {
+      "term": "レイド",
+      "aliases": []
+    },
+    {
+      "term": "レイドボス",
+      "aliases": []
+    },
+    {
+      "term": "ダンジョン",
+      "aliases": []
+    },
+    {
+      "term": "裏ボス",
+      "aliases": []
+    },
+    {
+      "term": "隠しボス",
+      "aliases": []
+    },
+    {
+      "term": "フィールドボス",
+      "aliases": []
+    },
+    {
+      "term": "セーブポイント",
+      "aliases": []
+    },
+    {
+      "term": "ウェイポイント",
+      "aliases": []
+    },
+    {
+      "term": "ファストトラベル",
+      "aliases": []
+    },
+    {
+      "term": "ミニマップ",
+      "aliases": []
+    },
+    {
+      "term": "戦霧",
+      "aliases": [
+        "フォグオブウォー",
+        "フォグ・オブ・ウォー"
+      ]
+    },
+    {
+      "term": "クエスト",
+      "aliases": []
+    },
+    {
+      "term": "メインクエスト",
+      "aliases": []
+    },
+    {
+      "term": "サブクエスト",
+      "aliases": []
+    },
+    {
+      "term": "デイリークエスト",
+      "aliases": []
+    },
+    {
+      "term": "NPC",
+      "aliases": []
+    },
+    {
+      "term": "AIエネミー",
+      "aliases": []
+    },
+    {
+      "term": "モブ",
+      "aliases": []
+    },
+    {
+      "term": "ラストボス",
+      "aliases": [
+        "ラスボス"
+      ]
+    },
+    {
+      "term": "裏ダンジョン",
+      "aliases": []
+    },
+    {
+      "term": "周回",
+      "aliases": []
+    },
+    {
+      "term": "マラソン",
+      "aliases": []
+    },
+    {
+      "term": "ハクスラ",
+      "aliases": [
+        "ハックアンドスラッシュ"
+      ]
+    },
+    {
+      "term": "ローグライク",
+      "aliases": []
+    },
+    {
+      "term": "ローグライト",
+      "aliases": []
+    },
+    {
+      "term": "デッキ",
+      "aliases": []
+    },
+    {
+      "term": "山札",
+      "aliases": []
+    },
+    {
+      "term": "手札",
+      "aliases": []
+    },
+    {
+      "term": "墓地",
+      "aliases": []
+    },
+    {
+      "term": "除外",
+      "aliases": []
+    },
+    {
+      "term": "コスト",
+      "aliases": []
+    },
+    {
+      "term": "召喚酔い",
+      "aliases": []
+    },
+    {
+      "term": "タップ",
+      "aliases": []
+    },
+    {
+      "term": "アンタップ",
+      "aliases": []
+    },
+    {
+      "term": "サーチ",
+      "aliases": []
+    },
+    {
+      "term": "ドロー",
+      "aliases": []
+    },
+    {
+      "term": "シャッフル",
+      "aliases": []
+    },
+    {
+      "term": "カウンタースペル",
+      "aliases": []
+    },
+    {
+      "term": "フェイズ",
+      "aliases": []
+    },
+    {
+      "term": "麻痺",
+      "aliases": []
+    },
+    {
+      "term": "毒",
+      "aliases": []
+    },
+    {
+      "term": "猛毒",
+      "aliases": []
+    },
+    {
+      "term": "火傷",
+      "aliases": []
+    },
+    {
+      "term": "睡眠",
+      "aliases": []
+    },
+    {
+      "term": "石化",
+      "aliases": []
+    },
+    {
+      "term": "沈黙",
+      "aliases": []
+    },
+    {
+      "term": "暗闇",
+      "aliases": []
+    },
+    {
+      "term": "混乱",
+      "aliases": []
+    },
+    {
+      "term": "魅了",
+      "aliases": []
+    },
+    {
+      "term": "即死",
+      "aliases": []
+    },
+    {
+      "term": "ノックバック",
+      "aliases": []
+    },
+    {
+      "term": "浮かせ",
+      "aliases": []
+    },
+    {
+      "term": "ダウン",
+      "aliases": []
+    },
+    {
+      "term": "スタンゲージ",
+      "aliases": []
+    },
+    {
+      "term": "ブレイク",
+      "aliases": []
+    },
+    {
+      "term": "スーパーアーマー",
+      "aliases": []
+    },
+    {
+      "term": "無敵時間",
+      "aliases": []
+    },
+    {
+      "term": "パリィ",
+      "aliases": []
+    },
+    {
+      "term": "ジャストガード",
+      "aliases": []
+    },
+    {
+      "term": "ジャスト回避",
+      "aliases": []
+    },
+    {
+      "term": "回避",
+      "aliases": []
+    },
+    {
+      "term": "ステップ",
+      "aliases": []
+    },
+    {
+      "term": "ローリング",
+      "aliases": []
+    },
+    {
+      "term": "ダッシュ",
+      "aliases": []
+    },
+    {
+      "term": "スタミナ",
+      "aliases": []
+    },
+    {
+      "term": "スタミナゲージ",
+      "aliases": []
+    },
+    {
+      "term": "重量オーバー",
+      "aliases": []
+    },
+    {
+      "term": "所持枠",
+      "aliases": []
+    },
+    {
+      "term": "インベントリ",
+      "aliases": []
+    },
+    {
+      "term": "クイックスロット",
+      "aliases": []
+    },
+    {
+      "term": "ショートカット",
+      "aliases": []
+    },
+    {
+      "term": "HUD",
+      "aliases": [
+        "ハッド"
+      ]
+    },
+    {
+      "term": "ヘルスバー",
+      "aliases": []
+    },
+    {
+      "term": "ゲージ",
+      "aliases": []
+    },
+    {
+      "term": "コンボ数",
+      "aliases": []
+    },
+    {
+      "term": "ヒットストップ",
+      "aliases": []
+    },
+    {
+      "term": "フレーム数",
+      "aliases": []
+    },
+    {
+      "term": "発生フレーム",
+      "aliases": []
+    },
+    {
+      "term": "フレーム有利",
+      "aliases": []
+    },
+    {
+      "term": "フレーム不利",
+      "aliases": []
+    },
+    {
+      "term": "キャンセル",
+      "aliases": []
+    },
+    {
+      "term": "食らい判定",
+      "aliases": [
+        "くらい判定"
+      ]
+    },
+    {
+      "term": "攻撃判定",
+      "aliases": []
+    },
+    {
+      "term": "無敵判定",
+      "aliases": []
+    },
+    {
+      "term": "持続時間",
+      "aliases": []
+    },
+    {
+      "term": "リキャスト",
+      "aliases": []
+    },
+    {
+      "term": "CT",
+      "aliases": [
+        "クールタイム"
+      ]
+    },
+    {
+      "term": "チャージ",
+      "aliases": []
+    },
+    {
+      "term": "詠唱",
+      "aliases": []
+    },
+    {
+      "term": "詠唱中断",
+      "aliases": []
+    },
+    {
+      "term": "割り込み",
+      "aliases": []
+    },
+    {
+      "term": "タゲ取り",
+      "aliases": []
+    },
+    {
+      "term": "ヘイト管理",
+      "aliases": []
+    },
+    {
+      "term": "ヘイト上昇",
+      "aliases": []
+    },
+    {
+      "term": "ヘイトリセット",
+      "aliases": []
+    },
+    {
+      "term": "オーバーヒール",
+      "aliases": []
+    },
+    {
+      "term": "リジェネ",
+      "aliases": []
+    },
+    {
+      "term": "スリップダメージ",
+      "aliases": []
+    },
+    {
+      "term": "Dot",
+      "aliases": [
+        "ダメージ・オーバー・タイム"
+      ]
+    },
+    {
+      "term": "AoE",
+      "aliases": [
+        "エリアオブエフェクト"
+      ]
+    },
+    {
+      "term": "範囲攻撃",
+      "aliases": []
+    },
+    {
+      "term": "単体攻撃",
+      "aliases": []
+    },
+    {
+      "term": "ターゲット指定",
+      "aliases": []
+    },
+    {
+      "term": "ノンターゲット",
+      "aliases": []
+    },
+    {
+      "term": "ロックオン",
+      "aliases": []
+    },
+    {
+      "term": "カメラワーク",
+      "aliases": []
+    },
+    {
+      "term": "三人称視点",
+      "aliases": [
+        "TPV"
+      ]
+    },
+    {
+      "term": "一人称視点",
+      "aliases": [
+        "FPV"
+      ]
+    },
+    {
+      "term": "クォータービュー",
+      "aliases": []
+    },
+    {
+      "term": "トップダウン視点",
+      "aliases": []
+    },
+    {
+      "term": "サイドスクロール",
+      "aliases": []
+    },
+    {
+      "term": "2D",
+      "aliases": [
+        "二次元"
+      ]
+    },
+    {
+      "term": "2.5D",
+      "aliases": []
+    },
+    {
+      "term": "3D",
+      "aliases": [
+        "三次元"
+      ]
+    },
+    {
+      "term": "オープンワールド",
+      "aliases": []
+    },
+    {
+      "term": "サンドボックス",
+      "aliases": []
+    },
+    {
+      "term": "メトロイドヴァニア",
+      "aliases": []
+    },
+    {
+      "term": "タワーディフェンス",
+      "aliases": []
+    },
+    {
+      "term": "オートバトラー",
+      "aliases": []
+    },
+    {
+      "term": "放置系",
+      "aliases": []
+    },
+    {
+      "term": "クリッカー",
+      "aliases": []
+    },
+    {
+      "term": "音ゲー",
+      "aliases": [
+        "リズムゲーム"
+      ]
+    },
+    {
+      "term": "シューティング",
+      "aliases": []
+    },
+    {
+      "term": "FPS",
+      "aliases": []
+    },
+    {
+      "term": "TPS",
+      "aliases": []
+    },
+    {
+      "term": "弾幕",
+      "aliases": []
+    },
+    {
+      "term": "対戦格闘",
+      "aliases": [
+        "格ゲー"
+      ]
+    },
+    {
+      "term": "RTS",
+      "aliases": []
+    },
+    {
+      "term": "SLG",
+      "aliases": []
+    },
+    {
+      "term": "ターン制",
+      "aliases": []
+    },
+    {
+      "term": "リアルタイム",
+      "aliases": []
+    },
+    {
+      "term": "アクティブタイムバトル",
+      "aliases": [
+        "ATB"
+      ]
+    },
+    {
+      "term": "コマンドバトル",
+      "aliases": []
+    },
+    {
+      "term": "シンボルエンカウント",
+      "aliases": []
+    },
+    {
+      "term": "ランダムエンカウント",
+      "aliases": []
+    },
+    {
+      "term": "シームレス",
+      "aliases": []
+    },
+    {
+      "term": "QTE",
+      "aliases": []
+    },
+    {
+      "term": "分岐",
+      "aliases": []
+    },
+    {
+      "term": "マルチエンディング",
+      "aliases": []
+    },
+    {
+      "term": "トゥルーエンド",
+      "aliases": []
+    },
+    {
+      "term": "ノーマルエンド",
+      "aliases": []
+    },
+    {
+      "term": "バッドエンド",
+      "aliases": []
+    },
+    {
+      "term": "デッドエンド",
+      "aliases": []
+    },
+    {
+      "term": "隠しルート",
+      "aliases": []
+    },
+    {
+      "term": "IFルート",
+      "aliases": []
+    },
+    {
+      "term": "引き継ぎ",
+      "aliases": []
+    },
+    {
+      "term": "強くてニューゲーム",
+      "aliases": []
+    },
+    {
+      "term": "やり込み",
+      "aliases": []
+    },
+    {
+      "term": "クリア後",
+      "aliases": []
+    },
+    {
+      "term": "実績",
+      "aliases": []
+    },
+    {
+      "term": "トロフィー",
+      "aliases": []
+    },
+    {
+      "term": "隠し要素",
+      "aliases": []
+    },
+    {
+      "term": "イースターエッグ",
+      "aliases": []
+    },
+    {
+      "term": "クランクイン",
+      "aliases": []
+    },
+    {
+      "term": "クランクアップ",
+      "aliases": []
+    },
+    {
+      "term": "スクリプター",
+      "aliases": []
+    },
+    {
+      "term": "キャスティング",
+      "aliases": []
+    },
+    {
+      "term": "オーディション",
+      "aliases": []
+    },
+    {
+      "term": "ロケハン",
+      "aliases": []
+    },
+    {
+      "term": "ロケーション",
+      "aliases": []
+    },
+    {
+      "term": "スタジオ",
+      "aliases": []
+    },
+    {
+      "term": "オープンセット",
+      "aliases": []
+    },
+    {
+      "term": "VFX",
+      "aliases": []
+    },
+    {
+      "term": "CGI",
+      "aliases": []
+    },
+    {
+      "term": "3DCG",
+      "aliases": []
+    },
+    {
+      "term": "SFX",
+      "aliases": []
+    },
+    {
+      "term": "特撮",
+      "aliases": []
+    },
+    {
+      "term": "ワイヤーアクション",
+      "aliases": []
+    },
+    {
+      "term": "スタントダブル",
+      "aliases": []
+    },
+    {
+      "term": "エキストラ",
+      "aliases": []
+    },
+    {
+      "term": "カメオ出演",
+      "aliases": []
+    },
+    {
+      "term": "主演",
+      "aliases": []
+    },
+    {
+      "term": "助演",
+      "aliases": []
+    },
+    {
+      "term": "主演男優賞",
+      "aliases": []
+    },
+    {
+      "term": "主演女優賞",
+      "aliases": []
+    },
+    {
+      "term": "助演男優賞",
+      "aliases": []
+    },
+    {
+      "term": "助演女優賞",
+      "aliases": []
+    },
+    {
+      "term": "映画監督",
+      "aliases": []
+    },
+    {
+      "term": "助監督",
+      "aliases": []
+    },
+    {
+      "term": "撮影監督",
+      "aliases": []
+    },
+    {
+      "term": "ガンエフェクト",
+      "aliases": []
+    },
+    {
+      "term": "劇伴",
+      "aliases": []
+    },
+    {
+      "term": "劇中歌",
+      "aliases": []
+    },
+    {
+      "term": "映画音楽",
+      "aliases": []
+    },
+    {
+      "term": "オリジナルサウンドトラック",
+      "aliases": [
+        "サントラ"
+      ]
+    },
+    {
+      "term": "アフレコ",
+      "aliases": []
+    },
+    {
+      "term": "アフレコ台本",
+      "aliases": []
+    },
+    {
+      "term": "プレスコ",
+      "aliases": []
+    },
+    {
+      "term": "吹き替え",
+      "aliases": []
+    },
+    {
+      "term": "字幕",
+      "aliases": []
+    },
+    {
+      "term": "シネマスコープ",
+      "aliases": []
+    },
+    {
+      "term": "ビスタサイズ",
+      "aliases": []
+    },
+    {
+      "term": "アスペクト比",
+      "aliases": []
+    },
+    {
+      "term": "4K",
+      "aliases": []
+    },
+    {
+      "term": "8K",
+      "aliases": []
+    },
+    {
+      "term": "IMAX",
+      "aliases": []
+    },
+    {
+      "term": "3D映画",
+      "aliases": []
+    },
+    {
+      "term": "4DX",
+      "aliases": []
+    },
+    {
+      "term": "MX4D",
+      "aliases": []
+    },
+    {
+      "term": "単館上映",
+      "aliases": []
+    },
+    {
+      "term": "ミニシアター",
+      "aliases": []
+    },
+    {
+      "term": "シネマコンプレックス",
+      "aliases": [
+        "シネコン"
+      ]
+    },
+    {
+      "term": "興行収入",
+      "aliases": [
+        "興収"
+      ]
+    },
+    {
+      "term": "観客動員数",
+      "aliases": []
+    },
+    {
+      "term": "パルムドール",
+      "aliases": []
+    },
+    {
+      "term": "アカデミー賞",
+      "aliases": [
+        "オスカー"
+      ]
+    },
+    {
+      "term": "金獅子賞",
+      "aliases": []
+    },
+    {
+      "term": "金熊賞",
+      "aliases": []
+    },
+    {
+      "term": "レッドカーペット",
+      "aliases": []
+    },
+    {
+      "term": "ワールドプレミア",
+      "aliases": []
+    },
+    {
+      "term": "ジャパンプレミア",
+      "aliases": []
+    },
+    {
+      "term": "完成披露試写会",
+      "aliases": []
+    },
+    {
+      "term": "特報",
+      "aliases": [
+        "特報映像"
+      ]
+    },
+    {
+      "term": "予告編",
+      "aliases": []
+    },
+    {
+      "term": "メイキング",
+      "aliases": [
+        "メイキング映像"
+      ]
+    },
+    {
+      "term": "ディレクターズカット",
+      "aliases": []
+    },
+    {
+      "term": "ノーカット",
+      "aliases": []
+    },
+    {
+      "term": "劇場版",
+      "aliases": []
+    },
+    {
+      "term": "完全版",
+      "aliases": []
+    },
+    {
+      "term": "デジタルリマスター",
+      "aliases": []
+    },
+    {
+      "term": "35mmフィルム",
+      "aliases": []
+    },
+    {
+      "term": "映写機",
+      "aliases": []
+    },
+    {
+      "term": "スクリーン",
+      "aliases": []
+    },
+    {
+      "term": "最前列",
+      "aliases": []
+    },
+    {
+      "term": "レイトショー",
+      "aliases": []
+    },
+    {
+      "term": "ナイトショー",
+      "aliases": []
+    },
+    {
+      "term": "ファーストデイ",
+      "aliases": []
+    },
+    {
+      "term": "オールナイト",
+      "aliases": []
+    },
+    {
+      "term": "映画パンフレット",
+      "aliases": []
+    },
+    {
+      "term": "シネマティック",
+      "aliases": []
+    },
+    {
+      "term": "カット割り",
+      "aliases": []
+    },
+    {
+      "term": "ワンシーン",
+      "aliases": []
+    },
+    {
+      "term": "ワンカット",
+      "aliases": []
+    },
+    {
+      "term": "長回し",
+      "aliases": []
+    },
+    {
+      "term": "パン",
+      "aliases": []
+    },
+    {
+      "term": "チルト",
+      "aliases": []
+    },
+    {
+      "term": "トラックショット",
+      "aliases": []
+    },
+    {
+      "term": "ドリー",
+      "aliases": []
+    },
+    {
+      "term": "クレーン撮影",
+      "aliases": []
+    },
+    {
+      "term": "ドローン撮影",
+      "aliases": []
+    },
+    {
+      "term": "手ブレ",
+      "aliases": [
+        "手ぶれ"
+      ]
+    },
+    {
+      "term": "ステディカム",
+      "aliases": []
+    },
+    {
+      "term": "POV",
+      "aliases": [
+        "主観映像"
+      ]
+    },
+    {
+      "term": "俯瞰撮影",
+      "aliases": []
+    },
+    {
+      "term": "アオリ撮影",
+      "aliases": [
+        "ローアングル"
+      ]
+    },
+    {
+      "term": "ハイアングル",
+      "aliases": []
+    },
+    {
+      "term": "バードアイ",
+      "aliases": []
+    },
+    {
+      "term": "クローズアップ",
+      "aliases": []
+    },
+    {
+      "term": "ルーズショット",
+      "aliases": []
+    },
+    {
+      "term": "ミディアムショット",
+      "aliases": []
+    },
+    {
+      "term": "フルショット",
+      "aliases": []
+    },
+    {
+      "term": "ウエストショット",
+      "aliases": []
+    },
+    {
+      "term": "バストショット",
+      "aliases": []
+    },
+    {
+      "term": "タイトショット",
+      "aliases": []
+    },
+    {
+      "term": "オーバーザショルダー",
+      "aliases": []
+    },
+    {
+      "term": "切り返し撮影",
+      "aliases": []
+    },
+    {
+      "term": "逆アングル",
+      "aliases": []
+    },
+    {
+      "term": "クロスカッティング",
+      "aliases": []
+    },
+    {
+      "term": "平行編集",
+      "aliases": []
+    },
+    {
+      "term": "ジャンプカット",
+      "aliases": []
+    },
+    {
+      "term": "マッチカット",
+      "aliases": []
+    },
+    {
+      "term": "ワイプ",
+      "aliases": []
+    },
+    {
+      "term": "フェードイン",
+      "aliases": []
+    },
+    {
+      "term": "フェードアウト",
+      "aliases": []
+    },
+    {
+      "term": "ディゾルブ",
+      "aliases": [
+        "クロスディゾルブ"
+      ]
+    },
+    {
+      "term": "アイリス",
+      "aliases": []
+    },
+    {
+      "term": "フレームイン",
+      "aliases": []
+    },
+    {
+      "term": "フレームアウト",
+      "aliases": []
+    },
+    {
+      "term": "イマジナリーライン",
+      "aliases": []
+    },
+    {
+      "term": "180度ルール",
+      "aliases": []
+    },
+    {
+      "term": "前ボケ",
+      "aliases": []
+    },
+    {
+      "term": "後ボケ",
+      "aliases": []
+    },
+    {
+      "term": "パンフォーカス",
+      "aliases": []
+    },
+    {
+      "term": "ラックフォーカス",
+      "aliases": [
+        "フォーカス送り"
+      ]
+    },
+    {
+      "term": "ライティング",
+      "aliases": []
+    },
+    {
+      "term": "暗転",
+      "aliases": []
+    },
+    {
+      "term": "明転",
+      "aliases": []
+    },
+    {
+      "term": "オープニング",
+      "aliases": []
+    },
+    {
+      "term": "エンドロール",
+      "aliases": [
+        "スタッフロール"
+      ]
+    },
+    {
+      "term": "ポストクレジット",
+      "aliases": []
+    },
+    {
+      "term": "Cパート",
+      "aliases": []
+    },
+    {
+      "term": "主題歌",
+      "aliases": []
+    },
+    {
+      "term": "ボイスオーバー",
+      "aliases": []
+    },
+    {
+      "term": "サスペンススリラー",
+      "aliases": []
+    },
+    {
+      "term": "スラッシャー",
+      "aliases": []
+    },
+    {
+      "term": "ゾンビ映画",
+      "aliases": []
+    },
+    {
+      "term": "モンスターパニック",
+      "aliases": []
+    },
+    {
+      "term": "カーチェイス",
+      "aliases": []
+    },
+    {
+      "term": "ガンアクション",
+      "aliases": []
+    },
+    {
+      "term": "格闘アクション",
+      "aliases": []
+    },
+    {
+      "term": "冒険映画",
+      "aliases": []
+    },
+    {
+      "term": "クライム映画",
+      "aliases": []
+    },
+    {
+      "term": "ノワール",
+      "aliases": []
+    },
+    {
+      "term": "ネオノワール",
+      "aliases": []
+    },
+    {
+      "term": "ハードボイルド映画",
+      "aliases": []
+    },
+    {
+      "term": "ラブロマンス",
+      "aliases": []
+    },
+    {
+      "term": "ラブコメディ",
+      "aliases": [
+        "ラブコメ"
+      ]
+    },
+    {
+      "term": "ブラックコメディ",
+      "aliases": []
+    },
+    {
+      "term": "ヒューマンドラマ",
+      "aliases": []
+    },
+    {
+      "term": "モキュメンタリー",
+      "aliases": [
+        "フェイクドキュメンタリー"
+      ]
+    },
+    {
+      "term": "バイオピック",
+      "aliases": []
+    },
+    {
+      "term": "歴史劇",
+      "aliases": []
+    },
+    {
+      "term": "時代劇",
+      "aliases": []
+    },
+    {
+      "term": "西部劇",
+      "aliases": []
+    },
+    {
+      "term": "マカロニウエスタン",
+      "aliases": []
+    },
+    {
+      "term": "パニック映画",
+      "aliases": []
+    },
+    {
+      "term": "ディザスター映画",
+      "aliases": []
+    },
+    {
+      "term": "戦争映画",
+      "aliases": []
+    },
+    {
+      "term": "ミリタリー映画",
+      "aliases": []
+    },
+    {
+      "term": "スポーツ映画",
+      "aliases": []
+    },
+    {
+      "term": "青春映画",
+      "aliases": []
+    },
+    {
+      "term": "ファミリー映画",
+      "aliases": []
+    },
+    {
+      "term": "フルCGアニメ",
+      "aliases": []
+    },
+    {
+      "term": "コマ撮り",
+      "aliases": []
+    },
+    {
+      "term": "クレイアニメ",
+      "aliases": []
+    },
+    {
+      "term": "ショートフィルム",
+      "aliases": []
+    },
+    {
+      "term": "オムニバス映画",
+      "aliases": []
+    },
+    {
+      "term": "三部作",
+      "aliases": [
+        "トリロジー"
+      ]
+    },
+    {
+      "term": "映画シリーズ",
+      "aliases": []
+    },
+    {
+      "term": "フランチャイズ",
+      "aliases": []
+    },
+    {
+      "term": "リメイク",
+      "aliases": []
+    },
+    {
+      "term": "リブート",
+      "aliases": []
+    },
+    {
+      "term": "前日譚",
+      "aliases": [
+        "プリクエル"
+      ]
+    },
+    {
+      "term": "シークエル",
+      "aliases": []
+    },
+    {
+      "term": "シネマティックユニバース",
+      "aliases": []
+    },
+    {
+      "term": "カルト映画",
+      "aliases": []
+    },
+    {
+      "term": "B級映画",
+      "aliases": []
+    },
+    {
+      "term": "Z級映画",
+      "aliases": []
+    },
+    {
+      "term": "インディーズ映画",
+      "aliases": []
+    },
+    {
+      "term": "自主制作映画",
+      "aliases": []
+    },
+    {
+      "term": "ハリウッド",
+      "aliases": []
+    },
+    {
+      "term": "邦画",
+      "aliases": []
+    },
+    {
+      "term": "洋画",
+      "aliases": []
+    },
+    {
+      "term": "キネマ",
+      "aliases": []
+    },
+    {
+      "term": "銀幕",
+      "aliases": []
+    },
+    {
+      "term": "ロードショー",
+      "aliases": []
+    },
+    {
+      "term": "ストップモーションアニメ",
+      "aliases": []
+    },
+    {
+      "term": "ネーム",
+      "aliases": []
+    },
+    {
+      "term": "コマ",
+      "aliases": []
+    },
+    {
+      "term": "コマ割り",
+      "aliases": []
+    },
+    {
+      "term": "フキダシ",
+      "aliases": [
+        "吹き出し"
+      ]
+    },
+    {
+      "term": "ベタ",
+      "aliases": []
+    },
+    {
+      "term": "ツヤベタ",
+      "aliases": []
+    },
+    {
+      "term": "トーン",
+      "aliases": [
+        "スクリーントーン"
+      ]
+    },
+    {
+      "term": "カケアミ",
+      "aliases": []
+    },
+    {
+      "term": "タチキリ",
+      "aliases": [
+        "裁ち切り"
+      ]
+    },
+    {
+      "term": "ノド",
+      "aliases": []
+    },
+    {
+      "term": "小口",
+      "aliases": []
+    },
+    {
+      "term": "見開き",
+      "aliases": []
+    },
+    {
+      "term": "Gペン",
+      "aliases": []
+    },
+    {
+      "term": "丸ペン",
+      "aliases": []
+    },
+    {
+      "term": "カブラペン",
+      "aliases": []
+    },
+    {
+      "term": "ミリペン",
+      "aliases": []
+    },
+    {
+      "term": "墨汁",
+      "aliases": []
+    },
+    {
+      "term": "ホワイト",
+      "aliases": []
+    },
+    {
+      "term": "効果線",
+      "aliases": []
+    },
+    {
+      "term": "集中線",
+      "aliases": []
+    },
+    {
+      "term": "流線",
+      "aliases": [
+        "スピード線"
+      ]
+    },
+    {
+      "term": "ウニフラッシュ",
+      "aliases": []
+    },
+    {
+      "term": "ベタフラッシュ",
+      "aliases": []
+    },
+    {
+      "term": "擬音",
+      "aliases": []
+    },
+    {
+      "term": "効果音",
+      "aliases": []
+    },
+    {
+      "term": "アイキャッチ",
+      "aliases": []
+    },
+    {
+      "term": "アオリ文",
+      "aliases": []
+    },
+    {
+      "term": "柱",
+      "aliases": []
+    },
+    {
+      "term": "キャッチコピー",
+      "aliases": []
+    },
+    {
+      "term": "単行本",
+      "aliases": []
+    },
+    {
+      "term": "コミックス",
+      "aliases": []
+    },
+    {
+      "term": "新書判",
+      "aliases": []
+    },
+    {
+      "term": "B6判",
+      "aliases": []
+    },
+    {
+      "term": "文庫判",
+      "aliases": []
+    },
+    {
+      "term": "愛蔵版",
+      "aliases": []
+    },
+    {
+      "term": "ウェブトゥーン",
+      "aliases": []
+    },
+    {
+      "term": "縦スクロール",
+      "aliases": []
+    },
+    {
+      "term": "カラーページ",
+      "aliases": []
+    },
+    {
+      "term": "巻頭カラー",
+      "aliases": []
+    },
+    {
+      "term": "センターカラー",
+      "aliases": []
+    },
+    {
+      "term": "扉絵",
+      "aliases": []
+    },
+    {
+      "term": "カバー",
+      "aliases": []
+    },
+    {
+      "term": "帯",
+      "aliases": []
+    },
+    {
+      "term": "ソデ",
+      "aliases": []
+    },
+    {
+      "term": "裏表紙",
+      "aliases": []
+    },
+    {
+      "term": "目次",
+      "aliases": []
+    },
+    {
+      "term": "奥付",
+      "aliases": []
+    },
+    {
+      "term": "話数",
+      "aliases": []
+    },
+    {
+      "term": "サブタイトル",
+      "aliases": []
+    },
+    {
+      "term": "前編",
+      "aliases": []
+    },
+    {
+      "term": "後編",
+      "aliases": []
+    },
+    {
+      "term": "読切",
+      "aliases": [
+        "読み切り"
+      ]
+    },
+    {
+      "term": "短期集中連載",
+      "aliases": []
+    },
+    {
+      "term": "長期連載",
+      "aliases": []
+    },
+    {
+      "term": "休載",
+      "aliases": []
+    },
+    {
+      "term": "減ページ",
+      "aliases": []
+    },
+    {
+      "term": "打ち切り",
+      "aliases": []
+    },
+    {
+      "term": "総集編",
+      "aliases": []
+    },
+    {
+      "term": "番外編",
+      "aliases": []
+    },
+    {
+      "term": "アンソロジー",
+      "aliases": []
+    },
+    {
+      "term": "同人誌",
+      "aliases": []
+    },
+    {
+      "term": "コミケ",
+      "aliases": [
+        "コミックマーケット"
+      ]
+    },
+    {
+      "term": "漫画家",
+      "aliases": []
+    },
+    {
+      "term": "原作者",
+      "aliases": []
+    },
+    {
+      "term": "作画",
+      "aliases": []
+    },
+    {
+      "term": "ネーム原作",
+      "aliases": []
+    },
+    {
+      "term": "アシスタント",
+      "aliases": []
+    },
+    {
+      "term": "チーフアシ",
+      "aliases": []
+    },
+    {
+      "term": "背景アシ",
+      "aliases": []
+    },
+    {
+      "term": "トーン貼り",
+      "aliases": []
+    },
+    {
+      "term": "デジタル作画",
+      "aliases": []
+    },
+    {
+      "term": "液タブ",
+      "aliases": []
+    },
+    {
+      "term": "板タブ",
+      "aliases": []
+    },
+    {
+      "term": "クリスタ",
+      "aliases": [
+        "CLIP STUDIO PAINT"
+      ]
+    },
+    {
+      "term": "レイヤー",
+      "aliases": []
+    },
+    {
+      "term": "3D素材",
+      "aliases": []
+    },
+    {
+      "term": "ペン入れ",
+      "aliases": []
+    },
+    {
+      "term": "下描き",
+      "aliases": [
+        "下書き"
+      ]
+    },
+    {
+      "term": "ラフ",
+      "aliases": []
+    },
+    {
+      "term": "背景",
+      "aliases": []
+    },
+    {
+      "term": "透視図法",
+      "aliases": []
+    },
+    {
+      "term": "アイレベル",
+      "aliases": []
+    },
+    {
+      "term": "消失点",
+      "aliases": []
+    },
+    {
+      "term": "アオリ",
+      "aliases": []
+    },
+    {
+      "term": "引き",
+      "aliases": []
+    },
+    {
+      "term": "寄り",
+      "aliases": []
+    },
+    {
+      "term": "アップ",
+      "aliases": []
+    },
+    {
+      "term": "バストアップ",
+      "aliases": []
+    },
+    {
+      "term": "ロングショット",
+      "aliases": []
+    },
+    {
+      "term": "視線誘導",
+      "aliases": []
+    },
+    {
+      "term": "右開き",
+      "aliases": []
+    },
+    {
+      "term": "左開き",
+      "aliases": []
+    },
+    {
+      "term": "めくり",
+      "aliases": []
+    },
+    {
+      "term": "見開きドカン",
+      "aliases": []
+    },
+    {
+      "term": "引きのページ",
+      "aliases": []
+    },
+    {
+      "term": "決めコマ",
+      "aliases": []
+    },
+    {
+      "term": "大コマ",
+      "aliases": []
+    },
+    {
+      "term": "変形コマ",
+      "aliases": []
+    },
+    {
+      "term": "重ねコマ",
+      "aliases": []
+    },
+    {
+      "term": "抜けコマ",
+      "aliases": []
+    },
+    {
+      "term": "枠線",
+      "aliases": []
+    },
+    {
+      "term": "枠外",
+      "aliases": []
+    },
+    {
+      "term": "白抜き",
+      "aliases": []
+    },
+    {
+      "term": "影指定",
+      "aliases": []
+    },
+    {
+      "term": "指示線",
+      "aliases": []
+    },
+    {
+      "term": "編集者",
+      "aliases": []
+    },
+    {
+      "term": "担当編集",
+      "aliases": []
+    },
+    {
+      "term": "ネームチェック",
+      "aliases": []
+    },
+    {
+      "term": "原稿取り",
+      "aliases": []
+    },
+    {
+      "term": "脱稿",
+      "aliases": []
+    },
+    {
+      "term": "落丁",
+      "aliases": []
+    },
+    {
+      "term": "乱丁",
+      "aliases": []
+    },
+    {
+      "term": "重版出来",
+      "aliases": []
+    },
+    {
+      "term": "初版",
+      "aliases": []
+    },
+    {
+      "term": "帯コメント",
+      "aliases": []
+    },
+    {
+      "term": "発行部数",
+      "aliases": []
+    },
+    {
+      "term": "アニメ化",
+      "aliases": []
+    },
+    {
+      "term": "実写化",
+      "aliases": []
+    },
+    {
+      "term": "メディアミックス",
+      "aliases": []
+    },
+    {
+      "term": "キャラ設定",
+      "aliases": []
+    },
+    {
+      "term": "三面図",
+      "aliases": []
+    },
+    {
+      "term": "表情集",
+      "aliases": []
+    },
+    {
+      "term": "設定資料",
+      "aliases": []
+    },
+    {
+      "term": "漫符",
+      "aliases": []
+    },
+    {
+      "term": "汗マーク",
+      "aliases": []
+    },
+    {
+      "term": "青筋",
+      "aliases": []
+    },
+    {
+      "term": "縦線",
+      "aliases": []
+    },
+    {
+      "term": "ガーン",
+      "aliases": []
+    },
+    {
+      "term": "ちびキャラ",
+      "aliases": [
+        "SDキャラ"
+      ]
+    },
+    {
+      "term": "デフォルメ",
+      "aliases": []
+    },
+    {
+      "term": "頭身",
+      "aliases": []
+    },
+    {
+      "term": "ポーズ集",
+      "aliases": []
+    },
+    {
+      "term": "アクション",
+      "aliases": []
+    },
+    {
+      "term": "バトル漫画",
+      "aliases": []
+    },
+    {
+      "term": "日常系",
+      "aliases": []
+    },
+    {
+      "term": "ギャグ漫画",
+      "aliases": []
+    },
+    {
+      "term": "学園もの",
+      "aliases": []
+    },
+    {
+      "term": "異世界もの",
+      "aliases": []
+    },
+    {
+      "term": "ファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "ホラー漫画",
+      "aliases": []
+    },
+    {
+      "term": "ヤンキー漫画",
+      "aliases": []
+    },
+    {
+      "term": "スポーツ漫画",
+      "aliases": []
+    },
+    {
+      "term": "グルメ漫画",
+      "aliases": []
+    },
+    {
+      "term": "医療漫画",
+      "aliases": []
+    },
+    {
+      "term": "歴史漫画",
+      "aliases": []
+    },
+    {
+      "term": "少女漫画",
+      "aliases": []
+    },
+    {
+      "term": "少年漫画",
+      "aliases": []
+    },
+    {
+      "term": "青年漫画",
+      "aliases": []
+    },
+    {
+      "term": "女性漫画",
+      "aliases": []
+    },
+    {
+      "term": "BL",
+      "aliases": [
+        "ボーイズラブ"
+      ]
+    },
+    {
+      "term": "TL",
+      "aliases": [
+        "ティーンズラブ"
+      ]
+    },
+    {
+      "term": "百合ジャンル",
+      "aliases": []
+    },
+    {
+      "term": "Webマンガ",
+      "aliases": [
+        "Web漫画"
+      ]
+    },
+    {
+      "term": "無料マンガ",
+      "aliases": []
+    },
+    {
+      "term": "アプリ連載",
+      "aliases": []
+    },
+    {
+      "term": "話売り",
+      "aliases": []
+    },
+    {
+      "term": "巻売り",
+      "aliases": []
+    },
+    {
+      "term": "コイン",
+      "aliases": []
+    },
+    {
+      "term": "チケット",
+      "aliases": []
+    },
+    {
+      "term": "片思い",
+      "aliases": []
+    },
+    {
+      "term": "両思い",
+      "aliases": []
+    },
+    {
+      "term": "初恋",
+      "aliases": []
+    },
+    {
+      "term": "失恋",
+      "aliases": []
+    },
+    {
+      "term": "一目惚れ",
+      "aliases": []
+    },
+    {
+      "term": "倦怠期",
+      "aliases": []
+    },
+    {
+      "term": "遠距離恋愛",
+      "aliases": []
+    },
+    {
+      "term": "運命の人",
+      "aliases": []
+    },
+    {
+      "term": "赤い糸",
+      "aliases": []
+    },
+    {
+      "term": "アプローチ",
+      "aliases": []
+    },
+    {
+      "term": "デート",
+      "aliases": []
+    },
+    {
+      "term": "脈あり",
+      "aliases": []
+    },
+    {
+      "term": "脈なし",
+      "aliases": []
+    },
+    {
+      "term": "匂わせ",
+      "aliases": []
+    },
+    {
+      "term": "蛙化現象",
+      "aliases": []
+    },
+    {
+      "term": "蛇化現象",
+      "aliases": []
+    },
+    {
+      "term": "沼らせ",
+      "aliases": []
+    },
+    {
+      "term": "恋仲",
+      "aliases": []
+    },
+    {
+      "term": "恋文",
+      "aliases": []
+    },
+    {
+      "term": "ラブレター",
+      "aliases": []
+    },
+    {
+      "term": "プロポーズ",
+      "aliases": []
+    },
+    {
+      "term": "婚約",
+      "aliases": []
+    },
+    {
+      "term": "入籍",
+      "aliases": []
+    },
+    {
+      "term": "結婚",
+      "aliases": []
+    },
+    {
+      "term": "浮気",
+      "aliases": []
+    },
+    {
+      "term": "不倫",
+      "aliases": []
+    },
+    {
+      "term": "略奪愛",
+      "aliases": []
+    },
+    {
+      "term": "三角関係",
+      "aliases": []
+    },
+    {
+      "term": "四角関係",
+      "aliases": []
+    },
+    {
+      "term": "泥沼",
+      "aliases": []
+    },
+    {
+      "term": "破局",
+      "aliases": []
+    },
+    {
+      "term": "復縁",
+      "aliases": []
+    },
+    {
+      "term": "サヤ当て",
+      "aliases": []
+    },
+    {
+      "term": "ジェラシー",
+      "aliases": []
+    },
+    {
+      "term": "束縛",
+      "aliases": []
+    },
+    {
+      "term": "ヤキモチ",
+      "aliases": [
+        "やきもち"
+      ]
+    },
+    {
+      "term": "お惚気",
+      "aliases": [
+        "のろけ"
+      ]
+    },
+    {
+      "term": "社内恋愛",
+      "aliases": [
+        "職場恋愛",
+        "オフィスラブ"
+      ]
+    },
+    {
+      "term": "学生恋愛",
+      "aliases": []
+    },
+    {
+      "term": "再会",
+      "aliases": []
+    },
+    {
+      "term": "年の差婚",
+      "aliases": []
+    },
+    {
+      "term": "年の差カップル",
+      "aliases": []
+    },
+    {
+      "term": "カップル",
+      "aliases": []
+    },
+    {
+      "term": "ペア",
+      "aliases": []
+    },
+    {
+      "term": "恋人",
+      "aliases": []
+    },
+    {
+      "term": "パートナー",
+      "aliases": []
+    },
+    {
+      "term": "彼氏",
+      "aliases": []
+    },
+    {
+      "term": "彼女",
+      "aliases": []
+    },
+    {
+      "term": "好きな人",
+      "aliases": [
+        "意中の人"
+      ]
+    },
+    {
+      "term": "本命",
+      "aliases": []
+    },
+    {
+      "term": "キープ",
+      "aliases": []
+    },
+    {
+      "term": "本命チョコ",
+      "aliases": []
+    },
+    {
+      "term": "義理チョコ",
+      "aliases": []
+    },
+    {
+      "term": "バレンタイン",
+      "aliases": []
+    },
+    {
+      "term": "ホワイトデー",
+      "aliases": []
+    },
+    {
+      "term": "記念日",
+      "aliases": []
+    },
+    {
+      "term": "アニバーサリー",
+      "aliases": []
+    },
+    {
+      "term": "ペアルック",
+      "aliases": []
+    },
+    {
+      "term": "ペアリング",
+      "aliases": []
+    },
+    {
+      "term": "お揃い",
+      "aliases": []
+    },
+    {
+      "term": "サシ飲み",
+      "aliases": []
+    },
+    {
+      "term": "おうちデート",
+      "aliases": []
+    },
+    {
+      "term": "ドライブデート",
+      "aliases": []
+    },
+    {
+      "term": "夜景",
+      "aliases": []
+    },
+    {
+      "term": "観覧車",
+      "aliases": []
+    },
+    {
+      "term": "イルミネーション",
+      "aliases": []
+    },
+    {
+      "term": "水族館デート",
+      "aliases": []
+    },
+    {
+      "term": "テーマパーク",
+      "aliases": []
+    },
+    {
+      "term": "映画館デート",
+      "aliases": []
+    },
+    {
+      "term": "手繋ぎ",
+      "aliases": []
+    },
+    {
+      "term": "恋人繋ぎ",
+      "aliases": [
+        "貝殻繋ぎ"
+      ]
+    },
+    {
+      "term": "腕組み",
+      "aliases": []
+    },
+    {
+      "term": "ハグ",
+      "aliases": []
+    },
+    {
+      "term": "キス",
+      "aliases": []
+    },
+    {
+      "term": "顎クイ",
+      "aliases": []
+    },
+    {
+      "term": "頭ポンポン",
+      "aliases": []
+    },
+    {
+      "term": "おでこコッツン",
+      "aliases": []
+    },
+    {
+      "term": "バックハグ",
+      "aliases": []
+    },
+    {
+      "term": "寸止め",
+      "aliases": []
+    },
+    {
+      "term": "キス待ち",
+      "aliases": []
+    },
+    {
+      "term": "間接キス",
+      "aliases": []
+    },
+    {
+      "term": "見つめ合い",
+      "aliases": []
+    },
+    {
+      "term": "赤面",
+      "aliases": []
+    },
+    {
+      "term": "上目遣い",
+      "aliases": []
+    },
+    {
+      "term": "あざとい",
+      "aliases": []
+    },
+    {
+      "term": "あざと可愛い",
+      "aliases": []
+    },
+    {
+      "term": "小悪魔",
+      "aliases": []
+    },
+    {
+      "term": "デレデレ",
+      "aliases": []
+    },
+    {
+      "term": "ツンツン",
+      "aliases": []
+    },
+    {
+      "term": "甘え上手",
+      "aliases": []
+    },
+    {
+      "term": "メロメロ",
+      "aliases": []
+    },
+    {
+      "term": "リアコ",
+      "aliases": [
+        "ガチ恋"
+      ]
+    },
+    {
+      "term": "同担拒否",
+      "aliases": []
+    },
+    {
+      "term": "ファンサ",
+      "aliases": []
+    },
+    {
+      "term": "リア充",
+      "aliases": []
+    },
+    {
+      "term": "クリぼっち",
+      "aliases": []
+    },
+    {
+      "term": "婚活",
+      "aliases": []
+    },
+    {
+      "term": "恋活",
+      "aliases": []
+    },
+    {
+      "term": "マッチングアプリ",
+      "aliases": []
+    },
+    {
+      "term": "合コン",
+      "aliases": []
+    },
+    {
+      "term": "街コン",
+      "aliases": []
+    },
+    {
+      "term": "相席屋",
+      "aliases": [
+        "相席居酒屋"
+      ]
+    },
+    {
+      "term": "ナンパ",
+      "aliases": []
+    },
+    {
+      "term": "逆ナン",
+      "aliases": []
+    },
+    {
+      "term": "ファーストキス",
+      "aliases": []
+    },
+    {
+      "term": "初体験",
+      "aliases": []
+    },
+    {
+      "term": "初デート",
+      "aliases": []
+    },
+    {
+      "term": "告白成功",
+      "aliases": []
+    },
+    {
+      "term": "玉砕",
+      "aliases": []
+    },
+    {
+      "term": "キープされる",
+      "aliases": []
+    },
+    {
+      "term": "自然消滅",
+      "aliases": []
+    },
+    {
+      "term": "未読無視",
+      "aliases": [
+        "未読スルー"
+      ]
+    },
+    {
+      "term": "既読無視",
+      "aliases": [
+        "既読スルー"
+      ]
+    },
+    {
+      "term": "追撃LINE",
+      "aliases": []
+    },
+    {
+      "term": "恋愛観",
+      "aliases": []
+    },
+    {
+      "term": "結婚観",
+      "aliases": []
+    },
+    {
+      "term": "理想のタイプ",
+      "aliases": []
+    },
+    {
+      "term": "フェチ",
+      "aliases": []
+    },
+    {
+      "term": "ギャップ萌え",
+      "aliases": []
+    },
+    {
+      "term": "ギャップ",
+      "aliases": []
+    },
+    {
+      "term": "胸キュン",
+      "aliases": []
+    },
+    {
+      "term": "キュン死",
+      "aliases": []
+    },
+    {
+      "term": "ときめき",
+      "aliases": []
+    },
+    {
+      "term": "浮気性",
+      "aliases": []
+    },
+    {
+      "term": "プレイボーイ",
+      "aliases": []
+    },
+    {
+      "term": "遊び人",
+      "aliases": []
+    },
+    {
+      "term": "たらし",
+      "aliases": []
+    },
+    {
+      "term": "沼男",
+      "aliases": []
+    },
+    {
+      "term": "沼女",
+      "aliases": []
+    },
+    {
+      "term": "メンヘラ",
+      "aliases": []
+    },
+    {
+      "term": "地雷女",
+      "aliases": []
+    },
+    {
+      "term": "地雷男",
+      "aliases": []
+    },
+    {
+      "term": "フリー",
+      "aliases": []
+    },
+    {
+      "term": "彼女持ち",
+      "aliases": []
+    },
+    {
+      "term": "彼氏持ち",
+      "aliases": []
+    },
+    {
+      "term": "既婚者",
+      "aliases": []
+    },
+    {
+      "term": "独身",
+      "aliases": []
+    },
+    {
+      "term": "シンパシー",
+      "aliases": []
+    },
+    {
+      "term": "フィーリング",
+      "aliases": []
+    },
+    {
+      "term": "価値観の一致",
+      "aliases": []
+    },
+    {
+      "term": "価値観の違い",
+      "aliases": []
+    },
+    {
+      "term": "性格の不一致",
+      "aliases": []
+    },
+    {
+      "term": "モテ期",
+      "aliases": []
+    },
+    {
+      "term": "モテテク",
+      "aliases": []
+    },
+    {
+      "term": "モテ要素",
+      "aliases": []
+    },
+    {
+      "term": "愛想",
+      "aliases": []
+    },
+    {
+      "term": "思わせぶり",
+      "aliases": []
+    },
+    {
+      "term": "恋は盲目",
+      "aliases": []
+    },
+    {
+      "term": "惚れた腫れた",
+      "aliases": []
+    },
+    {
+      "term": "愛おしい",
+      "aliases": []
+    },
+    {
+      "term": "愛でる",
+      "aliases": []
+    },
+    {
+      "term": "相思相愛",
+      "aliases": []
+    },
+    {
+      "term": "熱愛",
+      "aliases": []
+    },
+    {
+      "term": "純愛",
+      "aliases": []
+    },
+    {
+      "term": "悲恋",
+      "aliases": []
+    },
+    {
+      "term": "狂愛",
+      "aliases": []
+    },
+    {
+      "term": "歪んだ愛",
+      "aliases": []
+    },
+    {
+      "term": "純情",
+      "aliases": []
+    },
+    {
+      "term": "清純",
+      "aliases": []
+    },
+    {
+      "term": "乙女心",
+      "aliases": []
+    },
+    {
+      "term": "男心",
+      "aliases": []
+    },
+    {
+      "term": "ロマンチック",
+      "aliases": []
+    },
+    {
+      "term": "ロマンチスト",
+      "aliases": []
+    },
+    {
+      "term": "センチメンタル",
+      "aliases": []
+    },
+    {
+      "term": "ラブストーリー",
+      "aliases": []
+    },
+    {
+      "term": "甘酸っぱい",
+      "aliases": []
+    },
+    {
+      "term": "ほろ苦い",
+      "aliases": []
+    },
+    {
+      "term": "切ない",
+      "aliases": []
+    },
+    {
+      "term": "胸が締め付けられる",
+      "aliases": []
+    },
+    {
+      "term": "嫉妬心",
+      "aliases": []
+    },
+    {
+      "term": "独占心",
+      "aliases": []
+    },
+    {
+      "term": "愛着",
+      "aliases": []
+    },
+    {
+      "term": "依存",
+      "aliases": []
+    },
+    {
+      "term": "共依存",
+      "aliases": []
+    },
+    {
+      "term": "束縛癖",
+      "aliases": []
+    },
+    {
+      "term": "浮気発覚",
+      "aliases": []
+    },
+    {
+      "term": "失恋ソング",
+      "aliases": []
+    },
+    {
+      "term": "ラブソング",
+      "aliases": []
+    },
+    {
+      "term": "ペアネックレス",
+      "aliases": []
+    },
+    {
+      "term": "ペアブレスレット",
+      "aliases": []
+    },
+    {
+      "term": "婚約指輪",
+      "aliases": [
+        "エンゲージリング"
+      ]
+    },
+    {
+      "term": "結婚指輪",
+      "aliases": [
+        "マリッジリング"
+      ]
+    },
+    {
+      "term": "プロポーズの言葉",
+      "aliases": []
+    },
+    {
+      "term": "誓いの言葉",
+      "aliases": []
+    },
+    {
+      "term": "花束",
+      "aliases": []
+    },
+    {
+      "term": "フラッシュモブ",
+      "aliases": []
+    },
+    {
+      "term": "誓いのキス",
+      "aliases": []
+    },
+    {
+      "term": "ウエディング",
+      "aliases": [
+        "ウェディング"
+      ]
+    },
+    {
+      "term": "ウエディングドレス",
+      "aliases": [
+        "ウェディングドレス"
+      ]
+    },
+    {
+      "term": "タキシード",
+      "aliases": []
+    },
+    {
+      "term": "チャペル",
+      "aliases": []
+    },
+    {
+      "term": "披露宴",
+      "aliases": []
+    },
+    {
+      "term": "新婚旅行",
+      "aliases": [
+        "ハネムーン"
+      ]
+    },
+    {
+      "term": "新婚",
+      "aliases": []
+    },
+    {
+      "term": "同棲",
+      "aliases": []
+    },
+    {
+      "term": "半同棲",
+      "aliases": []
+    },
+    {
+      "term": "通い婚",
+      "aliases": []
+    },
+    {
+      "term": "事実婚",
+      "aliases": []
+    },
+    {
+      "term": "お見合い",
+      "aliases": []
+    },
+    {
+      "term": "成婚",
+      "aliases": []
+    },
+    {
+      "term": "婚約破棄",
+      "aliases": []
+    },
+    {
+      "term": "再婚",
+      "aliases": []
+    },
+    {
+      "term": "相合傘",
+      "aliases": []
+    },
+    {
+      "term": "恋煩い",
+      "aliases": []
+    },
+    {
+      "term": "恋心",
+      "aliases": []
+    },
+    {
+      "term": "愛慕",
+      "aliases": []
+    },
+    {
+      "term": "恋慕",
+      "aliases": []
+    },
+    {
+      "term": "思慕",
+      "aliases": []
+    },
+    {
+      "term": "愛の言葉",
+      "aliases": []
+    },
+    {
+      "term": "愛の契り",
+      "aliases": []
+    },
+    {
+      "term": "愛の証",
+      "aliases": []
+    },
+    {
+      "term": "愛の巣",
+      "aliases": []
+    },
+    {
+      "term": "駆け落ち",
+      "aliases": []
+    },
+    {
+      "term": "別れ話",
+      "aliases": []
+    },
+    {
+      "term": "すれ違い",
+      "aliases": []
+    },
+    {
+      "term": "妬み",
+      "aliases": []
+    },
+    {
+      "term": "恋バナ",
+      "aliases": []
+    },
+    {
+      "term": "ギャラ飲み",
+      "aliases": []
+    },
+    {
+      "term": "港区女子",
+      "aliases": []
+    },
+    {
+      "term": "お見合いパーティー",
+      "aliases": []
+    },
+    {
+      "term": "ブライダル",
+      "aliases": []
+    },
+    {
+      "term": "ウェディングベール",
+      "aliases": []
+    },
+    {
+      "term": "ブーケトス",
+      "aliases": []
+    },
+    {
+      "term": "ブートニア",
+      "aliases": []
+    },
+    {
+      "term": "引き出物",
+      "aliases": []
+    },
+    {
+      "term": "二次会",
+      "aliases": []
+    },
+    {
+      "term": "ウエディングケーキ",
+      "aliases": []
+    },
+    {
+      "term": "ケーキカット",
+      "aliases": []
+    },
+    {
+      "term": "キャンドルサービス",
+      "aliases": []
+    },
+    {
+      "term": "お色直し",
+      "aliases": []
+    },
+    {
+      "term": "両家顔合わせ",
+      "aliases": []
+    },
+    {
+      "term": "結納",
+      "aliases": []
+    },
+    {
+      "term": "結納金",
+      "aliases": []
+    },
+    {
+      "term": "新居",
+      "aliases": []
+    },
+    {
+      "term": "離婚",
+      "aliases": []
+    },
+    {
+      "term": "別居",
+      "aliases": []
+    },
+    {
+      "term": "仮面夫婦",
+      "aliases": []
+    },
+    {
+      "term": "家庭内別居",
+      "aliases": []
+    },
+    {
+      "term": "卒婚",
+      "aliases": []
+    },
+    {
+      "term": "重婚",
+      "aliases": []
+    },
+    {
+      "term": "パートナーシップ",
+      "aliases": []
+    },
+    {
+      "term": "同性愛",
+      "aliases": []
+    },
+    {
+      "term": "LGBTQ",
+      "aliases": []
+    },
+    {
+      "term": "プラトニックラブ",
+      "aliases": []
+    },
+    {
+      "term": "一夜限り",
+      "aliases": []
+    },
+    {
+      "term": "セカンド",
+      "aliases": []
+    },
+    {
+      "term": "浮気相手",
+      "aliases": []
+    },
+    {
+      "term": "不倫相手",
+      "aliases": []
+    },
+    {
+      "term": "ダブル不倫",
+      "aliases": []
+    },
+    {
+      "term": "略奪婚",
+      "aliases": []
+    },
+    {
+      "term": "愛人",
+      "aliases": []
+    },
+    {
+      "term": "パトロン",
+      "aliases": []
+    },
+    {
+      "term": "ヒモ",
+      "aliases": [
+        "ヒモ男"
+      ]
+    },
+    {
+      "term": "ダメンズ",
+      "aliases": []
+    },
+    {
+      "term": "恋愛依存症",
+      "aliases": []
+    },
+    {
+      "term": "恋愛脳",
+      "aliases": []
+    },
+    {
+      "term": "惚れ薬",
+      "aliases": []
+    },
+    {
+      "term": "恋の病",
+      "aliases": []
+    },
+    {
+      "term": "恋の予感",
+      "aliases": []
+    },
+    {
+      "term": "恋の駆け引き",
+      "aliases": []
+    },
+    {
+      "term": "押してダメなら引いてみろ",
+      "aliases": []
+    },
+    {
+      "term": "胃袋を掴む",
+      "aliases": []
+    },
+    {
+      "term": "デレ期",
+      "aliases": []
+    },
+    {
+      "term": "塩期",
+      "aliases": []
+    },
+    {
+      "term": "ツン期",
+      "aliases": []
+    },
+    {
+      "term": "位置情報共有",
+      "aliases": []
+    },
+    {
+      "term": "GPS監視",
+      "aliases": []
+    },
+    {
+      "term": "スマホチェック",
+      "aliases": []
+    },
+    {
+      "term": "浮気チェック",
+      "aliases": []
+    },
+    {
+      "term": "浮気調査",
+      "aliases": []
+    },
+    {
+      "term": "尾行",
+      "aliases": []
+    },
+    {
+      "term": "不貞行為",
+      "aliases": []
+    },
+    {
+      "term": "慰謝料",
+      "aliases": []
+    },
+    {
+      "term": "離婚裁判",
+      "aliases": []
+    },
+    {
+      "term": "離婚協議",
+      "aliases": []
+    },
+    {
+      "term": "財産分与",
+      "aliases": []
+    },
+    {
+      "term": "親権",
+      "aliases": []
+    },
+    {
+      "term": "面会交流",
+      "aliases": []
+    },
+    {
+      "term": "バツイチ",
+      "aliases": []
+    },
+    {
+      "term": "シンママ",
+      "aliases": []
+    },
+    {
+      "term": "シンパパ",
+      "aliases": []
+    },
+    {
+      "term": "ステップファミリー",
+      "aliases": []
+    },
+    {
+      "term": "義理の親",
+      "aliases": []
+    },
+    {
+      "term": "義母",
+      "aliases": []
+    },
+    {
+      "term": "義父",
+      "aliases": []
+    },
+    {
+      "term": "嫁姑問題",
+      "aliases": []
+    },
+    {
+      "term": "愛妻家",
+      "aliases": []
+    },
+    {
+      "term": "愛夫家",
+      "aliases": []
+    },
+    {
+      "term": "愛妻弁当",
+      "aliases": []
+    },
+    {
+      "term": "恐妻家",
+      "aliases": []
+    },
+    {
+      "term": "亭主関白",
+      "aliases": []
+    },
+    {
+      "term": "かかあ天下",
+      "aliases": []
+    },
+    {
+      "term": "草食系",
+      "aliases": []
+    },
+    {
+      "term": "肉食系",
+      "aliases": []
+    },
+    {
+      "term": "絶食系",
+      "aliases": []
+    },
+    {
+      "term": "ロールキャベツ男子",
+      "aliases": []
+    },
+    {
+      "term": "犬系",
+      "aliases": []
+    },
+    {
+      "term": "猫系",
+      "aliases": []
+    },
+    {
+      "term": "うさぎ系",
+      "aliases": []
+    },
+    {
+      "term": "狐系",
+      "aliases": []
+    },
+    {
+      "term": "たぬき系",
+      "aliases": []
+    },
+    {
+      "term": "狼系",
+      "aliases": []
+    },
+    {
+      "term": "塩顔",
+      "aliases": []
+    },
+    {
+      "term": "醤油顔",
+      "aliases": []
+    },
+    {
+      "term": "ソース顔",
+      "aliases": []
+    },
+    {
+      "term": "砂糖顔",
+      "aliases": []
+    },
+    {
+      "term": "子犬系男子",
+      "aliases": []
+    },
+    {
+      "term": "年下男子",
+      "aliases": []
+    },
+    {
+      "term": "年上彼女",
+      "aliases": []
+    },
+    {
+      "term": "格差婚",
+      "aliases": []
+    },
+    {
+      "term": "玉の輿",
+      "aliases": []
+    },
+    {
+      "term": "逆玉",
+      "aliases": []
+    },
+    {
+      "term": "シンデレラコンプレックス",
+      "aliases": []
+    },
+    {
+      "term": "ピーターパン症候群",
+      "aliases": []
+    },
+    {
+      "term": "白馬の王子様",
+      "aliases": []
+    },
+    {
+      "term": "お姫様抱っこ",
+      "aliases": []
+    },
+    {
+      "term": "おんぶ",
+      "aliases": []
+    },
+    {
+      "term": "肩ズン",
+      "aliases": []
+    },
+    {
+      "term": "床ドン",
+      "aliases": []
+    },
+    {
+      "term": "蝉ドン",
+      "aliases": []
+    },
+    {
+      "term": "頭撫で",
+      "aliases": []
+    },
+    {
+      "term": "袖引っ張り",
+      "aliases": []
+    },
+    {
+      "term": "服の裾を掴む",
+      "aliases": []
+    },
+    {
+      "term": "萌え袖",
+      "aliases": []
+    },
+    {
+      "term": "ゼロ距離",
+      "aliases": []
+    },
+    {
+      "term": "パーソナルスペース",
+      "aliases": []
+    },
+    {
+      "term": "イチャイチャ",
+      "aliases": [
+        "いちゃつく"
+      ]
+    },
+    {
+      "term": "スキンシップ",
+      "aliases": []
+    },
+    {
+      "term": "ボディタッチ",
+      "aliases": []
+    },
+    {
+      "term": "ラブラブ",
+      "aliases": []
+    },
+    {
+      "term": "アツアツ",
+      "aliases": []
+    },
+    {
+      "term": "目移り",
+      "aliases": []
+    },
+    {
+      "term": "浮気心",
+      "aliases": []
+    },
+    {
+      "term": "メッセージ誤爆",
+      "aliases": []
+    },
+    {
+      "term": "誤送信",
+      "aliases": []
+    },
+    {
+      "term": "匂わせ投稿",
+      "aliases": []
+    },
+    {
+      "term": "匂わせ写真",
+      "aliases": []
+    },
+    {
+      "term": "ほろ酔い",
+      "aliases": []
+    },
+    {
+      "term": "酔った勢い",
+      "aliases": []
+    },
+    {
+      "term": "お持ち帰り",
+      "aliases": []
+    },
+    {
+      "term": "連れ込み",
+      "aliases": []
+    },
+    {
+      "term": "朝帰り",
+      "aliases": []
+    },
+    {
+      "term": "外泊",
+      "aliases": []
+    },
+    {
+      "term": "門限",
+      "aliases": []
+    },
+    {
+      "term": "箱入り娘",
+      "aliases": []
+    },
+    {
+      "term": "箱入り息子",
+      "aliases": []
+    },
+    {
+      "term": "純情可憐",
+      "aliases": []
+    },
+    {
+      "term": "ほろ甘い",
+      "aliases": []
+    },
+    {
+      "term": "愛おしさ爆発",
+      "aliases": []
+    },
+    {
+      "term": "沼深い",
+      "aliases": []
+    },
+    {
+      "term": "沼らせテク",
+      "aliases": []
+    },
+    {
+      "term": "沼らせ女子",
+      "aliases": []
+    },
+    {
+      "term": "タラレバ女子",
+      "aliases": []
+    },
+    {
+      "term": "アラサー",
+      "aliases": []
+    },
+    {
+      "term": "婚活アプリ",
+      "aliases": []
+    },
+    {
+      "term": "婚活パーティー",
+      "aliases": []
+    },
+    {
+      "term": "婚活シート",
+      "aliases": []
+    },
+    {
+      "term": "婚活カウンセラー",
+      "aliases": []
+    },
+    {
+      "term": "結婚相談所",
+      "aliases": []
+    },
+    {
+      "term": "仲人",
+      "aliases": []
+    },
+    {
+      "term": "お見合い写真",
+      "aliases": []
+    },
+    {
+      "term": "条件面接",
+      "aliases": []
+    },
+    {
+      "term": "年収フィルター",
+      "aliases": []
+    },
+    {
+      "term": "学歴フィルター",
+      "aliases": []
+    },
+    {
+      "term": "顔採用",
+      "aliases": []
+    },
+    {
+      "term": "ファーストインプレッション",
+      "aliases": []
+    },
+    {
+      "term": "相性",
+      "aliases": []
+    },
+    {
+      "term": "波長が合う",
+      "aliases": []
+    },
+    {
+      "term": "フィーリング重視",
+      "aliases": []
+    },
+    {
+      "term": "生活リズムの違い",
+      "aliases": []
+    },
+    {
+      "term": "すれ違い生活",
+      "aliases": []
+    },
+    {
+      "term": "中距離恋愛",
+      "aliases": []
+    },
+    {
+      "term": "近距離恋愛",
+      "aliases": []
+    },
+    {
+      "term": "単身赴任",
+      "aliases": []
+    },
+    {
+      "term": "週末婚",
+      "aliases": []
+    },
+    {
+      "term": "別居婚",
+      "aliases": []
+    },
+    {
+      "term": "内縁",
+      "aliases": []
+    },
+    {
+      "term": "内縁の妻",
+      "aliases": []
+    },
+    {
+      "term": "内縁の夫",
+      "aliases": []
+    },
+    {
+      "term": "共同生活",
+      "aliases": []
+    },
+    {
+      "term": "同棲生活",
+      "aliases": []
+    },
+    {
+      "term": "同棲解消",
+      "aliases": []
+    },
+    {
+      "term": "愛のメッセージ",
+      "aliases": [
+        "ラブメッセージ"
+      ]
+    },
+    {
+      "term": "ボイスメッセージ",
+      "aliases": []
+    },
+    {
+      "term": "モーニングコール",
+      "aliases": []
+    },
+    {
+      "term": "おやすみ通話",
+      "aliases": []
+    },
+    {
+      "term": "寝落ち通話",
+      "aliases": []
+    },
+    {
+      "term": "長電話",
+      "aliases": []
+    },
+    {
+      "term": "長文LINE",
+      "aliases": []
+    },
+    {
+      "term": "絵文字連打",
+      "aliases": []
+    },
+    {
+      "term": "スタンプ連打",
+      "aliases": []
+    },
+    {
+      "term": "ブロック",
+      "aliases": []
+    },
+    {
+      "term": "非表示",
+      "aliases": []
+    },
+    {
+      "term": "SNSストーキング",
+      "aliases": []
+    },
+    {
+      "term": "アカウント特定",
+      "aliases": []
+    },
+    {
+      "term": "元カノ",
+      "aliases": []
+    },
+    {
+      "term": "元カレ",
+      "aliases": []
+    },
+    {
+      "term": "元配偶者",
+      "aliases": []
+    },
+    {
+      "term": "元妻",
+      "aliases": [
+        "前妻"
+      ]
+    },
+    {
+      "term": "元夫",
+      "aliases": [
+        "前夫"
+      ]
+    },
+    {
+      "term": "元サヤ",
+      "aliases": []
+    },
+    {
+      "term": "思い出の品",
+      "aliases": []
+    },
+    {
+      "term": "ペアグッズ",
+      "aliases": []
+    },
+    {
+      "term": "誕生日プレゼント",
+      "aliases": []
+    },
+    {
+      "term": "サプライズ演出",
+      "aliases": []
+    },
+    {
+      "term": "プロポーズ動画",
+      "aliases": []
+    },
+    {
+      "term": "婚約発表",
+      "aliases": []
+    },
+    {
+      "term": "結婚報告",
+      "aliases": []
+    },
+    {
+      "term": "結婚式",
+      "aliases": []
+    },
+    {
+      "term": "挙式",
+      "aliases": []
+    },
+    {
+      "term": "神前式",
+      "aliases": []
+    },
+    {
+      "term": "仏前式",
+      "aliases": []
+    },
+    {
+      "term": "人前式",
+      "aliases": []
+    },
+    {
+      "term": "ガーデンウェディング",
+      "aliases": []
+    },
+    {
+      "term": "リゾートウェディング",
+      "aliases": []
+    },
+    {
+      "term": "フォトウェディング",
+      "aliases": []
+    },
+    {
+      "term": "前撮り",
+      "aliases": []
+    },
+    {
+      "term": "後撮り",
+      "aliases": []
+    },
+    {
+      "term": "カラードレス",
+      "aliases": []
+    },
+    {
+      "term": "白無垢",
+      "aliases": []
+    },
+    {
+      "term": "色打掛",
+      "aliases": []
+    },
+    {
+      "term": "紋付袴",
+      "aliases": []
+    },
+    {
+      "term": "ウェルカムボード",
+      "aliases": []
+    },
+    {
+      "term": "サンクスボード",
+      "aliases": []
+    },
+    {
+      "term": "親への感謝の手紙",
+      "aliases": []
+    },
+    {
+      "term": "花束贈呈",
+      "aliases": []
+    },
+    {
+      "term": "乾杯の発声",
+      "aliases": []
+    },
+    {
+      "term": "余興",
+      "aliases": []
+    },
+    {
+      "term": "スピーチ",
+      "aliases": []
+    },
+    {
+      "term": "祝辞",
+      "aliases": []
+    },
+    {
+      "term": "祝電",
+      "aliases": []
+    },
+    {
+      "term": "電報",
+      "aliases": []
+    },
+    {
+      "term": "ご祝儀",
+      "aliases": []
+    },
+    {
+      "term": "プチギフト",
+      "aliases": []
+    },
+    {
+      "term": "ウェディングソング",
+      "aliases": []
+    },
+    {
+      "term": "復縁ソング",
+      "aliases": []
+    },
+    {
+      "term": "TL小説",
+      "aliases": []
+    },
+    {
+      "term": "BL漫画",
+      "aliases": []
+    },
+    {
+      "term": "百合漫画",
+      "aliases": []
+    },
+    {
+      "term": "ハーレムアニメ",
+      "aliases": []
+    },
+    {
+      "term": "学園ラブコメ",
+      "aliases": []
+    },
+    {
+      "term": "メインヒロイン",
+      "aliases": []
+    },
+    {
+      "term": "サブヒロイン",
+      "aliases": []
+    },
+    {
+      "term": "負けヒロイン",
+      "aliases": []
+    },
+    {
+      "term": "勝ちヒロイン",
+      "aliases": []
+    },
+    {
+      "term": "幼馴染枠",
+      "aliases": []
+    },
+    {
+      "term": "転校生枠",
+      "aliases": []
+    },
+    {
+      "term": "先輩枠",
+      "aliases": []
+    },
+    {
+      "term": "後輩枠",
+      "aliases": []
+    },
+    {
+      "term": "生徒会長枠",
+      "aliases": []
+    },
+    {
+      "term": "妹枠",
+      "aliases": []
+    },
+    {
+      "term": "姉御肌",
+      "aliases": []
+    },
+    {
+      "term": "お姉さん系",
+      "aliases": []
+    },
+    {
+      "term": "赤ちゃん返り",
+      "aliases": []
+    },
+    {
+      "term": "バブみ",
+      "aliases": []
+    },
+    {
+      "term": "ママみ",
+      "aliases": []
+    },
+    {
+      "term": "母性",
+      "aliases": []
+    },
+    {
+      "term": "父性",
+      "aliases": []
+    },
+    {
+      "term": "庇護欲",
+      "aliases": []
+    },
+    {
+      "term": "守りたい",
+      "aliases": []
+    },
+    {
+      "term": "守られたい",
+      "aliases": []
+    },
+    {
+      "term": "男らしさ",
+      "aliases": []
+    },
+    {
+      "term": "女らしさ",
+      "aliases": []
+    },
+    {
+      "term": "包容力",
+      "aliases": []
+    },
+    {
+      "term": "清潔感",
+      "aliases": []
+    },
+    {
+      "term": "身だしなみ",
+      "aliases": []
+    },
+    {
+      "term": "ヒロインレース",
+      "aliases": []
+    },
+    {
+      "term": "ヒロイン属性",
+      "aliases": []
+    },
+    {
+      "term": "ラブコメ展開",
+      "aliases": []
+    },
+    {
+      "term": "ラブコメあるある",
+      "aliases": []
+    },
+    {
+      "term": "小悪魔テク",
+      "aliases": []
+    },
+    {
+      "term": "小悪魔女子",
+      "aliases": []
+    },
+    {
+      "term": "天然ボケ",
+      "aliases": []
+    },
+    {
+      "term": "愛されキャラ",
+      "aliases": []
+    },
+    {
+      "term": "愛され女子",
+      "aliases": []
+    },
+    {
+      "term": "モテ女子",
+      "aliases": []
+    },
+    {
+      "term": "モテ男子",
+      "aliases": []
+    },
+    {
+      "term": "モテ期到来",
+      "aliases": []
+    },
+    {
+      "term": "モテモテ",
+      "aliases": []
+    },
+    {
+      "term": "恋愛偏差値",
+      "aliases": []
+    },
+    {
+      "term": "恋の勝者",
+      "aliases": []
+    },
+    {
+      "term": "恋の敗者",
+      "aliases": []
+    },
+    {
+      "term": "失恋の傷",
+      "aliases": []
+    },
+    {
+      "term": "恋愛トラウマ",
+      "aliases": []
+    },
+    {
+      "term": "人間不信",
+      "aliases": []
+    },
+    {
+      "term": "男性恐怖症",
+      "aliases": []
+    },
+    {
+      "term": "女性恐怖症",
+      "aliases": []
+    },
+    {
+      "term": "恋愛恐怖症",
+      "aliases": []
+    },
+    {
+      "term": "結婚恐怖症",
+      "aliases": []
+    },
+    {
+      "term": "独身貴族",
+      "aliases": []
+    },
+    {
+      "term": "ソロ活",
+      "aliases": []
+    },
+    {
+      "term": "おひとりさま",
+      "aliases": []
+    },
+    {
+      "term": "シングルライフ",
+      "aliases": []
+    },
+    {
+      "term": "束帯",
+      "aliases": []
+    },
+    {
+      "term": "袈裟",
+      "aliases": []
+    },
+    {
+      "term": "帯留め",
+      "aliases": []
+    },
+    {
+      "term": "ターバン",
+      "aliases": []
+    },
+    {
+      "term": "コルセット",
+      "aliases": []
+    },
+    {
+      "term": "クリノリン",
+      "aliases": []
+    },
+    {
+      "term": "チュニック",
+      "aliases": []
+    },
+    {
+      "term": "トガ",
+      "aliases": []
+    },
+    {
+      "term": "サリット",
+      "aliases": []
+    },
+    {
+      "term": "マント",
+      "aliases": []
+    },
+    {
+      "term": "サーコート",
+      "aliases": []
+    },
+    {
+      "term": "タバード",
+      "aliases": []
+    },
+    {
+      "term": "クラバット",
+      "aliases": []
+    },
+    {
+      "term": "カメオ",
+      "aliases": []
+    },
+    {
+      "term": "ティアラ",
+      "aliases": []
+    },
+    {
+      "term": "モノクル",
+      "aliases": [
+        "片眼鏡"
+      ]
+    },
+    {
+      "term": "ロザリオ",
+      "aliases": []
+    },
+    {
+      "term": "懐中時計",
+      "aliases": []
+    },
+    {
+      "term": "ステッキ",
+      "aliases": []
+    },
+    {
+      "term": "カフス",
+      "aliases": []
+    },
+    {
+      "term": "サスペンダー",
+      "aliases": []
+    },
+    {
+      "term": "パニエ",
+      "aliases": []
+    },
+    {
+      "term": "平城",
+      "aliases": []
+    },
+    {
+      "term": "山城",
+      "aliases": []
+    },
+    {
+      "term": "水城",
+      "aliases": []
+    },
+    {
+      "term": "天守",
+      "aliases": []
+    },
+    {
+      "term": "出丸",
+      "aliases": []
+    },
+    {
+      "term": "狭間",
+      "aliases": []
+    },
+    {
+      "term": "石落とし",
+      "aliases": []
+    },
+    {
+      "term": "空堀",
+      "aliases": []
+    },
+    {
+      "term": "水堀",
+      "aliases": []
+    },
+    {
+      "term": "城塞",
+      "aliases": []
+    },
+    {
+      "term": "塹壕",
+      "aliases": []
+    },
+    {
+      "term": "トーチカ",
+      "aliases": []
+    },
+    {
+      "term": "焦土作戦",
+      "aliases": []
+    },
+    {
+      "term": "兵糧攻め",
+      "aliases": []
+    },
+    {
+      "term": "水攻め",
+      "aliases": []
+    },
+    {
+      "term": "陽動",
+      "aliases": []
+    },
+    {
+      "term": "囮",
+      "aliases": []
+    },
+    {
+      "term": "奇襲",
+      "aliases": []
+    },
+    {
+      "term": "挟撃",
+      "aliases": []
+    },
+    {
+      "term": "包囲陣",
+      "aliases": []
+    },
+    {
+      "term": "鶴翼の陣",
+      "aliases": []
+    },
+    {
+      "term": "魚鱗の陣",
+      "aliases": []
+    },
+    {
+      "term": "車懸りの陣",
+      "aliases": [
+        "車懸かりの陣"
+      ]
+    },
+    {
+      "term": "電撃戦",
+      "aliases": []
+    },
+    {
+      "term": "ゲリラ戦",
+      "aliases": []
+    },
+    {
+      "term": "ステルス",
+      "aliases": []
+    },
+    {
+      "term": "制空権",
+      "aliases": []
+    },
+    {
+      "term": "制海権",
+      "aliases": []
+    },
+    {
+      "term": "兵站",
+      "aliases": [
+        "軍事ロジスティクス"
+      ]
+    },
+    {
+      "term": "後方支援",
+      "aliases": []
+    },
+    {
+      "term": "偵察衛星",
+      "aliases": []
+    },
+    {
+      "term": "EMP",
+      "aliases": [
+        "電磁パルス"
+      ]
+    },
+    {
+      "term": "リボルバー",
+      "aliases": []
+    },
+    {
+      "term": "オートマチック",
+      "aliases": []
+    },
+    {
+      "term": "サブマシンガン",
+      "aliases": []
+    },
+    {
+      "term": "アサルトライフル",
+      "aliases": []
+    },
+    {
+      "term": "スナイパーライフル",
+      "aliases": []
+    },
+    {
+      "term": "ショットガン",
+      "aliases": []
+    },
+    {
+      "term": "グレネードランチャー",
+      "aliases": []
+    },
+    {
+      "term": "機関銃",
+      "aliases": []
+    },
+    {
+      "term": "無反動砲",
+      "aliases": []
+    },
+    {
+      "term": "マガジン",
+      "aliases": []
+    },
+    {
+      "term": "薬莢",
+      "aliases": []
+    },
+    {
+      "term": "無煙火薬",
+      "aliases": []
+    },
+    {
+      "term": "弾頭",
+      "aliases": []
+    },
+    {
+      "term": "ホローポイント",
+      "aliases": []
+    },
+    {
+      "term": "フルメタルジャケット",
+      "aliases": []
+    },
+    {
+      "term": "口径",
+      "aliases": []
+    },
+    {
+      "term": "ライフリング",
+      "aliases": []
+    },
+    {
+      "term": "弾道",
+      "aliases": []
+    },
+    {
+      "term": "ボルトアクション",
+      "aliases": []
+    },
+    {
+      "term": "レバーアクション",
+      "aliases": []
+    },
+    {
+      "term": "ポンプアクション",
+      "aliases": []
+    },
+    {
+      "term": "超大質量ブラックホール",
+      "aliases": []
+    },
+    {
+      "term": "降着ディスク",
+      "aliases": [
+        "降着円盤"
+      ]
+    },
+    {
+      "term": "ヘルツシュプルング・ラッセル図",
+      "aliases": [
+        "HR図"
+      ]
+    },
+    {
+      "term": "主系列星",
+      "aliases": []
+    },
+    {
+      "term": "赤色超巨星",
+      "aliases": []
+    },
+    {
+      "term": "マグネター",
+      "aliases": []
+    },
+    {
+      "term": "フェルミのパラドックス",
+      "aliases": []
+    },
+    {
+      "term": "ダイソン球",
+      "aliases": []
+    },
+    {
+      "term": "オニール・シリンダー",
+      "aliases": []
+    },
+    {
+      "term": "スタンフォード・トーラス",
+      "aliases": []
+    },
+    {
+      "term": "ラグランジュ点",
+      "aliases": []
+    },
+    {
+      "term": "スイングバイ",
+      "aliases": []
+    },
+    {
+      "term": "軌道エレベーター",
+      "aliases": []
+    },
+    {
+      "term": "テラフォーミング",
+      "aliases": []
+    },
+    {
+      "term": "亜光速",
+      "aliases": []
+    },
+    {
+      "term": "超光速",
+      "aliases": [
+        "FTL"
+      ]
+    },
+    {
+      "term": "ワープドライブ",
+      "aliases": []
+    },
+    {
+      "term": "ハイパースペース",
+      "aliases": []
+    },
+    {
+      "term": "オリハルコン",
+      "aliases": []
+    },
+    {
+      "term": "ヒヒイロカネ",
+      "aliases": []
+    },
+    {
+      "term": "ミスリル",
+      "aliases": []
+    },
+    {
+      "term": "アダマンタイト",
+      "aliases": []
+    },
+    {
+      "term": "白金",
+      "aliases": [
+        "プラチナ"
+      ]
+    },
+    {
+      "term": "黄銅",
+      "aliases": []
+    },
+    {
+      "term": "青銅",
+      "aliases": []
+    },
+    {
+      "term": "赤銅",
+      "aliases": []
+    },
+    {
+      "term": "四分一",
+      "aliases": []
+    },
+    {
+      "term": "玉鋼",
+      "aliases": []
+    },
+    {
+      "term": "鋳鉄",
+      "aliases": []
+    },
+    {
+      "term": "鍛造",
+      "aliases": []
+    },
+    {
+      "term": "焼入れ",
+      "aliases": [
+        "焼き入れ"
+      ]
+    },
+    {
+      "term": "焼戻し",
+      "aliases": [
+        "焼き戻し"
+      ]
+    },
+    {
+      "term": "金箔",
+      "aliases": []
+    },
+    {
+      "term": "七宝焼き",
+      "aliases": []
+    },
+    {
+      "term": "キャッツアイ",
+      "aliases": []
+    },
+    {
+      "term": "スターサファイア",
+      "aliases": []
+    },
+    {
+      "term": "アレキサンドライト",
+      "aliases": []
+    },
+    {
+      "term": "アメジスト",
+      "aliases": [
+        "紫水晶"
+      ]
+    },
+    {
+      "term": "アクアマリン",
+      "aliases": []
+    },
+    {
+      "term": "トパーズ",
+      "aliases": []
+    },
+    {
+      "term": "ガーネット",
+      "aliases": []
+    },
+    {
+      "term": "ペリドット",
+      "aliases": []
+    },
+    {
+      "term": "トルマリン",
+      "aliases": []
+    },
+    {
+      "term": "タンザナイト",
+      "aliases": []
+    },
+    {
+      "term": "ラピスラズリ",
+      "aliases": []
+    },
+    {
+      "term": "枢機卿",
+      "aliases": []
+    },
+    {
+      "term": "大司教",
+      "aliases": []
+    },
+    {
+      "term": "司教",
+      "aliases": []
+    },
+    {
+      "term": "司祭",
+      "aliases": []
+    },
+    {
+      "term": "助祭",
+      "aliases": []
+    },
+    {
+      "term": "修道士",
+      "aliases": []
+    },
+    {
+      "term": "修道女",
+      "aliases": []
+    },
+    {
+      "term": "修道院",
+      "aliases": []
+    },
+    {
+      "term": "異端審問",
+      "aliases": []
+    },
+    {
+      "term": "破門",
+      "aliases": []
+    },
+    {
+      "term": "洗礼",
+      "aliases": []
+    },
+    {
+      "term": "聖体拝領",
+      "aliases": []
+    },
+    {
+      "term": "告解",
+      "aliases": []
+    },
+    {
+      "term": "贖宥状",
+      "aliases": [
+        "免罪符"
+      ]
+    },
+    {
+      "term": "巡礼",
+      "aliases": []
+    },
+    {
+      "term": "聖遺物",
+      "aliases": []
+    },
+    {
+      "term": "聖骸布",
+      "aliases": []
+    },
+    {
+      "term": "開眼供養",
+      "aliases": []
+    },
+    {
+      "term": "護摩",
+      "aliases": []
+    },
+    {
+      "term": "祝詞",
+      "aliases": []
+    },
+    {
+      "term": "祓い",
+      "aliases": []
+    },
+    {
+      "term": "除霊",
+      "aliases": []
+    },
+    {
+      "term": "降霊",
+      "aliases": []
+    },
+    {
+      "term": "悪魔祓い",
+      "aliases": [
+        "エクソシズム"
+      ]
+    },
+    {
+      "term": "エクソシスト",
+      "aliases": []
+    },
+    {
+      "term": "方術",
+      "aliases": []
+    },
+    {
+      "term": "アノマロカリス",
+      "aliases": []
+    },
+    {
+      "term": "ダンクルオステウス",
+      "aliases": []
+    },
+    {
+      "term": "プレシオサウルス",
+      "aliases": []
+    },
+    {
+      "term": "モササウルス",
+      "aliases": []
+    },
+    {
+      "term": "ティラノサウルス",
+      "aliases": []
+    },
+    {
+      "term": "トリケラトプス",
+      "aliases": []
+    },
+    {
+      "term": "プテラノドン",
+      "aliases": []
+    },
+    {
+      "term": "マンモス",
+      "aliases": []
+    },
+    {
+      "term": "サーベルタイガー",
+      "aliases": []
+    },
+    {
+      "term": "ダイアウルフ",
+      "aliases": []
+    },
+    {
+      "term": "メガロドン",
+      "aliases": []
+    },
+    {
+      "term": "リュウグウノツカイ",
+      "aliases": []
+    },
+    {
+      "term": "ダイオウイカ",
+      "aliases": []
+    },
+    {
+      "term": "メンダコ",
+      "aliases": []
+    },
+    {
+      "term": "デメニギス",
+      "aliases": []
+    },
+    {
+      "term": "シーラカンス",
+      "aliases": []
+    },
+    {
+      "term": "熱水噴出孔",
+      "aliases": []
+    },
+    {
+      "term": "チューブワーム",
+      "aliases": []
+    },
+    {
+      "term": "チュパカブラ",
+      "aliases": []
+    },
+    {
+      "term": "イエティ",
+      "aliases": []
+    },
+    {
+      "term": "ネッシー",
+      "aliases": []
+    },
+    {
+      "term": "モケーレ・ムベンベ",
+      "aliases": []
+    },
+    {
+      "term": "ジャージー・デビル",
+      "aliases": []
+    },
+    {
+      "term": "蔵書票",
+      "aliases": []
+    },
+    {
+      "term": "天金",
+      "aliases": []
+    },
+    {
+      "term": "背表紙",
+      "aliases": []
+    },
+    {
+      "term": "花布",
+      "aliases": []
+    },
+    {
+      "term": "見返し",
+      "aliases": []
+    },
+    {
+      "term": "糸綴じ",
+      "aliases": []
+    },
+    {
+      "term": "無線綴じ",
+      "aliases": []
+    },
+    {
+      "term": "和装本",
+      "aliases": []
+    },
+    {
+      "term": "稀覯本",
+      "aliases": [
+        "希覯本"
+      ]
+    },
+    {
+      "term": "初版本",
+      "aliases": []
+    },
+    {
+      "term": "絶版本",
+      "aliases": []
+    },
+    {
+      "term": "禁書",
+      "aliases": []
+    },
+    {
+      "term": "検閲",
+      "aliases": []
+    },
+    {
+      "term": "写本",
+      "aliases": []
+    },
+    {
+      "term": "羊皮紙",
+      "aliases": []
+    },
+    {
+      "term": "パピルス",
+      "aliases": []
+    },
+    {
+      "term": "図書分類",
+      "aliases": []
+    },
+    {
+      "term": "NDC",
+      "aliases": [
+        "日本十進分類法"
+      ]
+    },
+    {
+      "term": "ISBN",
+      "aliases": [
+        "国際標準図書番号"
+      ]
+    },
+    {
+      "term": "司書",
+      "aliases": []
+    },
+    {
+      "term": "書架",
+      "aliases": []
+    },
+    {
+      "term": "閉架",
+      "aliases": []
+    },
+    {
+      "term": "開架",
+      "aliases": []
+    },
+    {
+      "term": "書斎",
+      "aliases": []
+    },
+    {
+      "term": "抄本",
+      "aliases": []
+    },
+    {
+      "term": "全集",
+      "aliases": []
+    },
+    {
+      "term": "沈金",
+      "aliases": []
+    },
+    {
+      "term": "象嵌",
+      "aliases": []
+    },
+    {
+      "term": "金継ぎ",
+      "aliases": []
+    },
+    {
+      "term": "切子",
+      "aliases": []
+    },
+    {
+      "term": "ガラス細工",
+      "aliases": []
+    },
+    {
+      "term": "唐草模様",
+      "aliases": []
+    },
+    {
+      "term": "市松模様",
+      "aliases": []
+    },
+    {
+      "term": "麻の葉",
+      "aliases": []
+    },
+    {
+      "term": "千鳥格子",
+      "aliases": []
+    },
+    {
+      "term": "青海波",
+      "aliases": []
+    },
+    {
+      "term": "亀甲模様",
+      "aliases": []
+    },
+    {
+      "term": "七宝文様",
+      "aliases": []
+    },
+    {
+      "term": "唐破風",
+      "aliases": []
+    },
+    {
+      "term": "組物",
+      "aliases": []
+    },
+    {
+      "term": "肘木",
+      "aliases": []
+    },
+    {
+      "term": "斗拱",
+      "aliases": []
+    },
+    {
+      "term": "格子",
+      "aliases": []
+    },
+    {
+      "term": "襖",
+      "aliases": []
+    },
+    {
+      "term": "屏風",
+      "aliases": []
+    },
+    {
+      "term": "掛け軸",
+      "aliases": []
+    },
+    {
+      "term": "サイドテロップ",
+      "aliases": []
+    },
+    {
+      "term": "メインテロップ",
+      "aliases": []
+    },
+    {
+      "term": "ヘッドラインテロップ",
+      "aliases": []
+    },
+    {
+      "term": "見出しテロップ",
+      "aliases": []
+    },
+    {
+      "term": "説明テロップ",
+      "aliases": []
+    },
+    {
+      "term": "ツッコミテロップ",
+      "aliases": []
+    },
+    {
+      "term": "補足テロップ",
+      "aliases": []
+    },
+    {
+      "term": "要約テロップ",
+      "aliases": []
+    },
+    {
+      "term": "強調テロップ",
+      "aliases": []
+    },
+    {
+      "term": "セリフテロップ",
+      "aliases": []
+    },
+    {
+      "term": "ナレーションテロップ",
+      "aliases": []
+    },
+    {
+      "term": "注釈テロップ",
+      "aliases": []
+    },
+    {
+      "term": "歌詞テロップ",
+      "aliases": []
+    },
+    {
+      "term": "カウントダウンテロップ",
+      "aliases": []
+    },
+    {
+      "term": "速報テロップ",
+      "aliases": []
+    },
+    {
+      "term": "オープンキャプション",
+      "aliases": []
+    },
+    {
+      "term": "クローズドキャプション",
+      "aliases": [
+        "CC"
+      ]
+    },
+    {
+      "term": "バリアフリー字幕",
+      "aliases": []
+    },
+    {
+      "term": "SDH",
+      "aliases": [
+        "聴覚障害者用字幕"
+      ]
+    },
+    {
+      "term": "二言語字幕",
+      "aliases": []
+    },
+    {
+      "term": "スポッティング",
+      "aliases": []
+    },
+    {
+      "term": "ハコ割り",
+      "aliases": []
+    },
+    {
+      "term": "ハコ書き",
+      "aliases": []
+    },
+    {
+      "term": "字数制限",
+      "aliases": []
+    },
+    {
+      "term": "表示時間",
+      "aliases": []
+    },
+    {
+      "term": "イン点",
+      "aliases": []
+    },
+    {
+      "term": "アウト点",
+      "aliases": []
+    },
+    {
+      "term": "デュレーション",
+      "aliases": []
+    },
+    {
+      "term": "音引き",
+      "aliases": []
+    },
+    {
+      "term": "焼き込み字幕",
+      "aliases": []
+    },
+    {
+      "term": "SRTファイル",
+      "aliases": []
+    },
+    {
+      "term": "VTTファイル",
+      "aliases": [
+        "WebVTT"
+      ]
+    },
+    {
+      "term": "ASSファイル",
+      "aliases": []
+    },
+    {
+      "term": "袋文字",
+      "aliases": [
+        "縁取り文字"
+      ]
+    },
+    {
+      "term": "二重縁取り",
+      "aliases": []
+    },
+    {
+      "term": "ドロップシャドウ",
+      "aliases": []
+    },
+    {
+      "term": "テロップの座布団",
+      "aliases": []
+    },
+    {
+      "term": "透過座布団",
+      "aliases": []
+    },
+    {
+      "term": "角丸座布団",
+      "aliases": []
+    },
+    {
+      "term": "ネオン文字",
+      "aliases": []
+    },
+    {
+      "term": "立体文字",
+      "aliases": [
+        "3Dテロップ"
+      ]
+    },
+    {
+      "term": "グラデーション文字",
+      "aliases": []
+    },
+    {
+      "term": "フォントウェイト",
+      "aliases": []
+    },
+    {
+      "term": "カーニング",
+      "aliases": []
+    },
+    {
+      "term": "行間",
+      "aliases": []
+    },
+    {
+      "term": "字送り",
+      "aliases": []
+    },
+    {
+      "term": "縦書き字幕",
+      "aliases": []
+    },
+    {
+      "term": "ルビ打ち",
+      "aliases": []
+    },
+    {
+      "term": "ポップ体",
+      "aliases": []
+    },
+    {
+      "term": "筆文字フォント",
+      "aliases": []
+    },
+    {
+      "term": "手書き風フォント",
+      "aliases": []
+    },
+    {
+      "term": "ポップイン",
+      "aliases": []
+    },
+    {
+      "term": "タイプライター効果",
+      "aliases": []
+    },
+    {
+      "term": "ロールテロップ",
+      "aliases": []
+    },
+    {
+      "term": "クロールテロップ",
+      "aliases": []
+    },
+    {
+      "term": "バウンド",
+      "aliases": []
+    },
+    {
+      "term": "テロップシェイク",
+      "aliases": []
+    },
+    {
+      "term": "スライドイン",
+      "aliases": []
+    },
+    {
+      "term": "スライドアウト",
+      "aliases": []
+    },
+    {
+      "term": "閃光エフェクト",
+      "aliases": []
+    },
+    {
+      "term": "グリッチテロップ",
+      "aliases": []
+    },
+    {
+      "term": "モザイク",
+      "aliases": []
+    },
+    {
+      "term": "ブラー",
+      "aliases": []
+    },
+    {
+      "term": "発光",
+      "aliases": [
+        "グロー"
+      ]
+    },
+    {
+      "term": "エッセンシャルグラフィックス",
+      "aliases": []
+    },
+    {
+      "term": "テロップベース",
+      "aliases": []
+    },
+    {
+      "term": "スタイル保存",
+      "aliases": []
+    },
+    {
+      "term": "テロッププリセット",
+      "aliases": []
+    },
+    {
+      "term": "モーショングラフィックス",
+      "aliases": []
+    },
+    {
+      "term": "キーフレーム",
+      "aliases": []
+    },
+    {
+      "term": "トラッキング",
+      "aliases": []
+    },
+    {
+      "term": "自動文字起こし",
+      "aliases": []
+    },
+    {
+      "term": "音声認識字幕",
+      "aliases": []
+    },
+    {
+      "term": "文字素材",
+      "aliases": []
+    },
+    {
+      "term": "PSD配置",
+      "aliases": []
+    },
+    {
+      "term": "サムネイル",
+      "aliases": [
+        "サムネ"
+      ]
+    },
+    {
+      "term": "チャンネル登録",
+      "aliases": []
+    },
+    {
+      "term": "高評価",
+      "aliases": []
+    },
+    {
+      "term": "低評価",
+      "aliases": []
+    },
+    {
+      "term": "概要欄",
+      "aliases": []
+    },
+    {
+      "term": "クリック率",
+      "aliases": [
+        "CTR"
+      ]
+    },
+    {
+      "term": "視聴維持率",
+      "aliases": []
+    },
+    {
+      "term": "総再生時間",
+      "aliases": []
+    },
+    {
+      "term": "収益化",
+      "aliases": []
+    },
+    {
+      "term": "YouTubeパートナープログラム",
+      "aliases": [
+        "YPP"
+      ]
+    },
+    {
+      "term": "ショート動画",
+      "aliases": [
+        "Shorts"
+      ]
+    },
+    {
+      "term": "メンバーシップ",
+      "aliases": []
+    },
+    {
+      "term": "プレミア公開",
+      "aliases": []
+    },
+    {
+      "term": "エンディングカード",
+      "aliases": []
+    },
+    {
+      "term": "YouTubeアノテーション",
+      "aliases": []
+    },
+    {
+      "term": "コラボ動画",
+      "aliases": []
+    },
+    {
+      "term": "検証動画",
+      "aliases": []
+    },
+    {
+      "term": "踊ってみた",
+      "aliases": []
+    },
+    {
+      "term": "歌ってみた",
+      "aliases": []
+    },
+    {
+      "term": "演奏してみた",
+      "aliases": []
+    },
+    {
+      "term": "Vlog",
+      "aliases": [
+        "ブイログ"
+      ]
+    },
+    {
+      "term": "モーニングルーティン",
+      "aliases": []
+    },
+    {
+      "term": "ナイトルーティン",
+      "aliases": []
+    },
+    {
+      "term": "ルームツアー",
+      "aliases": []
+    },
+    {
+      "term": "開封動画",
+      "aliases": []
+    },
+    {
+      "term": "商品レビュー",
+      "aliases": []
+    },
+    {
+      "term": "ASMR",
+      "aliases": []
+    },
+    {
+      "term": "作業用BGM",
+      "aliases": []
+    },
+    {
+      "term": "ランキング動画",
+      "aliases": []
+    },
+    {
+      "term": "まとめ動画",
+      "aliases": []
+    },
+    {
+      "term": "ゲーム実況",
+      "aliases": []
+    },
+    {
+      "term": "ゆっくり実況",
+      "aliases": []
+    },
+    {
+      "term": "ゆっくり解説",
+      "aliases": []
+    },
+    {
+      "term": "ずんだもん解説",
+      "aliases": []
+    },
+    {
+      "term": "VTuber",
+      "aliases": [
+        "バーチャルYouTuber"
+      ]
+    },
+    {
+      "term": "動画配信者",
+      "aliases": []
+    },
+    {
+      "term": "YouTuber",
+      "aliases": []
+    },
+    {
+      "term": "クリエイター",
+      "aliases": []
+    },
+    {
+      "term": "MCN",
+      "aliases": [
+        "マルチチャンネルネットワーク"
+      ]
+    },
+    {
+      "term": "配信者",
+      "aliases": [
+        "ライバー"
+      ]
+    },
+    {
+      "term": "リスナー",
+      "aliases": []
+    },
+    {
+      "term": "配信枠",
+      "aliases": []
+    },
+    {
+      "term": "枠立て",
+      "aliases": []
+    },
+    {
+      "term": "待機所",
+      "aliases": []
+    },
+    {
+      "term": "スパチャ",
+      "aliases": [
+        "スーパーチャット"
+      ]
+    },
+    {
+      "term": "スーパースタンプ",
+      "aliases": []
+    },
+    {
+      "term": "投げ銭",
+      "aliases": []
+    },
+    {
+      "term": "モデレーター",
+      "aliases": []
+    },
+    {
+      "term": "コメント拾い",
+      "aliases": []
+    },
+    {
+      "term": "初見さん歓迎",
+      "aliases": []
+    },
+    {
+      "term": "定期文",
+      "aliases": []
+    },
+    {
+      "term": "タイムアウト",
+      "aliases": []
+    },
+    {
+      "term": "同接",
+      "aliases": [
+        "同時接続者数"
+      ]
+    },
+    {
+      "term": "最高同接",
+      "aliases": []
+    },
+    {
+      "term": "配信事故",
+      "aliases": []
+    },
+    {
+      "term": "画面共有",
+      "aliases": []
+    },
+    {
+      "term": "凸待ち",
+      "aliases": []
+    },
+    {
+      "term": "逆凸",
+      "aliases": []
+    },
+    {
+      "term": "コラボ配信",
+      "aliases": []
+    },
+    {
+      "term": "耐久配信",
+      "aliases": []
+    },
+    {
+      "term": "歌枠",
+      "aliases": []
+    },
+    {
+      "term": "雑談枠",
+      "aliases": []
+    },
+    {
+      "term": "作業枠",
+      "aliases": []
+    },
+    {
+      "term": "飲酒配信",
+      "aliases": []
+    },
+    {
+      "term": "朝活配信",
+      "aliases": []
+    },
+    {
+      "term": "ゲリラ配信",
+      "aliases": []
+    },
+    {
+      "term": "オフコラボ",
+      "aliases": []
+    },
+    {
+      "term": "同時視聴",
+      "aliases": [
+        "ウォッチパーティ"
+      ]
+    },
+    {
+      "term": "配信アーカイブ",
+      "aliases": []
+    },
+    {
+      "term": "切り抜き動画",
+      "aliases": []
+    },
+    {
+      "term": "切り抜き職人",
+      "aliases": []
+    },
+    {
+      "term": "メン限",
+      "aliases": [
+        "メンバー限定"
+      ]
+    },
+    {
+      "term": "投げ銭バトル",
+      "aliases": []
+    },
+    {
+      "term": "配信オフ会",
+      "aliases": []
+    },
+    {
+      "term": "Z世代",
+      "aliases": []
+    },
+    {
+      "term": "α世代",
+      "aliases": [
+        "アルファ世代"
+      ]
+    },
+    {
+      "term": "デジタルネイティブ",
+      "aliases": []
+    },
+    {
+      "term": "SNSネイティブ",
+      "aliases": []
+    },
+    {
+      "term": "ショート動画依存",
+      "aliases": []
+    },
+    {
+      "term": "倍速視聴",
+      "aliases": []
+    },
+    {
+      "term": "ネタバレ視聴",
+      "aliases": []
+    },
+    {
+      "term": "平成レトロ",
+      "aliases": []
+    },
+    {
+      "term": "Y2K",
+      "aliases": []
+    },
+    {
+      "term": "Y3K",
+      "aliases": []
+    },
+    {
+      "term": "ニュートロ",
+      "aliases": []
+    },
+    {
+      "term": "レトロエモ",
+      "aliases": []
+    },
+    {
+      "term": "チル旅",
+      "aliases": []
+    },
+    {
+      "term": "ヌン活",
+      "aliases": []
+    },
+    {
+      "term": "ぬい活",
+      "aliases": []
+    },
+    {
+      "term": "概念グッズ",
+      "aliases": []
+    },
+    {
+      "term": "痛バ",
+      "aliases": [
+        "痛バッグ"
+      ]
+    },
+    {
+      "term": "アクスタ",
+      "aliases": [
+        "アクリルスタンド"
+      ]
+    },
+    {
+      "term": "ちいかわ構文",
+      "aliases": []
+    },
+    {
+      "term": "ギャルマインド",
+      "aliases": []
+    },
+    {
+      "term": "自撮り界隈",
+      "aliases": []
+    },
+    {
+      "term": "他撮り",
+      "aliases": []
+    },
+    {
+      "term": "無加工",
+      "aliases": []
+    },
+    {
+      "term": "加工アプリ",
+      "aliases": []
+    },
+    {
+      "term": "ノーマルカメラ",
+      "aliases": []
+    },
+    {
+      "term": "BeReal",
+      "aliases": [
+        "ビーリアル"
+      ]
+    },
+    {
+      "term": "通知即撮り",
+      "aliases": []
+    },
+    {
+      "term": "垢抜け",
+      "aliases": []
+    },
+    {
+      "term": "骨格診断",
+      "aliases": []
+    },
+    {
+      "term": "パーソナルカラー",
+      "aliases": []
+    },
+    {
+      "term": "ブルベ",
+      "aliases": []
+    },
+    {
+      "term": "イエベ",
+      "aliases": []
+    },
+    {
+      "term": "顔タイプ診断",
+      "aliases": []
+    },
+    {
+      "term": "純欲メイク",
+      "aliases": []
+    },
+    {
+      "term": "白湯メイク",
+      "aliases": []
+    },
+    {
+      "term": "ワンホンメイク",
+      "aliases": []
+    },
+    {
+      "term": "バレエコア",
+      "aliases": []
+    },
+    {
+      "term": "ゴープコア",
+      "aliases": []
+    },
+    {
+      "term": "ブロケットコア",
+      "aliases": []
+    },
+    {
+      "term": "短丈",
+      "aliases": [
+        "クロップド"
+      ]
+    },
+    {
+      "term": "サブカル界隈",
+      "aliases": []
+    },
+    {
+      "term": "コンカフェ",
+      "aliases": [
+        "コンセプトカフェ"
+      ]
+    },
+    {
+      "term": "地雷系",
+      "aliases": []
+    },
+    {
+      "term": "量産型",
+      "aliases": []
+    },
+    {
+      "term": "天使界隈",
+      "aliases": []
+    },
+    {
+      "term": "水色界隈",
+      "aliases": []
+    },
+    {
+      "term": "闇かわいい",
+      "aliases": []
+    },
+    {
+      "term": "ゆめかわいい",
+      "aliases": []
+    },
+    {
+      "term": "沼落ち",
+      "aliases": []
+    },
+    {
+      "term": "推し変",
+      "aliases": []
+    },
+    {
+      "term": "推し増し",
+      "aliases": []
+    },
+    {
+      "term": "担降り",
+      "aliases": []
+    },
+    {
+      "term": "シャドウバン",
+      "aliases": []
+    },
+    {
+      "term": "インフルエンサー",
+      "aliases": []
+    },
+    {
+      "term": "マイクロインフルエンサー",
+      "aliases": []
+    },
+    {
+      "term": "PR案件",
+      "aliases": []
+    },
+    {
+      "term": "ギフティング案件",
+      "aliases": []
+    },
+    {
+      "term": "タイアップ",
+      "aliases": []
+    },
+    {
+      "term": "TikToker",
+      "aliases": []
+    },
+    {
+      "term": "インスタグラマー",
+      "aliases": []
+    },
+    {
+      "term": "心霊現象",
+      "aliases": []
+    },
+    {
+      "term": "地縛霊",
+      "aliases": []
+    },
+    {
+      "term": "浮遊霊",
+      "aliases": []
+    },
+    {
+      "term": "憑依",
+      "aliases": []
+    },
+    {
+      "term": "降霊術",
+      "aliases": []
+    },
+    {
+      "term": "コックリさん",
+      "aliases": []
+    },
+    {
+      "term": "丑の刻参り",
+      "aliases": []
+    },
+    {
+      "term": "犬神筋",
+      "aliases": []
+    },
+    {
+      "term": "祟り",
+      "aliases": []
+    },
+    {
+      "term": "障り",
+      "aliases": []
+    },
+    {
+      "term": "金縛り",
+      "aliases": []
+    },
+    {
+      "term": "臨死体験",
+      "aliases": []
+    },
+    {
+      "term": "幽体離脱",
+      "aliases": []
+    },
+    {
+      "term": "怪奇現象",
+      "aliases": []
+    },
+    {
+      "term": "事故物件",
+      "aliases": []
+    },
+    {
+      "term": "心霊スポット",
+      "aliases": []
+    },
+    {
+      "term": "霊道",
+      "aliases": []
+    },
+    {
+      "term": "廃病院",
+      "aliases": []
+    },
+    {
+      "term": "廃村",
+      "aliases": []
+    },
+    {
+      "term": "神隠し",
+      "aliases": []
+    },
+    {
+      "term": "生き霊",
+      "aliases": []
+    },
+    {
+      "term": "死霊",
+      "aliases": []
+    },
+    {
+      "term": "霊媒師",
+      "aliases": []
+    },
+    {
+      "term": "霊能者",
+      "aliases": []
+    },
+    {
+      "term": "霊視",
+      "aliases": []
+    },
+    {
+      "term": "ラップ音",
+      "aliases": []
+    },
+    {
+      "term": "ポルターガイスト現象",
+      "aliases": []
+    },
+    {
+      "term": "霊障",
+      "aliases": []
+    },
+    {
+      "term": "ジャンプスケア",
+      "aliases": []
+    },
+    {
+      "term": "ファウンド・フッテージ",
+      "aliases": []
+    },
+    {
+      "term": "スプラッター",
+      "aliases": []
+    },
+    {
+      "term": "ボディホラー",
+      "aliases": []
+    },
+    {
+      "term": "Jホラー",
+      "aliases": []
+    },
+    {
+      "term": "ゴア表現",
+      "aliases": []
+    },
+    {
+      "term": "人体破壊",
+      "aliases": []
+    },
+    {
+      "term": "呪いのビデオ",
+      "aliases": []
+    },
+    {
+      "term": "チェーンメール",
+      "aliases": []
+    },
+    {
+      "term": "呪いのアプリ",
+      "aliases": []
+    },
+    {
+      "term": "呪いのWebサイト",
+      "aliases": []
+    },
+    {
+      "term": "血しぶき",
+      "aliases": []
+    },
+    {
+      "term": "不安を煽るBGM",
+      "aliases": []
+    },
+    {
+      "term": "悲鳴",
+      "aliases": []
+    },
+    {
+      "term": "パニック",
+      "aliases": []
+    },
+    {
+      "term": "惨劇の館",
+      "aliases": []
+    },
+    {
+      "term": "シリアルキラー",
+      "aliases": []
+    },
+    {
+      "term": "感染者",
+      "aliases": []
+    },
+    {
+      "term": "吸血鬼",
+      "aliases": [
+        "ヴァンパイア"
+      ]
+    },
+    {
+      "term": "狼男",
+      "aliases": []
+    },
+    {
+      "term": "ミイラ男",
+      "aliases": []
+    },
+    {
+      "term": "サキュバス",
+      "aliases": []
+    },
+    {
+      "term": "インキュバス",
+      "aliases": []
+    },
+    {
+      "term": "ブギーマン",
+      "aliases": []
+    },
+    {
+      "term": "貞子",
+      "aliases": []
+    },
+    {
+      "term": "伽椰子",
+      "aliases": []
+    },
+    {
+      "term": "八尺様",
+      "aliases": []
+    },
+    {
+      "term": "くねくね",
+      "aliases": []
+    },
+    {
+      "term": "メリーさん",
+      "aliases": []
+    },
+    {
+      "term": "口裂け女",
+      "aliases": []
+    },
+    {
+      "term": "テケテケ",
+      "aliases": []
+    },
+    {
+      "term": "花子さん",
+      "aliases": []
+    },
+    {
+      "term": "紫の鏡",
+      "aliases": []
+    },
+    {
+      "term": "ひきこさん",
+      "aliases": []
+    },
+    {
+      "term": "赤マント",
+      "aliases": []
+    },
+    {
+      "term": "人身御供",
+      "aliases": [
+        "ひとみごく"
+      ]
+    },
+    {
+      "term": "閉鎖空間",
+      "aliases": []
+    },
+    {
+      "term": "クローズドサークル",
+      "aliases": []
+    },
+    {
+      "term": "脱出不能",
+      "aliases": []
+    },
+    {
+      "term": "不気味の谷",
+      "aliases": []
+    },
+    {
+      "term": "静寂を破るノック",
+      "aliases": []
+    },
+    {
+      "term": "ささやき声",
+      "aliases": []
+    },
+    {
+      "term": "歪んだ顔",
+      "aliases": []
+    },
+    {
+      "term": "血の手形",
+      "aliases": []
+    },
+    {
+      "term": "開かずの扉",
+      "aliases": []
+    },
+    {
+      "term": "地下室の怪",
+      "aliases": []
+    },
+    {
+      "term": "屋根裏の足音",
+      "aliases": []
+    },
+    {
+      "term": "人形の視線",
+      "aliases": []
+    },
+    {
+      "term": "不穏な笑い声",
+      "aliases": []
+    },
+    {
+      "term": "精神崩壊",
+      "aliases": []
+    },
+    {
+      "term": "怪死",
+      "aliases": []
+    },
+    {
+      "term": "変死",
+      "aliases": []
+    },
+    {
+      "term": "謎の失踪",
+      "aliases": []
+    },
+    {
+      "term": "異形化",
+      "aliases": []
+    },
+    {
+      "term": "侵食",
+      "aliases": []
+    },
+    {
+      "term": "悪夢",
       "aliases": []
     }
   ]

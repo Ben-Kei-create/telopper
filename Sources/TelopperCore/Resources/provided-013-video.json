@@ -1,0 +1,4401 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-013-video",
+  "entries": [
+    {
+      "term": "サイドテロップ",
+      "explanation": "画面の端に置き、番組の題名や進行などを伝える文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいどてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "メインテロップ",
+      "explanation": "画面で最も目立つ位置にあり、中心の内容を伝える文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいんてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ヘッドラインテロップ",
+      "explanation": "ニュースなどの主な話題を短く伝える見出し文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へっどらいんてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "見出しテロップ",
+      "explanation": "次の話題やその場面の要点を示す画面上の文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みだしてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "説明テロップ",
+      "explanation": "映像に登場する言葉や出来事の意味を説明する文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せつめいてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ツッコミテロップ",
+      "explanation": "発言や行動への反応を、画面の文字で示す演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つっこみてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "補足テロップ",
+      "explanation": "発言や映像だけでは伝わらない情報を補う短い文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほそくてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "要約テロップ",
+      "explanation": "話の内容を短くまとめて、画面で伝える文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようやくてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強調テロップ",
+      "explanation": "大きさや色などで重要な発言や情報を目立たせる文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうちょうてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セリフテロップ",
+      "explanation": "登場人物などの発言や台詞を画面に表示する文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せりふてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ナレーションテロップ",
+      "explanation": "画面外の語りの内容を、画面上で伝える文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "なれーしょんてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "注釈テロップ",
+      "explanation": "発言や映像に条件や例外などの補足を表示する文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうしゃくてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歌詞テロップ",
+      "explanation": "曲に合わせて歌詞を画面上に表示する文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かしてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カウントダウンテロップ",
+      "explanation": "開始などまでに残った時間や数を知らせる文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かうんとだうんてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "速報テロップ",
+      "explanation": "急いで伝えるニュースやお知らせを画面に出す文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そくほうてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オープンキャプション",
+      "explanation": "映像と一緒に常時表示される、切り替えられない字幕。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーぷんきゃぷしょん",
+        "sources": [
+          "https://www.w3.org/WAI/media/av/captions/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "クローズドキャプション",
+      "explanation": "視聴者が表示の有無を切り替えられる字幕。",
+      "aliases": [
+        "CC"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろーずどきゃぷしょん",
+        "sources": [
+          "https://www.w3.org/WAI/media/av/captions/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "クローズドキャプション",
+        "字幕のCC",
+        "CC字幕"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バリアフリー字幕",
+      "explanation": "台詞に加え、話者や音などの情報も伝える字幕。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばりあふりーじまく",
+        "sources": [
+          "https://www.w3.org/WAI/media/av/captions/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "SDH",
+      "explanation": "聴覚障害のある人などに向け、音の情報も示す字幕。",
+      "aliases": [
+        "聴覚障害者用字幕"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすでぃーえいち",
+        "sources": [
+          "https://www.w3.org/WAI/media/av/captions/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "二言語字幕",
+      "explanation": "同じ映像で、二種類の言語の字幕を示す表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にごんごじまく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スポッティング",
+      "explanation": "字幕をどの時点で表示し、消すかを決める作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すぽってぃんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハコ割り",
+      "explanation": "字幕の原文を、画面に出す一枚ごとに分ける作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はこわり",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハコ書き",
+      "explanation": "字幕などで、時間の区切りごとに原稿を書くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はこかき",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "字数制限",
+      "explanation": "読みやすさなどに応じ、一つの表示に使える文字数の上限。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じすうせいげん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表示時間",
+      "explanation": "字幕や画面上の要素を表示している時間の長さ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうじじかん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イン点",
+      "explanation": "映像素材の切り出しや、字幕の表示を始める位置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんてん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アウト点",
+      "explanation": "映像素材の切り出しや、字幕の表示を終える位置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あうとてん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デュレーション",
+      "explanation": "字幕や映像素材などが続く時間の長さを指す用語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でゅれーしょん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "音引き",
+      "explanation": "「ー」の記号などで、音を長く伸ばす書き方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんびき",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "焼き込み字幕",
+      "explanation": "映像自体に組み込み、後から切り替えできない字幕。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やきこみじまく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "SRTファイル",
+      "explanation": "表示時刻とテキストを持つ、字幕用のファイル形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすあーるてぃーふぁいる",
+        "sources": [
+          "https://www.loc.gov/preservation/digital/formats/fdd/fdd000569.shtml"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "VTTファイル",
+      "explanation": "ウェブ動画の字幕などに用いるテキストファイル形式。",
+      "aliases": [
+        "WebVTT"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいてぃーてぃーふぁいる",
+        "sources": [
+          "https://www.w3.org/TR/webvtt1/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ASSファイル",
+      "explanation": "色や位置などの細かい書式も記録できる字幕形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーえすえすふぁいる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "袋文字",
+      "explanation": "文字の外側を別の色で縁取り、輪郭を強調する表現。",
+      "aliases": [
+        "縁取り文字"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくろもじ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二重縁取り",
+      "explanation": "文字などの外周を二層の線で囲む装飾。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にじゅうふちどり",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドロップシャドウ",
+      "explanation": "文字や図形の後ろにずらして影を重ねる表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どろっぷしゃどう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "テロップの座布団",
+      "explanation": "文字を読みやすくするため、背後に置く帯や色面。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てろっぷのざぶとん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "テロップの座布団",
+        "字幕の座布団",
+        "文字下の座布団"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "透過座布団",
+      "explanation": "背景を一部透かして見せる、文字下の色面。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうかざぶとん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "角丸座布団",
+      "explanation": "四隅を丸めて作った、文字を置くための色面。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくまるざぶとん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ネオン文字",
+      "explanation": "ネオン管のように光って見える文字の装飾。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねおんもじ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "立体文字",
+      "explanation": "奥行きや陰影を加えて立体的に見せた文字。",
+      "aliases": [
+        "3Dテロップ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りったいもじ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グラデーション文字",
+      "explanation": "複数の色や明るさがなめらかに変化する文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらでーしょんもじ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フォントウェイト",
+      "explanation": "書体の線の太さを表す分類や設定。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉんとうぇいと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "カーニング",
+      "explanation": "文字の組み合わせに応じ、隣どうしの間隔を調整すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かーにんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "行間",
+      "explanation": "文章や字幕で、行と次の行の間に設けた空き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょうかん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "字送り",
+      "explanation": "文字一つを置いたあと、次の文字まで進める間隔。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じおくり",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "縦書き字幕",
+      "explanation": "文字を上から下へ並べる方式で表示する字幕。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たてがきじまく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ルビ打ち",
+      "explanation": "本文の文字のそばに、小さな読み仮名などを添えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るびうち",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポップ体",
+      "explanation": "広告や見出しなどで使う、明るく目立つ印象の書体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽっぷたい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "筆文字フォント",
+      "explanation": "筆で書いた線の太さや勢いを再現した書体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふでもじふぉんと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手書き風フォント",
+      "explanation": "手で書いたような線や字形の印象を持つ書体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てがきかぜふぉんと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポップイン",
+      "explanation": "文字や図形が画面へ勢いよく現れるアニメーション。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽっぷいん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "タイプライター効果",
+      "explanation": "文字を順番に出し、一字ずつ打っているように見せる効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいぷらいたーこうか",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ロールテロップ",
+      "explanation": "主に画面の縦方向へ連続して流れる文字表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーるてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "クロールテロップ",
+      "explanation": "主に画面の横方向へ連続して流れる文字表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろーるてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "バウンド",
+      "explanation": "表示した物が弾むように動くアニメーション。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばうんど",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "文字のバウンド",
+        "テロップのバウンド",
+        "字幕のバウンド",
+        "バウンド動作"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "テロップシェイク",
+      "explanation": "画面の文字を小刻みに揺らして目立たせる演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てろっぷしぇいく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "スライドイン",
+      "explanation": "画面の端などから滑るように現れる動きの演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すらいどいん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "スライドアウト",
+      "explanation": "画面の外などへ滑るように消える動きの演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すらいどあうと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "閃光エフェクト",
+      "explanation": "画面の光が一瞬強くなるように見せる映像効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんこうえふぇくと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グリッチテロップ",
+      "explanation": "映像信号が乱れたように、文字を崩して見せる演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐりっちてろっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "モザイク",
+      "explanation": "映像を細かいブロックに置き換え、詳細を隠す処理。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もざいく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ブラー",
+      "explanation": "ぼかしを加え、映像や輪郭を不鮮明にする処理。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "発光",
+      "explanation": "映像で、文字などが光を放っているように見せる効果。",
+      "aliases": [
+        "グロー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっこう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "発光エフェクト",
+        "文字の発光",
+        "テロップの発光",
+        "グロー効果"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エッセンシャルグラフィックス",
+      "explanation": "Adobeの映像編集で、文字や図形を扱ったパネル名。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えっせんしゃるぐらふぃっくす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "テロップベース",
+      "explanation": "テロップの背景や文字を載せる枠として使う素材。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てろっぷべーす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "スタイル保存",
+      "explanation": "文字の見た目などの設定を、再利用できる形で残す機能。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたいるほぞん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テロッププリセット",
+      "explanation": "文字の見た目や動きをまとめた、再利用できる設定。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てろっぷぷりせっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "モーショングラフィックス",
+      "explanation": "図形や文字などを動かして情報や印象を伝える映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もーしょんぐらふぃっくす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "キーフレーム",
+      "explanation": "動きの量など、ある時点での値を指定する目印。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きーふれーむ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "トラッキング",
+      "explanation": "映像内の対象の動きを追跡し、効果などを追従させること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とらっきんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "映像のトラッキング",
+        "モーショントラッキング",
+        "トラッキングで追従"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "自動文字起こし",
+      "explanation": "音声から、人がすべて入力せずに文字を作る技術。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じどうもじおこし",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音声認識字幕",
+      "explanation": "話し声を機械で認識して作った画面上の字幕。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんせいにんしきじまく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文字素材",
+      "explanation": "編集やデザインに使う、文字の形をした素材。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もじそざい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "PSD配置",
+      "explanation": "レイヤーなどを持つPhotoshop形式の画像を置くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーえすでぃーはいち",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サムネイル",
+      "explanation": "動画などの内容を小さく示す、一覧用の画像。",
+      "aliases": [
+        "サムネ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さむねいる",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チャンネル登録",
+      "explanation": "動画投稿者のチャンネルを継続して見られるように登録すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃんねるとうろく",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高評価",
+      "explanation": "動画の内容を気に入ったという反応を示す操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうひょうか",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "高評価ボタン",
+        "動画に高評価",
+        "配信に高評価"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "低評価",
+      "explanation": "動画が自分の好みに合わないなどの反応を示す操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていひょうか",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "低評価ボタン",
+        "動画の低評価",
+        "配信の低評価"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "概要欄",
+      "explanation": "動画の補足説明や関連リンクなどを記載する欄。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がいようらん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クリック率",
+      "explanation": "表示された広告や画像などがクリックされた割合。",
+      "aliases": [
+        "CTR"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くりっくりつ",
+        "sources": [
+          "https://support.google.com/youtube/answer/9314486?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "視聴維持率",
+      "explanation": "動画のどこまで、どの程度の視聴者が残ったかを示す指標。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しちょういじりつ",
+        "sources": [
+          "https://support.google.com/youtube/answer/9314415?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "総再生時間",
+      "explanation": "視聴者が動画を再生して見た時間を合計した値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうさいせいじかん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "収益化",
+      "explanation": "動画や配信などで、広告や会員費などの収益を得ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうえきか",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "YouTubeパートナープログラム",
+      "explanation": "要件を満たす投稿者がYouTubeの収益機能を使う制度。",
+      "aliases": [
+        "YPP"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーちゅーぶぱーとなーぷろぐらむ",
+        "sources": [
+          "https://support.google.com/youtube/answer/72851?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ショート動画",
+      "explanation": "短い動画の総称。YouTubeの対応形式はShorts。",
+      "aliases": [
+        "Shorts"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょーとどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メンバーシップ",
+      "explanation": "月額の支払いなどで、配信者の特典を受けられる制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんばーしっぷ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プレミア公開",
+      "explanation": "動画を指定の時刻から、視聴者と一緒に見られる公開方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれみあこうかい",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エンディングカード",
+      "explanation": "動画の終盤に、関連動画などへの案内を表示する要素。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんでぃんぐかーど",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "YouTubeアノテーション",
+      "explanation": "YouTubeの旧機能で、動画に注記などを重ねた表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーちゅーぶあのてーしょん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "YouTubeのアノテーション",
+        "YouTubeアノテーション",
+        "動画の旧アノテーション"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "コラボ動画",
+      "explanation": "複数の投稿者などが共同で企画や出演をした動画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こらぼどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "検証動画",
+      "explanation": "ある説や疑問を試し、結果などを見せる動画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんしょうどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "踊ってみた",
+      "explanation": "曲などに合わせて踊り、その様子を紹介する動画の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おどってみた",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歌ってみた",
+      "explanation": "既存曲などを自分で歌い、録音や動画を投稿する形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うたってみた",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "演奏してみた",
+      "explanation": "自分で曲を演奏し、その音や映像を投稿する形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんそうしてみた",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Vlog",
+      "explanation": "日記などの日常の記録を、動画で紹介する形式。",
+      "aliases": [
+        "ブイログ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいろぐ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モーニングルーティン",
+      "explanation": "起床してから朝の間に繰り返す習慣や行動の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もーにんぐるーてぃん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ナイトルーティン",
+      "explanation": "夜から就寝までに繰り返す習慣や行動の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないとるーてぃん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ルームツアー",
+      "explanation": "部屋を見て回り、家具や配置などを紹介する動画など。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るーむつあー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "開封動画",
+      "explanation": "届いた商品などを開け、内容や第一印象を見せる動画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいふうどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "商品レビュー",
+      "explanation": "商品の使い心地や特徴を、感想や評価として伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうひんれびゅー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ASMR",
+      "explanation": "音などで心地よい感覚が生じるとされる現象の略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えーえすえむあーる",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "作業用BGM",
+      "explanation": "作業などを続ける間、背景として流しておく音楽。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さぎょうようびーじーえむ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ランキング動画",
+      "explanation": "作品や商品などを、順位をつけて紹介する動画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らんきんぐどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "まとめ動画",
+      "explanation": "複数の情報や見どころを整理し、一本に集めた動画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まとめどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲーム実況",
+      "explanation": "ゲームを遊ぶ様子と、話し手の反応などを伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げーむじっきょう",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゆっくり実況",
+      "explanation": "合成された声などを使い、ゲームの進行を伝える動画形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆっくりじっきょう",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゆっくり解説",
+      "explanation": "合成された声などを使い、題材を説明する動画形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆっくりかいせつ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ずんだもん解説",
+      "explanation": "キャラクター「ずんだもん」の音声を使う解説動画の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ずんだもんかいせつ",
+        "sources": [
+          "https://zunko.jp/",
+          "https://voicevox.hiroshiba.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "VTuber",
+      "explanation": "主にアバターを使って動画投稿や配信を行う人。",
+      "aliases": [
+        "バーチャルYouTuber"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいちゅーばー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "動画配信者",
+      "explanation": "動画投稿や生放送で視聴者に映像を届ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうがはいしんもの",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "YouTuber",
+      "explanation": "主にYouTubeで動画を作り公開する人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーちゅーばー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クリエイター",
+      "explanation": "文章や映像、デザインなどの創作を行う人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くりえいたー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "MCN",
+      "explanation": "複数の動画チャンネルを支援する事業者の略称。",
+      "aliases": [
+        "マルチチャンネルネットワーク"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えむしーえぬ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "配信者",
+      "explanation": "ネット上で映像や音声を公開して届ける人。",
+      "aliases": [
+        "ライバー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいしんしゃ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リスナー",
+      "explanation": "音声番組の聴取者。配信の視聴者にも使われる語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りすなー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "配信枠",
+      "explanation": "生放送などを行う時間帯や配信の単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいしんわく",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "枠立て",
+      "explanation": "配信の前に、視聴用のページや時間を設定すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わくたて",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "配信の枠立て",
+        "枠立てをする",
+        "枠立てした"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "待機所",
+      "explanation": "生放送が始まるまで視聴者が待つ配信ページなど。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいきところ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スパチャ",
+      "explanation": "YouTubeの配信などで、支払いにより目立つコメント。",
+      "aliases": [
+        "スーパーチャット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぱちゃ",
+        "sources": [
+          "https://support.google.com/youtube/answer/9277801?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スーパースタンプ",
+      "explanation": "YouTubeの配信などで購入して送るスタンプ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すーぱーすたんぷ",
+        "sources": [
+          "https://support.google.com/youtube/answer/9277801?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "投げ銭",
+      "explanation": "視聴者が配信者や演者などへ直接お金などを送ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なげせん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モデレーター",
+      "explanation": "配信でコメントの整理や利用規則の運用などを担う人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もでれーたー",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コメント拾い",
+      "explanation": "配信者が視聴者の書き込みを選び、放送中に触れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こめんとひろい",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "初見さん歓迎",
+      "explanation": "初めて来た視聴者も参加しやすいよう伝える挨拶。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょけんさんかんげい",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定期文",
+      "explanation": "配信などで、挨拶や案内として繰り返し送る文章。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていきぶん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タイムアウト",
+      "explanation": "配信などで、発言などの機能を一時的に制限すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいむあうと",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "配信のタイムアウト",
+        "コメントをタイムアウト",
+        "チャットのタイムアウト"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "同接",
+      "explanation": "ある配信を同じ時点で視聴している人の数。",
+      "aliases": [
+        "同時接続者数"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうせつ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "最高同接",
+      "explanation": "配信中の同じ時点に視聴した人の数の最大値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいこうどうせつ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配信事故",
+      "explanation": "配信中に意図しない音声や映像などが出る出来事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいしんじこ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "画面共有",
+      "explanation": "見ている画面やアプリの表示を他の参加者に見せること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がめんきょうゆう",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "凸待ち",
+      "explanation": "配信などで、視聴者らからの通話や参加を待つ企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とつまち",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逆凸",
+      "explanation": "配信者などが別の人に自分から通話をかける企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくとつ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コラボ配信",
+      "explanation": "複数の配信者などが一つの企画を共同で配信すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こらぼはいしん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "耐久配信",
+      "explanation": "目標などを達成するまで続ける、長時間の配信企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいきゅうはいしん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歌枠",
+      "explanation": "歌を主な内容として視聴者に届ける配信の枠。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うたわく",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雑談枠",
+      "explanation": "内容を決めた企画より、会話やコメントを楽しむ配信。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざつだんわく",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "作業枠",
+      "explanation": "作業を進めながら、その様子などを伝える配信。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さぎょうわく",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "飲酒配信",
+      "explanation": "酒を飲みながら話すなどの内容を届ける配信。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんしゅはいしん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "朝活配信",
+      "explanation": "早い時間に話したり作業したりする様子を届ける配信。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あさかつはいしん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲリラ配信",
+      "explanation": "日時を事前に大きく告知せず、急に始まる配信。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げりらはいしん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オフコラボ",
+      "explanation": "配信者同士が同じ場所に集まって行う共同企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おふこらぼ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "同時視聴",
+      "explanation": "同じ作品などを、別の視聴者と時間を合わせて見ること。",
+      "aliases": [
+        "ウォッチパーティ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうじしちょう",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配信アーカイブ",
+      "explanation": "配信終了後も見返せるように保存した録画データ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいしんあーかいぶ",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "切り抜き動画",
+      "explanation": "長い配信などの一部を取り出して短く編集した動画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きりぬきどうが",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "切り抜き職人",
+      "explanation": "配信の見どころを選び、抜粋動画を作る人の俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きりぬきしょくにん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メン限",
+      "explanation": "メンバーにだけ公開する配信や投稿などの略称。",
+      "aliases": [
+        "メンバー限定"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんげん",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "投げ銭バトル",
+      "explanation": "視聴者が送ったギフトの量などを競う配信企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なげせんばとる",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配信オフ会",
+      "explanation": "配信の視聴者や出演者などが現地で会う集まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいしんおふかい",
+        "sources": [
+          "https://support.google.com/youtube/?hl=ja",
+          "https://help.twitch.tv/s/?language=ja"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Z世代",
+      "explanation": "おおむね一九九〇年代後半以降に生まれた世代の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぜっとせだい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "α世代",
+      "explanation": "おおむね二〇一〇年代以降に生まれた世代の呼称。",
+      "aliases": [
+        "アルファ世代"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "あるふぁせだい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デジタルネイティブ",
+      "explanation": "幼い頃からインターネットなどに親しんできた人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "でじたるねいてぃぶ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "SNSネイティブ",
+      "explanation": "SNSが身近な環境で育ち、使い慣れている世代。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "えすえぬえすねいてぃぶ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ショート動画依存",
+      "explanation": "短い動画の視聴をやめにくい状態を指す通俗的な呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "しょーとどうがいぞん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "倍速視聴",
+      "explanation": "動画を通常より速い再生速度に設定して見ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ばいそくしちょう",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ネタバレ視聴",
+      "explanation": "物語の展開や結末を先に知った状態で作品を見ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ねたばれしちょう",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平成レトロ",
+      "explanation": "平成の製品や文化を、懐かしいものとして楽しむ感覚。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "へいせいれとろ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Y2K",
+      "explanation": "ファッションで、二〇〇〇年前後を参照する流行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "わいつーけー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Y3K",
+      "explanation": "未来的な色や素材を意識したファッションの呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "わいすりーけー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニュートロ",
+      "explanation": "昔のデザインなどを新しい感覚で取り入れる韓国発の語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "にゅーとろ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "レトロエモ",
+      "explanation": "昔の意匠などに、懐かしさや情緒を感じる表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "れとろえも",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チル旅",
+      "explanation": "観光を詰め込まず、ゆっくり休むことを楽しむ旅行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ちるたび",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヌン活",
+      "explanation": "アフタヌーンティーを楽しむ活動を指す俗な略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぬんかつ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ぬい活",
+      "explanation": "好きなぬいぐるみを連れ歩いたり撮影したりする活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぬいかつ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "概念グッズ",
+      "explanation": "作品や人物を直接描かず、色や意匠で表した品物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "がいねんぐっず",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "痛バ",
+      "explanation": "缶バッジなどで推しを表現したバッグの俗称。",
+      "aliases": [
+        "痛バッグ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "いたば",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アクスタ",
+      "explanation": "絵柄の板を台座に立てて飾るアクリルグッズの略。",
+      "aliases": [
+        "アクリルスタンド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "あくすた",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ちいかわ構文",
+      "explanation": "漫画『ちいかわ』の台詞らしい話し方を指す俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ちいかわこうぶん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギャルマインド",
+      "explanation": "自分の好みを大切にする前向きな態度を指す俗語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃるまいんど",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "自撮り界隈",
+      "explanation": "SNSなどで自撮りを楽しむ人々を指す俗な呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "じとりかいわい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "他撮り",
+      "explanation": "自撮りに対して、自分をほかの人に撮ってもらうこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "たどり",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無加工",
+      "explanation": "写真などに見た目を変える加工を加えていないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "むかこう",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "加工アプリ",
+      "explanation": "写真の色や形などを編集できるスマートフォンのアプリ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "かこうあぷり",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ノーマルカメラ",
+      "explanation": "見た目の追加加工をしていない標準カメラの呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "のーまるかめら",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "BeReal",
+      "explanation": "通知をきっかけにそのときの写真を共有するSNS。",
+      "aliases": [
+        "ビーリアル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "びーりある",
+        "sources": [
+          "https://bereal.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "通知即撮り",
+      "explanation": "通知を受けた直後に写真を撮ることを指す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "つうちそくとり",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "垢抜け",
+      "explanation": "服装や見た目の印象などが洗練されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "あかぬけ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "骨格診断",
+      "explanation": "体格などの特徴をもとに、似合う服を考える分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "こっかくしんだん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パーソナルカラー",
+      "explanation": "肌や髪などの色と調和するとされる色の分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぱーそなるからー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブルベ",
+      "explanation": "パーソナルカラーで青みのある色が調和する分類の俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぶるべ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イエベ",
+      "explanation": "パーソナルカラーで黄みのある色が調和する分類の俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "いえべ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "顔タイプ診断",
+      "explanation": "顔の形やパーツの特徴から、似合う服装を考える分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "かおたいぷしんだん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "純欲メイク",
+      "explanation": "清楚さと色気のある印象を組み合わせる化粧の流行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "じゅんよくめいく",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白湯メイク",
+      "explanation": "白湯を連想する透明感を意識し、色を抑えた化粧。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "さゆめいく",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワンホンメイク",
+      "explanation": "中国のネット有名人などの化粧に由来する流行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "わんほんめいく",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バレエコア",
+      "explanation": "バレエ衣装に見られる色や装飾を取り入れた流行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ばれえこあ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ゴープコア",
+      "explanation": "高機能なアウトドア用衣服などを街着に取り入れる流行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ごーぷこあ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブロケットコア",
+      "explanation": "スポーツのユニフォームに甘い装飾などを組み合わせる流行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぶろけっとこあ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "短丈",
+      "explanation": "上着などで、裾までの長さが短い仕立て。",
+      "aliases": [
+        "クロップド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "たんたけ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サブカル界隈",
+      "explanation": "主流とは異なる文化や趣味で交わる人々の俗な呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "さぶかるかいわい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コンカフェ",
+      "explanation": "店内の設定や接客に、特定の題材を持たせた喫茶店。",
+      "aliases": [
+        "コンセプトカフェ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "こんかふぇ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "地雷系",
+      "explanation": "黒やピンク、リボンなどを特徴とする服装の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "じらいけい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "量産型",
+      "explanation": "同じ形が多いこと。服装の系統を指す俗用もある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "りょうさんがた",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "量産型ファッション",
+        "量産型コーデ",
+        "量産型の服"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天使界隈",
+      "explanation": "白や水色など淡い色を取り入れる服装の俗な呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "てんしかいわい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水色界隈",
+      "explanation": "水色や白などを中心にそろえた服装の俗な呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "みずいろかいわい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "闇かわいい",
+      "explanation": "暗い色や怖さを思わせる装飾と、可愛さを合わせた表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "くらかわいい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゆめかわいい",
+      "explanation": "淡い色や夢の世界を思わせる、可愛らしい表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ゆめかわいい",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "沼落ち",
+      "explanation": "作品や人物などに深く夢中になることをたとえた語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぬまおち",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "推し変",
+      "explanation": "特に応援している人などを別の人に変えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "おしへん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "推し増し",
+      "explanation": "すでにいる推しに加えて、ほかの人も応援すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "おしまし",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "担降り",
+      "explanation": "これまで応援していた人のファンを離れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "たんおり",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シャドウバン",
+      "explanation": "本人への通知なしに、投稿の表示などが制限されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "しゃどうばん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "インフルエンサー",
+      "explanation": "SNSなどの発信を通じて、多くの人に影響を与える人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "いんふるえんさー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マイクロインフルエンサー",
+      "explanation": "比較的小規模な集団に強い影響を持つSNSの発信者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "まいくろいんふるえんさー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PR案件",
+      "explanation": "宣伝を目的として企業などから依頼される投稿企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーあーるあんけん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギフティング案件",
+      "explanation": "企業が商品などを提供し、紹介を依頼する企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "ぎふてぃんぐあんけん",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タイアップ",
+      "explanation": "複数の企業や作品などが協力して行う宣伝や企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "たいあっぷ",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "TikToker",
+      "explanation": "主にTikTokへ動画を投稿して活動する人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "てぃっくとっかー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "インスタグラマー",
+      "explanation": "主にInstagramの投稿を通じて活動する人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "trending"
+        ],
+        "era": "unspecified",
+        "reading": "いんすたぐらまー",
+        "sources": [
+          "https://shibuya-trendresearch.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

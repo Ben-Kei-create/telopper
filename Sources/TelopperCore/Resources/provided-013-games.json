@@ -1,0 +1,4427 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-013-games",
+  "entries": [
+    {
+      "term": "HP",
+      "explanation": "ゲームで、体力や耐久力の残りを表す数値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいちぴー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "HPゲージ",
+        "HPが減",
+        "HPを回復",
+        "HP回復",
+        "最大HP",
+        "ヒットポイント"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "MP",
+      "explanation": "魔法や技を使うときに消費することが多い数値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えむぴー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "MP消費",
+        "MP回復",
+        "最大MP",
+        "MPが足り",
+        "MPを使",
+        "マジックポイント"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "TP",
+      "explanation": "ゲームで、技などに使うポイント。意味は作品による。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てぃーぴー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "TPゲージ",
+        "TPを消費",
+        "TPをため",
+        "TP技"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "AP",
+      "explanation": "行動回数や能力の習得に関わることがある数値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーぴー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "APを消費",
+        "APを貯め",
+        "AP回復",
+        "最大AP"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "SP",
+      "explanation": "技や能力に使うポイント。意味は作品による。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすぴー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "SP消費",
+        "SPを振",
+        "スキルポイント",
+        "SPが足り"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "パッシブスキル",
+      "explanation": "自分で発動しなくても、条件を満たすと働く能力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱっしぶすきる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "アクティブスキル",
+      "explanation": "プレイヤーの操作などによって発動させる能力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくてぃぶすきる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "必殺技",
+      "explanation": "作品やゲームで、特別な演出や効果を持つ技。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひっさつわざ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アルティメット",
+      "explanation": "ゲームで、強力な切り札となる能力や技の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるてぃめっと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "アビリティ",
+      "explanation": "キャラクターなどが使える固有の能力や特性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あびりてぃ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ステータス",
+      "explanation": "ゲームで、能力値や現在の状態をまとめた情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すてーたす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "レベルキャップ",
+      "explanation": "ゲーム内で上げられるレベルに設けられた上限。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れべるきゃっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "カンスト",
+      "explanation": "ゲームなどで、表示や成長が上限に達すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんすと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "経験値",
+      "explanation": "ゲームでの行動を通じて得る、成長のための数値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいけんち",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レベルアップ",
+      "explanation": "経験値などを得て、キャラクターの段階が上がること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れべるあっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ビルド",
+      "explanation": "ゲームで、装備や能力の組み合わせとその方針。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びるど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "キャラのビルド",
+        "ビルド構成",
+        "装備ビルド",
+        "ゲームのビルド"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "クラスチェンジ",
+      "explanation": "キャラクターの職種や戦い方の系統を変えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらすちぇんじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ジョブ",
+      "explanation": "ゲームで、使える能力や役割を決める職業の区分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょぶ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "二次職",
+      "explanation": "最初の職業から、さらに専門化した次の職業。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にじしょく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "限界突破",
+      "explanation": "強化などの条件を満たし、成長上限を引き上げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんかいとっぱ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "進化",
+      "explanation": "ゲームで、条件によりキャラクターの姿や能力が変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんか",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "キャラの進化",
+        "モンスターの進化",
+        "キャラが進化",
+        "進化素材"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強化",
+      "explanation": "装備や能力などを育てて、性能を上げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうか",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "装備を強化",
+        "強化素材",
+        "キャラクター強化"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精錬",
+      "explanation": "ゲームで、素材などを使って装備の性能を高めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいれん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "装備の精錬",
+        "装備を精錬",
+        "武器の精錬"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エンチャント",
+      "explanation": "ゲームで、装備などに追加の効果を付けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんちゃんと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ソケット",
+      "explanation": "装備品などに強化用の部品をはめ込む差し込み口。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そけっと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "装備のソケット",
+        "アイテムのソケット",
+        "ソケットに装着"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ルーン",
+      "explanation": "ゲームで、文字や印を模した装備や効果の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るーん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ゲームのルーン",
+        "ルーンを装備",
+        "ルーンスロット"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "鍛冶",
+      "explanation": "金属を打って道具を作る仕事。ゲームの製作にも登場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クラフト",
+      "explanation": "材料を組み合わせて、装備やアイテムなどを作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらふと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ]
+    },
+    {
+      "term": "分解",
+      "explanation": "ゲームで、不要なアイテムを素材などに戻すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "装備の分解",
+        "アイテムを分解",
+        "装備を分解"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドロップ",
+      "explanation": "敵を倒すなどの条件で、アイテムが手に入ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どろっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "レアドロップ",
+      "explanation": "決まった条件でも入手機会が少ないアイテム報酬。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れあどろっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ミミック",
+      "explanation": "ゲームなどで、宝箱などに化けて登場する怪物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みみっく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "天井",
+      "explanation": "ガチャで、一定回数に達すると特典を受ける仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんじょう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ガチャの天井",
+        "ガチャで天井",
+        "天井まで引",
+        "天井に達"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピックアップ",
+      "explanation": "ガチャなどで、特定の対象を目立つ扱いにすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴっくあっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ピックアップガチャ",
+        "ピックアップ召喚",
+        "ピックアップキャラ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "確定演出",
+      "explanation": "特定の結果が出ることを知らせるガチャなどの演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくていえんしゅつ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リセマラ",
+      "explanation": "初期の抽選結果を選ぶため、ゲーム開始を繰り返すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りせまら",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "フレンド枠",
+      "explanation": "ゲームで、フレンドとして登録できる人数の枠。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれんどわく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギルド",
+      "explanation": "ゲーム内で、目的を共有するプレイヤーが作る集団。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎるど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "クラン",
+      "explanation": "対戦や協力などを行う、ゲーム内のプレイヤー集団。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "パーティ",
+      "explanation": "行動を共にするキャラクターやプレイヤーの一団。",
+      "aliases": [
+        "パーティー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱーてぃ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ソロ",
+      "explanation": "ゲームなどで、ほかの人と組まずに単独で遊ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そろ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "マルチ",
+      "explanation": "複数のプレイヤーが同じゲームに参加する遊び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるち",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "Co-op",
+      "explanation": "複数人が協力し、共通の目標を進める遊び方。",
+      "aliases": [
+        "Coop"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーおっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "PvP",
+      "explanation": "プレイヤー同士が対戦する形式やモードの総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーぶいぴー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "PvE",
+      "explanation": "プレイヤーがゲーム内の敵や課題に挑む形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーぶいいー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "GvG",
+      "explanation": "ギルドなど、プレイヤーの集団同士が対戦する形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じーぶいじー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "レイド",
+      "explanation": "複数人で協力して強敵や大きな課題に挑む形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れいど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "レイドボス",
+      "explanation": "多人数で挑むレイドの中心となる、強力な敵。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れいどぼす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ダンジョン",
+      "explanation": "ゲームで、敵や仕掛けのある探検用の区域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんじょん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "裏ボス",
+      "explanation": "本筋のボスとは別に用意された強敵の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うらぼす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "隠しボス",
+      "explanation": "見つけるのに特別な条件があるボスキャラクター。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくしぼす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フィールドボス",
+      "explanation": "広いフィールド上に出現するボスキャラクター。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃーるどぼす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "セーブポイント",
+      "explanation": "ゲームの進行状況を記録できる地点や設備。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せーぶぽいんと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ウェイポイント",
+      "explanation": "地図上で道順や移動先の目印となる地点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うぇいぽいんと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ファストトラベル",
+      "explanation": "道中を省略し、指定できる地点へ素早く移動する機能。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁすととらべる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ミニマップ",
+      "explanation": "現在地と周囲の地形などを表示する小さな地図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みにまっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "戦霧",
+      "explanation": "視界の外の地形や敵が見えなくなるゲームの仕組み。",
+      "aliases": [
+        "フォグオブウォー",
+        "フォグ・オブ・ウォー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんむ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クエスト",
+      "explanation": "ゲーム内で、達成する目標や依頼として示される課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くえすと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "メインクエスト",
+      "explanation": "ゲームの中心となる物語を進めるための課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいんくえすと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "サブクエスト",
+      "explanation": "中心となる物語のほかに用意された任意の課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さぶくえすと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "デイリークエスト",
+      "explanation": "日ごとに更新や再挑戦ができるゲーム内の課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でいりーくえすと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "NPC",
+      "explanation": "基本的にプレイヤーが操作しない登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えぬぴーしー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "AIエネミー",
+      "explanation": "ゲームのプログラムが行動を決める敵キャラクター。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーあいえねみー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "モブ",
+      "explanation": "作品やゲームの背景を担う、個別の設定が薄い登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もぶ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ラストボス",
+      "explanation": "ゲーム本編の終盤に登場する、最後の主要な敵。",
+      "aliases": [
+        "ラスボス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らすとぼす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "裏ダンジョン",
+      "explanation": "本編のほかに、隠し要素などとして用意された探索区域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うらだんじょん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "周回",
+      "explanation": "同じステージやゲーム全体を繰り返し遊ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうかい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マラソン",
+      "explanation": "ゲームで、報酬などを求め同じ行動を繰り返すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まらそん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "素材マラソン",
+        "ゲームでマラソン",
+        "アイテムマラソン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ハクスラ",
+      "explanation": "敵を倒して装備の収集や強化を重ねる遊びの呼称。",
+      "aliases": [
+        "ハックアンドスラッシュ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はくすら",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ローグライク",
+      "explanation": "ランダム生成など、ゲーム『Rogue』に由来する形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーぐらいく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ローグライト",
+      "explanation": "ローグライクの一部の要素を取り入れたゲーム形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーぐらいと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "デッキ",
+      "explanation": "対戦などに使うため、事前に組んだカードの一組。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でっき",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "山札",
+      "explanation": "カードゲームで、次に引くために積んでおく札。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やまふだ",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手札",
+      "explanation": "対戦中に、プレイヤーが手元に持っている札。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てふだ",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "墓地",
+      "explanation": "カードゲームで、使い終えた札などを置く領域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼち",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "カードを墓地",
+        "墓地にカード",
+        "墓地のカード",
+        "カードゲームの墓地"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "除外",
+      "explanation": "カードを、通常の移動先とは別の領域へ送る処理。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょがい",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "カードを除外",
+        "カードの除外",
+        "除外ゾーン",
+        "除外されたカード"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コスト",
+      "explanation": "ゲームで、能力を使う際などに必要な資源や条件。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こすと",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "召喚酔い",
+      "explanation": "場に出たばかりのカードの攻撃などを制限するルール。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうかんよい",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タップ",
+      "explanation": "一部のカードゲームで、使用などを示すため札を横にすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たっぷ",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "カードをタップ",
+        "タップ状態",
+        "マナをタップ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アンタップ",
+      "explanation": "一部のカードゲームで、横向きの札を縦向きに戻すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんたっぷ",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "サーチ",
+      "explanation": "カードゲームで、山札などから条件に合う札を探すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さーち",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "カードをサーチ",
+        "サーチカード",
+        "山札をサーチ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ドロー",
+      "explanation": "カードゲームで、山札から札を引くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どろー",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "カードをドロー",
+        "ドローフェイズ",
+        "山札からドロー",
+        "ドローカード"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "シャッフル",
+      "explanation": "札の並びが分からないよう、カードを混ぜること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃっふる",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "カウンタースペル",
+      "explanation": "先に使われた呪文の効果を打ち消すカードなどの呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かうんたーすぺる",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "フェイズ",
+      "explanation": "ゲームのターンなどを区切った、処理の段階。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇいず",
+        "sources": [
+          "https://mtg-jp.com/gameplay/rules/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "麻痺",
+      "explanation": "ゲームで、行動できないことがある状態異常。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まひ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "麻痺状態",
+        "麻痺を付与",
+        "ゲームで麻痺",
+        "状態異常の麻痺"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "毒",
+      "explanation": "ゲームで、時間やターンとともに体力が減る状態異常。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "毒を付与",
+        "毒状態",
+        "毒ダメージ",
+        "状態異常の毒"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猛毒",
+      "explanation": "ゲームで、通常の毒より影響が大きい毒の状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もうどく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "猛毒を付与",
+        "猛毒状態",
+        "ゲームで猛毒",
+        "猛毒ダメージ"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "火傷",
+      "explanation": "ゲームで、体力の減少などを起こす状態異常の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やけど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "火傷を付与",
+        "やけど状態",
+        "ゲームで火傷",
+        "火傷ダメージ"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "睡眠",
+      "explanation": "ゲームで、キャラクターが眠って行動を制限される状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すいみん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "睡眠を付与",
+        "状態異常の睡眠",
+        "ゲームで睡眠"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "石化",
+      "explanation": "ゲームで、キャラクターが石になり動けなくなる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せきか",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "石化状態",
+        "石化を付与",
+        "石化攻撃"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "沈黙",
+      "explanation": "ゲームで、魔法や特殊な能力の使用を封じられる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちんもく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "沈黙を付与",
+        "沈黙状態",
+        "魔法を沈黙"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗闇",
+      "explanation": "ゲームで、視界や攻撃の命中率が下がることがある状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらやみ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "暗闇を付与",
+        "暗闇状態",
+        "命中率が下がる暗闇"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "混乱",
+      "explanation": "ゲームで、意図しない行動を取ることがある状態異常。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こんらん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "混乱を付与",
+        "混乱状態",
+        "状態異常の混乱"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "魅了",
+      "explanation": "ゲームで、相手に味方するなど行動が変わる状態異常。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みりょう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "魅了を付与",
+        "魅了状態",
+        "状態異常の魅了"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "即死",
+      "explanation": "ゲームで、一度の効果などで戦闘不能になること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そくし",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "即死攻撃",
+        "即死魔法",
+        "即死判定",
+        "ゲームで即死"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ノックバック",
+      "explanation": "攻撃を受けたキャラクターが後方に押し戻されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のっくばっく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "浮かせ",
+      "explanation": "攻撃などで相手キャラクターを空中へ打ち上げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うかせ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "コンボの浮かせ",
+        "敵を浮かせ",
+        "相手を浮かせる技",
+        "格ゲーの浮かせ"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ダウン",
+      "explanation": "ゲームで、攻撃を受けるなどして倒れる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だうん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ダウン状態",
+        "ダウンから復帰",
+        "ダウンを奪"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "スタンゲージ",
+      "explanation": "一定量で、しばらく動けない状態になることを示す計器。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたんげーじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ブレイク",
+      "explanation": "一定の条件で、ゲーム内の敵の体勢や防御を崩すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶれいく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ブレイクゲージ",
+        "ブレイク状態",
+        "敵をブレイク"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "スーパーアーマー",
+      "explanation": "攻撃を受けても、ひるまず動作を続けられる特性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すーぱーあーまー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "無敵時間",
+      "explanation": "攻撃に当たってもダメージなどを受けない時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むてきじかん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パリィ",
+      "explanation": "タイミングを合わせて、相手の攻撃を受け流す操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱりぃ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ジャストガード",
+      "explanation": "攻撃を受ける直前に行い、追加効果を得る防御。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゃすとがーど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ジャスト回避",
+      "explanation": "攻撃に合わせてかわし、追加効果を得る操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゃすとかいひ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "回避",
+      "explanation": "ゲームで、移動などにより相手の攻撃をかわすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいひ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "回避ボタン",
+        "攻撃を回避",
+        "回避行動",
+        "回避性能"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ステップ",
+      "explanation": "対戦ゲームなどで、素早く短い距離を移動する動作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すてっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "回避ステップ",
+        "バックステップ",
+        "格ゲーのステップ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ローリング",
+      "explanation": "ゲームで、転がって移動したり攻撃をかわしたりする動作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーりんぐ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "回避ローリング",
+        "ローリング回避",
+        "敵をローリングで"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ダッシュ",
+      "explanation": "通常より速い移動に切り替えるゲームの操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だっしゅ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "スタミナ",
+      "explanation": "移動や攻撃などの行動に伴って消費する行動力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたみな",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "スタミナが切れ",
+        "スタミナを消費",
+        "スタミナ回復"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "スタミナゲージ",
+      "explanation": "走るなどの行動に使うスタミナの残量を示す帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたみなげーじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "重量オーバー",
+      "explanation": "運搬や装備が、ゲームの許容重量を超えた状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうりょうおーばー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "所持枠",
+      "explanation": "ゲームで、持っていられるアイテムの個数の上限。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょじわく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インベントリ",
+      "explanation": "ゲーム内で所持品を確認し、整理する画面や仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんべんとり",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "クイックスロット",
+      "explanation": "アイテムなどをすぐ使うために登録しておく枠。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くいっくすろっと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ショートカット",
+      "explanation": "よく使う操作を少ない手順で呼び出す仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょーとかっと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "HUD",
+      "explanation": "ゲーム画面に重ねて表示する体力や地図などの情報。",
+      "aliases": [
+        "ハッド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいちゆーでぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ヘルスバー",
+      "explanation": "キャラクターの残り体力を、長さで示した表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へるすばー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ゲージ",
+      "explanation": "体力や能力の残量などを帯の長さなどで示す表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げーじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "コンボ数",
+      "explanation": "途切れず連続でつながった技や入力の回数。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こんぼすう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヒットストップ",
+      "explanation": "当たった瞬間を強調する、ゲーム画面の短い停止。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひっとすとっぷ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "フレーム数",
+      "explanation": "映像やゲームの動きを区切るコマの個数。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーむすう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発生フレーム",
+      "explanation": "入力から、攻撃が当たる状態になるまでのコマ数。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっせいふれーむ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フレーム有利",
+      "explanation": "技を出した側が相手より早く次の動きに移れる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーむゆうり",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フレーム不利",
+      "explanation": "技を出した側が相手より遅く次の動きに移る状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーむふり",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャンセル",
+      "explanation": "ゲームで、動作の途中から別の動作に切り替える操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃんせる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "技をキャンセル",
+        "キャンセル入力",
+        "技キャンセル"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "食らい判定",
+      "explanation": "相手の攻撃を受ける対象となる範囲や条件。",
+      "aliases": [
+        "くらい判定"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらいはんてい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "攻撃判定",
+      "explanation": "ゲーム内で、攻撃が相手に当たる範囲や条件。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうげきはんてい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無敵判定",
+      "explanation": "特定の動作や状態で、攻撃が通らない判定。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むてきはんてい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "持続時間",
+      "explanation": "技や効果などが有効なまま続いている時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じぞくじかん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リキャスト",
+      "explanation": "技の使用から、再び使えるまでの待ち時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りきゃすと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "CT",
+      "explanation": "ゲームで、技などを続けて使えない待ち時間の略記。",
+      "aliases": [
+        "クールタイム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーてぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "CTが明け",
+        "CTが終わ",
+        "技のCT",
+        "クールタイム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "チャージ",
+      "explanation": "長押しなどで力をためてから、技を使う操作や仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃーじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "チャージ攻撃",
+        "チャージショット",
+        "技をチャージ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "詠唱",
+      "explanation": "呪文を唱えること。ゲームでは発動前の動作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいしょう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "詠唱中断",
+      "explanation": "ゲームで、魔法を唱えている途中に発動を止めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいしょうちゅうだん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "割り込み",
+      "explanation": "相手の動作の途中に、操作や別の効果を差し込むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わりこみ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "技に割り込み",
+        "割り込み攻撃",
+        "格ゲーの割り込み"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タゲ取り",
+      "explanation": "敵の攻撃対象を引き受けるゲーム内の行動。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たげとり",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヘイト管理",
+      "explanation": "敵が誰を狙うかに関わる数値や行動を調整すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいとかんり",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヘイト上昇",
+      "explanation": "ゲーム内で、敵から狙われやすさを示す値が上がること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいとじょうしょう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヘイトリセット",
+      "explanation": "敵が誰を狙うかに関わる値を初期状態に戻すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいとりせっと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "オーバーヒール",
+      "explanation": "失った体力の量を超えて回復効果を使うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーばーひーる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "リジェネ",
+      "explanation": "ゲームで、時間やターンの経過とともに体力が戻る効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りじぇね",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "スリップダメージ",
+      "explanation": "時間やターンの経過に応じて少しずつ受けるダメージ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すりっぷだめーじ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "Dot",
+      "explanation": "ゲームで、時間とともに何度か発生するダメージ。",
+      "aliases": [
+        "ダメージ・オーバー・タイム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーおーてぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "DoTダメージ",
+        "DoTを付与",
+        "DoT効果",
+        "ダメージ・オーバー・タイム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "AoE",
+      "explanation": "場所や範囲を対象にして広がるゲーム内の効果。",
+      "aliases": [
+        "エリアオブエフェクト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーおーいー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "範囲攻撃",
+      "explanation": "ゲームで、特定の範囲にいる相手をまとめて狙う攻撃。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんいこうげき",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単体攻撃",
+      "explanation": "ゲームで、一体の相手を対象として行う攻撃。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんたいこうげき",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ターゲット指定",
+      "explanation": "技などを使う前に、対象となる相手を選ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たーげっとしてい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ノンターゲット",
+      "explanation": "個別の対象を選ばず、向きや場所を使う操作方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のんたーげっと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ロックオン",
+      "explanation": "特定の対象を自動で追えるようにする照準機能。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろっくおん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "カメラワーク",
+      "explanation": "カメラの移動や向きの変化を使った画面の見せ方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かめらわーく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "三人称視点",
+      "explanation": "登場人物の外側から、その姿や周囲も映す視点。",
+      "aliases": [
+        "TPV"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんにんしょうしてん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一人称視点",
+      "explanation": "登場人物自身の目で見ているように画面を映す視点。",
+      "aliases": [
+        "FPV"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いちにんしょうしてん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クォータービュー",
+      "explanation": "斜め上から見下ろし、奥行きを表現する画面の視点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くぉーたーびゅー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "トップダウン視点",
+      "explanation": "ゲームなどで、上から見下ろす形で場面を表示する視点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とっぷだうんしてん",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "トップダウン視点",
+        "トップダウンの視点",
+        "トップダウンのゲーム"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サイドスクロール",
+      "explanation": "登場人物の移動などに合わせ、画面が横に流れる方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいどすくろーる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "2D",
+      "explanation": "縦と横の二次元で場面や図形を表すこと。",
+      "aliases": [
+        "二次元"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つーでぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "2Dゲーム",
+        "2Dアニメ",
+        "2Dのグラフィック"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "2.5D",
+      "explanation": "平面的な遊び方や表現に立体的な要素を加えた形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にいてんごでぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "3D",
+      "explanation": "縦と横に奥行きを加え、立体的に表すこと。",
+      "aliases": [
+        "三次元"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すりーでぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "3Dゲーム",
+        "3Dキャラ",
+        "3Dモデル",
+        "3Dアニメ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "オープンワールド",
+      "explanation": "広い世界の中で、進む順序や場所を自由に選べる形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーぷんわーるど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ]
+    },
+    {
+      "term": "サンドボックス",
+      "explanation": "遊ぶ人が世界を作り替えたり、目的を決めたりできる形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんどぼっくす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ]
+    },
+    {
+      "term": "メトロイドヴァニア",
+      "explanation": "能力を増やしながら、探索できる範囲を広げる形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めとろいどゔぁにあ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "タワーディフェンス",
+      "explanation": "設備などを配置し、進んでくる敵から拠点を守る形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たわーでぃふぇんす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "オートバトラー",
+      "explanation": "駒や編成を選んだあと、戦闘自体は自動で進む形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーとばとらー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "放置系",
+      "explanation": "操作していない時間にも進行や報酬が得られるゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうちけい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クリッカー",
+      "explanation": "クリックなどの反復で数値や資源を増やすゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりっかー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "音ゲー",
+      "explanation": "音楽の拍や合図に合わせて操作するゲーム。",
+      "aliases": [
+        "リズムゲーム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おとげー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シューティング",
+      "explanation": "弾などを使って標的を狙うことが中心のゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅーてぃんぐ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "FPS",
+      "explanation": "操作する人物の目線で画面を映すシューティング。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えふぴーえす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "FPSを遊",
+        "FPSゲーム",
+        "FPSの対戦",
+        "FPSをプレイ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "TPS",
+      "explanation": "操作人物の姿を外から映すシューティング。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てぃーぴーえす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "TPSを遊",
+        "TPSゲーム",
+        "TPSをプレイ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "弾幕",
+      "explanation": "シューティングなどで、画面を覆うほど多くの弾。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんまく",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対戦格闘",
+      "explanation": "キャラクターを操作し、格闘で勝敗を競うゲーム。",
+      "aliases": [
+        "格ゲー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいせんかくとう",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "RTS",
+      "explanation": "リアルタイムでユニットなどを指揮する戦略ゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あーるてぃーえす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "SLG",
+      "explanation": "状況を模擬するゲームを指す、日本などでの略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすえるじー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ターン制",
+      "explanation": "プレイヤーなどが順番に行動するゲームの方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たーんせい",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リアルタイム",
+      "explanation": "時間を区切らず、物事が起きるそばから処理する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りあるたいむ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "リアルタイム処理",
+        "リアルタイム進行",
+        "リアルタイムで対戦"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アクティブタイムバトル",
+      "explanation": "時間の経過やゲージの蓄積で行動順が決まる戦闘方式。",
+      "aliases": [
+        "ATB"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくてぃぶたいむばとる",
+        "sources": [
+          "https://www.jp.square-enix.com/ff_pixelremaster/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "コマンドバトル",
+      "explanation": "攻撃や道具などの選択肢を選んで進める戦闘方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こまんどばとる",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "シンボルエンカウント",
+      "explanation": "画面上に見える敵などに触れ、戦闘が始まる方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんぼるえんかうんと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ランダムエンカウント",
+      "explanation": "移動中などに、あらかじめ見えない敵と遭遇する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らんだむえんかうんと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "シームレス",
+      "explanation": "目立つ切り替えや読み込みを挟まずつながること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーむれす",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "QTE",
+      "explanation": "画面の合図に合わせ、制限時間内に行う操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゅーてぃーいー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "分岐",
+      "explanation": "選択や条件に応じて進行先が複数に分かれること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんき",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マルチエンディング",
+      "explanation": "選択や条件によって物語の結末が複数ある仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるちえんでぃんぐ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ]
+    },
+    {
+      "term": "トゥルーエンド",
+      "explanation": "作品で、本筋の真相などが明かされる結末の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とぅるーえんど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ノーマルエンド",
+      "explanation": "特別な条件を満たさずに到達することが多い結末。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のーまるえんど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "バッドエンド",
+      "explanation": "登場人物などにとって好ましくない形で終わる結末。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばっどえんど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "デッドエンド",
+      "explanation": "物語の進行が打ち切られる結末や先のない分岐。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でっどえんど",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "隠しルート",
+      "explanation": "特定の条件を満たしたときに現れる物語の進行先。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくしるーと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "IFルート",
+      "explanation": "本筋と異なる前提を置き、別の展開を描く進行先。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いふるーと",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "引き継ぎ",
+      "explanation": "前回の進行や別のデータにある記録を持ち越すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひきつぎ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "データの引き継ぎ",
+        "セーブ引き継ぎ",
+        "引き継ぎプレイ"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強くてニューゲーム",
+      "explanation": "育てた能力や装備などを残して最初から遊ぶ機能。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つよくてにゅーげーむ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "やり込み",
+      "explanation": "クリアなどの先も目指し、ゲームを深く遊び込むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やりこみ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クリア後",
+      "explanation": "主要な目標を達成したあとに遊べる時期や内容。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりあご",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実績",
+      "explanation": "特定の条件を満たすと記録されるゲーム内などの達成項目。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じっせき",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ゲームの実績",
+        "実績解除",
+        "実績アンロック"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トロフィー",
+      "explanation": "ゲームで、特定の達成条件に応じて付く記録や称号。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とろふぃー",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "隠し要素",
+      "explanation": "見つけるために探索や特別な条件が必要な仕掛け。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくしようそ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イースターエッグ",
+      "explanation": "作品やソフトに制作者がひそかに仕込んだ遊び。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いーすたーえっぐ",
+        "sources": [
+          "https://jp.finalfantasyxiv.com/uiguide/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "humor"
+      ]
+    }
+  ]
+}

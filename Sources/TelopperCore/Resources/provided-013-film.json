@@ -1,0 +1,4020 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-013-film",
+  "entries": [
+    {
+      "term": "クランクイン",
+      "explanation": "映画やドラマなどで、本番の撮影を始めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらんくいん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "クランクアップ",
+      "explanation": "映画やドラマなどで、予定された撮影を終えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらんくあっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "スクリプター",
+      "explanation": "撮影時の台詞や小道具などを記録し、場面の連続性を保つ担当。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すくりぷたー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "キャスティング",
+      "explanation": "作品の役や出演枠に誰を起用するかを決めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃすてぃんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "オーディション",
+      "explanation": "実演や面接などを通して、出演者などを選ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーでぃしょん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ロケハン",
+      "explanation": "撮影場所の候補を訪ね、条件や画面の見え方を調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろけはん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "ロケーション",
+      "explanation": "映画などで、スタジオの外に設ける撮影場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろけーしょん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "スタジオ",
+      "explanation": "撮影や収録のために照明や防音などを整えた施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたじお",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "オープンセット",
+      "explanation": "屋外に建てられた映画やドラマなどの撮影用の舞台。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーぷんせっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "VFX",
+      "explanation": "実写に合成などを施して作る、映像上の視覚効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいえふえっくす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "CGI",
+      "explanation": "コンピューターで生成した映像や画像を指す用語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーじーあい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "3DCG",
+      "explanation": "三次元の形や空間をコンピューターで作る画像表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すりーでぃーしーじー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "SFX",
+      "explanation": "映画で、撮影時などに仕掛けを使う特殊効果の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすえふえっくす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "映画のSFX",
+        "SFX映画",
+        "特殊効果のSFX",
+        "SFXを使"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "特撮",
+      "explanation": "模型や合成などの特殊な技法で表現を作る映像技術。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とくさつ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワイヤーアクション",
+      "explanation": "ワイヤーで演者などを支え、空中の動きを表現する演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わいやーあくしょん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "スタントダブル",
+      "explanation": "危険性や専門性の高い動きを、演者に代わって演じる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたんとだぶる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "エキストラ",
+      "explanation": "群衆や通行人などとして、場面を支える臨時の出演者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えきすとら",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "カメオ出演",
+      "explanation": "有名人などが、作品中の短い場面に特別に登場すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かめおしゅつえん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主演",
+      "explanation": "映画や舞台などで、物語の中心となる役を演じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅえん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助演",
+      "explanation": "映画などで、主役を支える役を演じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょえん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主演男優賞",
+      "explanation": "主役を演じた男性俳優の演技を対象とする賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅえんだんゆうしょう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主演女優賞",
+      "explanation": "主役を演じた女性俳優の演技を対象とする賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅえんじょゆうしょう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助演男優賞",
+      "explanation": "主役を支える役を演じた男性俳優を対象とする賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょえんだんゆうしょう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助演女優賞",
+      "explanation": "主役を支える役を演じた女性俳優を対象とする賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょえんじょゆうしょう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "映画監督",
+      "explanation": "演技や映像表現など、映画全体の演出を担う人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいがかんとく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助監督",
+      "explanation": "監督の補佐として撮影の進行や準備などを担う人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょかんとく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "撮影監督",
+      "explanation": "構図や照明の方針など、撮影全体の表現を担う人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さつえいかんとく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ガンエフェクト",
+      "explanation": "映画などで、発砲したように見せる映像や音の効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がんえふぇくと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "劇伴",
+      "explanation": "映画や舞台などで、場面の雰囲気を支える伴奏音楽。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げきばん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "劇中歌",
+      "explanation": "作品の中の場面で流れたり、人物が歌ったりする曲。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げきちゅうか",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "映画音楽",
+      "explanation": "映画に使われる主題歌や背景の音楽などの総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいがおんがく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オリジナルサウンドトラック",
+      "explanation": "作品に使われた曲などをまとめた音源やその作品集。",
+      "aliases": [
+        "サントラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おりじなるさうんどとらっく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "アフレコ",
+      "explanation": "映像の撮影や作画のあとで、台詞などを録音すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あふれこ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "アフレコ台本",
+      "explanation": "映像に声を合わせるときに使う、台詞などの台本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あふれこだいほん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プレスコ",
+      "explanation": "台詞などを先に録音し、それに合わせて映像を作る方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれすこ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "吹き替え",
+      "explanation": "元の声を別の言語や別の演者の声に置き換えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふきかえ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "字幕",
+      "explanation": "画面に表示する台詞、翻訳、音の説明などの文字。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じまく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シネマスコープ",
+      "explanation": "横長の画面を特徴とする、映画の撮影・上映方式の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しねますこーぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ビスタサイズ",
+      "explanation": "日本で映画の比較的横長な画面の比率を指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びすたさいず",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "アスペクト比",
+      "explanation": "映像や画面の幅と高さの関係を表した比率。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あすぺくとひ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "4K",
+      "explanation": "横方向におよそ四千画素を持つ映像規格の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よんけー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "8K",
+      "explanation": "横方向におよそ八千画素を持つ映像規格の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はちけー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "IMAX",
+      "explanation": "専用の大画面や音響設備を使う映画上映方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいまっくす",
+        "sources": [
+          "https://www.imax.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "3D映画",
+      "explanation": "左右の目に異なる像を届け、奥行きを感じさせる映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すりーでぃーえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "4DX",
+      "explanation": "座席の動きや風などを映像と同期させる上映方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉーでぃーえっくす",
+        "sources": [
+          "https://www.unitedcinemas.jp/4dx/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "MX4D",
+      "explanation": "座席の動きや環境効果を作品と連動させる上映方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えむえっくすふぉーでぃー",
+        "sources": [
+          "https://www.tohotheater.jp/service/mx4d/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "単館上映",
+      "explanation": "限られた一館などで作品を公開する上映形態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんかんじょうえい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミニシアター",
+      "explanation": "独自に選んだ作品などを上映する小規模な映画館。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みにしあたー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "シネマコンプレックス",
+      "explanation": "複数のスクリーンを一つの施設に備える映画館。",
+      "aliases": [
+        "シネコン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しねまこんぷれっくす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "興行収入",
+      "explanation": "映画などの上映や公演で、入場券から得た売上。",
+      "aliases": [
+        "興収"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうぎょうしゅうにゅう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "観客動員数",
+      "explanation": "上映や公演を見に来た観客の延べ人数。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんきゃくどういんすう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パルムドール",
+      "explanation": "カンヌ国際映画祭で、長編作品の競争部門の最高賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱるむどーる",
+        "sources": [
+          "https://www.britannica.com/art/Cannes-film-festival"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "アカデミー賞",
+      "explanation": "米国の映画芸術科学アカデミーが授与する映画賞。",
+      "aliases": [
+        "オスカー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あかでみーしょう",
+        "sources": [
+          "https://www.oscars.org/oscars"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金獅子賞",
+      "explanation": "ヴェネツィア国際映画祭の長編競争部門の最高賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんじししょう",
+        "sources": [
+          "https://www.labiennale.org/en/cinema"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金熊賞",
+      "explanation": "ベルリン国際映画祭の長編競争部門の最高賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんくましょう",
+        "sources": [
+          "https://www.berlinale.de/en/home.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レッドカーペット",
+      "explanation": "映画祭などの式典で、来場者を迎える赤いじゅうたん。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れっどかーぺっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ワールドプレミア",
+      "explanation": "作品が世界で初めて公に披露される上映や催し。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わーるどぷれみあ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ジャパンプレミア",
+      "explanation": "作品が日本で初めて披露される上映や催し。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゃぱんぷれみあ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "完成披露試写会",
+      "explanation": "完成した映画などを公開前に関係者や観客に見せる会。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんせいひろうししゃかい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "特報",
+      "explanation": "公開予定の映画などをいち早く知らせる短い告知。",
+      "aliases": [
+        "特報映像"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とくほう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "特報映像",
+        "映画の特報",
+        "特報を公開"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "予告編",
+      "explanation": "公開や放送に先立ち、作品の内容の一部を紹介する映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よこくへん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メイキング",
+      "explanation": "撮影の舞台裏や作品ができるまでを紹介する映像。",
+      "aliases": [
+        "メイキング映像"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいきんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ディレクターズカット",
+      "explanation": "監督の意向を反映して編集をやり直した版。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃれくたーずかっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ノーカット",
+      "explanation": "作品や映像の一部を削らず、全編を上映すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のーかっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "劇場版",
+      "explanation": "劇場公開向けに製作または編集された作品の版。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げきじょうばん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "完全版",
+      "explanation": "既存の版に未公開部分などを加えた版の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんぜんばん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デジタルリマスター",
+      "explanation": "元の素材からデジタル技術で映像や音声を整えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でじたるりますたー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "35mmフィルム",
+      "explanation": "幅が三十五ミリメートルの撮影・上映用フィルム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんじゅうごみりふぃるむ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "映写機",
+      "explanation": "フィルムなどの映像をスクリーンに投影する装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいしゃき",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スクリーン",
+      "explanation": "映画館などで映像を投影するための幕や面。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すくりーん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "最前列",
+      "explanation": "劇場や会場で舞台や画面に最も近い席の列。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいぜんれつ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レイトショー",
+      "explanation": "映画館などで通常の時間より遅く始まる上映。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れいとしょー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ナイトショー",
+      "explanation": "映画や舞台などの夜間の上映や公演を指す呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ないとしょー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ファーストデイ",
+      "explanation": "映画館で毎月一日の割引などに使われる呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁーすとでい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "オールナイト",
+      "explanation": "映画などの上映や催しを深夜から朝まで続けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーるないと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "映画パンフレット",
+      "explanation": "映画館などで販売される、作品を紹介する小冊子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいがぱんふれっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シネマティック",
+      "explanation": "映画のような構図や演出を感じさせる映像表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しねまてぃっく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "カット割り",
+      "explanation": "場面をどう撮影し、どの映像をつなぐかの組み立て。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かっとわり",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "カット割り",
+        "カットわり"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワンシーン",
+      "explanation": "映画などの中で、意味のまとまりを持つ一つの場面。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わんしーん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ワンカット",
+      "explanation": "編集でつながれる前の、途切れない一続きの映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わんかっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "長回し",
+      "explanation": "カメラを止めず、一つの映像を長く撮る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ながまわし",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パン",
+      "explanation": "カメラの位置を動かさず、左右に向きを変える撮影。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "パン撮影",
+        "カメラをパン",
+        "カメラのパン",
+        "右へパン",
+        "左へパン",
+        "横にパン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "チルト",
+      "explanation": "カメラの位置を動かさず、上下に向きを変える撮影。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちると",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "トラックショット",
+      "explanation": "カメラ自体を移動しながら撮るひと続きの映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とらっくしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ドリー",
+      "explanation": "カメラを滑らかに動かして撮るための台車や機構。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どりー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "クレーン撮影",
+      "explanation": "アームに載せたカメラを動かし、高さなどを変える撮影。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くれーんさつえい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドローン撮影",
+      "explanation": "無人航空機にカメラを載せて行う空中からの撮影。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どろーんさつえい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手ブレ",
+      "explanation": "撮影者の手の揺れが写真や映像に表れた状態。",
+      "aliases": [
+        "手ぶれ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てぶれ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ステディカム",
+      "explanation": "カメラの揺れを抑え、歩きながら撮影できる機材の名称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すてでぃかむ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "POV",
+      "explanation": "人物自身の目で見ているように映す撮影や映像。",
+      "aliases": [
+        "主観映像"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーおーぶい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "俯瞰撮影",
+      "explanation": "高い位置から、対象や空間を見下ろして撮ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふかんさつえい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アオリ撮影",
+      "explanation": "下から対象を見上げるような角度で撮ること。",
+      "aliases": [
+        "ローアングル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あおりさつえい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハイアングル",
+      "explanation": "カメラを高い位置に置いて見下ろす撮影角度。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいあんぐる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "バードアイ",
+      "explanation": "鳥が上空から見るように、広い範囲を見下ろす視点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばーどあい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "クローズアップ",
+      "explanation": "顔や物の一部などに寄り、大きく映す撮り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろーずあっぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ルーズショット",
+      "explanation": "被写体の周囲にも余白を残し、広めに収める構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るーずしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ミディアムショット",
+      "explanation": "上半身などを収める、中程度の距離からの映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みでぃあむしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "フルショット",
+      "explanation": "人物の頭から足まで、全身を画面に収める構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふるしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ウエストショット",
+      "explanation": "人物の腰から上を画面に収める撮影の構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うえすとしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "バストショット",
+      "explanation": "人物の胸から上を画面に収める撮影の構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばすとしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "タイトショット",
+      "explanation": "被写体を大きく収め、周囲の余白を抑えた構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいとしょっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "オーバーザショルダー",
+      "explanation": "手前の人物の肩越しに、相手などを映す構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーばーざしょるだー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "切り返し撮影",
+      "explanation": "人物などの反対側の視点へ交互に切り替える撮影。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きりかえしさつえい",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逆アングル",
+      "explanation": "直前の映像と反対側から見たカメラの角度。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくあんぐる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クロスカッティング",
+      "explanation": "別々の場所などで進む出来事を交互に映す編集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろすかってぃんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "平行編集",
+      "explanation": "複数の出来事を交互に並べ、関係を見せる編集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいこうへんしゅう",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ジャンプカット",
+      "explanation": "同じ対象の時間などが急に飛ぶように見える編集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゃんぷかっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "マッチカット",
+      "explanation": "形や動きの似た映像をつないで場面を切り替える編集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まっちかっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ワイプ",
+      "explanation": "画面を拭うように場面を替えたり、小窓を重ねる表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わいぷ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "フェードイン",
+      "explanation": "明るさや音量を徐々に上げて映像や音を出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇーどいん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "フェードアウト",
+      "explanation": "明るさや音量を徐々に下げて映像や音を消すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇーどあうと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ディゾルブ",
+      "explanation": "前の映像が消える過程に次の映像が重なる切り替え。",
+      "aliases": [
+        "クロスディゾルブ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃぞるぶ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "アイリス",
+      "explanation": "丸い枠を開閉するように、画面の見える範囲を変える演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいりす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "アイリスイン",
+        "アイリスアウト",
+        "アイリスワイプ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "フレームイン",
+      "explanation": "人物や物などが画面の外から映る範囲に入ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーむいん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "フレームアウト",
+      "explanation": "画面に映っていた人物や物などが画面外へ出ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーむあうと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "イマジナリーライン",
+      "explanation": "人物間などに想定し、画面での向きをそろえる基準線。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いまじなりーらいん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "180度ルール",
+      "explanation": "基準線の片側から撮影し、位置関係を保つ映像の原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひゃくはちじゅうどるーる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前ボケ",
+      "explanation": "画面の手前にある物などが、ピント外でぼける表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まえぼけ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "後ボケ",
+      "explanation": "被写体の後ろの景色が、ピント外でぼける表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うしろぼけ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パンフォーカス",
+      "explanation": "手前から奥まで広い範囲にピントが合った表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱんふぉーかす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ラックフォーカス",
+      "explanation": "撮影中に、手前と奥など異なる対象へピントを移す演出。",
+      "aliases": [
+        "フォーカス送り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らっくふぉーかす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ライティング",
+      "explanation": "撮影や舞台で、光の向きや強さを調整すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らいてぃんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "暗転",
+      "explanation": "照明や映像を暗くして、場面を区切ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんてん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "明転",
+      "explanation": "暗い画面や舞台に、明かりが戻って場面が見えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいてん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オープニング",
+      "explanation": "作品の始まりに流れる題名や映像、曲などの部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーぷにんぐ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "エンドロール",
+      "explanation": "作品の終わりに、出演者や制作陣などを表示する部分。",
+      "aliases": [
+        "スタッフロール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんどろーる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ポストクレジット",
+      "explanation": "エンドロールの後に追加される場面や映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすとくれじっと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "Cパート",
+      "explanation": "本編の後半やエンディング後などに置かれる短い場面。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーぱーと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "主題歌",
+      "explanation": "映画や番組などの題材や物語を象徴する歌。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅだいか",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボイスオーバー",
+      "explanation": "映像の上に、解説や別言語の声などを重ねること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼいすおーばー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "サスペンススリラー",
+      "explanation": "危機や先の分からない展開で緊張を保つ作品の形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さすぺんすすりらー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "スラッシャー",
+      "explanation": "加害者に追われる恐怖などを描くホラー作品の形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すらっしゃー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ゾンビ映画",
+      "explanation": "蘇った死者や感染による怪物などが登場する映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞんびえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モンスターパニック",
+      "explanation": "怪物の出現と、それに対する人々の混乱を描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もんすたーぱにっく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "カーチェイス",
+      "explanation": "車を使った追跡や逃走を見せる、映画などの場面。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かーちぇいす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ガンアクション",
+      "explanation": "銃を使う場面を見せ場にした、映像作品の演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がんあくしょん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "格闘アクション",
+      "explanation": "格闘の動きを見せ場とする映像作品や演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくとうあくしょん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冒険映画",
+      "explanation": "未知の場所への旅や試練を中心に描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうけんえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クライム映画",
+      "explanation": "犯罪の発生や捜査、その周辺の人物を描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらいむえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ノワール",
+      "explanation": "犯罪や暗い人間関係を描く映画・小説の系統。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のわーる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "映画のノワール",
+        "ノワール映画",
+        "フィルムノワール"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ネオノワール",
+      "explanation": "古典的なフィルムノワールの特徴を受け継ぐ作品の系統。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねおのわーる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハードボイルド映画",
+      "explanation": "感情を抑えた人物描写や犯罪世界を扱う映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はーどぼいるどえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラブロマンス",
+      "explanation": "登場人物の恋愛や心の移り変わりを中心にした作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らぶろまんす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ラブコメディ",
+      "explanation": "恋愛を軸に、笑える行き違いや出来事を描く作品。",
+      "aliases": [
+        "ラブコメ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らぶこめでぃ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ブラックコメディ",
+      "explanation": "深刻な状況や社会の矛盾を、皮肉や笑いにする作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらっくこめでぃ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ヒューマンドラマ",
+      "explanation": "人間関係や生き方の変化を中心に描く物語作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひゅーまんどらま",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "モキュメンタリー",
+      "explanation": "架空の内容を記録映像の形式で見せる作品。",
+      "aliases": [
+        "フェイクドキュメンタリー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もきゅめんたりー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "バイオピック",
+      "explanation": "実在した人物の生涯や特定の時期を描く伝記映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばいおぴっく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "歴史劇",
+      "explanation": "歴史上の時代や出来事、人物を題材にした劇。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れきしげき",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "時代劇",
+      "explanation": "主に近代以前の日本を舞台にした映像作品や劇。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じだいげき",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "西部劇",
+      "explanation": "米国西部の開拓時代などを主な舞台にした作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいぶげき",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マカロニウエスタン",
+      "explanation": "主にイタリアを中心に制作された西部劇の日本での呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まかろにうえすたん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "パニック映画",
+      "explanation": "非常事態に直面した集団の混乱を描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱにっくえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ディザスター映画",
+      "explanation": "自然災害や大規模事故などが物語の中心となる映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃざすたーえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "戦争映画",
+      "explanation": "戦争を背景に、人や社会への影響などを描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんそうえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミリタリー映画",
+      "explanation": "軍隊の活動や兵士の暮らしなどを扱った映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みりたりーえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スポーツ映画",
+      "explanation": "競技や選手を中心に、試合や成長などを描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すぽーつえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青春映画",
+      "explanation": "若い時期の成長や友情、悩みなどを描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいしゅんえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ファミリー映画",
+      "explanation": "幅広い年齢の家族が一緒に楽しめることを意識した映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁみりーえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フルCGアニメ",
+      "explanation": "作品の映像を主にコンピューター作画で作るアニメ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふるしーじーあにめ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "コマ撮り",
+      "explanation": "対象を少しずつ動かし、一コマずつ撮影する技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こまどり",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クレイアニメ",
+      "explanation": "粘土の人形などを少しずつ動かして撮るアニメ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くれいあにめ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ショートフィルム",
+      "explanation": "上映時間が比較的短い映像作品。基準は催しによる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょーとふぃるむ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "オムニバス映画",
+      "explanation": "複数の独立した短い作品を一つにまとめた映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おむにばすえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三部作",
+      "explanation": "題材や物語がつながる三つの作品からなる構成。",
+      "aliases": [
+        "トリロジー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんぶさく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "映画シリーズ",
+      "explanation": "共通の設定や登場人物などでつながる複数の映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいがしりーず",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フランチャイズ",
+      "explanation": "作品の題材やブランドを共有し、関連作品などを展開する事業。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらんちゃいず",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "リメイク",
+      "explanation": "すでにある作品をもとに、新しく作り直すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りめいく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "リブート",
+      "explanation": "シリーズの設定などを再構成して新たに始めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りぶーと",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "前日譚",
+      "explanation": "先に発表された作品よりも前の出来事を描く物語。",
+      "aliases": [
+        "プリクエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんじつたん",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シークエル",
+      "explanation": "先行する作品の後の出来事を描く続編のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーくえる",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "シネマティックユニバース",
+      "explanation": "同じ世界設定を複数の映画やシリーズで共有する展開。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しねまてぃっくゆにばーす",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "カルト映画",
+      "explanation": "一部の観客から熱心で長い支持を集める映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かるとえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "B級映画",
+      "explanation": "低予算の併映作品に由来する、独特な映画の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーきゅうえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Z級映画",
+      "explanation": "極めて低予算な映画などを指す非公式な呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜっときゅうえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インディーズ映画",
+      "explanation": "大手スタジオの外で独立した体制により作られた映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんでぃーずえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自主制作映画",
+      "explanation": "制作者が中心となって資金や人員を集めて作る映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じしゅせいさくえいが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハリウッド",
+      "explanation": "ロサンゼルスにある、米国映画産業を象徴する地区。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はりうっど",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "邦画",
+      "explanation": "日本映画を指す、日本の映画館などでの呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "洋画",
+      "explanation": "映画館などで、主に欧米の映画を指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようが",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キネマ",
+      "explanation": "映画や活動写真を指す、以前からの呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きねま",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "銀幕",
+      "explanation": "映写用の幕。転じて、映画の世界を指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎんまく",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ロードショー",
+      "explanation": "映画を劇場で一般公開することを指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーどしょー",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ストップモーションアニメ",
+      "explanation": "一コマずつ撮った画像をつなげ、動いて見せるアニメ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すとっぷもーしょんあにめ",
+        "sources": [
+          "https://support.apple.com/ja-jp/guide/final-cut-pro/welcome/mac",
+          "https://helpx.adobe.com/jp/premiere/desktop.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    }
+  ]
+}

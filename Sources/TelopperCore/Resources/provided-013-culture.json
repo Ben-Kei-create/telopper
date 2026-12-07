@@ -1,0 +1,4683 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-013-culture",
+  "entries": [
+    {
+      "term": "束帯",
+      "explanation": "宮廷の男性が儀式などで着た格式の高い装束。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そくたい",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "袈裟",
+      "explanation": "仏教の僧侶などが肩に掛ける長方形の布の衣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けさ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帯留め",
+      "explanation": "帯締めに通し、帯の正面を飾る小さな装身具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おびどめ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ターバン",
+      "explanation": "長い布などを頭に巻いて作るかぶり物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たーばん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コルセット",
+      "explanation": "胴を支えたり輪郭を整えたりするための胴衣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こるせっと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クリノリン",
+      "explanation": "スカートの広がりを保つために裾を支える下着。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くりのりん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チュニック",
+      "explanation": "腰や太ももあたりまでを覆う丈の上着。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅにっく",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トガ",
+      "explanation": "古代ローマの市民が体に巻き付けて着た大きな布。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とが",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サリット",
+      "explanation": "中世後期のヨーロッパで使われた兜の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さりっと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マント",
+      "explanation": "肩から掛けて体を覆う、袖のない上着。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サーコート",
+      "explanation": "中世ヨーロッパで、鎧や服の上に着た上衣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さーこーと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タバード",
+      "explanation": "脇が開いた上衣。中世の紋章入りの衣装などを指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たばーど",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クラバット",
+      "explanation": "首に巻く布や飾り。ネクタイの原型の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くらばっと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カメオ",
+      "explanation": "貝や石の色の層を使い、模様を浮き彫りにした装飾。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かめお",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ティアラ",
+      "explanation": "頭の前側などに載せる、冠のような装身具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぃあら",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モノクル",
+      "explanation": "片方の目だけに合わせるレンズ状の眼鏡。",
+      "aliases": [
+        "片眼鏡"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ものくる",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ロザリオ",
+      "explanation": "カトリックで、祈りの回数などを数えるための珠。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろざりお",
+        "sources": [
+          "https://www.vatican.va/special/rosary/index_rosary.htm"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "祈りのロザリオ",
+        "ロザリオの珠",
+        "ロザリオを手に"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "懐中時計",
+      "explanation": "ポケットなどに入れて持ち歩く小型の時計。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいちゅうどけい",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ステッキ",
+      "explanation": "歩行の補助や服装の一部として持ち歩く杖。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すてっき",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カフス",
+      "explanation": "シャツなどの袖口、またはそこに付ける留め具の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かふす",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サスペンダー",
+      "explanation": "肩から掛けた帯でズボンなどを支える服飾具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さすぺんだー",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パニエ",
+      "explanation": "スカートの裾をふくらませるための下着。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱにえ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "平城",
+      "explanation": "平地に築かれた城を指す、城郭の立地による呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひらじろ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "平地の平城",
+        "平城の構造",
+        "山城と平城"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "山城",
+      "explanation": "山の尾根や斜面などを利用して築いた城。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やまじろ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水城",
+      "explanation": "川や湖、海などに隣接する城を指す城郭の呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みずじろ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天守",
+      "explanation": "城の中で、高く目立つ位置にある象徴的な建物。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんしゅ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "出丸",
+      "explanation": "城の主要部から突き出すように設けた外側の区画。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でまる",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狭間",
+      "explanation": "城などの壁に設けた小さな開口部を指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さま",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "城の狭間",
+        "狭間の開口部",
+        "城壁の狭間"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "石落とし",
+      "explanation": "城の櫓などに設けた、石落としと呼ばれる防御設備。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いしおとし",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "空堀",
+      "explanation": "城などの周囲に設けた、水をたたえていない堀。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "からぼり",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水堀",
+      "explanation": "水を入れたり自然の水辺を利用したりした城の堀。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みずぼり",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "城塞",
+      "explanation": "防御を重視して造られた城や、その構造物の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうさい",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "塹壕",
+      "explanation": "近代の戦争などの史料に登場する、地面を掘った溝。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ざんごう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "トーチカ",
+      "explanation": "近代の戦史に登場する、堅い構造の小さな防御施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とーちか",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "焦土作戦",
+      "explanation": "地域の破壊を伴い、深刻な被害を残す戦史上の作戦名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうどさくせん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "兵糧攻め",
+      "explanation": "城をめぐる戦史で、籠城側の食料不足に関係する語。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうろうぜめ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "水攻め",
+      "explanation": "水による浸水に関わる、歴史上の城攻めの呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みずぜめ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "陽動",
+      "explanation": "本来の目的から注意をそらす動き。物語にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようどう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "囮",
+      "explanation": "注意を引きつける役や物。物語などでも使われる。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おとり",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "奇襲",
+      "explanation": "予期していない相手への攻撃を指す戦史上の言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きしゅう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "挟撃",
+      "explanation": "挟むように攻められる形を示す戦史上の言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうげき",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "包囲陣",
+      "explanation": "対象を取り囲んだ配置を指す戦史・創作の言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほういじん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "鶴翼の陣",
+      "explanation": "左右に伸びる形を鶴の翼にたとえた伝統的な陣形名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくよくのじん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "魚鱗の陣",
+      "explanation": "魚のうろこを名に持つ、軍記物などの伝統的な陣形名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょりんのじん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "車懸りの陣",
+      "explanation": "車輪の回転を思わせる名を持つ、軍記物語などの陣形。",
+      "aliases": [
+        "車懸かりの陣"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くるまがかりのじん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "電撃戦",
+      "explanation": "急速に進む作戦を指す、近代の戦史上の用語。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんげきせん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ゲリラ戦",
+      "explanation": "非正規の勢力が関わる戦いを指す戦史上の用語。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げりらせん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ステルス",
+      "explanation": "存在が見つかりにくい性質。航空機やゲームにも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すてるす",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "制空権",
+      "explanation": "戦史で、ある範囲の空域における軍事上の優勢。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいくうけん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "制海権",
+      "explanation": "戦史で、ある海域の利用を有利にできる軍事上の優勢。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいかいけん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "兵站",
+      "explanation": "軍などの組織で、物資の供給や輸送を担う仕組み。",
+      "aliases": [
+        "軍事ロジスティクス"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいたん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "後方支援",
+      "explanation": "活動の前面を離れた場所から、継続を支える仕事。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうほうしえん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "偵察衛星",
+      "explanation": "地表などの観測情報を集める目的の人工衛星。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていさつえいせい",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "EMP",
+      "explanation": "短い時間に生じるパルス状の電磁的な現象。",
+      "aliases": [
+        "電磁パルス"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いーえむぴー",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "リボルバー",
+      "explanation": "回転式拳銃を指す、歴史や創作で使われる呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りぼるばー",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "オートマチック",
+      "explanation": "装置の一部の動きを自動で行うものを指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーとまちっく",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "サブマシンガン",
+      "explanation": "二十世紀以降の戦史などに登場する小火器の分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さぶましんがん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "アサルトライフル",
+      "explanation": "近現代の戦史や報道などで使われる小銃の分類名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あさるとらいふる",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "スナイパーライフル",
+      "explanation": "狙撃銃を指す、報道や創作で見られる種類名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すないぱーらいふる",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ショットガン",
+      "explanation": "散弾銃を指す、狩猟史や創作にも登場する呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょっとがん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "グレネードランチャー",
+      "explanation": "近現代の戦史に登場する軍用装備の種類名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐれねーどらんちゃー",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "機関銃",
+      "explanation": "近現代の戦史に登場する、連射式の装備の分類名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きかんじゅう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "無反動砲",
+      "explanation": "二十世紀の戦史などに登場する砲の分類の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むはんどうほう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "マガジン",
+      "explanation": "雑誌の意味のほか、銃の部品の名称にも使う語。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まがじん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "銃器のマガジン",
+        "銃のマガジン",
+        "銃の部品のマガジン"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "薬莢",
+      "explanation": "火器関連の資料などで、弾薬の外側の筒を指す呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やっきょう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "無煙火薬",
+      "explanation": "十九世紀以降の火薬史に登場する火薬の分類名。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むえんかやく",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "弾頭",
+      "explanation": "兵器関連の資料で弾体の先端側の部分を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんとう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ホローポイント",
+      "explanation": "弾薬の分類名の一つ。報道や創作で使われる。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほろーぽいんと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "フルメタルジャケット",
+      "explanation": "弾薬の分類名の一つ。映画の題名にも使われた。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふるめたるじゃけっと",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "口径",
+      "explanation": "筒形の開口部の直径。光学や工業などでも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうけい",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ライフリング",
+      "explanation": "銃砲の部品に関する用語。歴史資料などにも登場する。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らいふりんぐ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "弾道",
+      "explanation": "飛んだ物体や球がたどる軌跡を指す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんどう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ボルトアクション",
+      "explanation": "銃器の形式名の一つ。技術史や創作で使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼるとあくしょん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "レバーアクション",
+      "explanation": "銃器の形式名の一つ。西部劇などの用語にも登場。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ればーあくしょん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ポンプアクション",
+      "explanation": "銃器などの形式名の一つ。装備の資料や創作で使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽんぷあくしょん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "超大質量ブラックホール",
+      "explanation": "多くの銀河の中心にあると考えられる巨大なブラックホール。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうだいしつりょうぶらっくほーる",
+        "sources": [
+          "https://science.nasa.gov/universe/black-holes/",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "降着ディスク",
+      "explanation": "天体の周りを回りながら落ちる物質が作る円盤。",
+      "aliases": [
+        "降着円盤"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうちゃくでぃすく",
+        "sources": [
+          "https://science.nasa.gov/universe/black-holes/",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヘルツシュプルング・ラッセル図",
+      "explanation": "恒星を明るさと表面温度などで並べた図。",
+      "aliases": [
+        "HR図"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へるつしゅぷるんぐらっせるず",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主系列星",
+      "explanation": "中心部で主に水素の核融合を起こす段階の恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅけいれつせい",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "赤色超巨星",
+      "explanation": "進化して非常に大きくなり、表面が赤い恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せきしょくちょうきょせい",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マグネター",
+      "explanation": "例外的に強い磁場を持つ中性子星の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まぐねたー",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フェルミのパラドックス",
+      "explanation": "地球外文明がありそうでも証拠が見つからない疑問。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇるみのぱらどっくす",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイソン球",
+      "explanation": "恒星を囲い、その光を利用する仮想の巨大構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいそんきゅう",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/dyson_sphere"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オニール・シリンダー",
+      "explanation": "回転で重力に似た加速度を得る円筒形の宇宙居住案。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おにーるしりんだー",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スタンフォード・トーラス",
+      "explanation": "回転する輪を使ったリング状の宇宙居住施設の案。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたんふぉーどとーらす",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラグランジュ点",
+      "explanation": "二つの天体との位置関係が保たれやすい特別な点。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らぐらんじゅてん",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スイングバイ",
+      "explanation": "天体の重力を使って探査機の向きや速度を変える方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すいんぐばい",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "軌道エレベーター",
+      "explanation": "地表と宇宙の軌道をつなぐ、仮想の輸送設備。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きどうえれべーたー",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テラフォーミング",
+      "explanation": "地球以外の天体の環境を、居住可能な形へ変える構想。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てらふぉーみんぐ",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "亜光速",
+      "explanation": "光より遅いが、その速度に近いとされる速さ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あこうそく",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "超光速",
+      "explanation": "真空中の光よりも速いことを指す言葉。",
+      "aliases": [
+        "FTL"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうこうそく",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワープドライブ",
+      "explanation": "空間などを変形させ遠くへ進む、SFの推進構想。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わーぷどらいぶ",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハイパースペース",
+      "explanation": "SFなどで、通常の空間を越えて移動する架空の空間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいぱーすぺーす",
+        "sources": [
+          "https://www.nao.ac.jp/faq/",
+          "https://openstax.org/details/books/astronomy-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オリハルコン",
+      "explanation": "古代の文献や創作に、貴重な金属として登場する名称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おりはるこん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヒヒイロカネ",
+      "explanation": "日本の伝説や創作などで語られる架空の金属。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひひいろかね",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミスリル",
+      "explanation": "物語などに登場する、軽く丈夫とされる架空の金属。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みすりる",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アダマンタイト",
+      "explanation": "ファンタジー作品などで、硬いとされる架空の素材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あだまんたいと",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "白金",
+      "explanation": "プラチナ。白銀色で化学的に安定した金属元素。",
+      "aliases": [
+        "プラチナ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっきん",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黄銅",
+      "explanation": "銅と亜鉛を主成分とする、黄色みのある合金。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おうどう",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青銅",
+      "explanation": "主に銅とすずを含む、鋳造や工芸に用いる合金。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいどう",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "赤銅",
+      "explanation": "銅に少量の金などを加えた、日本の工芸に使う合金。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃくどう",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "四分一",
+      "explanation": "銀と銅を主成分とする、日本の金工に使う合金。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぶいち",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "玉鋼",
+      "explanation": "たたら製鉄で得られる、日本刀の材料などになる鋼。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たまはがね",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鋳鉄",
+      "explanation": "炭素を比較的多く含む、鋳造に向く鉄の合金。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうてつ",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鍛造",
+      "explanation": "金属に力を加えて形を作る加工方法の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんぞう",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "焼入れ",
+      "explanation": "材料の性質を変える熱処理。鋼の硬さを高める用途がある。",
+      "aliases": [
+        "焼き入れ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やきいれ",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "焼戻し",
+      "explanation": "焼入れ後の鋼を再加熱し、性質を調整する熱処理。",
+      "aliases": [
+        "焼き戻し"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やきもどし",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金箔",
+      "explanation": "金を極めて薄く伸ばした工芸や装飾用の材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんぱく",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "七宝焼き",
+      "explanation": "金属の表面にガラス質の釉薬を焼き付ける工芸。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しっぽうやき",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャッツアイ",
+      "explanation": "石の表面に猫の瞳のような光の帯が見える宝石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっつあい",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スターサファイア",
+      "explanation": "光が当たると星形の筋が見えるサファイア。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたーさふぁいあ",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アレキサンドライト",
+      "explanation": "照明によって見える色が変わるクリソベリルの変種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あれきさんどらいと",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アメジスト",
+      "explanation": "紫色をした水晶。紫水晶とも呼ばれる。",
+      "aliases": [
+        "紫水晶"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あめじすと",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アクアマリン",
+      "explanation": "青緑色などを示す、緑柱石の宝石としての呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくあまりん",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トパーズ",
+      "explanation": "黄色、青、無色などさまざまな色を示す鉱物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とぱーず",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガーネット",
+      "explanation": "赤色など多様な色を示す鉱物のグループ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がーねっと",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ペリドット",
+      "explanation": "黄緑色などを示す、宝石質のかんらん石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぺりどっと",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トルマリン",
+      "explanation": "鮮やかな色合いを示す、電気石とも呼ばれる鉱物の一群。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とるまりん",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タンザナイト",
+      "explanation": "青紫色などを示す宝石質のゾイサイト。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんざないと",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラピスラズリ",
+      "explanation": "青いラズライトなどからなる、紺青色の装飾石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らぴすらずり",
+        "sources": [
+          "https://www.gia.edu/gem-encyclopedia",
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "枢機卿",
+      "explanation": "カトリック教会で教皇を補佐する高位の聖職者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すうききょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大司教",
+      "explanation": "キリスト教の一部で、主要な教区などを担う司教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいしきょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "司教",
+      "explanation": "キリスト教の一部で、教区などを担う聖職者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しきょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "司祭",
+      "explanation": "キリスト教の一部で、礼拝や儀式などを担う聖職者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しさい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助祭",
+      "explanation": "キリスト教の一部で、礼拝や奉仕を担う聖職の位。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょさい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "修道士",
+      "explanation": "宗教の誓いを立て、修道生活を送る男性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうどうし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "修道女",
+      "explanation": "宗教の誓いを立て、修道生活を送る女性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうどうじょ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "修道院",
+      "explanation": "修道生活を送る人々が暮らし、祈りなどを行う施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうどういん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異端審問",
+      "explanation": "教会が異端とされた教えなどを調査した歴史上の制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いたんしんもん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "破門",
+      "explanation": "教団や門下などが、所属する者との関係を解くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はもん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "洗礼",
+      "explanation": "キリスト教で、水を使って信仰の始まりなどを示す儀式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんれい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聖体拝領",
+      "explanation": "キリスト教の一部で、典礼の中で聖体を受けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいたいはいりょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "告解",
+      "explanation": "カトリックで、罪を告白しゆるしを受ける儀式の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こっかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "贖宥状",
+      "explanation": "カトリック史で、贖宥を示す文書。免罪符とも呼ぶ。",
+      "aliases": [
+        "免罪符"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくゆうじょう",
+        "sources": [
+          "https://www.vatican.va/archive/ENG0015/__P4G.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "巡礼",
+      "explanation": "信仰などの目的で、聖地や寺社を訪ねて回ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅんれい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聖遺物",
+      "explanation": "宗教で、聖人の遺品などとして崇敬される物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいいぶつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聖骸布",
+      "explanation": "イエスの遺体を包んだと伝えられる布。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいがいふ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "開眼供養",
+      "explanation": "仏像や墓などの完成時に行われる仏教の儀式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいげんくよう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "護摩",
+      "explanation": "仏教の一部で、火に供物をささげて祈る儀式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "祝詞",
+      "explanation": "神道の祭りで神前に奏上し、祈りなどを伝える言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のりと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "祓い",
+      "explanation": "神道の祭りなどで、けがれを清めるとされる行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はらい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "除霊",
+      "explanation": "霊を取り除くとされる、信仰や創作上の行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょれい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "降霊",
+      "explanation": "死者の霊などを呼ぶとされる信仰や創作上の行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうれい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悪魔祓い",
+      "explanation": "悪魔などを退けるとされる宗教や創作上の儀式。",
+      "aliases": [
+        "エクソシズム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくまばらい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エクソシスト",
+      "explanation": "悪魔祓いを担う人を指す宗教や創作の用語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えくそしすと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "方術",
+      "explanation": "中国の古い文献などで、まじないや養生などを含む技。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうじゅつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.vatican.va/archive/ENG0015/_INDEX.HTM"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アノマロカリス",
+      "explanation": "カンブリア紀の海にいた、前方に付属肢を持つ動物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あのまろかりす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダンクルオステウス",
+      "explanation": "デボン紀の海にいた、頭部に硬い板を持つ魚類。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんくるおすてうす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プレシオサウルス",
+      "explanation": "ジュラ紀の海などで暮らした、首の長い爬虫類の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれしおさうるす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モササウルス",
+      "explanation": "白亜紀後期の海にいた、大型の海生爬虫類。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もささうるす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ティラノサウルス",
+      "explanation": "白亜紀後期の北米にいた大型の肉食恐竜。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぃらのさうるす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トリケラトプス",
+      "explanation": "白亜紀後期に生きた、三本の角で知られる恐竜。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりけらとぷす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プテラノドン",
+      "explanation": "白亜紀にいた、歯のない長いくちばしの翼竜。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷてらのどん",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マンモス",
+      "explanation": "氷期などに生きた、ゾウに近い絶滅した動物の仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんもす",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サーベルタイガー",
+      "explanation": "大きく長い犬歯を持つ、絶滅したネコ科動物などの呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さーべるたいがー",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイアウルフ",
+      "explanation": "氷期のアメリカ大陸などにいた絶滅したイヌ科動物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいあうるふ",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メガロドン",
+      "explanation": "新生代の海に生息していた、絶滅した大型のサメ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めがろどん",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "リュウグウノツカイ",
+      "explanation": "細長い帯状の体や、赤い背びれを持つ深海魚。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうぐうのつかい",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイオウイカ",
+      "explanation": "深い海に生息し、非常に長い触腕を持つ巨大なイカ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいおういか",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メンダコ",
+      "explanation": "深海に暮らし、耳のような小さなひれを持つタコ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんだこ",
+        "sources": [
+          "https://www.nhm.ac.uk/discover/dino-directory.html",
+          "https://www.jamstec.go.jp/j/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "デメニギス",
+      "explanation": "透明な頭部の中に管状の目を持つ深海魚。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でめにぎす",
+        "sources": [
+          "https://www.fishbase.se/summary/Macropinna-microstoma.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シーラカンス",
+      "explanation": "化石でも知られ、現在も海に生息する魚の仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しーらかんす",
+        "sources": [
+          "https://www.fishbase.se/summary/Latimeria-chalumnae.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "熱水噴出孔",
+      "explanation": "海底などで、地中で温められた水が吹き出る場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねっすいふんしゅつこう",
+        "sources": [
+          "https://www.pmel.noaa.gov/eoi/nemo/explorer/concepts/hydrothermal.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チューブワーム",
+      "explanation": "筒状のすみかを作って暮らす海の無脊椎動物の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅーぶわーむ",
+        "sources": [
+          "https://www.pmel.noaa.gov/eoi/nemo/explorer/concepts/hydrothermal.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チュパカブラ",
+      "explanation": "家畜を襲うという話で知られる、未確認生物の呼称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅぱかぶら",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イエティ",
+      "explanation": "ヒマラヤなどにいると伝えられる雪男の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いえてぃ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ネッシー",
+      "explanation": "英国のネス湖にいると語られてきた未確認の生き物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねっしー",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モケーレ・ムベンベ",
+      "explanation": "コンゴ盆地にすむと語られる未確認生物の名前。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もけーれむべんべ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ジャージー・デビル",
+      "explanation": "米国ニュージャージー州に伝わる怪物の名前。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃーじーでびる",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "蔵書票",
+      "explanation": "本の持ち主を示すため、表紙の内側などに貼る小さな票。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうしょひょう",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天金",
+      "explanation": "本の上側のページ断面に金箔などで装飾する製本技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんきん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "背表紙",
+      "explanation": "本を閉じたとき、ページを綴じる側を覆う部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せびょうし",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "花布",
+      "explanation": "本の背の上下に付ける、補強や飾りのための布。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はなぎれ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "本の花布",
+        "製本の花布",
+        "花布を付け"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見返し",
+      "explanation": "表紙の内側と本文の間にある、装飾や補強をする紙。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みかえし",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "本の見返し",
+        "見返し紙",
+        "表紙の見返し"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "糸綴じ",
+      "explanation": "糸を使って本のページのまとまりを固定する製本方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いととじ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無線綴じ",
+      "explanation": "糸や針金の代わりに接着剤で紙を綴じる製本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むせんとじ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "和装本",
+      "explanation": "袋綴じなど、日本に伝わる方式で作られた本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わそうぼん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "稀覯本",
+      "explanation": "世に残る数が少なく、手に入りにくい貴重な本。",
+      "aliases": [
+        "希覯本"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きこうぼん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "初版本",
+      "explanation": "同じ書籍が最初に刊行された版に属する本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょはんぼん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "絶版本",
+      "explanation": "発行元が新たな刊行や供給をやめた本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜっぱんぼん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "禁書",
+      "explanation": "権力などにより出版や所持が禁じられた書物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんしょ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "検閲",
+      "explanation": "公表する内容を当局などが調べ、制限すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けんえつ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "写本",
+      "explanation": "印刷する代わりに手で書き写して作られた本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃほん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "羊皮紙",
+      "explanation": "動物の皮を加工した、古い書物などに用いる素材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようひし",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パピルス",
+      "explanation": "植物の茎から作った、古代の筆記用素材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱぴるす",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "図書分類",
+      "explanation": "本を主題などの体系に沿って分類すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "としょぶんるい",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "NDC",
+      "explanation": "日本の図書館で多く使われる、日本十進分類法の略。",
+      "aliases": [
+        "日本十進分類法"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えぬでぃーしー",
+        "sources": [
+          "https://www.jla.or.jp/committees/bunrui/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ISBN",
+      "explanation": "本の版などを識別する、国際標準の番号。",
+      "aliases": [
+        "国際標準図書番号"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいえすびーえぬ",
+        "sources": [
+          "https://isbn.jpo.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "司書",
+      "explanation": "図書館で資料の整理や利用案内などを担う専門職。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ししょ",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "書架",
+      "explanation": "図書館などで、本や資料を並べるための棚。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょか",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閉架",
+      "explanation": "利用者が直接入らず、係員が資料を出す書架の方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいか",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "開架",
+      "explanation": "利用者が棚から資料を直接手に取れる書架の方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいか",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "書斎",
+      "explanation": "読書や調べ物、執筆などに用いる部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょさい",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "抄本",
+      "explanation": "原本の一部を抜き出して書き写した文書。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうほん",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "全集",
+      "explanation": "一人の作家などの作品をなるべくまとめた書籍の集成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんしゅう",
+        "sources": [
+          "https://ndlsearch.ndl.go.jp/",
+          "https://www.jla.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "沈金",
+      "explanation": "漆の表面に線を彫り、金箔や金粉を入れる装飾技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちんきん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "象嵌",
+      "explanation": "木や金属などの表面に、別の材料をはめ込む装飾技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうがん",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金継ぎ",
+      "explanation": "割れた器を漆などで継ぎ、継ぎ目を金などで飾る技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんつぎ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "切子",
+      "explanation": "ガラスなどの表面を削って模様を刻む工芸の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きりこ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ガラス細工",
+      "explanation": "ガラスを加工し、装飾品や器などを作る工芸。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がらすざいく",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "唐草模様",
+      "explanation": "つるが伸びて巻く姿を連続させた装飾模様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "からくさもよう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "市松模様",
+      "explanation": "異なる色などの正方形を交互に並べた模様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いちまつもよう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "麻の葉",
+      "explanation": "麻の葉を思わせる六角形をもとにした伝統文様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あさのは",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "麻の葉模様",
+        "麻の葉文様",
+        "伝統文様の麻の葉"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "千鳥格子",
+      "explanation": "小鳥の飛ぶ姿に似た形を組み合わせる格子模様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちどりごうし",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青海波",
+      "explanation": "半円をいくつも重ね、穏やかな波を表す文様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいがいは",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "亀甲模様",
+      "explanation": "亀の甲羅を思わせる六角形を組み合わせた文様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きっこうもよう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "七宝文様",
+      "explanation": "円を規則的に重ね、花のような形を作る和の文様。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しっぽうもんよう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "唐破風",
+      "explanation": "中央が盛り上がり、両端へ曲線で下がる屋根の形。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "からはふ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "組物",
+      "explanation": "柱などの上に木材を組み、屋根の重さを受ける部材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くみもの",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "肘木",
+      "explanation": "柱の上で屋根などを受ける、腕のような横木。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひじき",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "斗拱",
+      "explanation": "木の升形の部材と横木を組み合わせた建築の支え。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ときょう",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "格子",
+      "explanation": "細い材を並べたり直角に組んだりした建具など。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうし",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "襖",
+      "explanation": "木の枠に紙や布などを張った、部屋を仕切る建具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふすま",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "屏風",
+      "explanation": "折り畳んで置ける、仕切りや装飾のための調度品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びょうぶ",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "掛け軸",
+      "explanation": "書や絵を布などで仕立て、壁に掛けて飾るもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かけじく",
+        "sources": [
+          "https://online.bunka.go.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
