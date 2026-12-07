@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-011-fiction",
+  "entries": [
+    {
+      "term": "クトゥルフ",
+      "explanation": "ラヴクラフトの創作で、海底のルルイエに眠る存在。",
+      "aliases": [
+        "ク・リトル・リトル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くとぅるふ",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/cc.aspx",
+          "https://libguides.brown.edu/weirdfiction/lovecraft"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハスター",
+      "explanation": "米国の怪奇小説に現れる名。後の創作では邪神として描かれる。",
+      "aliases": [
+        "ハストゥール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はすたー",
+        "sources": [
+          "https://www.gutenberg.org/cache/epub/8492/pg8492-images.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニャルラトホテプ",
+      "explanation": "ラヴクラフトの作品で、人の姿を取ることもある異形の存在。",
+      "aliases": [
+        "ナイアーラトテップ",
+        "ニャルラトテップ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にゃるらとほてぷ",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/n.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヨグ＝ソトース",
+      "explanation": "ラヴクラフトの作品で、時間や空間の門とされる存在。",
+      "aliases": [
+        "ヨグ・ソトース",
+        "ヨグソトース"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よぐそとーす",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シュブ＝ニグラス",
+      "explanation": "ラヴクラフトの作品に名が出る、黒山羊にたとえられる存在。",
+      "aliases": [
+        "シュブ・ニグラス",
+        "シュブニグラス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅぶにぐらす",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アザトース",
+      "explanation": "ラヴクラフトの作品に現れる、宇宙の混沌と結びつく存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あざとーす",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/az.aspx",
+          "https://www.hplovecraft.com/writings/texts/fiction/dq.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダゴン",
+      "explanation": "ラヴクラフトの短編題。古代に伝わる神の名にちなむ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だごん",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/d.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "インスマウス",
+      "explanation": "ラヴクラフトの怪奇小説に登場する、架空の港町。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんすまうす",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/soi.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アーカム",
+      "explanation": "ラヴクラフトの怪奇小説に登場する、米国の架空の町。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーかむ",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/dh.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ラヴクラフトのアーカム",
+        "アーカムのミスカトニック",
+        "アーカムとインスマウス",
+        "クトゥルフのアーカム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ネクロノミコン",
+      "explanation": "ラヴクラフトなどの怪奇小説に登場する、架空の古書。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねくろのみこん",
+        "sources": [
+          "https://www.hplovecraft.com/writings/texts/fiction/hn.aspx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,479 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-011-japan",
+  "entries": [
+    {
+      "term": "アマテラス",
+      "explanation": "太陽をつかさどり、高天原を治めるとされる神。",
+      "aliases": [
+        "天照大神",
+        "天照大御神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あまてらす",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ツクヨミ",
+      "explanation": "イザナギから生まれ、月や夜に結びつく神。",
+      "aliases": [
+        "月読命",
+        "月夜見尊"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つくよみ",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スサノオ",
+      "explanation": "ヤマタノオロチを退治したと伝わる日本神話の神。",
+      "aliases": [
+        "須佐之男命",
+        "素戔嗚尊",
+        "スサノヲ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すさのお",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イザナギ",
+      "explanation": "イザナミとともに国土や神々を生んだとされる神。",
+      "aliases": [
+        "伊邪那岐命",
+        "伊弉諾尊"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いざなぎ",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イザナミ",
+      "explanation": "イザナギと国を生み、死後に黄泉へ行った女神。",
+      "aliases": [
+        "伊邪那美命",
+        "伊弉冉尊"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いざなみ",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヤマトタケル",
+      "explanation": "各地を巡る遠征の物語で知られる古代日本の英雄。",
+      "aliases": [
+        "日本武尊",
+        "倭建命",
+        "ヤマトタケルノミコト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やまとたける",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オオクニヌシ",
+      "explanation": "出雲で国づくりを進め、後に国譲りをしたとされる神。",
+      "aliases": [
+        "大国主命",
+        "大国主神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおくにぬし",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サルタヒコ",
+      "explanation": "高天原から地上へ降りるニニギを道案内した神。",
+      "aliases": [
+        "猿田彦命",
+        "猿田毘古神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さるたひこ",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アメノウズメ",
+      "explanation": "天岩戸の前で舞い、アマテラスを誘い出した女神。",
+      "aliases": [
+        "天鈿女命",
+        "天宇受売命"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あめのうずめ",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コノハナサクヤヒメ",
+      "explanation": "ニニギと結婚し、火の中で子を産んだと伝わる女神。",
+      "aliases": [
+        "木花咲耶姫",
+        "木花之佐久夜毘売"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "このはなさくやひめ",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "八岐大蛇",
+      "explanation": "出雲の神話で、八つの頭と尾を持つとされる大蛇。",
+      "aliases": [
+        "ヤマタノオロチ",
+        "八俣の大蛇",
+        "八俣遠呂智"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やまたのおろち",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "九尾の狐",
+      "explanation": "東アジアの伝承に登場する、九本の尾を持つ狐。",
+      "aliases": [
+        "九尾狐"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうびのきつね",
+        "sources": [
+          "https://jll.mukogawa-u.ac.jp/navi/9743/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "酒呑童子",
+      "explanation": "丹波の大江山などに住み、源頼光らに退治された鬼。",
+      "aliases": [
+        "酒吞童子"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅてんどうじ",
+        "sources": [
+          "https://www.ndl.go.jp/kaleido/entry/36/2.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "安倍晴明",
+      "explanation": "平安時代に暦や占いを扱った陰陽師。伝説も多い。",
+      "aliases": [
+        "安倍の晴明"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あべのせいめい",
+        "sources": [
+          "https://www.rekihaku.ac.jp/event/2023_exhibitions_kikaku_on.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平将門",
+      "explanation": "平安時代に関東で勢力を伸ばし、朝廷に対抗した武将。",
+      "aliases": [
+        "平の将門"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいらのまさかど",
+        "sources": [
+          "https://www.nijl.ac.jp/etenji/bungakushi/contents/detail/detail02-02_013.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天叢雲剣",
+      "explanation": "大蛇の尾から現れたとされる剣。三種の神器の一つ。",
+      "aliases": [
+        "天叢雲の剣",
+        "草薙剣",
+        "草薙の剣"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あめのむらくものつるぎ",
+        "sources": [
+          "https://www.historist.jp/word_j_sa/entry/033122/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "八咫鏡",
+      "explanation": "天岩戸の神話に登場する鏡。三種の神器の一つ。",
+      "aliases": [
+        "八咫の鏡"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やたのかがみ",
+        "sources": [
+          "https://www.historist.jp/word_j_sa/entry/033122/",
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "八尺瓊勾玉",
+      "explanation": "三種の神器の一つとされる、日本神話ゆかりの勾玉。",
+      "aliases": [
+        "八尺瓊の勾玉",
+        "八尺瓊曲玉",
+        "八坂瓊曲玉"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やさかにのまがたま",
+        "sources": [
+          "https://www.historist.jp/word_j_sa/entry/033122/",
+          "https://kotobank.jp/word/%E4%B8%89%E7%A8%AE%E3%81%AE%E7%A5%9E%E5%99%A8-70816"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高天原",
+      "explanation": "日本神話で、アマテラスら天上の神々が住むとされる場所。",
+      "aliases": [
+        "高天の原"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たかまがはら",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/about-kojiki/outline/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黄泉比良坂",
+      "explanation": "日本神話で、生者の世界と黄泉を隔てるとされる坂。",
+      "aliases": [
+        "黄泉平坂",
+        "黄泉の比良坂"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よもつひらさか",
+        "sources": [
+          "https://kojiki.kokugakuin.ac.jp/shinmei/chigaeshinookami/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "竜宮城",
+      "explanation": "浦島太郎の物語で、乙姫が住むとされる海の宮殿。",
+      "aliases": [
+        "龍宮城"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうぐうじょう",
+        "sources": [
+          "https://www.ndl.go.jp/d_exhibitions/emaki/22"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

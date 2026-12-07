@@ -1,0 +1,1481 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-011-europe",
+  "entries": [
+    {
+      "term": "クー・フーリン",
+      "explanation": "古代アイルランドの物語に登場するアルスターの英雄。",
+      "aliases": [
+        "クーフーリン",
+        "クー・フリン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くーふーりん",
+        "sources": [
+          "https://www.britannica.com/topic/Cu-Chulainn"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ディアムド",
+      "explanation": "アイルランドの物語で、グラーニャと逃避行をする戦士。",
+      "aliases": [
+        "ディルムッド",
+        "ディアムイド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でぃあむど",
+        "sources": [
+          "https://iso.ucc.ie/Toruigheacht-grainne/Toruigheacht-grainne-text.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オシン",
+      "explanation": "アイルランドの詩人で、常若の国へ渡ったと語られる英雄。",
+      "aliases": [
+        "オイシン",
+        "オイシーン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おしん",
+        "sources": [
+          "https://www.duchas.ie/en/cbe/9000025/7021575/9093816?transcribe=true"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モリガン",
+      "explanation": "アイルランド神話で、戦いや勝敗の予兆に関わる女神。",
+      "aliases": [
+        "モリグー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もりがん",
+        "sources": [
+          "https://celt.ucc.ie/published/T300011.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダグザ",
+      "explanation": "アイルランド神話で、豊穣と魔力に結びつく父神。",
+      "aliases": [
+        "ダグダ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だぐざ",
+        "sources": [
+          "https://celt.ucc.ie/published/T300011.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ルー",
+      "explanation": "多くの技芸に通じ、神々を率いて戦ったケルト神話の神。",
+      "aliases": [
+        "ルー神",
+        "ルグ神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るー",
+        "sources": [
+          "https://celt.ucc.ie/published/T300011.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ルー神",
+        "ルグ神",
+        "ケルト神話のルー",
+        "ルーとバロール",
+        "ルーの槍"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ヌアザ",
+      "explanation": "アイルランド神話で、失った腕を銀の腕で補った王。",
+      "aliases": [
+        "ヌァザ",
+        "ヌアダ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬあざ",
+        "sources": [
+          "https://celt.ucc.ie/published/T300011.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブリギッド",
+      "explanation": "アイルランドの神話に登場する、詩や鍛冶などの女神。",
+      "aliases": [
+        "ブリギット",
+        "ブリギド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶりぎっど",
+        "sources": [
+          "https://www.britannica.com/topic/Brigit"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedPrefixes": [
+        "聖"
+      ]
+    },
+    {
+      "term": "タリエシン",
+      "explanation": "ウェールズの伝承で、魔法にまつわる逸話を持つ詩人。",
+      "aliases": [
+        "タリアセン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たりえしん",
+        "sources": [
+          "https://www.britannica.com/topic/Taliesin-Welsh-poet"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クラウ・ソラス",
+      "explanation": "アイルランドの民話に登場する、光を放つとされる剣。",
+      "aliases": [
+        "クラウソラス",
+        "クラヴ・ソラス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くらうそらす",
+        "sources": [
+          "https://www.duchas.ie/en/cbe/9000954/7251874/9083371"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フラガラッハ",
+      "explanation": "アイルランドの伝承に登場する、ルーが持つという剣。",
+      "aliases": [
+        "フラガラック",
+        "フラガラッハの剣"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらがらっは",
+        "sources": [
+          "https://www.gutenberg.org/cache/epub/34081/pg34081-images.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブリューナク",
+      "explanation": "日本の創作で、ケルト神話のルーの槍に用いられる名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶりゅーなく",
+        "sources": [
+          "https://jiten.info/dic/brionac.html",
+          "https://celt.ucc.ie/published/T300011.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ゲイ・ボルグ",
+      "explanation": "クー・フーリンが持つとされるアイルランド伝承の槍。",
+      "aliases": [
+        "ゲイボルグ",
+        "ゲイ・ボルガ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げいぼるぐ",
+        "sources": [
+          "https://celt.ucc.ie/published/T301035.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ティル・ナ・ノーグ",
+      "explanation": "アイルランドの伝承で、年を取らない常若の国。",
+      "aliases": [
+        "ティルナノーグ",
+        "ティル・ナ・ノグ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぃるなのーぐ",
+        "sources": [
+          "https://www.duchas.ie/en/cbe/9000025/7021575/9093816?transcribe=true"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マルス",
+      "explanation": "古代ローマの戦いの神で、ロムルスの父とされる。",
+      "aliases": [
+        "マルス神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まるす",
+        "sources": [
+          "https://www.britannica.com/topic/Mars-Roman-god"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "軍神マルス",
+        "マルス神",
+        "ローマ神話のマルス",
+        "ロムルスの父マルス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ジュピター",
+      "explanation": "古代ローマで、空や雷をつかさどる最高神。",
+      "aliases": [
+        "ユピテル",
+        "ユーピテル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅぴたー",
+        "sources": [
+          "https://www.britannica.com/topic/Jupiter-Roman-god"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ローマ神話のジュピター",
+        "ジュピター神",
+        "雷神ジュピター",
+        "古代ローマのユピテル",
+        "ユピテル神"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ネプチューン",
+      "explanation": "古代ローマで、水や海をつかさどる神。",
+      "aliases": [
+        "ネプトゥヌス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねぷちゅーん",
+        "sources": [
+          "https://www.britannica.com/topic/Neptune-Roman-god"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "海神ネプチューン",
+        "ローマ神話のネプチューン",
+        "ネプチューン神",
+        "ネプトゥヌス神",
+        "海神ネプトゥヌス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "プルート",
+      "explanation": "ギリシャ・ローマの伝承で、死者の国を治める神。",
+      "aliases": [
+        "プルトン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷるーと",
+        "sources": [
+          "https://www.theoi.com/Khthonios/Haides.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "冥界の神プルート",
+        "プルート神",
+        "ローマ神話のプルート",
+        "冥王プルトン",
+        "冥界のプルトン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ヴィーナス",
+      "explanation": "古代ローマで、美や愛をつかさどる女神。",
+      "aliases": [
+        "ウェヌス",
+        "ビーナス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぃーなす",
+        "sources": [
+          "https://www.britannica.com/topic/Venus-goddess"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "女神ヴィーナス",
+        "女神ビーナス",
+        "ローマ神話のヴィーナス",
+        "ヴィーナスの誕生",
+        "女神ウェヌス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "マーキュリー",
+      "explanation": "古代ローマの商業の神。神々の使者でもある。",
+      "aliases": [
+        "メルクリウス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まーきゅりー",
+        "sources": [
+          "https://www.britannica.com/topic/Mercury-Roman-god"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "マーキュリー神",
+        "商業の神マーキュリー",
+        "ローマ神話のマーキュリー",
+        "メルクリウス神",
+        "神の使者メルクリウス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ミネルヴァ",
+      "explanation": "古代ローマで知恵や工芸などをつかさどる女神。",
+      "aliases": [
+        "ミネルバ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みねるゔぁ",
+        "sources": [
+          "https://www.britannica.com/topic/Minerva-Roman-goddess"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ディアナ",
+      "explanation": "古代ローマの狩りや野生の動物に関わる女神。",
+      "aliases": [
+        "ディアーナ",
+        "ダイアナ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でぃあな",
+        "sources": [
+          "https://www.britannica.com/topic/Diana-Roman-religion"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "女神ディアナ",
+        "狩りの神ディアナ",
+        "ローマ神話のディアナ",
+        "ディアナの弓"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バッカス",
+      "explanation": "ディオニュソスの別名で、ローマでも親しまれた酒の神。",
+      "aliases": [
+        "バッコス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばっかす",
+        "sources": [
+          "https://www.britannica.com/topic/Dionysus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ウルカヌス",
+      "explanation": "古代ローマで火や鍛冶と結びつく神。",
+      "aliases": [
+        "ヴルカヌス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うるかぬす",
+        "sources": [
+          "https://www.theoi.com/Olympios/Hephaistos.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヤヌス",
+      "explanation": "古代ローマの門や始まりの神。二つの顔で表される。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やぬす",
+        "sources": [
+          "https://www.britannica.com/topic/Janus-Roman-god"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フォルトゥナ",
+      "explanation": "古代ローマで、運命や幸運をつかさどる女神。",
+      "aliases": [
+        "フォルトゥーナ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉるとぅな",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/246407"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チェルノボグ",
+      "explanation": "西スラヴの中世資料に、災いをもたらす黒い神として現れる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちぇるのぼぐ",
+        "sources": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/8061/1/KJ00000034018.pdf#page=3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ベロボーグ",
+      "explanation": "黒い神チェルノボグと対をなす白い神として後世に語られた。",
+      "aliases": [
+        "ベロボグ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べろぼーぐ",
+        "sources": [
+          "https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/8061/1/KJ00000034018.pdf#page=3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ペルーン",
+      "explanation": "東スラヴなどの伝承で、雷や稲妻に結びつく神。",
+      "aliases": [
+        "ペルン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺるーん",
+        "sources": [
+          "https://www.britannica.com/topic/Perun"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ババ・ヤガ",
+      "explanation": "スラヴの昔話で、鳥の脚を持つ小屋に住む魔女。",
+      "aliases": [
+        "バーバ・ヤーガ",
+        "ババヤガ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばばやが",
+        "sources": [
+          "https://www.britannica.com/topic/Baba-Yaga"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴォジャノーイ",
+      "explanation": "スラヴの民間伝承に登場する、水辺に住む精霊。",
+      "aliases": [
+        "ヴォジャノイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぉじゃのーい",
+        "sources": [
+          "https://www.britannica.com/topic/vodyanoy"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ルサールカ",
+      "explanation": "東スラヴの民間伝承に登場する、女性の姿の精霊。",
+      "aliases": [
+        "ルサルカ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るさーるか",
+        "sources": [
+          "https://www.britannica.com/topic/rusalka"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "レシー",
+      "explanation": "スラヴの民間伝承で、森や動物を守るとされる精霊。",
+      "aliases": [
+        "レーシー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れしー",
+        "sources": [
+          "https://www.britannica.com/topic/leshy"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フランケンシュタイン",
+      "explanation": "メアリー・シェリーの小説の題名で、怪物を作った人物の姓。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらんけんしゅたいん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/84"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドラキュラ",
+      "explanation": "ブラム・ストーカーの小説の題名で、吸血鬼の伯爵の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どらきゅら",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/345"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バンシー",
+      "explanation": "アイルランドの伝承で、泣き声で死を告げる女性の精霊。",
+      "aliases": [
+        "バンシ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばんしー",
+        "sources": [
+          "https://www.britannica.com/topic/banshee"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コボルト",
+      "explanation": "ドイツの民間伝承で、家や鉱山などに住むとされる精霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こぼると",
+        "sources": [
+          "https://www.britannica.com/topic/kobold"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドワーフ",
+      "explanation": "北欧などの伝承に出る、鍛冶や細工に長けた小人の一族。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どわーふ",
+        "sources": [
+          "https://en.natmus.dk/historical-knowledge/denmark/middle-ages-1000-1536/j-r-r-tolkien/dwarves/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エルフ",
+      "explanation": "北欧などの伝承に登場する、人に似た超自然的な存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えるふ",
+        "sources": [
+          "https://www.britannica.com/topic/elf-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ノーム",
+      "explanation": "西洋の精霊伝承で、大地に住むとされる小人の姿の精霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のーむ",
+        "sources": [
+          "https://www.press.jhu.edu/books/title/1612/four-treatises-theophrastus-von-hohenheim-called-paracelsus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "大地の精霊ノーム",
+        "土の精霊ノーム",
+        "地の精霊ノーム",
+        "四大精霊のノーム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "サラマンダー",
+      "explanation": "西洋の伝承で、四大元素の一つである火を担う精霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さらまんだー",
+        "sources": [
+          "https://www.press.jhu.edu/books/title/1612/four-treatises-theophrastus-von-hohenheim-called-paracelsus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "火の精霊サラマンダー",
+        "炎の精霊サラマンダー",
+        "四大精霊のサラマンダー",
+        "サラマンダーという火の精霊"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ウンディーネ",
+      "explanation": "西洋の伝承に登場する、水に結びつく精霊。",
+      "aliases": [
+        "オンディーヌ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うんでぃーね",
+        "sources": [
+          "https://www.press.jhu.edu/books/title/1612/four-treatises-theophrastus-von-hohenheim-called-paracelsus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シルフ",
+      "explanation": "西洋の伝承で、四大元素の一つである空気を担う精霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しるふ",
+        "sources": [
+          "https://www.press.jhu.edu/books/title/1612/four-treatises-theophrastus-von-hohenheim-called-paracelsus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ゴーレム",
+      "explanation": "ユダヤの伝承で、土などから作られ動くとされる人形。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごーれむ",
+        "sources": [
+          "https://www.britannica.com/topic/golem-Jewish-folklore"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ホムンクルス",
+      "explanation": "錬金術の伝承で、人の手で生み出すとされた小さな人間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほむんくるす",
+        "sources": [
+          "https://www.britannica.com/topic/Paracelsus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "錬金術のホムンクルス",
+        "錬金術でホムンクルス",
+        "錬金術師のホムンクルス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "デュラハン",
+      "explanation": "アイルランドの伝承に登場する、首のない騎手。",
+      "aliases": [
+        "デュラハーン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でゅらはん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/39752"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バジリスク",
+      "explanation": "西洋の伝承で、まなざしが人を死なせるとされた蛇の怪物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばじりすく",
+        "sources": [
+          "https://medievalbestiary.bestiary.ca/beasts/beast265.htm"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コカトリス",
+      "explanation": "西洋の伝承で、雄鶏と蛇のような姿をした怪物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こかとりす",
+        "sources": [
+          "https://www.britannica.com/topic/cockatrice"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "キマイラ",
+      "explanation": "ギリシャ神話で、獅子や山羊、蛇などの姿を持つ怪物。",
+      "aliases": [
+        "キメラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きまいら",
+        "sources": [
+          "https://www.theoi.com/Ther/Khimaira.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カーバンクル",
+      "explanation": "南米の伝承で、額などに光るものを持つとされる幻獣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かーばんくる",
+        "sources": [
+          "https://es.wikisource.org/wiki/Enciclopedia_Chilena/Folclore/Carbunclo%2C_El"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クラーケン",
+      "explanation": "北方の海の伝承に出る巨大な海の怪物。イカに似て描かれる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くらーけん",
+        "sources": [
+          "https://www.britannica.com/topic/kraken"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハルピュイア",
+      "explanation": "ギリシャ神話で、女性の顔と鳥の体を持つ怪物。",
+      "aliases": [
+        "ハーピー",
+        "ハルピュイアイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はるぴゅいあ",
+        "sources": [
+          "https://www.britannica.com/topic/Harpy"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "セイレーン",
+      "explanation": "ギリシャ神話で、歌声で船乗りを誘うとされる怪物。",
+      "aliases": [
+        "サイレンの精"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいれーん",
+        "sources": [
+          "https://www.britannica.com/topic/Siren-Greek-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガルム",
+      "explanation": "北欧の終末を語る詩で、洞窟の前でほえる犬として出る。",
+      "aliases": [
+        "ガルム犬"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がるむ",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+          "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グラニ",
+      "explanation": "北欧の英雄シグルズを乗せ、スレイプニルの血を継ぐ馬。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらに",
+        "sources": [
+          "https://morrisarchive.lib.uiowa.edu/exhibits/show/translations/old-icelandic/storyofvolsungs/text-of-the-volsunga-saga"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フギン",
+      "explanation": "オーディンの二羽のワタリガラスの一羽。名は思考を表す。",
+      "aliases": [
+        "フーギン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぎん",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+          "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Grimnismol"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ムニン",
+      "explanation": "オーディンの二羽のワタリガラスの一羽。名は記憶を表す。",
+      "aliases": [
+        "ムーニン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むにん",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning",
+          "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Grimnismol"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミステルテイン",
+      "explanation": "北欧のサガに出る剣。その名はヤドリギを意味する。",
+      "aliases": [
+        "ミストルティン",
+        "ミストルテイン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みすてるていん",
+        "sources": [
+          "https://editions.mml.ox.ac.uk/editions/hromundar_B11109/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ナグルファル",
+      "explanation": "北欧神話の終末で動き出す、死者の爪から作られた船。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なぐるふぁる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フルンティング",
+      "explanation": "叙事詩『ベーオウルフ』でウンフェルスが貸した剣。",
+      "aliases": [
+        "フルンチング"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふるんてぃんぐ",
+        "sources": [
+          "https://www.gutenberg.org/files/9700/9700-h/9700-h.htm"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アガルタ",
+      "explanation": "近代の神秘思想などで語られる伝説の地下の国。",
+      "aliases": [
+        "アガルティ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あがるた",
+        "sources": [
+          "https://www.theosophical.org/publications/quest-magazine/the-kingdom-of-agarttha-a-journey-into-the-hollow-earth"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シャンバラ",
+      "explanation": "チベット仏教の伝承で語られる、理想の王国。",
+      "aliases": [
+        "シャンバッラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゃんばら",
+        "sources": [
+          "https://rubinmuseum.org/projecthimalayanart/glossary/shambhala/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイギス",
+      "explanation": "ギリシャ神話で、ゼウスやアテナが持つ防具。",
+      "aliases": [
+        "イージス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいぎす",
+        "sources": [
+          "https://www.britannica.com/topic/aegis"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トリアイナ",
+      "explanation": "ギリシャ語で、ポセイドンが持つような三叉の矛。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりあいな",
+        "sources": [
+          "https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n104724/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アンサラー",
+      "explanation": "アイルランド伝承の剣フラガラッハの名の英訳。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんさらー",
+        "sources": [
+          "https://www.gutenberg.org/cache/epub/34081/pg34081-images.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "剣アンサラー",
+        "アンサラーと呼ばれる剣",
+        "フラガラッハの英名アンサラー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "タスラム",
+      "explanation": "アイルランドの伝承で、ルーがバロールに使う投石具の弾。",
+      "aliases": [
+        "タスルム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たすらむ",
+        "sources": [
+          "https://celt.ucc.ie/published/T300011.html",
+          "https://original.sacred-texts.com/neu/celt/cml/cml13.htm"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アゾット",
+      "explanation": "ヨーロッパの錬金術で、物質に宿るとされた原理の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あぞっと",
+        "sources": [
+          "https://www.merriam-webster.com/dictionary/azoth"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

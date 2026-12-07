@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-011-asia",
+  "entries": [
+    {
+      "term": "西王母",
+      "explanation": "中国の伝承で、西の方に住み、不老不死に関わる女神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいおうぼ",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/45666"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "伏羲",
+      "explanation": "中国神話で、人々に八卦などを伝えたとされる古い王。",
+      "aliases": [
+        "伏犧"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふっき",
+        "sources": [
+          "https://fuxinuwa.org/entries/astana-banner-bm/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "女媧",
+      "explanation": "中国神話で人を作り、壊れた天を修復したとされる女神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょか",
+        "sources": [
+          "https://fuxinuwa.org/entries/astana-banner-bm/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神農",
+      "explanation": "中国の伝承で、人々に農耕や薬草を教えたとされる王。",
+      "aliases": [
+        "神農氏"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんのう",
+        "sources": [
+          "https://www.britannica.com/topic/Shennong"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黄帝",
+      "explanation": "中国神話で文明の始まりと結びつく伝説上の帝王。",
+      "aliases": [
+        "軒轅黄帝"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうてい",
+        "sources": [
+          "https://www.britannica.com/topic/Huangdi"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蚩尤",
+      "explanation": "中国の伝承で、涿鹿の戦いで黄帝と争ったとされる人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゆう",
+        "sources": [
+          "https://ctext.org/wiki.pl?chapter=693189&if=gb"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "孫悟空",
+      "explanation": "『西遊記』で三蔵法師を守る、不思議な力を持つ猿。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そんごくう",
+        "sources": [
+          "https://www.britannica.com/topic/Journey-to-the-West"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猪八戒",
+      "explanation": "『西遊記』で三蔵法師に同行する、豚の姿にちなむ弟子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょはっかい",
+        "sources": [
+          "https://www.britannica.com/topic/Journey-to-the-West"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "沙悟浄",
+      "explanation": "『西遊記』で三蔵法師に仕えて旅に加わる弟子。",
+      "aliases": [
+        "沙悟淨"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さごじょう",
+        "sources": [
+          "https://www.britannica.com/topic/Journey-to-the-West"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三蔵法師",
+      "explanation": "『西遊記』で仏典を求めて西へ旅する僧。モデルは玄奘。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんぞうほうし",
+        "sources": [
+          "https://www.britannica.com/topic/Journey-to-the-West"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "楊戩",
+      "explanation": "『封神演義』などに登場する人物。二郎神と結びつく。",
+      "aliases": [
+        "楊戬"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ようせん",
+        "sources": [
+          "https://zh.wikisource.org/wiki/封神演義"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "哪吒",
+      "explanation": "『封神演義』などに登場する、強い力を持つ少年の姿の神。",
+      "aliases": [
+        "那吒",
+        "ナタ太子"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なた",
+        "sources": [
+          "https://zh.wikisource.org/wiki/封神演義"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青龍",
+      "explanation": "四神の一つで、東を守るとされる青い竜。",
+      "aliases": [
+        "青竜"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいりゅう",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/860961"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白虎",
+      "explanation": "四神の一つで、西を守るとされる白い虎。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びゃっこ",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/860961"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "朱雀",
+      "explanation": "四神の一つで、南を守るとされる赤い鳥。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すざく",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/860961"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "玄武",
+      "explanation": "四神の一つで、北を守るとされる亀と蛇の姿の神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんぶ",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/860961"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黄龍",
+      "explanation": "中国の伝承に登場する黄色の竜。中央を守るとする説がある。",
+      "aliases": [
+        "黄竜"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうりゅう",
+        "sources": [
+          "https://www.jstage.jst.go.jp/article/bukkyobunka/2022/31/2022_71/_pdf#page=11"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "応龍",
+      "explanation": "中国の神話に登場する、翼を持つとされる竜。",
+      "aliases": [
+        "応竜"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おうりゅう",
+        "sources": [
+          "https://ctext.org/shan-hai-jing"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "窮奇",
+      "explanation": "中国の古い伝承に出る、四凶の一つに数えられる怪物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうき",
+        "sources": [
+          "https://crd.ndl.go.jp/reference/entry/index.php?id=1000301130&page=ref_view"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "檮杌",
+      "explanation": "中国の古い伝承に出る、四凶の一つに数えられる怪物。",
+      "aliases": [
+        "梼杌"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうこつ",
+        "sources": [
+          "https://crd.ndl.go.jp/reference/entry/index.php?id=1000301130&page=ref_view"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "渾沌",
+      "explanation": "世界が分かれる前の状態。中国古典では目鼻のない帝の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんとん",
+        "sources": [
+          "https://ctext.org/zhuangzi/normal-course-for-rulers/zh"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "饕餮",
+      "explanation": "中国の伝承で貪欲に結びつく怪物。青銅器の文様の名にもなる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうてつ",
+        "sources": [
+          "https://crd.ndl.go.jp/reference/entry/index.php?id=1000301130&page=ref_view",
+          "https://www.metmuseum.org/essays/shang-and-zhou-dynasties-the-bronze-age-of-china"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蓬莱山",
+      "explanation": "中国の伝承で、仙人が暮らすという海上の山。",
+      "aliases": [
+        "蓬萊山"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうらいさん",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/42125"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "崑崙山",
+      "explanation": "中国の伝承で西王母の住まいなどとされる神聖な山。",
+      "aliases": [
+        "昆侖山",
+        "昆崙山"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんろんさん",
+        "sources": [
+          "https://www.britannica.com/topic/Xiwangmu"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "神話の崑崙山",
+        "西王母の崑崙山",
+        "崑崙山の西王母",
+        "仙人の崑崙山"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハヌマーン",
+      "explanation": "『ラーマーヤナ』でラーマを助ける、猿の姿の神。",
+      "aliases": [
+        "ハヌマン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はぬまーん",
+        "sources": [
+          "https://www.britannica.com/topic/Hanuman"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴァルナ",
+      "explanation": "古代インドで、宇宙の秩序や水と結びつく神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぁるな",
+        "sources": [
+          "https://www.britannica.com/topic/Varuna"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スーリヤ",
+      "explanation": "インドの宗教や神話で、太陽をつかさどる神。",
+      "aliases": [
+        "スーリャ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すーりや",
+        "sources": [
+          "https://www.britannica.com/topic/Surya"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クベーラ",
+      "explanation": "インドの宗教や伝承で、財宝を守るとされる神。",
+      "aliases": [
+        "クヴェーラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くべーら",
+        "sources": [
+          "https://www.britannica.com/topic/Kubera"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ルドラ",
+      "explanation": "古代インドの神。後にシヴァと結びつけられた。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るどら",
+        "sources": [
+          "https://www.britannica.com/topic/Rudra"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カーリー",
+      "explanation": "ヒンドゥー教で、激しい力を持つ姿で描かれる女神。",
+      "aliases": [
+        "カーリー神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かーりー",
+        "sources": [
+          "https://www.britannica.com/topic/Kali"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "女神カーリー",
+        "カーリー神",
+        "ヒンドゥー教のカーリー",
+        "カーリー女神"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ドゥルガー",
+      "explanation": "ヒンドゥー教の女神。水牛の姿を取る魔神との物語で知られる。",
+      "aliases": [
+        "ドゥルガ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どぅるがー",
+        "sources": [
+          "https://www.britannica.com/topic/Durga"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サラスヴァティー",
+      "explanation": "インドで学問や音楽をつかさどる女神。弁才天の由来。",
+      "aliases": [
+        "サラスワティー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さらすゔぁてぃー",
+        "sources": [
+          "https://www.britannica.com/topic/Sarasvati"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラクシュミー",
+      "explanation": "ヒンドゥー教で幸運や豊かさをつかさどる女神。",
+      "aliases": [
+        "ラクシュミ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らくしゅみー",
+        "sources": [
+          "https://www.britannica.com/topic/Lakshmi"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガネーシャ",
+      "explanation": "象の頭を持ち、障害を除くとされるヒンドゥー教の神。",
+      "aliases": [
+        "ガネシャ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がねーしゃ",
+        "sources": [
+          "https://www.britannica.com/topic/Ganesha"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パルヴァティー",
+      "explanation": "ヒンドゥー教の女神で、シヴァの妻。山の娘とされる。",
+      "aliases": [
+        "パールヴァティー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱるゔぁてぃー",
+        "sources": [
+          "https://www.britannica.com/topic/Parvati"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

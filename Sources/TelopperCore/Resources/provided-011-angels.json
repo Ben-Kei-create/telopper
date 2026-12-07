@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-011-angels",
+  "entries": [
+    {
+      "term": "ミカエル",
+      "explanation": "ユダヤ教やキリスト教などで語られる大天使。",
+      "aliases": [
+        "大天使ミカエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みかえる",
+        "sources": [
+          "https://www.biblegateway.com/passage/?search=Jude+1&version=KJV"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガブリエル",
+      "explanation": "キリスト教の伝承で、マリアに受胎を告げた天使。",
+      "aliases": [
+        "大天使ガブリエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がぶりえる",
+        "sources": [
+          "https://www.biblegateway.com/passage/?search=Luke+1&version=KJV"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラファエル",
+      "explanation": "『トビト記』で旅に付き添い、治癒に関わる天使。",
+      "aliases": [
+        "大天使ラファエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らふぁえる",
+        "sources": [
+          "https://bible.usccb.org/bible/tobit/12"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ウリエル",
+      "explanation": "『エノク書』などの伝承に名が見える大天使。",
+      "aliases": [
+        "大天使ウリエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うりえる",
+        "sources": [
+          "https://www.jewishencyclopedia.com/articles/14606-uriel"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メタトロン",
+      "explanation": "ユダヤ教の神秘伝承に現れる天使。エノクと結びつく。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めたとろん",
+        "sources": [
+          "https://www.britannica.com/topic/Metatron"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サンダルフォン",
+      "explanation": "ユダヤ教の伝承で、祈りを神に届ける役に結びつく天使。",
+      "aliases": [
+        "サンダルホン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんだるふぉん",
+        "sources": [
+          "https://www.jewishencyclopedia.com/articles/13172-sandalfon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラジエル",
+      "explanation": "ユダヤ教の伝承で、神の秘密を伝えるとされる天使。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らじえる",
+        "sources": [
+          "https://jewishencyclopedia.com/articles/12605-raziel"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サリエル",
+      "explanation": "『エノク書』などに異なる表記で現れる天使の名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さりえる",
+        "sources": [
+          "https://enoch.andrewcao.org/guides/angels/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ザドキエル",
+      "explanation": "西洋の天使伝承で、慈悲や木星などに結びつく天使。",
+      "aliases": [
+        "ツァドキエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざどきえる",
+        "sources": [
+          "https://enoch.andrewcao.org/figures/zadkiel/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カシエル",
+      "explanation": "西洋の天使伝承で、土星と結びつけられる天使。",
+      "aliases": [
+        "カッシエル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かしえる",
+        "sources": [
+          "https://www.occult.live/index.php?title=Cassiel"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アスモデウス",
+      "explanation": "『トビト記』などに登場する、西洋の伝承上の悪魔。",
+      "aliases": [
+        "アスモダイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あすもでうす",
+        "sources": [
+          "https://www.biblegateway.com/passage/?search=Tobit+3&version=NRSVUE"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マモン",
+      "explanation": "富を指す言葉。西洋の伝承で強欲の象徴にもなった。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まもん",
+        "sources": [
+          "https://www.britannica.com/topic/mammon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サタン",
+      "explanation": "ユダヤ教やキリスト教などの伝承で語られる敵対者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さたん",
+        "sources": [
+          "https://www.britannica.com/topic/Satan"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アスタロト",
+      "explanation": "『ゴエティア』で、公爵の位を持つとされる悪魔。",
+      "aliases": [
+        "アスタロス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あすたろと",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パイモン",
+      "explanation": "『ゴエティア』で、王とされる悪魔。ラクダに乗って現れる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱいもん",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "悪魔パイモン",
+        "悪魔のパイモン",
+        "ゴエティアのパイモン",
+        "七十二柱のパイモン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バルバトス",
+      "explanation": "『ゴエティア』で、動物の声を理解するとされる悪魔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばるばとす",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "悪魔バルバトス",
+        "悪魔のバルバトス",
+        "ゴエティアのバルバトス",
+        "七十二柱のバルバトス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "フォルネウス",
+      "explanation": "『ゴエティア』で、大きな海の怪物の姿を取る悪魔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉるねうす",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブエル",
+      "explanation": "『ゴエティア』で、哲学や薬草に詳しいとされる悪魔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶえる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガープ",
+      "explanation": "『ゴエティア』で、四人の王を先導するとされる悪魔。",
+      "aliases": [
+        "ガアプ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がーぷ",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "悪魔ガープ",
+        "悪魔のガープ",
+        "ゴエティアのガープ",
+        "七十二柱のガープ",
+        "悪魔ガアプ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "シトリー",
+      "explanation": "『ゴエティア』で、豹の頭と翼を持つとされる悪魔。",
+      "aliases": [
+        "シトリ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しとりー",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モラクス",
+      "explanation": "『ゴエティア』で、人の顔を持つ牡牛の姿とされる悪魔。",
+      "aliases": [
+        "モラックス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もらくす",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オロバス",
+      "explanation": "『ゴエティア』で、馬の姿で現れるとされる悪魔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おろばす",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マルコシアス",
+      "explanation": "『ゴエティア』で、翼の生えた狼の姿とされる悪魔。",
+      "aliases": [
+        "マルコキアス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まるこしあす",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダンタリオン",
+      "explanation": "『ゴエティア』で、多くの顔と本を持つとされる悪魔。",
+      "aliases": [
+        "ダンタリアン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんたりおん",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グレモリー",
+      "explanation": "『ゴエティア』で、ラクダに乗った女性の姿で現れる悪魔。",
+      "aliases": [
+        "ゴモリー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐれもりー",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴァラク",
+      "explanation": "『ゴエティア』で、双頭の竜に乗る子どもの姿の悪魔。",
+      "aliases": [
+        "ヴォラク"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぁらく",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Lesser_Key_of_Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バフォメット",
+      "explanation": "後世の西洋の神秘思想で、山羊の頭を持つ姿で描かれた像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばふぉめっと",
+        "sources": [
+          "https://www.dare.uva.nl/id/42fac884-b41c-4c6d-81ab-4f8306d284d6"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

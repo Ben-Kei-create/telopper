@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 3365)
+        XCTAssertEqual(words.count, 3607)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -88,6 +88,18 @@ final class BundledVocabularyTests: XCTestCase {
         let ids = Set(catalog.candidates(in: traditions).map(\.id))
         XCTAssertTrue(ids.isSuperset(of: ["ヘラ", "トール", "グラム", "神曲", "72柱"]))
         XCTAssertEqual(catalog.candidates(in: "彦星を観測した。").first { $0.id == "アルタイル" }?.category, .nature)
+    }
+
+    func testJapaneseMythologyAndConversationPhrasesReachTheCatalog() {
+        let catalog = GlossaryCatalog()
+        let caption = "天照大神と草薙の剣。ユーチューブで動物の動画を見た。お手数をおかけしますが、ご教示ください。"
+        let ids = Set(catalog.candidates(in: caption).map(\.id))
+        XCTAssertTrue(ids.isSuperset(of: ["アマテラス", "天叢雲剣", "YouTube", "動物の動画", "お手数をおかけいたしますが", "ご教示"]))
+
+        let everyday = "カレーのルーを用意した。海軍のガープを見た。木星はジュピターと呼ばれる。"
+        XCTAssertTrue(Set(catalog.candidates(in: everyday).map(\.id)).isDisjoint(with: ["ルー", "ガープ", "ジュピター"]))
+        let mythology = "ルーの槍。悪魔ガープ。雷神ジュピター。"
+        XCTAssertTrue(Set(catalog.candidates(in: mythology).map(\.id)).isSuperset(of: ["ルー", "ガープ", "ジュピター"]))
     }
 
     func testSensitiveVocabularyCanBeLookedUpWithoutBecomingAChallengePrompt() throws {
