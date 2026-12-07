@@ -1,0 +1,4026 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-008-specialist",
+  "entries": [
+    {
+      "term": "AGI",
+      "explanation": "幅広い課題に柔軟に対応することを目指す汎用人工知能。",
+      "aliases": [
+        "汎用人工知能"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーじーあい",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/artificial-general-intelligence",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "AI",
+      "explanation": "認識や予測、生成などを行う人工知能の総称。",
+      "aliases": [
+        "人工知能"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーあい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "excludedPrefixes": [
+        "x",
+        "マルチモーダル"
+      ]
+    },
+    {
+      "term": "ROI",
+      "explanation": "投じた費用に対して得た利益の割合。",
+      "aliases": [
+        "投資利益率"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あーるおーあい",
+        "sources": [
+          "https://support.google.com/google-ads/answer/14090?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ICT",
+      "explanation": "通信を通して情報を扱う技術の総称。",
+      "aliases": [
+        "情報通信技術"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいしーてぃー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "AIDMA",
+      "explanation": "注意・関心・欲求・記憶・行動で購買を説明するモデル。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいどま",
+        "sources": [
+          "https://crm.dentsusoken.com/blog/ma-vol105/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "AISAS",
+      "explanation": "注意・関心・検索・購入・共有で購買を説明するモデル。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいさす",
+        "sources": [
+          "https://crm.dentsusoken.com/blog/ma-vol105/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ASAP",
+      "explanation": "仕事の依頼で「できるだけ早く」を表す英語の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーえすえーぴー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アナリティクス",
+      "explanation": "データを分析し、意思決定に役立つ傾向を見つけること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あなりてぃくす",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アノテーション",
+      "explanation": "画像や文章などに、学習に使うラベルを付ける作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あのてーしょん",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/plus-it-ui/itssplus/data_science.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アコーディオンメニュー",
+      "explanation": "項目を選ぶと中身が開き、再び選ぶと閉じるメニュー。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あこーでぃおんめにゅー",
+        "sources": [
+          "https://www.w3.org/WAI/ARIA/apg/patterns/accordion/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アルゴリズム",
+      "explanation": "ある問題を解いたり処理したりするための手順。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるごりずむ",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/plus-it-ui/itssplus/data_science.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "インクルーシブ",
+      "explanation": "多様な人が排除されずに参加しやすい状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんくるーしぶ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "インバウンド",
+      "explanation": "海外から国内への旅行者や、彼らを迎える観光需要。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんばうんど",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "インバウンド観光",
+        "インバウンド需要",
+        "インバウンド客",
+        "インバウンド旅行",
+        "観光のインバウンド"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "インプレッション",
+      "explanation": "広告や投稿が利用者の画面に表示された回数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんぷれっしょん",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "API",
+      "explanation": "アプリ同士が機能やデータを使うための取り決め。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーぴーあい",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/api",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "SEO",
+      "explanation": "検索結果でページを見つけやすくする取り組み。",
+      "aliases": [
+        "検索エンジン最適化"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすいーおー",
+        "sources": [
+          "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=ja",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "excludedPrefixes": [
+        "逆"
+      ]
+    },
+    {
+      "term": "XAI",
+      "explanation": "ＡＩによる判断の根拠を人が理解できるようにする技術。",
+      "aliases": [
+        "説明可能なAI"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えっくすえーあい",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/explainable-ai"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "説明可能なAI",
+        "XAIを使",
+        "XAIの技術",
+        "XAIの手法",
+        "XAI研究"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "エクスキューズ",
+      "explanation": "事情を説明して、失敗や遅れなどを弁明すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えくすきゅーず",
+        "sources": [
+          "https://comperu.jp/library/biz-words/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "LP",
+      "explanation": "広告などから訪れた人に申し込みを促すページ。",
+      "aliases": [
+        "ランディングページ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えるぴー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "LPを制作",
+        "LPを作",
+        "LPを改善",
+        "広告のLP",
+        "LP制作",
+        "LPの離脱",
+        "ランディングページ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "OJT",
+      "explanation": "実際の業務をこなしながら仕事の技能を学ぶ教育。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーじぇいてぃー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "OEM",
+      "explanation": "他社のブランドで売る製品を委託に基づき作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーいーえむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "GAN",
+      "explanation": "生成器と識別器を競わせて学習させる生成モデル。",
+      "aliases": [
+        "敵対的生成ネットワーク"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がん",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/generative-adversarial-networks"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "グリーンエネルギー",
+      "explanation": "太陽光や風力など環境負荷が比較的小さいエネルギー。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐりーんえねるぎー",
+        "sources": [
+          "https://www.enecho.meti.go.jp/category/saving_and_new/green_energy/faq.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "グローバルナビ",
+      "explanation": "サイトの各ページで共通して使う主要な案内メニュー。",
+      "aliases": [
+        "グローバルナビゲーション"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐろーばるなび",
+        "sources": [
+          "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "KPI",
+      "explanation": "目標の達成に向けた進み具合を測る指標。",
+      "aliases": [
+        "重要業績評価指標"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けーぴーあい",
+        "sources": [
+          "https://asana.com/ja/resources/key-performance-indicator-kpi"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "KGI",
+      "explanation": "売上など、最終目標を達成したか測るための指標。",
+      "aliases": [
+        "重要目標達成指標"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けーじーあい",
+        "sources": [
+          "https://asana.com/ja/resources/key-performance-indicator-kpi"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "コーポレートガバナンス",
+      "explanation": "企業経営を監督する組織や意思決定の仕組み。",
+      "aliases": [
+        "企業統治"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーぽれーとがばなんす",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "3C分析",
+      "explanation": "顧客、競合、自社の三つの視点から市場を分析する手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんしーぶんせき",
+        "sources": [
+          "https://www.lycbiz.com/jp/column/ly-ads/marketing/what-is-3c/"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "SWOT分析",
+      "explanation": "強み、弱み、機会、脅威から組織の状況を整理する手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すうぉっとぶんせき",
+        "sources": [
+          "https://openjicareport.jica.go.jp/pdf/1000043852_06.pdf#page=43"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "データサイエンス",
+      "explanation": "統計や計算を使ってデータから知見を得る分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でーたさいえんす",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/plus-it-ui/itssplus/data_science.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "データマイニング",
+      "explanation": "大量のデータから役に立つ規則や関連を見つけること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でーたまいにんぐ",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/plus-it-ui/itssplus/data_science.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "データドリブン",
+      "explanation": "事業の判断を収集・分析したデータに基づいて行うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でーたどりぶん",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ディープラーニング",
+      "explanation": "多層のニューラルネットワークを用いた機械学習。",
+      "aliases": [
+        "深層学習"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーぷらーにんぐ",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/machine-learning",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "DX",
+      "explanation": "デジタル技術を使い事業や組織のあり方を変えること。",
+      "aliases": [
+        "デジタルトランスフォーメーション"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーえっくす",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ディシジョン",
+      "explanation": "いくつかの選択肢から方針や行動を一つに決めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃしじょん",
+        "sources": [
+          "https://comperu.jp/library/biz-words/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ノーティス",
+      "explanation": "予定や契約の変更などを関係者へ知らせる通知。",
+      "aliases": [
+        "ノーティスする"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のーてぃす",
+        "sources": [
+          "https://comperu.jp/library/word-notice/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ノマド",
+      "explanation": "決まった職場を持たず、場所を変えながら働く人。",
+      "aliases": [
+        "ノマドワーカー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のまど",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "パラダイム",
+      "explanation": "ある時期や分野で広く共有されている考え方の枠組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱらだいむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "パラメータ",
+      "explanation": "処理の条件やモデルの振る舞いを決める値。",
+      "aliases": [
+        "パラメーター"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱらめーた",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "パンくず",
+      "explanation": "サイト内のどの階層にいるかを示す案内。",
+      "aliases": [
+        "パンくずリスト"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱんくず",
+        "sources": [
+          "https://developers.google.com/search/docs/appearance/structured-data/breadcrumb?hl=ja",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "パンくずリスト",
+        "サイトのパンくず",
+        "ページのパンくず"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バズマーケティング",
+      "explanation": "口コミが広がることを狙い、商品などの認知を高める手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばずまーけてぃんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "BtoB",
+      "explanation": "企業が別の企業へ商品やサービスを売る取引。",
+      "aliases": [
+        "B2B"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーとぅーびー",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "BtoC",
+      "explanation": "企業が一般の消費者に商品やサービスを売る取引。",
+      "aliases": [
+        "B2C"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーとぅーしー",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "PDCA",
+      "explanation": "計画、実行、評価、改善を繰り返して仕事を進める方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーでぃーしーえー",
+        "sources": [
+          "https://asana.com/ja/resources/pdca-cycle"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ヒューリスティック",
+      "explanation": "経験則を使い、実用的な答えを短時間で得る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひゅーりすてぃっく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "PREP法",
+      "explanation": "結論、理由、具体例、再び結論の順で伝える話法。",
+      "aliases": [
+        "プレップ法"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれっぷほう",
+        "sources": [
+          "https://dspace.jaist.ac.jp/dspace/bitstream/10119/18894/4/paper.pdf#page=11"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "VAE",
+      "explanation": "確率的な潜在表現を学び、新しいデータを作れるモデル。",
+      "aliases": [
+        "変分オートエンコーダ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいえーいー",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/variational-autoencoder"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "マルチモーダルAI",
+      "explanation": "文章や画像、音声など複数の形式を扱う人工知能。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるちもーだるえーあい",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/multimodal-ai",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "マージン",
+      "explanation": "売上額と原価の差など、取引で生じる利幅。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まーじん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "モバイルファースト",
+      "explanation": "スマホでの利用を優先して設計する考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もばいるふぁーすと",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary/Mobile_First"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "RAG",
+      "explanation": "検索で得た関連情報を補い、ＡＩに回答を作らせる手法。",
+      "aliases": [
+        "検索拡張生成"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らぐ",
+        "sources": [
+          "https://www.ibm.com/jp-ja/think/topics/retrieval-augmented-generation",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "リスティング広告",
+      "explanation": "検索した語などに合わせて検索結果に表示する広告。",
+      "aliases": [
+        "検索連動型広告"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りすてぃんぐこうこく",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リダイレクト",
+      "explanation": "あるＵＲＬに来た利用者を別のＵＲＬへ転送すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りだいれくと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アーカイブ",
+      "explanation": "資料やデータを後から参照できるよう保存すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あーかいぶ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アーンドメディア",
+      "explanation": "口コミや報道など、第三者が発信する媒体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あーんどめでぃあ",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アイスブレイク",
+      "explanation": "初対面などの緊張をほぐすためにする話し合いや活動。",
+      "aliases": [
+        "アイスブレーキング"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいすぶれいく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "アイドルタイム",
+      "explanation": "営業時間中などに人や機械が稼働していない時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいどるたいむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アウトバウンド",
+      "explanation": "営業などで企業の側から顧客に連絡を取る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あうとばうんど",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "青天井",
+      "explanation": "金額や数量が高くなっても上限がないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あおてんじょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アカウンタビリティ",
+      "explanation": "意思決定や結果について関係者に説明する責任。",
+      "aliases": [
+        "説明責任"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あかうんたびりてぃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ABM",
+      "explanation": "価値の高い企業を選び、個社ごとに働きかける営業手法。",
+      "aliases": [
+        "アカウントベースドマーケティング"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーびーえむ",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アクイジション",
+      "explanation": "事業では、新しい顧客や利用者を獲得すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくいじしょん",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アクセシビリティ",
+      "explanation": "様々な人が製品や情報へ到達し、利用できる度合い。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくせしびりてぃ",
+        "sources": [
+          "https://www.w3.org/WAI/standards-guidelines/wcag/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アクセス解析",
+      "explanation": "サイトの訪問経路や利用者の行動をデータで調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくせすかいせき",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アクチュアルデータ",
+      "explanation": "予測や予定値ではなく、実際に観測・記録されたデータ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくちゅあるでーた",
+        "sources": [
+          "https://comperu.jp/library/word-actual-data/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アクティブサポート",
+      "explanation": "企業がＳＮＳなどで困り事を見つけ、自分から支援すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくてぃぶさぽーと",
+        "sources": [
+          "https://www.ntt.com/about-us/press-releases/news/article/2013/20131112.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アサーション",
+      "explanation": "自分と相手の双方を尊重しながら意見や要望を伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あさーしょん",
+        "sources": [
+          "https://smbiz.asahi.com/article/14883888",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "アスキングデータ",
+      "explanation": "アンケートや聞き取りで相手に尋ねて得たデータ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あすきんぐでーた",
+        "sources": [
+          "https://comperu.jp/library/word-asking-data/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "頭打ち",
+      "explanation": "伸び続けていた数値などが一定のところで伸びなくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あたまうち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アダプション",
+      "explanation": "新しい製品や技術が取り入れられ、使われるようになること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あだぷしょん",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アップルtoアップル",
+      "explanation": "条件や基準をそろえて公平に比べるという表現。",
+      "aliases": [
+        "アップル・トゥ・アップル"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あっぷるとぅーあっぷる",
+        "sources": [
+          "https://comperu.jp/library/biz-words/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アドエクスチェンジ",
+      "explanation": "広告枠を媒体社と広告主の間で売買する市場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あどえくすちぇんじ",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アドオン",
+      "explanation": "ソフトウェアに機能を付け足すための追加部品。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あどおん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アドネットワーク",
+      "explanation": "複数のサイトやアプリの広告枠を束ねる配信網。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あどねっとわーく",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アドフラウド",
+      "explanation": "広告の表示やクリックなどの数字を不正に水増しすること。",
+      "aliases": [
+        "広告不正"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あどふらうど",
+        "sources": [
+          "https://www.jiaa.org/katudo/gdl/adfraud_statement/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アドベリフィケーション",
+      "explanation": "広告の掲載先や表示が適切かを確認する取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あどべりふぃけーしょん",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アトリビューションマネジメント",
+      "explanation": "成果に至る各接点の貢献を評価し、広告運用に生かすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あとりびゅーしょんまねじめんと",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "刈り取り",
+      "explanation": "広告では、購入意欲の高い相手を申込みなどにつなげること。",
+      "aliases": [
+        "刈り取る"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かりとり",
+        "sources": [
+          "https://www.jiaa.org/katudo/yogo/yogoshu_html/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キックオフ",
+      "explanation": "計画の開始時に、目的や担当を関係者ですり合わせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きっくおふ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "キッティング",
+      "explanation": "端末の設定やソフトの導入を済ませ、使えるようにする作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きってぃんぐ",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "キラートーク",
+      "explanation": "商談などで相手の判断を後押しする効果的なひと言。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きらーとーく",
+        "sources": [
+          "https://www.funaisoken.co.jp/dl-contents/S098__03473_S098"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "切り返しトーク",
+      "explanation": "相手の質問や反論に答えて話を前へ進める言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きりかえしとーく",
+        "sources": [
+          "https://www.funaisoken.co.jp/dl-contents/S098__03473_S098"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逆SEO",
+      "explanation": "特定のページを検索結果で目立たなくする取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくえすいーおー",
+        "sources": [
+          "https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャッシュコンバージョンサイクル",
+      "explanation": "仕入れの支払いから販売代金の回収までの日数。",
+      "aliases": [
+        "CCC"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっしゅこんばーじょんさいくる",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "キーワードスタッフィング",
+      "explanation": "検索順位を狙って、ページに同じ語句を詰め込む手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きーわーどすたっふぃんぐ",
+        "sources": [
+          "https://developers.google.com/search/docs/essentials/spam-policies?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "キャッシュフロー",
+      "explanation": "ある期間に入ってきたお金と出ていったお金の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっしゅふろー",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クラウド",
+      "explanation": "ネットを通して計算機の機能や保存領域を使う仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらうど",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クラウドソーシング",
+      "explanation": "ネットを通じて、不特定多数に仕事や案を募ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらうどそーしんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クラウドネイティブ",
+      "explanation": "クラウドの利点を活かすようシステムを設計する考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらうどねいてぃぶ",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クラスター分析",
+      "explanation": "似たデータ同士を集めて群を見つける分析手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらすたーぶんせき",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/plus-it-ui/itssplus/data_science.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グランドデザイン",
+      "explanation": "事業の目標や進む方向を示す、全体の構想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらんどでざいん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "グリーンIT",
+      "explanation": "情報技術の運用や活用で環境負荷を減らす取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐりーんあいてぃー",
+        "sources": [
+          "https://www.meti.go.jp/meti_lib/report/2022FY/000383.pdf#page=88"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クリエイティビティ",
+      "explanation": "新しい発想を生み、形にできる創造性。",
+      "aliases": [
+        "クリエイティヴィティ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりえいてぃびてぃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "グリップ",
+      "explanation": "営業などで相手の意向や案件の状況をつかんでおくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐりっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "案件をグリップ",
+        "顧客をグリップ",
+        "案件のグリップ",
+        "顧客の意向をグリップ",
+        "営業のグリップ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "グループウェア",
+      "explanation": "組織内で予定や連絡、資料などを共有するソフト。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐるーぷうぇあ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "くるみん",
+      "explanation": "子育て支援に取り組む企業への厚生労働大臣の認定。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くるみん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kodomo/shokuba_kosodate/kurumin/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クローズドアンケート",
+      "explanation": "用意された選択肢の中から回答を選んでもらう調査。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろーずどあんけーと",
+        "sources": [
+          "https://www.macromill.com/service/words/enquete-create/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "KSF",
+      "explanation": "目標達成の鍵となる条件や行動のこと。",
+      "aliases": [
+        "重要成功要因"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けーえすえふ",
+        "sources": [
+          "https://asana.com/ja/resources/key-performance-indicator-kpi"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ベストプラクティス",
+      "explanation": "業務で良い成果が得られると分かっている手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べすとぷらくてぃす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ユーティリティ",
+      "explanation": "コンピューターの管理や作業を補助するソフト。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーてぃりてぃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "オンスケ",
+      "explanation": "計画していた予定どおりに作業が進んでいること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "おんすけ",
+        "sources": [
+          "https://www.saisoncard.co.jp/credictionary/bussinesscard/article237.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ノー残",
+      "explanation": "残業をしないことを示す職場での略語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "のーざん",
+        "sources": [
+          "https://www.saisoncard.co.jp/credictionary/bussinesscard/article237.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マネタイズ",
+      "explanation": "サービスやコンテンツから収益を得られるようにすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まねたいず",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "1on1",
+      "explanation": "上司と部下などが一対一で継続して行う面談。",
+      "aliases": [
+        "1on1ミーティング",
+        "ワンオンワン"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わんおんわん",
+        "sources": [
+          "https://smbiz.asahi.com/article/14883888"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "スキルマトリックス",
+      "explanation": "人ごとの技能と習熟度を一覧にした表。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すきるまとりっくす",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "たたき台",
+      "explanation": "話し合いを始めるための、修正を前提とした案。",
+      "aliases": [
+        "叩き台"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たたきだい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゼロベース",
+      "explanation": "これまでの前提をいったん外して一から考えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜろべーす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "タイムパフォーマンス",
+      "explanation": "費やした時間に対して、どれだけの成果を得たか。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいむぱふぉーまんす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "タイパ",
+      "explanation": "費やした時間に対して得られる成果や満足度。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいぱ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "リードタイム",
+      "explanation": "発注や作業を始めてから完了までにかかる時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りーどたいむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ディレクション",
+      "explanation": "制作などの方向を決め、関係者の作業をまとめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃれくしょん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ロジスティクス",
+      "explanation": "調達から保管、配送までの物の流れを管理すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろじすてぃくす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ロジ",
+      "explanation": "会議や催事を進めるための連絡、準備や手配。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろじ",
+        "sources": [
+          "https://www.saisoncard.co.jp/credictionary/bussinesscard/article237.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "contextPhrases": [
+        "会議のロジ",
+        "イベントのロジ",
+        "ロジ担当",
+        "ロジの手配"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ハイブリッドワーク",
+      "explanation": "職場への出勤と離れた場所での勤務を併用する働き方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいぶりっどわーく",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ウェルビーイング",
+      "explanation": "身体、心、人とのつながりが良好な状態。",
+      "aliases": [
+        "ウェルビ―イング",
+        "ウェルビイング"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うぇるびーいんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "心理的安全性",
+      "explanation": "職場などで、責められる心配をせずに発言できる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんりてきあんぜんせい",
+        "sources": [
+          "https://www.mhlw.go.jp/content/12508000/000886211.pdf#page=3"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワークライフバランス",
+      "explanation": "仕事と生活の両方を調和させるという考え方。",
+      "aliases": [
+        "ワーク・ライフ・バランス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わーくらいふばらんす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "インクルージョン",
+      "explanation": "多様な人が組織に参加し、能力を発揮できること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんくるーじょん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "オンボーディング",
+      "explanation": "新しい社員や利用者が活動に慣れるまで支援すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんぼーでぃんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "メンター",
+      "explanation": "経験の浅い人の相談に乗り、成長を助ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんたー",
+        "sources": [
+          "https://smbiz.asahi.com/article/14883888",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "コアタイム",
+      "explanation": "フレックスタイム制で勤務している必要がある時間帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こあたいむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ESG投資",
+      "explanation": "環境、社会、企業統治を考慮して投資先を選ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いーえすじーとうし",
+        "sources": [
+          "https://www.gpif.go.jp/esg-stw/esginvestments/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理的資本",
+      "explanation": "自己効力感、希望、楽観性、回復力をまとめた心理的資源。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりてきしほん",
+        "sources": [
+          "https://www.yokohama-cu.ac.jp/res-portal/news/2024/20250128_kuroki.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パーパス",
+      "explanation": "企業や組織が何のために存在し、活動するかという目的。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱーぱす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "フラット",
+      "explanation": "役職などの階層が少なく、立場の隔たりが小さいこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ボトムアップ",
+      "explanation": "現場の提案や判断を集め、上位の方針へ反映する進め方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼとむあっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ワークショップ",
+      "explanation": "参加者が作業や議論をしながら学び、案を生む集まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わーくしょっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ロジカルシンキング",
+      "explanation": "根拠と結論のつながりを整理して筋道立てて考えること。",
+      "aliases": [
+        "論理的思考"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろじかるしんきんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ベネフィット",
+      "explanation": "商品やサービスを使うことで利用者が得られる利益。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べねふぃっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "MECE",
+      "explanation": "全体を漏れも重なりもない項目に分ける考え方。",
+      "aliases": [
+        "ミーシー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みーしー",
+        "sources": [
+          "https://mba.globis.ac.jp/about_mba/glossary/detail-11654.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ブルーオーシャン",
+      "explanation": "競争相手がまだ少なく、新しい需要を開拓できる市場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶるーおーしゃん",
+        "sources": [
+          "https://www.blueoceanstrategy.com/what-are-red-blue-oceans/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "レッドオーシャン",
+      "explanation": "多くの企業が同じ顧客をめぐって激しく競う市場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れっどおーしゃん",
+        "sources": [
+          "https://www.blueoceanstrategy.com/what-are-red-blue-oceans/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "セグメンテーション",
+      "explanation": "顧客や市場を共通する特徴によっていくつかに分けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せぐめんてーしょん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ポジショニング",
+      "explanation": "競合との違いを明らかにし、顧客からの見え方を定めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽじしょにんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "マインドセット",
+      "explanation": "経験などから形づくられた考え方や物事の受け止め方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まいんどせっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "クリティカルシンキング",
+      "explanation": "前提や根拠を確かめながら結論の妥当性を考えること。",
+      "aliases": [
+        "批判的思考"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりてぃかるしんきんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "レバレッジ",
+      "explanation": "資金や手段を活用し、元の力より大きな効果を得ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ればれっじ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "フィジビリティ",
+      "explanation": "計画が技術面や予算面でどれだけ実現できるか。",
+      "aliases": [
+        "実現可能性"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃじびりてぃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ケースバイケース",
+      "explanation": "決まった一つの答えを当てはめず、場合ごとに判断すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けーすばいけーす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "キャパオーバー",
+      "explanation": "求められる作業量が自分や組織の処理能力を超えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "きゃぱおーばー",
+        "sources": [
+          "https://comperu.jp/library/biz-words/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイテナリー",
+      "explanation": "移動や訪問の日時・行き先を整理した旅程表。",
+      "aliases": [
+        "イティネラリー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいてなりー",
+        "sources": [
+          "https://dictionary.cambridge.org/ja/dictionary/english/itinerary"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "カスタマーハラスメント",
+      "explanation": "顧客などの著しい言動で働く人の環境が害されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かすたまーはらすめんと",
+        "sources": [
+          "https://www.no-harassment.mhlw.go.jp/foundation/harassment_list/customer-hara/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "カスハラ",
+      "explanation": "カスタマーハラスメントを短くした呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かすはら",
+        "sources": [
+          "https://www.no-harassment.mhlw.go.jp/foundation/harassment_list/customer-hara/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "カテゴリー",
+      "explanation": "共通する特徴で分けた、物事の分類の一区分。",
+      "aliases": [
+        "カテゴリ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かてごりー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "監査",
+      "explanation": "会計や業務などが基準どおりか、資料を調べて確かめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんさ",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "勘定科目",
+      "explanation": "帳簿に記録するお金の動きを分類するための名称。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんじょうかもく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シェア",
+      "explanation": "ある市場全体に対して特定企業や商品の占める割合。",
+      "aliases": [
+        "市場シェア"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぇあ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "市場シェア",
+        "業界シェア",
+        "国内シェア",
+        "世界シェア",
+        "シェアを獲得",
+        "シェアを伸ば"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "シックスシグマ",
+      "explanation": "データを使って工程のばらつきや不良を減らす手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しっくすしぐま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "棚割",
+      "explanation": "売場の棚でどの商品をどこに並べるかを決めること。",
+      "aliases": [
+        "棚割り"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たなわり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タレントマネジメント",
+      "explanation": "社員の経験や能力を把握して、配置や育成に生かすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たれんとまねじめんと",
+        "sources": [
+          "https://www.ipa.go.jp/jinzai/skill-standard/dss/about_dss-p.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "チャットボット",
+      "explanation": "メッセージのやり取りに自動で応答するプログラム。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃっとぼっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "チャネル",
+      "explanation": "顧客に商品や情報を届ける経路や接点。",
+      "aliases": [
+        "チャンネル"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃねる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "直帰",
+      "explanation": "外出先で仕事を終え、職場に戻らず帰宅すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょっき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "直行",
+      "explanation": "出勤先などに寄らず、目的の訪問先へ直接向かうこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょっこう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "陳列棚",
+      "explanation": "売場などで商品を見せるために並べて置く棚。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちんれつだな",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定性的",
+      "explanation": "数値よりも性質や意味、特徴に着目して捉えるさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていせいてき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "適格請求書発行事業者",
+      "explanation": "税務署の登録を受け、適格請求書を発行できる事業者。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てきかくせいきゅうしょはっこうじぎょうしゃ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インボイス制度",
+      "explanation": "消費税の仕入税額控除に関わる適格請求書の保存方式。",
+      "aliases": [
+        "適格請求書等保存方式"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんぼいすせいど",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_about.htm",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デスクトップPC",
+      "explanation": "机などに置いたまま使うことを想定したパソコン。",
+      "aliases": [
+        "デスクトップパソコン"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ですくとっぷぴーしー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "販促",
+      "explanation": "商品を買うきっかけを作る販売促進の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんそく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ビジネスカジュアル",
+      "explanation": "仕事にふさわしい範囲で堅さを和らげた服装。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びじねすかじゅある",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ビジョン",
+      "explanation": "組織が将来どんな姿になりたいかを描いたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びじょん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ポップアップ",
+      "explanation": "画面の上に重なるように一時的に開く表示。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽっぷあっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "マタハラ",
+      "explanation": "職場で妊娠や出産などに関して受ける嫌がらせ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "またはら",
+        "sources": [
+          "https://www.no-harassment.mhlw.go.jp/foundation/harassment_list/maternity-hara/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "マルウェア",
+      "explanation": "機器やデータなどに害を及ぼす悪意あるソフトの総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるうぇあ",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/indexcontents/contentsWrap01.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "マンダトリー",
+      "explanation": "契約や仕事の条件として守ることが必須であるさま。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まんだとりー",
+        "sources": [
+          "https://comperu.jp/library/biz-words/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ミッション",
+      "explanation": "組織や担当者が果たすべき重要な役割や使命。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みっしょん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "見積書",
+      "explanation": "仕事にかかる費用と条件を契約前に示す書類。",
+      "aliases": [
+        "見積もり書"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みつもりしょ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ツーカー",
+      "explanation": "少し話すだけで互いの意図をすぐに理解できる関係。",
+      "aliases": [
+        "つうかあ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "つーかー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "テレコ",
+      "explanation": "本来の順序や位置が互いに入れ替わっていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "てれこ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "突貫工事",
+      "explanation": "短い期間で終えるため、急ピッチで進める工事。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とっかんこうじ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なるはや",
+      "explanation": "「なるべく早く」をくだけた言い方で略した表現。",
+      "aliases": [
+        "なる早"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "なるはや",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バズる",
+      "explanation": "投稿や話題が口コミなどで一気に広まること。",
+      "aliases": [
+        "バズった"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ばずる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プッシュ",
+      "explanation": "仕事や営業で、提案を後押ししたり強く勧めたりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷっしゅ",
+        "sources": [
+          "https://www.saisoncard.co.jp/credictionary/bussinesscard/article237.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ペライチ",
+      "explanation": "紙一枚に要点を絞ってまとめた資料や企画書。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ぺらいち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "報連相",
+      "explanation": "仕事で欠かせない報告、連絡、相談をまとめた略語。",
+      "aliases": [
+        "報・連・相"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうれんそう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボールを投げる",
+      "explanation": "仕事の判断や返答を、次に対応する人へ渡すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼーるをなげる",
+        "sources": [
+          "https://www.saisoncard.co.jp/credictionary/bussinesscard/article237.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "担当にボールを投げる",
+        "次のチームにボールを投げる",
+        "先方にボールを投げる",
+        "開発にボールを投げる"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポンチ絵",
+      "explanation": "計画の概要や仕組みを、ひと目で見せる簡単な図。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽんちえ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "BCP",
+      "explanation": "災害などに備え、事業を続けるための計画。",
+      "aliases": [
+        "事業継続計画"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーしーぴー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "BS",
+      "explanation": "決算時点の資産、負債、純資産を示す財務諸表。",
+      "aliases": [
+        "貸借対照表"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーえす",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "決算のBS",
+        "BSとPL",
+        "BSに計上",
+        "BSの資産",
+        "会計のBS",
+        "貸借対照表"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "CEO",
+      "explanation": "企業全体の経営を指揮する最高経営責任者。",
+      "aliases": [
+        "最高経営責任者"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーいーおー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "CF",
+      "explanation": "会計などで、お金の出入りを表すキャッシュフローの略。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーえふ",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "営業CF",
+        "投資CF",
+        "財務CF",
+        "CFの計算書",
+        "CF計算書",
+        "CFが黒字",
+        "CFが赤字"
+      ],
+      "requiresContext": true,
+      "excludedSuffixes": [
+        "O"
+      ]
+    },
+    {
+      "term": "CFO",
+      "explanation": "企業の資金調達や財務戦略を担う最高財務責任者。",
+      "aliases": [
+        "最高財務責任者"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーえふおー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "CRM",
+      "explanation": "顧客とのやり取りを記録し、関係づくりに生かす仕組み。",
+      "aliases": [
+        "顧客関係管理"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーあーるえむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "YTD",
+      "explanation": "年や会計年度の初めから、現在までを表す略語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わいてぃーでぃー",
+        "sources": [
+          "https://www.jpx.co.jp/glossary/sa/165.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "アサーティブコミュニケーション",
+      "explanation": "自分の意見を、相手への尊重も保ちながら伝える対話。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あさーてぃぶこみゅにけーしょん",
+        "sources": [
+          "https://smbiz.asahi.com/article/14883888"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "メタコミュニケーション",
+      "explanation": "話の意味や聞き方など、やり取り自体についての対話。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めたこみゅにけーしょん",
+        "sources": [
+          "https://ir.library.osaka-u.ac.jp/repo/ouka/all/5842/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "非言語コミュニケーション",
+      "explanation": "表情、しぐさ、声の調子などで意味を伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひげんごこみゅにけーしょん",
+        "sources": [
+          "https://ir.library.osaka-u.ac.jp/repo/ouka/all/5842/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "言語コミュニケーション",
+      "explanation": "話し言葉や書き言葉を用いて意味や気持ちを伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんごこみゅにけーしょん",
+        "sources": [
+          "https://ir.library.osaka-u.ac.jp/repo/ouka/all/5842/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "5W1H",
+      "explanation": "いつ、どこで、誰が、何を、なぜ、どうしたかの六要素。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごだぶりゅーいちえいち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    }
+  ]
+}

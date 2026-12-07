@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 1706)
+        XCTAssertEqual(words.count, 2421)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -53,6 +53,21 @@ final class BundledVocabularyTests: XCTestCase {
         let devices = catalog.candidates(in: "Wii Uで遊んだ。プレステ2もあった。着うたフルも聴いた。").map(\.id)
         XCTAssertTrue(Set(devices).isSuperset(of: ["Wii U", "PlayStation 2", "着うたフル"]))
         XCTAssertTrue(Set(devices).isDisjoint(with: ["Wii", "PlayStation", "着うた"]))
+    }
+
+    func testProvidedVocabularyMatchesTechnicalAndLiteraryTerms() {
+        let catalog = GlossaryCatalog()
+        let text = "相見積りを取った。検索拡張生成を試す。陽否陰述と擬物表現を使う。幾望の月を眺めた。"
+        let ids = Set(catalog.candidates(in: text).map(\.id))
+        XCTAssertTrue(ids.isSuperset(of: ["相見積もり", "RAG", "陽否陰述", "擬物表現", "幾望"]))
+
+        let literal = "パンくずを拾った。野球でボールを投げる。BSで音楽を聴こう。"
+        let literalIDs = Set(catalog.candidates(in: literal).map(\.id))
+        XCTAssertTrue(literalIDs.isDisjoint(with: ["パンくず", "ボールを投げる", "BS"]))
+
+        let business = "サイトのパンくずを見直す。先方にボールを投げる。決算のBSを見る。"
+        let businessIDs = Set(catalog.candidates(in: business).map(\.id))
+        XCTAssertTrue(businessIDs.isSuperset(of: ["パンくず", "ボールを投げる", "BS"]))
     }
 
     func testRareSpellingsAndSlangStayDistinctFromHomonymsAndLongerTerms() {

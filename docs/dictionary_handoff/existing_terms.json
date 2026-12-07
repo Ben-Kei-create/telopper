@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "count": 2075,
+  "count": 2790,
   "terms": [
     {
       "term": "サウナ",
@@ -9087,6 +9087,3092 @@
     },
     {
       "term": "ポケウォーカー",
+      "aliases": []
+    },
+    {
+      "term": "案件",
+      "aliases": []
+    },
+    {
+      "term": "相見積もり",
+      "aliases": [
+        "相見積り"
+      ]
+    },
+    {
+      "term": "アウトソーシング",
+      "aliases": []
+    },
+    {
+      "term": "アグリー",
+      "aliases": []
+    },
+    {
+      "term": "アサイン",
+      "aliases": []
+    },
+    {
+      "term": "アジェンダ",
+      "aliases": []
+    },
+    {
+      "term": "アップセル",
+      "aliases": []
+    },
+    {
+      "term": "アテンド",
+      "aliases": []
+    },
+    {
+      "term": "アポ",
+      "aliases": []
+    },
+    {
+      "term": "アライアンス",
+      "aliases": []
+    },
+    {
+      "term": "委託",
+      "aliases": []
+    },
+    {
+      "term": "イニシアチブ",
+      "aliases": [
+        "イニシアティブ"
+      ]
+    },
+    {
+      "term": "イニシャルコスト",
+      "aliases": []
+    },
+    {
+      "term": "イノベーション",
+      "aliases": []
+    },
+    {
+      "term": "インサイト",
+      "aliases": []
+    },
+    {
+      "term": "インセンティブ",
+      "aliases": []
+    },
+    {
+      "term": "演繹的",
+      "aliases": []
+    },
+    {
+      "term": "エスカレーション",
+      "aliases": []
+    },
+    {
+      "term": "エビデンス",
+      "aliases": []
+    },
+    {
+      "term": "エンゲージメント",
+      "aliases": []
+    },
+    {
+      "term": "横断的",
+      "aliases": []
+    },
+    {
+      "term": "勘所",
+      "aliases": [
+        "勘どころ"
+      ]
+    },
+    {
+      "term": "カスタマー",
+      "aliases": []
+    },
+    {
+      "term": "カバレッジ",
+      "aliases": []
+    },
+    {
+      "term": "ガバナンス",
+      "aliases": []
+    },
+    {
+      "term": "機械学習",
+      "aliases": []
+    },
+    {
+      "term": "強化学習",
+      "aliases": []
+    },
+    {
+      "term": "キャズム",
+      "aliases": []
+    },
+    {
+      "term": "キャッチアップ",
+      "aliases": []
+    },
+    {
+      "term": "キャパシティ",
+      "aliases": []
+    },
+    {
+      "term": "キャリアパス",
+      "aliases": []
+    },
+    {
+      "term": "キュレーション",
+      "aliases": []
+    },
+    {
+      "term": "クラスタリング",
+      "aliases": []
+    },
+    {
+      "term": "クライアント",
+      "aliases": []
+    },
+    {
+      "term": "クリティカル",
+      "aliases": []
+    },
+    {
+      "term": "クリティカルパス",
+      "aliases": []
+    },
+    {
+      "term": "クロージング",
+      "aliases": []
+    },
+    {
+      "term": "懸案",
+      "aliases": []
+    },
+    {
+      "term": "工数",
+      "aliases": []
+    },
+    {
+      "term": "コアコンピタンス",
+      "aliases": []
+    },
+    {
+      "term": "コミット",
+      "aliases": []
+    },
+    {
+      "term": "コモディティ化",
+      "aliases": []
+    },
+    {
+      "term": "コンシューマー",
+      "aliases": []
+    },
+    {
+      "term": "コンセンサス",
+      "aliases": []
+    },
+    {
+      "term": "コンバージョン",
+      "aliases": []
+    },
+    {
+      "term": "コンプライアンス",
+      "aliases": []
+    },
+    {
+      "term": "コンペ",
+      "aliases": []
+    },
+    {
+      "term": "刷新",
+      "aliases": []
+    },
+    {
+      "term": "サードパーティー",
+      "aliases": [
+        "サードパーティ"
+      ]
+    },
+    {
+      "term": "サステナビリティ",
+      "aliases": []
+    },
+    {
+      "term": "サマリー",
+      "aliases": []
+    },
+    {
+      "term": "サプライヤー",
+      "aliases": []
+    },
+    {
+      "term": "自然言語処理",
+      "aliases": []
+    },
+    {
+      "term": "定石",
+      "aliases": []
+    },
+    {
+      "term": "進捗",
+      "aliases": []
+    },
+    {
+      "term": "シンギュラリティ",
+      "aliases": []
+    },
+    {
+      "term": "シナジー",
+      "aliases": []
+    },
+    {
+      "term": "シュリンク",
+      "aliases": []
+    },
+    {
+      "term": "推敲",
+      "aliases": []
+    },
+    {
+      "term": "スキーム",
+      "aliases": []
+    },
+    {
+      "term": "スクリーニング",
+      "aliases": []
+    },
+    {
+      "term": "スコープ",
+      "aliases": []
+    },
+    {
+      "term": "ステークホルダー",
+      "aliases": []
+    },
+    {
+      "term": "生産性",
+      "aliases": []
+    },
+    {
+      "term": "整合性",
+      "aliases": []
+    },
+    {
+      "term": "脆弱",
+      "aliases": []
+    },
+    {
+      "term": "セグメント",
+      "aliases": []
+    },
+    {
+      "term": "大局的",
+      "aliases": []
+    },
+    {
+      "term": "タスク",
+      "aliases": []
+    },
+    {
+      "term": "ターゲティング",
+      "aliases": []
+    },
+    {
+      "term": "タイト",
+      "aliases": []
+    },
+    {
+      "term": "ダイバーシティ",
+      "aliases": []
+    },
+    {
+      "term": "抵触",
+      "aliases": []
+    },
+    {
+      "term": "定量性",
+      "aliases": []
+    },
+    {
+      "term": "テレワーク",
+      "aliases": []
+    },
+    {
+      "term": "デッドライン",
+      "aliases": []
+    },
+    {
+      "term": "デフォルト",
+      "aliases": []
+    },
+    {
+      "term": "頓挫",
+      "aliases": []
+    },
+    {
+      "term": "トップダウン",
+      "aliases": []
+    },
+    {
+      "term": "内製化",
+      "aliases": []
+    },
+    {
+      "term": "捺印",
+      "aliases": []
+    },
+    {
+      "term": "ナレッジ",
+      "aliases": []
+    },
+    {
+      "term": "人月",
+      "aliases": []
+    },
+    {
+      "term": "人日",
+      "aliases": []
+    },
+    {
+      "term": "ニューノーマル",
+      "aliases": []
+    },
+    {
+      "term": "ニッチ",
+      "aliases": []
+    },
+    {
+      "term": "ニーズ",
+      "aliases": []
+    },
+    {
+      "term": "念書",
+      "aliases": []
+    },
+    {
+      "term": "年次",
+      "aliases": []
+    },
+    {
+      "term": "ネゴ",
+      "aliases": [
+        "ネゴシエーション"
+      ]
+    },
+    {
+      "term": "ノウハウ",
+      "aliases": []
+    },
+    {
+      "term": "繁忙期",
+      "aliases": []
+    },
+    {
+      "term": "バジェット",
+      "aliases": []
+    },
+    {
+      "term": "バッファ",
+      "aliases": []
+    },
+    {
+      "term": "ヒヤリハット",
+      "aliases": []
+    },
+    {
+      "term": "費用対効果",
+      "aliases": []
+    },
+    {
+      "term": "プロンプト",
+      "aliases": []
+    },
+    {
+      "term": "ファーストビュー",
+      "aliases": []
+    },
+    {
+      "term": "ブレスト",
+      "aliases": []
+    },
+    {
+      "term": "フィードバック",
+      "aliases": []
+    },
+    {
+      "term": "ブラッシュアップ",
+      "aliases": []
+    },
+    {
+      "term": "ファクト",
+      "aliases": []
+    },
+    {
+      "term": "フィックス",
+      "aliases": []
+    },
+    {
+      "term": "フェーズ",
+      "aliases": []
+    },
+    {
+      "term": "プライオリティ",
+      "aliases": []
+    },
+    {
+      "term": "弊害",
+      "aliases": []
+    },
+    {
+      "term": "ペルソナ",
+      "aliases": []
+    },
+    {
+      "term": "ペイ",
+      "aliases": []
+    },
+    {
+      "term": "補完",
+      "aliases": []
+    },
+    {
+      "term": "明文化",
+      "aliases": []
+    },
+    {
+      "term": "乱高下",
+      "aliases": []
+    },
+    {
+      "term": "ランニングコスト",
+      "aliases": []
+    },
+    {
+      "term": "履行",
+      "aliases": []
+    },
+    {
+      "term": "リスケ",
+      "aliases": []
+    },
+    {
+      "term": "リソース",
+      "aliases": []
+    },
+    {
+      "term": "流布",
+      "aliases": []
+    },
+    {
+      "term": "レコメンド",
+      "aliases": []
+    },
+    {
+      "term": "レスポンシブ",
+      "aliases": []
+    },
+    {
+      "term": "レジュメ",
+      "aliases": [
+        "レジメ"
+      ]
+    },
+    {
+      "term": "ローンチ",
+      "aliases": []
+    },
+    {
+      "term": "アジャイル",
+      "aliases": []
+    },
+    {
+      "term": "ペンディング",
+      "aliases": []
+    },
+    {
+      "term": "ボトルネック",
+      "aliases": []
+    },
+    {
+      "term": "マイルストーン",
+      "aliases": []
+    },
+    {
+      "term": "マスト",
+      "aliases": []
+    },
+    {
+      "term": "マター",
+      "aliases": []
+    },
+    {
+      "term": "メタバース",
+      "aliases": []
+    },
+    {
+      "term": "ユーザビリティ",
+      "aliases": []
+    },
+    {
+      "term": "リスキリング",
+      "aliases": []
+    },
+    {
+      "term": "リスクヘッジ",
+      "aliases": []
+    },
+    {
+      "term": "リテラシー",
+      "aliases": []
+    },
+    {
+      "term": "リマインド",
+      "aliases": []
+    },
+    {
+      "term": "ロジックツリー",
+      "aliases": []
+    },
+    {
+      "term": "クッション言葉",
+      "aliases": []
+    },
+    {
+      "term": "対人コミュニケーション",
+      "aliases": []
+    },
+    {
+      "term": "意思疎通",
+      "aliases": [
+        "意思の疎通"
+      ]
+    },
+    {
+      "term": "情報共有",
+      "aliases": []
+    },
+    {
+      "term": "会話術",
+      "aliases": []
+    },
+    {
+      "term": "クローズドクエスチョン",
+      "aliases": [
+        "クローズド・クエスチョン"
+      ]
+    },
+    {
+      "term": "オープンクエスチョン",
+      "aliases": [
+        "オープン・クエスチョン"
+      ]
+    },
+    {
+      "term": "バックトラッキング",
+      "aliases": []
+    },
+    {
+      "term": "イエスバット法",
+      "aliases": [
+        "イエス・バット法"
+      ]
+    },
+    {
+      "term": "AGI",
+      "aliases": [
+        "汎用人工知能"
+      ]
+    },
+    {
+      "term": "AI",
+      "aliases": [
+        "人工知能"
+      ]
+    },
+    {
+      "term": "ROI",
+      "aliases": [
+        "投資利益率"
+      ]
+    },
+    {
+      "term": "ICT",
+      "aliases": [
+        "情報通信技術"
+      ]
+    },
+    {
+      "term": "AIDMA",
+      "aliases": []
+    },
+    {
+      "term": "AISAS",
+      "aliases": []
+    },
+    {
+      "term": "ASAP",
+      "aliases": []
+    },
+    {
+      "term": "アナリティクス",
+      "aliases": []
+    },
+    {
+      "term": "アノテーション",
+      "aliases": []
+    },
+    {
+      "term": "アコーディオンメニュー",
+      "aliases": []
+    },
+    {
+      "term": "アルゴリズム",
+      "aliases": []
+    },
+    {
+      "term": "インクルーシブ",
+      "aliases": []
+    },
+    {
+      "term": "インバウンド",
+      "aliases": []
+    },
+    {
+      "term": "インプレッション",
+      "aliases": []
+    },
+    {
+      "term": "API",
+      "aliases": []
+    },
+    {
+      "term": "SEO",
+      "aliases": [
+        "検索エンジン最適化"
+      ]
+    },
+    {
+      "term": "XAI",
+      "aliases": [
+        "説明可能なAI"
+      ]
+    },
+    {
+      "term": "エクスキューズ",
+      "aliases": []
+    },
+    {
+      "term": "LP",
+      "aliases": [
+        "ランディングページ"
+      ]
+    },
+    {
+      "term": "OJT",
+      "aliases": []
+    },
+    {
+      "term": "OEM",
+      "aliases": []
+    },
+    {
+      "term": "GAN",
+      "aliases": [
+        "敵対的生成ネットワーク"
+      ]
+    },
+    {
+      "term": "グリーンエネルギー",
+      "aliases": []
+    },
+    {
+      "term": "グローバルナビ",
+      "aliases": [
+        "グローバルナビゲーション"
+      ]
+    },
+    {
+      "term": "KPI",
+      "aliases": [
+        "重要業績評価指標"
+      ]
+    },
+    {
+      "term": "KGI",
+      "aliases": [
+        "重要目標達成指標"
+      ]
+    },
+    {
+      "term": "コーポレートガバナンス",
+      "aliases": [
+        "企業統治"
+      ]
+    },
+    {
+      "term": "3C分析",
+      "aliases": []
+    },
+    {
+      "term": "SWOT分析",
+      "aliases": []
+    },
+    {
+      "term": "データサイエンス",
+      "aliases": []
+    },
+    {
+      "term": "データマイニング",
+      "aliases": []
+    },
+    {
+      "term": "データドリブン",
+      "aliases": []
+    },
+    {
+      "term": "ディープラーニング",
+      "aliases": [
+        "深層学習"
+      ]
+    },
+    {
+      "term": "DX",
+      "aliases": [
+        "デジタルトランスフォーメーション"
+      ]
+    },
+    {
+      "term": "ディシジョン",
+      "aliases": []
+    },
+    {
+      "term": "ノーティス",
+      "aliases": [
+        "ノーティスする"
+      ]
+    },
+    {
+      "term": "ノマド",
+      "aliases": [
+        "ノマドワーカー"
+      ]
+    },
+    {
+      "term": "パラダイム",
+      "aliases": []
+    },
+    {
+      "term": "パラメータ",
+      "aliases": [
+        "パラメーター"
+      ]
+    },
+    {
+      "term": "パンくず",
+      "aliases": [
+        "パンくずリスト"
+      ]
+    },
+    {
+      "term": "バズマーケティング",
+      "aliases": []
+    },
+    {
+      "term": "BtoB",
+      "aliases": [
+        "B2B"
+      ]
+    },
+    {
+      "term": "BtoC",
+      "aliases": [
+        "B2C"
+      ]
+    },
+    {
+      "term": "PDCA",
+      "aliases": []
+    },
+    {
+      "term": "ヒューリスティック",
+      "aliases": []
+    },
+    {
+      "term": "PREP法",
+      "aliases": [
+        "プレップ法"
+      ]
+    },
+    {
+      "term": "VAE",
+      "aliases": [
+        "変分オートエンコーダ"
+      ]
+    },
+    {
+      "term": "マルチモーダルAI",
+      "aliases": []
+    },
+    {
+      "term": "マージン",
+      "aliases": []
+    },
+    {
+      "term": "モバイルファースト",
+      "aliases": []
+    },
+    {
+      "term": "RAG",
+      "aliases": [
+        "検索拡張生成"
+      ]
+    },
+    {
+      "term": "リスティング広告",
+      "aliases": [
+        "検索連動型広告"
+      ]
+    },
+    {
+      "term": "リダイレクト",
+      "aliases": []
+    },
+    {
+      "term": "アーカイブ",
+      "aliases": []
+    },
+    {
+      "term": "アーンドメディア",
+      "aliases": []
+    },
+    {
+      "term": "アイスブレイク",
+      "aliases": [
+        "アイスブレーキング"
+      ]
+    },
+    {
+      "term": "アイドルタイム",
+      "aliases": []
+    },
+    {
+      "term": "アウトバウンド",
+      "aliases": []
+    },
+    {
+      "term": "青天井",
+      "aliases": []
+    },
+    {
+      "term": "アカウンタビリティ",
+      "aliases": [
+        "説明責任"
+      ]
+    },
+    {
+      "term": "ABM",
+      "aliases": [
+        "アカウントベースドマーケティング"
+      ]
+    },
+    {
+      "term": "アクイジション",
+      "aliases": []
+    },
+    {
+      "term": "アクセシビリティ",
+      "aliases": []
+    },
+    {
+      "term": "アクセス解析",
+      "aliases": []
+    },
+    {
+      "term": "アクチュアルデータ",
+      "aliases": []
+    },
+    {
+      "term": "アクティブサポート",
+      "aliases": []
+    },
+    {
+      "term": "アサーション",
+      "aliases": []
+    },
+    {
+      "term": "アスキングデータ",
+      "aliases": []
+    },
+    {
+      "term": "頭打ち",
+      "aliases": []
+    },
+    {
+      "term": "アダプション",
+      "aliases": []
+    },
+    {
+      "term": "アップルtoアップル",
+      "aliases": [
+        "アップル・トゥ・アップル"
+      ]
+    },
+    {
+      "term": "アドエクスチェンジ",
+      "aliases": []
+    },
+    {
+      "term": "アドオン",
+      "aliases": []
+    },
+    {
+      "term": "アドネットワーク",
+      "aliases": []
+    },
+    {
+      "term": "アドフラウド",
+      "aliases": [
+        "広告不正"
+      ]
+    },
+    {
+      "term": "アドベリフィケーション",
+      "aliases": []
+    },
+    {
+      "term": "アトリビューションマネジメント",
+      "aliases": []
+    },
+    {
+      "term": "刈り取り",
+      "aliases": [
+        "刈り取る"
+      ]
+    },
+    {
+      "term": "キックオフ",
+      "aliases": []
+    },
+    {
+      "term": "キッティング",
+      "aliases": []
+    },
+    {
+      "term": "キラートーク",
+      "aliases": []
+    },
+    {
+      "term": "切り返しトーク",
+      "aliases": []
+    },
+    {
+      "term": "逆SEO",
+      "aliases": []
+    },
+    {
+      "term": "キャッシュコンバージョンサイクル",
+      "aliases": [
+        "CCC"
+      ]
+    },
+    {
+      "term": "キーワードスタッフィング",
+      "aliases": []
+    },
+    {
+      "term": "キャッシュフロー",
+      "aliases": []
+    },
+    {
+      "term": "クラウド",
+      "aliases": []
+    },
+    {
+      "term": "クラウドソーシング",
+      "aliases": []
+    },
+    {
+      "term": "クラウドネイティブ",
+      "aliases": []
+    },
+    {
+      "term": "クラスター分析",
+      "aliases": []
+    },
+    {
+      "term": "グランドデザイン",
+      "aliases": []
+    },
+    {
+      "term": "グリーンIT",
+      "aliases": []
+    },
+    {
+      "term": "クリエイティビティ",
+      "aliases": [
+        "クリエイティヴィティ"
+      ]
+    },
+    {
+      "term": "グリップ",
+      "aliases": []
+    },
+    {
+      "term": "グループウェア",
+      "aliases": []
+    },
+    {
+      "term": "くるみん",
+      "aliases": []
+    },
+    {
+      "term": "クローズドアンケート",
+      "aliases": []
+    },
+    {
+      "term": "KSF",
+      "aliases": [
+        "重要成功要因"
+      ]
+    },
+    {
+      "term": "ベストプラクティス",
+      "aliases": []
+    },
+    {
+      "term": "ユーティリティ",
+      "aliases": []
+    },
+    {
+      "term": "オンスケ",
+      "aliases": []
+    },
+    {
+      "term": "ノー残",
+      "aliases": []
+    },
+    {
+      "term": "マネタイズ",
+      "aliases": []
+    },
+    {
+      "term": "1on1",
+      "aliases": [
+        "1on1ミーティング",
+        "ワンオンワン"
+      ]
+    },
+    {
+      "term": "スキルマトリックス",
+      "aliases": []
+    },
+    {
+      "term": "たたき台",
+      "aliases": [
+        "叩き台"
+      ]
+    },
+    {
+      "term": "ゼロベース",
+      "aliases": []
+    },
+    {
+      "term": "タイムパフォーマンス",
+      "aliases": []
+    },
+    {
+      "term": "タイパ",
+      "aliases": []
+    },
+    {
+      "term": "リードタイム",
+      "aliases": []
+    },
+    {
+      "term": "ディレクション",
+      "aliases": []
+    },
+    {
+      "term": "ロジスティクス",
+      "aliases": []
+    },
+    {
+      "term": "ロジ",
+      "aliases": []
+    },
+    {
+      "term": "ハイブリッドワーク",
+      "aliases": []
+    },
+    {
+      "term": "ウェルビーイング",
+      "aliases": [
+        "ウェルビ―イング",
+        "ウェルビイング"
+      ]
+    },
+    {
+      "term": "心理的安全性",
+      "aliases": []
+    },
+    {
+      "term": "ワークライフバランス",
+      "aliases": [
+        "ワーク・ライフ・バランス"
+      ]
+    },
+    {
+      "term": "インクルージョン",
+      "aliases": []
+    },
+    {
+      "term": "オンボーディング",
+      "aliases": []
+    },
+    {
+      "term": "メンター",
+      "aliases": []
+    },
+    {
+      "term": "コアタイム",
+      "aliases": []
+    },
+    {
+      "term": "ESG投資",
+      "aliases": []
+    },
+    {
+      "term": "心理的資本",
+      "aliases": []
+    },
+    {
+      "term": "パーパス",
+      "aliases": []
+    },
+    {
+      "term": "フラット",
+      "aliases": []
+    },
+    {
+      "term": "ボトムアップ",
+      "aliases": []
+    },
+    {
+      "term": "ワークショップ",
+      "aliases": []
+    },
+    {
+      "term": "ロジカルシンキング",
+      "aliases": [
+        "論理的思考"
+      ]
+    },
+    {
+      "term": "ベネフィット",
+      "aliases": []
+    },
+    {
+      "term": "MECE",
+      "aliases": [
+        "ミーシー"
+      ]
+    },
+    {
+      "term": "ブルーオーシャン",
+      "aliases": []
+    },
+    {
+      "term": "レッドオーシャン",
+      "aliases": []
+    },
+    {
+      "term": "セグメンテーション",
+      "aliases": []
+    },
+    {
+      "term": "ポジショニング",
+      "aliases": []
+    },
+    {
+      "term": "マインドセット",
+      "aliases": []
+    },
+    {
+      "term": "クリティカルシンキング",
+      "aliases": [
+        "批判的思考"
+      ]
+    },
+    {
+      "term": "レバレッジ",
+      "aliases": []
+    },
+    {
+      "term": "フィジビリティ",
+      "aliases": [
+        "実現可能性"
+      ]
+    },
+    {
+      "term": "ケースバイケース",
+      "aliases": []
+    },
+    {
+      "term": "キャパオーバー",
+      "aliases": []
+    },
+    {
+      "term": "アイテナリー",
+      "aliases": [
+        "イティネラリー"
+      ]
+    },
+    {
+      "term": "カスタマーハラスメント",
+      "aliases": []
+    },
+    {
+      "term": "カスハラ",
+      "aliases": []
+    },
+    {
+      "term": "カテゴリー",
+      "aliases": [
+        "カテゴリ"
+      ]
+    },
+    {
+      "term": "監査",
+      "aliases": []
+    },
+    {
+      "term": "勘定科目",
+      "aliases": []
+    },
+    {
+      "term": "シェア",
+      "aliases": [
+        "市場シェア"
+      ]
+    },
+    {
+      "term": "シックスシグマ",
+      "aliases": []
+    },
+    {
+      "term": "棚割",
+      "aliases": [
+        "棚割り"
+      ]
+    },
+    {
+      "term": "タレントマネジメント",
+      "aliases": []
+    },
+    {
+      "term": "チャットボット",
+      "aliases": []
+    },
+    {
+      "term": "チャネル",
+      "aliases": [
+        "チャンネル"
+      ]
+    },
+    {
+      "term": "直帰",
+      "aliases": []
+    },
+    {
+      "term": "直行",
+      "aliases": []
+    },
+    {
+      "term": "陳列棚",
+      "aliases": []
+    },
+    {
+      "term": "定性的",
+      "aliases": []
+    },
+    {
+      "term": "適格請求書発行事業者",
+      "aliases": []
+    },
+    {
+      "term": "インボイス制度",
+      "aliases": [
+        "適格請求書等保存方式"
+      ]
+    },
+    {
+      "term": "デスクトップPC",
+      "aliases": [
+        "デスクトップパソコン"
+      ]
+    },
+    {
+      "term": "販促",
+      "aliases": []
+    },
+    {
+      "term": "ビジネスカジュアル",
+      "aliases": []
+    },
+    {
+      "term": "ビジョン",
+      "aliases": []
+    },
+    {
+      "term": "ポップアップ",
+      "aliases": []
+    },
+    {
+      "term": "マタハラ",
+      "aliases": []
+    },
+    {
+      "term": "マルウェア",
+      "aliases": []
+    },
+    {
+      "term": "マンダトリー",
+      "aliases": []
+    },
+    {
+      "term": "ミッション",
+      "aliases": []
+    },
+    {
+      "term": "見積書",
+      "aliases": [
+        "見積もり書"
+      ]
+    },
+    {
+      "term": "ツーカー",
+      "aliases": [
+        "つうかあ"
+      ]
+    },
+    {
+      "term": "テレコ",
+      "aliases": []
+    },
+    {
+      "term": "突貫工事",
+      "aliases": []
+    },
+    {
+      "term": "なるはや",
+      "aliases": [
+        "なる早"
+      ]
+    },
+    {
+      "term": "バズる",
+      "aliases": [
+        "バズった"
+      ]
+    },
+    {
+      "term": "プッシュ",
+      "aliases": []
+    },
+    {
+      "term": "ペライチ",
+      "aliases": []
+    },
+    {
+      "term": "報連相",
+      "aliases": [
+        "報・連・相"
+      ]
+    },
+    {
+      "term": "ボールを投げる",
+      "aliases": []
+    },
+    {
+      "term": "ポンチ絵",
+      "aliases": []
+    },
+    {
+      "term": "BCP",
+      "aliases": [
+        "事業継続計画"
+      ]
+    },
+    {
+      "term": "BS",
+      "aliases": [
+        "貸借対照表"
+      ]
+    },
+    {
+      "term": "CEO",
+      "aliases": [
+        "最高経営責任者"
+      ]
+    },
+    {
+      "term": "CF",
+      "aliases": []
+    },
+    {
+      "term": "CFO",
+      "aliases": [
+        "最高財務責任者"
+      ]
+    },
+    {
+      "term": "CRM",
+      "aliases": [
+        "顧客関係管理"
+      ]
+    },
+    {
+      "term": "YTD",
+      "aliases": []
+    },
+    {
+      "term": "アサーティブコミュニケーション",
+      "aliases": []
+    },
+    {
+      "term": "メタコミュニケーション",
+      "aliases": []
+    },
+    {
+      "term": "非言語コミュニケーション",
+      "aliases": []
+    },
+    {
+      "term": "言語コミュニケーション",
+      "aliases": []
+    },
+    {
+      "term": "5W1H",
+      "aliases": []
+    },
+    {
+      "term": "修辞技法",
+      "aliases": [
+        "レトリック"
+      ]
+    },
+    {
+      "term": "比喩",
+      "aliases": []
+    },
+    {
+      "term": "直喩",
+      "aliases": []
+    },
+    {
+      "term": "明喩",
+      "aliases": []
+    },
+    {
+      "term": "隠喩",
+      "aliases": []
+    },
+    {
+      "term": "暗喩",
+      "aliases": []
+    },
+    {
+      "term": "メタファー",
+      "aliases": []
+    },
+    {
+      "term": "換喩",
+      "aliases": []
+    },
+    {
+      "term": "メトニミー",
+      "aliases": []
+    },
+    {
+      "term": "提喩",
+      "aliases": []
+    },
+    {
+      "term": "シネクドキ",
+      "aliases": [
+        "シネクドキー"
+      ]
+    },
+    {
+      "term": "諷喩",
+      "aliases": [
+        "風喩"
+      ]
+    },
+    {
+      "term": "寓言法",
+      "aliases": []
+    },
+    {
+      "term": "寓喩法",
+      "aliases": []
+    },
+    {
+      "term": "アレゴリー",
+      "aliases": []
+    },
+    {
+      "term": "象徴喩",
+      "aliases": []
+    },
+    {
+      "term": "擬態語",
+      "aliases": []
+    },
+    {
+      "term": "擬音語",
+      "aliases": []
+    },
+    {
+      "term": "擬声語",
+      "aliases": []
+    },
+    {
+      "term": "オノマトペ",
+      "aliases": []
+    },
+    {
+      "term": "擬人法",
+      "aliases": []
+    },
+    {
+      "term": "活喩",
+      "aliases": [
+        "活喩法"
+      ]
+    },
+    {
+      "term": "擬物表現",
+      "aliases": []
+    },
+    {
+      "term": "実体化",
+      "aliases": []
+    },
+    {
+      "term": "倒置法",
+      "aliases": []
+    },
+    {
+      "term": "反復法",
+      "aliases": []
+    },
+    {
+      "term": "同語反復",
+      "aliases": []
+    },
+    {
+      "term": "トートロジー",
+      "aliases": []
+    },
+    {
+      "term": "首尾同語",
+      "aliases": []
+    },
+    {
+      "term": "体言止め",
+      "aliases": []
+    },
+    {
+      "term": "名詞止め",
+      "aliases": []
+    },
+    {
+      "term": "喚体句",
+      "aliases": []
+    },
+    {
+      "term": "反語",
+      "aliases": []
+    },
+    {
+      "term": "皮肉法",
+      "aliases": []
+    },
+    {
+      "term": "頓呼法",
+      "aliases": []
+    },
+    {
+      "term": "パラレリズム",
+      "aliases": []
+    },
+    {
+      "term": "対句法",
+      "aliases": []
+    },
+    {
+      "term": "平行構造",
+      "aliases": []
+    },
+    {
+      "term": "頭韻法",
+      "aliases": [
+        "頭韻"
+      ]
+    },
+    {
+      "term": "脚韻",
+      "aliases": []
+    },
+    {
+      "term": "省略法",
+      "aliases": []
+    },
+    {
+      "term": "緩叙法",
+      "aliases": [
+        "緩叙"
+      ]
+    },
+    {
+      "term": "漸層法",
+      "aliases": []
+    },
+    {
+      "term": "反漸層法",
+      "aliases": []
+    },
+    {
+      "term": "対照法",
+      "aliases": []
+    },
+    {
+      "term": "アンチテーゼ",
+      "aliases": []
+    },
+    {
+      "term": "敷衍",
+      "aliases": [
+        "敷延"
+      ]
+    },
+    {
+      "term": "増幅法",
+      "aliases": []
+    },
+    {
+      "term": "パロディ",
+      "aliases": []
+    },
+    {
+      "term": "畳語法",
+      "aliases": []
+    },
+    {
+      "term": "畳句法",
+      "aliases": []
+    },
+    {
+      "term": "疑惑法",
+      "aliases": []
+    },
+    {
+      "term": "誇張法",
+      "aliases": []
+    },
+    {
+      "term": "列挙法",
+      "aliases": []
+    },
+    {
+      "term": "列叙法",
+      "aliases": [
+        "列叙"
+      ]
+    },
+    {
+      "term": "折句",
+      "aliases": []
+    },
+    {
+      "term": "史的現在",
+      "aliases": []
+    },
+    {
+      "term": "撞着語法",
+      "aliases": []
+    },
+    {
+      "term": "オキシモロン",
+      "aliases": []
+    },
+    {
+      "term": "漸降法",
+      "aliases": []
+    },
+    {
+      "term": "黙説",
+      "aliases": []
+    },
+    {
+      "term": "頓絶法",
+      "aliases": []
+    },
+    {
+      "term": "逆中断",
+      "aliases": []
+    },
+    {
+      "term": "暗示黙過",
+      "aliases": []
+    },
+    {
+      "term": "冗語法",
+      "aliases": []
+    },
+    {
+      "term": "転用語法",
+      "aliases": []
+    },
+    {
+      "term": "迂言法",
+      "aliases": []
+    },
+    {
+      "term": "伏線",
+      "aliases": []
+    },
+    {
+      "term": "伏線回収",
+      "aliases": [
+        "伏線の回収"
+      ]
+    },
+    {
+      "term": "プロット",
+      "aliases": []
+    },
+    {
+      "term": "三幕構成",
+      "aliases": []
+    },
+    {
+      "term": "起承転結",
+      "aliases": []
+    },
+    {
+      "term": "序破急",
+      "aliases": []
+    },
+    {
+      "term": "プロローグ",
+      "aliases": []
+    },
+    {
+      "term": "エピローグ",
+      "aliases": []
+    },
+    {
+      "term": "モノローグ",
+      "aliases": []
+    },
+    {
+      "term": "ダイアローグ",
+      "aliases": [
+        "ダイアログ"
+      ]
+    },
+    {
+      "term": "地の文",
+      "aliases": []
+    },
+    {
+      "term": "カギカッコ",
+      "aliases": [
+        "かぎかっこ",
+        "鉤括弧"
+      ]
+    },
+    {
+      "term": "一人称",
+      "aliases": []
+    },
+    {
+      "term": "二人称",
+      "aliases": []
+    },
+    {
+      "term": "三人称",
+      "aliases": []
+    },
+    {
+      "term": "全知視点",
+      "aliases": [
+        "全知の視点"
+      ]
+    },
+    {
+      "term": "限定視点",
+      "aliases": []
+    },
+    {
+      "term": "客観視点",
+      "aliases": [
+        "客観的視点"
+      ]
+    },
+    {
+      "term": "主観視点",
+      "aliases": [
+        "主観的視点"
+      ]
+    },
+    {
+      "term": "視点人物",
+      "aliases": []
+    },
+    {
+      "term": "焦点化",
+      "aliases": []
+    },
+    {
+      "term": "信頼できない語り手",
+      "aliases": []
+    },
+    {
+      "term": "意識の流れ",
+      "aliases": []
+    },
+    {
+      "term": "回想",
+      "aliases": []
+    },
+    {
+      "term": "フラッシュバック",
+      "aliases": []
+    },
+    {
+      "term": "タイムリミット",
+      "aliases": []
+    },
+    {
+      "term": "サスペンス",
+      "aliases": []
+    },
+    {
+      "term": "叙述トリック",
+      "aliases": []
+    },
+    {
+      "term": "ミスディレクション",
+      "aliases": []
+    },
+    {
+      "term": "マクガフィン",
+      "aliases": []
+    },
+    {
+      "term": "赤にしん",
+      "aliases": [
+        "レッドヘリング",
+        "レッド・ヘリング",
+        "赤ニシン"
+      ]
+    },
+    {
+      "term": "ホワイダニット",
+      "aliases": []
+    },
+    {
+      "term": "フーダニット",
+      "aliases": []
+    },
+    {
+      "term": "ハウダニット",
+      "aliases": []
+    },
+    {
+      "term": "劇的アイロニー",
+      "aliases": []
+    },
+    {
+      "term": "コミックリリーフ",
+      "aliases": []
+    },
+    {
+      "term": "ストックキャラクター",
+      "aliases": []
+    },
+    {
+      "term": "フォイル",
+      "aliases": []
+    },
+    {
+      "term": "サイドキック",
+      "aliases": []
+    },
+    {
+      "term": "第二主人公",
+      "aliases": []
+    },
+    {
+      "term": "偽主人公",
+      "aliases": []
+    },
+    {
+      "term": "キャラクター・アーク",
+      "aliases": [
+        "キャラクターアーク"
+      ]
+    },
+    {
+      "term": "葛藤",
+      "aliases": []
+    },
+    {
+      "term": "外的葛藤",
+      "aliases": []
+    },
+    {
+      "term": "内的葛藤",
+      "aliases": []
+    },
+    {
+      "term": "世界観",
+      "aliases": []
+    },
+    {
+      "term": "ディストピア",
+      "aliases": []
+    },
+    {
+      "term": "ユートピア",
+      "aliases": []
+    },
+    {
+      "term": "サイバーパンク",
+      "aliases": []
+    },
+    {
+      "term": "スチームパンク",
+      "aliases": []
+    },
+    {
+      "term": "ハイファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "ローファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "現代ファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "異世界",
+      "aliases": []
+    },
+    {
+      "term": "転生",
+      "aliases": []
+    },
+    {
+      "term": "トリップ",
+      "aliases": []
+    },
+    {
+      "term": "群像劇",
+      "aliases": []
+    },
+    {
+      "term": "グランド・ホテル形式",
+      "aliases": [
+        "グランドホテル形式"
+      ]
+    },
+    {
+      "term": "オムニバス",
+      "aliases": []
+    },
+    {
+      "term": "情景描写",
+      "aliases": []
+    },
+    {
+      "term": "心情描写",
+      "aliases": []
+    },
+    {
+      "term": "心理描写",
+      "aliases": []
+    },
+    {
+      "term": "行動描写",
+      "aliases": []
+    },
+    {
+      "term": "身体描写",
+      "aliases": []
+    },
+    {
+      "term": "五感描写",
+      "aliases": []
+    },
+    {
+      "term": "外的な反応",
+      "aliases": []
+    },
+    {
+      "term": "内的な感覚",
+      "aliases": []
+    },
+    {
+      "term": "精神的な反応",
+      "aliases": []
+    },
+    {
+      "term": "非言語表現",
+      "aliases": []
+    },
+    {
+      "term": "感情のアーチ",
+      "aliases": []
+    },
+    {
+      "term": "箱書き",
+      "aliases": []
+    },
+    {
+      "term": "推敲",
+      "aliases": []
+    },
+    {
+      "term": "校正",
+      "aliases": []
+    },
+    {
+      "term": "ルビ",
+      "aliases": []
+    },
+    {
+      "term": "擬態法",
+      "aliases": []
+    },
+    {
+      "term": "結晶法",
+      "aliases": []
+    },
+    {
+      "term": "反照法",
+      "aliases": []
+    },
+    {
+      "term": "畳音法",
+      "aliases": []
+    },
+    {
+      "term": "頓降法",
+      "aliases": []
+    },
+    {
+      "term": "陽否陰述",
+      "aliases": []
+    },
+    {
+      "term": "待望法",
+      "aliases": []
+    },
+    {
+      "term": "矜持",
+      "aliases": []
+    },
+    {
+      "term": "僥倖",
+      "aliases": []
+    },
+    {
+      "term": "怪訝",
+      "aliases": []
+    },
+    {
+      "term": "刹那",
+      "aliases": []
+    },
+    {
+      "term": "慟哭",
+      "aliases": []
+    },
+    {
+      "term": "俯瞰",
+      "aliases": []
+    },
+    {
+      "term": "邂逅",
+      "aliases": []
+    },
+    {
+      "term": "蹂躙",
+      "aliases": []
+    },
+    {
+      "term": "慇懃",
+      "aliases": []
+    },
+    {
+      "term": "泡沫",
+      "aliases": []
+    },
+    {
+      "term": "恍惚",
+      "aliases": []
+    },
+    {
+      "term": "惻隠",
+      "aliases": []
+    },
+    {
+      "term": "諧謔",
+      "aliases": []
+    },
+    {
+      "term": "疑念",
+      "aliases": []
+    },
+    {
+      "term": "面影",
+      "aliases": []
+    },
+    {
+      "term": "静寂",
+      "aliases": []
+    },
+    {
+      "term": "微光",
+      "aliases": []
+    },
+    {
+      "term": "残照",
+      "aliases": []
+    },
+    {
+      "term": "輪郭",
+      "aliases": []
+    },
+    {
+      "term": "余韻",
+      "aliases": []
+    },
+    {
+      "term": "落日",
+      "aliases": []
+    },
+    {
+      "term": "閃光",
+      "aliases": []
+    },
+    {
+      "term": "暗雲",
+      "aliases": []
+    },
+    {
+      "term": "焦燥",
+      "aliases": []
+    },
+    {
+      "term": "嫉妬",
+      "aliases": []
+    },
+    {
+      "term": "歓喜",
+      "aliases": []
+    },
+    {
+      "term": "激昂",
+      "aliases": [
+        "激高"
+      ]
+    },
+    {
+      "term": "恐慌",
+      "aliases": []
+    },
+    {
+      "term": "羨望",
+      "aliases": []
+    },
+    {
+      "term": "虎視眈々",
+      "aliases": [
+        "虎視眈眈"
+      ]
+    },
+    {
+      "term": "隻影",
+      "aliases": []
+    },
+    {
+      "term": "宿痾",
+      "aliases": []
+    },
+    {
+      "term": "錯覚",
+      "aliases": []
+    },
+    {
+      "term": "哀愁",
+      "aliases": []
+    },
+    {
+      "term": "渇望",
+      "aliases": []
+    },
+    {
+      "term": "憐憫",
+      "aliases": [
+        "憐愍"
+      ]
+    },
+    {
+      "term": "深淵",
+      "aliases": []
+    },
+    {
+      "term": "眩暈",
+      "aliases": [
+        "目眩"
+      ]
+    },
+    {
+      "term": "安寧",
+      "aliases": []
+    },
+    {
+      "term": "畏怖",
+      "aliases": []
+    },
+    {
+      "term": "悲壮",
+      "aliases": []
+    },
+    {
+      "term": "愁思",
+      "aliases": []
+    },
+    {
+      "term": "衝動",
+      "aliases": []
+    },
+    {
+      "term": "煩悶",
+      "aliases": []
+    },
+    {
+      "term": "執着",
+      "aliases": []
+    },
+    {
+      "term": "茫然",
+      "aliases": [
+        "呆然"
+      ]
+    },
+    {
+      "term": "逡巡",
+      "aliases": []
+    },
+    {
+      "term": "躊躇",
+      "aliases": []
+    },
+    {
+      "term": "愕然",
+      "aliases": []
+    },
+    {
+      "term": "虚無",
+      "aliases": []
+    },
+    {
+      "term": "憤怒",
+      "aliases": []
+    },
+    {
+      "term": "感傷",
+      "aliases": []
+    },
+    {
+      "term": "落胆",
+      "aliases": []
+    },
+    {
+      "term": "歓楽",
+      "aliases": []
+    },
+    {
+      "term": "嗚咽",
+      "aliases": []
+    },
+    {
+      "term": "驚愕",
+      "aliases": []
+    },
+    {
+      "term": "静謐",
+      "aliases": [
+        "静ひつ"
+      ]
+    },
+    {
+      "term": "渾身",
+      "aliases": []
+    },
+    {
+      "term": "白昼夢",
+      "aliases": []
+    },
+    {
+      "term": "逢魔が時",
+      "aliases": [
+        "逢魔ヶ時",
+        "逢魔ケ時"
+      ]
+    },
+    {
+      "term": "黄昏",
+      "aliases": [
+        "たそがれ"
+      ]
+    },
+    {
+      "term": "宵の口",
+      "aliases": []
+    },
+    {
+      "term": "薄明",
+      "aliases": []
+    },
+    {
+      "term": "朧月",
+      "aliases": [
+        "おぼろ月"
+      ]
+    },
+    {
+      "term": "幾望",
+      "aliases": []
+    },
+    {
+      "term": "黎明",
+      "aliases": []
+    },
+    {
+      "term": "白夜",
+      "aliases": []
+    },
+    {
+      "term": "長雨",
+      "aliases": []
+    },
+    {
+      "term": "時雨",
+      "aliases": []
+    },
+    {
+      "term": "驟雨",
+      "aliases": [
+        "しゅう雨"
+      ]
+    },
+    {
+      "term": "夕立",
+      "aliases": []
+    },
+    {
+      "term": "小夜時雨",
+      "aliases": []
+    },
+    {
+      "term": "風花",
+      "aliases": []
+    },
+    {
+      "term": "積乱雲",
+      "aliases": []
+    },
+    {
+      "term": "暗香",
+      "aliases": []
+    },
+    {
+      "term": "芳香",
+      "aliases": []
+    },
+    {
+      "term": "潮騒",
+      "aliases": []
+    },
+    {
+      "term": "微風",
+      "aliases": []
+    },
+    {
+      "term": "疾風",
+      "aliases": []
+    },
+    {
+      "term": "木枯らし",
+      "aliases": [
+        "木枯し",
+        "凩"
+      ]
+    },
+    {
+      "term": "地鳴り",
+      "aliases": [
+        "地鳴"
+      ]
+    },
+    {
+      "term": "余震",
+      "aliases": []
+    },
+    {
+      "term": "残響",
+      "aliases": []
+    },
+    {
+      "term": "微動",
+      "aliases": []
+    },
+    {
+      "term": "戦慄",
+      "aliases": []
+    },
+    {
+      "term": "慄然",
+      "aliases": []
+    },
+    {
+      "term": "悪寒",
+      "aliases": []
+    },
+    {
+      "term": "鳥肌",
+      "aliases": []
+    },
+    {
+      "term": "動悸",
+      "aliases": []
+    },
+    {
+      "term": "吐き気",
+      "aliases": [
+        "吐気"
+      ]
+    },
+    {
+      "term": "冷汗",
+      "aliases": [
+        "冷や汗"
+      ]
+    },
+    {
+      "term": "失笑",
+      "aliases": []
+    },
+    {
+      "term": "苦笑",
+      "aliases": []
+    },
+    {
+      "term": "微笑",
+      "aliases": []
+    },
+    {
+      "term": "冷笑",
+      "aliases": []
+    },
+    {
+      "term": "嘲笑",
+      "aliases": []
+    },
+    {
+      "term": "失意",
+      "aliases": []
+    },
+    {
+      "term": "絶望",
+      "aliases": []
+    },
+    {
+      "term": "希望",
+      "aliases": []
+    },
+    {
+      "term": "悲願",
+      "aliases": []
+    },
+    {
+      "term": "悲愴",
+      "aliases": [
+        "悲そう"
+      ]
+    },
+    {
+      "term": "感泣",
+      "aliases": []
+    },
+    {
+      "term": "落涙",
+      "aliases": []
+    },
+    {
+      "term": "咆哮",
+      "aliases": []
+    },
+    {
+      "term": "絶叫",
+      "aliases": []
+    },
+    {
+      "term": "呻吟",
+      "aliases": []
+    },
+    {
+      "term": "悔恨",
+      "aliases": []
+    },
+    {
+      "term": "悔悟",
+      "aliases": []
+    },
+    {
+      "term": "懺悔",
+      "aliases": []
+    },
+    {
+      "term": "自責",
+      "aliases": []
+    },
+    {
+      "term": "猜疑心",
+      "aliases": []
+    },
+    {
+      "term": "情炎",
+      "aliases": []
+    },
+    {
+      "term": "愛憎",
+      "aliases": []
+    },
+    {
+      "term": "相克",
+      "aliases": [
+        "相剋"
+      ]
+    },
+    {
+      "term": "確執",
+      "aliases": []
+    },
+    {
+      "term": "宿怨",
+      "aliases": []
+    },
+    {
+      "term": "執念",
+      "aliases": []
+    },
+    {
+      "term": "未練",
+      "aliases": []
+    },
+    {
+      "term": "郷愁",
+      "aliases": []
+    },
+    {
+      "term": "追憶",
+      "aliases": []
+    },
+    {
+      "term": "憧憬",
+      "aliases": []
+    },
+    {
+      "term": "慕情",
+      "aliases": []
+    },
+    {
+      "term": "切望",
+      "aliases": []
+    },
+    {
+      "term": "渇仰",
+      "aliases": []
+    },
+    {
+      "term": "心労",
+      "aliases": []
+    },
+    {
+      "term": "心痛",
+      "aliases": []
+    },
+    {
+      "term": "苦悩",
+      "aliases": []
+    },
+    {
+      "term": "悶々",
+      "aliases": []
+    },
+    {
+      "term": "呆然自失",
+      "aliases": []
+    },
+    {
+      "term": "茫然自失",
+      "aliases": []
+    },
+    {
+      "term": "虚脱",
+      "aliases": []
+    },
+    {
+      "term": "意気消沈",
+      "aliases": []
+    },
+    {
+      "term": "閉塞感",
+      "aliases": []
+    },
+    {
+      "term": "無力感",
+      "aliases": []
+    },
+    {
+      "term": "喪失感",
+      "aliases": []
+    },
+    {
+      "term": "孤独感",
+      "aliases": []
+    },
+    {
+      "term": "疎外感",
+      "aliases": []
+    },
+    {
+      "term": "違和感",
+      "aliases": []
+    },
+    {
+      "term": "異物感",
+      "aliases": []
+    },
+    {
+      "term": "臨場感",
+      "aliases": []
+    },
+    {
+      "term": "緊迫感",
+      "aliases": []
+    },
+    {
+      "term": "疾走感",
+      "aliases": []
+    },
+    {
+      "term": "躍動感",
+      "aliases": []
+    },
+    {
+      "term": "凌駕",
+      "aliases": []
+    },
+    {
+      "term": "重厚",
+      "aliases": []
+    },
+    {
+      "term": "緻密",
+      "aliases": []
+    },
+    {
+      "term": "繊細",
+      "aliases": []
+    },
+    {
+      "term": "優美",
+      "aliases": []
+    },
+    {
+      "term": "絢爛",
+      "aliases": []
+    },
+    {
+      "term": "荘厳",
+      "aliases": []
+    },
+    {
+      "term": "退廃",
+      "aliases": [
+        "頽廃"
+      ]
+    },
+    {
+      "term": "耽美",
+      "aliases": []
+    },
+    {
+      "term": "怪奇",
+      "aliases": []
+    },
+    {
+      "term": "幻想",
+      "aliases": []
+    },
+    {
+      "term": "幻惑",
+      "aliases": []
+    },
+    {
+      "term": "幽玄",
+      "aliases": []
+    },
+    {
+      "term": "侘寂",
+      "aliases": [
+        "わびさび",
+        "侘び寂び"
+      ]
+    },
+    {
+      "term": "風流",
+      "aliases": []
+    },
+    {
+      "term": "風情",
+      "aliases": []
+    },
+    {
+      "term": "洒脱",
+      "aliases": []
+    },
+    {
+      "term": "軽妙",
+      "aliases": []
+    },
+    {
+      "term": "諷刺",
+      "aliases": [
+        "風刺"
+      ]
+    },
+    {
+      "term": "皮肉",
+      "aliases": []
+    },
+    {
+      "term": "冷徹",
+      "aliases": []
+    },
+    {
+      "term": "苛烈",
+      "aliases": []
+    },
+    {
+      "term": "峻烈",
+      "aliases": []
+    },
+    {
+      "term": "熾烈",
+      "aliases": []
+    },
+    {
+      "term": "苛酷",
+      "aliases": [
+        "過酷"
+      ]
+    },
+    {
+      "term": "獰猛",
+      "aliases": []
+    },
+    {
+      "term": "凄惨",
+      "aliases": []
+    },
+    {
+      "term": "惨劇",
+      "aliases": []
+    },
+    {
+      "term": "惨状",
+      "aliases": []
+    },
+    {
+      "term": "惨禍",
+      "aliases": []
+    },
+    {
+      "term": "悲劇",
+      "aliases": []
+    },
+    {
+      "term": "喜劇",
+      "aliases": []
+    },
+    {
+      "term": "滑稽",
+      "aliases": []
+    },
+    {
+      "term": "荒唐無稽",
+      "aliases": []
+    },
+    {
+      "term": "不条理",
+      "aliases": []
+    },
+    {
+      "term": "奇妙",
+      "aliases": []
+    },
+    {
+      "term": "奇抜",
+      "aliases": []
+    },
+    {
+      "term": "奇怪",
+      "aliases": []
+    },
+    {
+      "term": "奇怪千万",
+      "aliases": []
+    },
+    {
+      "term": "奇天烈",
+      "aliases": [
+        "キテレツ"
+      ]
+    },
+    {
+      "term": "不可思議",
+      "aliases": []
+    },
+    {
+      "term": "不可解",
+      "aliases": []
+    },
+    {
+      "term": "神秘",
+      "aliases": []
+    },
+    {
+      "term": "幽遠",
+      "aliases": []
+    },
+    {
+      "term": "深遠",
+      "aliases": []
+    },
+    {
+      "term": "難解",
+      "aliases": []
+    },
+    {
+      "term": "難攻不落",
+      "aliases": []
+    },
+    {
+      "term": "堅牢",
+      "aliases": []
+    },
+    {
+      "term": "要塞",
+      "aliases": []
+    },
+    {
+      "term": "迷宮",
+      "aliases": []
+    },
+    {
+      "term": "迷路",
+      "aliases": []
+    },
+    {
+      "term": "深緑",
+      "aliases": []
+    },
+    {
+      "term": "蒼穹",
+      "aliases": []
+    },
+    {
+      "term": "漆黒",
+      "aliases": []
+    },
+    {
+      "term": "純白",
+      "aliases": []
+    },
+    {
+      "term": "朱殷",
+      "aliases": []
+    },
+    {
+      "term": "群青",
+      "aliases": []
+    },
+    {
+      "term": "黄金",
+      "aliases": []
+    },
+    {
+      "term": "白銀",
+      "aliases": []
+    },
+    {
+      "term": "瑠璃",
+      "aliases": []
+    },
+    {
+      "term": "琥珀",
+      "aliases": []
+    },
+    {
+      "term": "翡翠",
+      "aliases": []
+    },
+    {
+      "term": "瑪瑙",
+      "aliases": [
+        "めのう"
+      ]
+    },
+    {
+      "term": "浅葱",
+      "aliases": [
+        "浅葱色"
+      ]
+    },
+    {
+      "term": "茜",
+      "aliases": []
+    },
+    {
+      "term": "紫紺",
+      "aliases": []
+    },
+    {
+      "term": "眩惑",
+      "aliases": []
+    },
+    {
+      "term": "明瞭",
+      "aliases": []
+    },
+    {
+      "term": "曖昧",
+      "aliases": []
+    },
+    {
+      "term": "朦朧",
+      "aliases": []
+    },
+    {
+      "term": "混濁",
+      "aliases": []
+    },
+    {
+      "term": "混沌",
+      "aliases": [
+        "渾沌"
+      ]
+    },
+    {
+      "term": "秩序",
+      "aliases": []
+    },
+    {
+      "term": "崩壊",
+      "aliases": []
+    },
+    {
+      "term": "崩落",
+      "aliases": []
+    },
+    {
+      "term": "消滅",
+      "aliases": []
+    },
+    {
+      "term": "消失",
+      "aliases": []
+    },
+    {
+      "term": "拡散",
+      "aliases": []
+    },
+    {
+      "term": "収束",
+      "aliases": []
+    },
+    {
+      "term": "昇華",
+      "aliases": []
+    },
+    {
+      "term": "変貌",
+      "aliases": []
+    },
+    {
+      "term": "変容",
+      "aliases": []
+    },
+    {
+      "term": "変異",
+      "aliases": []
+    },
+    {
+      "term": "覚醒",
+      "aliases": []
+    },
+    {
+      "term": "超越",
+      "aliases": []
+    },
+    {
+      "term": "到達点",
+      "aliases": []
+    },
+    {
+      "term": "境界",
+      "aliases": []
+    },
+    {
+      "term": "境地",
+      "aliases": []
+    },
+    {
+      "term": "臨界点",
+      "aliases": []
+    },
+    {
+      "term": "限界",
+      "aliases": []
+    },
+    {
+      "term": "極致",
+      "aliases": []
+    },
+    {
+      "term": "頂点",
       "aliases": []
     }
   ]

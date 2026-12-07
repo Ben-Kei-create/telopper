@@ -1,0 +1,3079 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-008-rhetoric",
+  "entries": [
+    {
+      "term": "修辞技法",
+      "explanation": "表現を工夫して、意味や印象を強く伝える方法。",
+      "aliases": [
+        "レトリック"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうじぎほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "比喩",
+      "explanation": "あるものを別のものにたとえ、特徴や印象を伝える表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひゆ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "直喩",
+      "explanation": "「まるで」「のような」などでたとえと示す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょくゆ",
+        "sources": [
+          "https://www.isc.meiji.ac.jp/~katotoru/stdnt-shuuji.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "明喩",
+      "explanation": "「ようだ」「ごとし」などで、たとえることを明示する比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいゆ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "隠喩",
+      "explanation": "たとえの印を使わず、別のものに重ねて語る比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんゆ",
+        "sources": [
+          "https://www.isc.meiji.ac.jp/~katotoru/stdnt-shuuji.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗喩",
+      "explanation": "別のものの名を直接使い、似ていることを伝える比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんゆ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタファー",
+      "explanation": "似たものに置き換えて特徴を伝える比喩。狭くは隠喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めたふぁー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "換喩",
+      "explanation": "物事を、意味や実際の関係が近い別のものの名で表す比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんゆ",
+        "sources": [
+          "https://www.isc.meiji.ac.jp/~katotoru/stdnt-shuuji.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メトニミー",
+      "explanation": "人を指して「制服」と言うように関連するものの名で示す換喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めとにみー",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "提喩",
+      "explanation": "上位の分類や下位の一種などで、指す範囲を入れ替える比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていゆ",
+        "sources": [
+          "https://www.isc.meiji.ac.jp/~katotoru/stdnt-shuuji.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シネクドキ",
+      "explanation": "全体と一部や上位と下位の名を入れ替える比喩。",
+      "aliases": [
+        "シネクドキー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しねくどき",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "諷喩",
+      "explanation": "物語やたとえ全体を通して別の意味や教訓を伝える表現。",
+      "aliases": [
+        "風喩"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふうゆ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寓言法",
+      "explanation": "たとえ話を用いて考えや教訓を間接的に伝える技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐうげんほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寓喩法",
+      "explanation": "筋のあるたとえ話を通じ、抽象的な意味を表す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐうゆほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アレゴリー",
+      "explanation": "物語や作品を通して、背後にある別の意味を伝える表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あれごりー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "象徴喩",
+      "explanation": "王冠で王権を示すように、象徴する物で対象を表す換喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうちょうゆ",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category",
+          "https://contents-memo.hatenablog.com/entry/20160417/1461043931"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "擬態語",
+      "explanation": "「きらきら」のように、動きや状態を音の形で表す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎたいご",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "擬音語",
+      "explanation": "「どん」のように、物音などをまねて作った語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎおんご",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "擬声語",
+      "explanation": "「わんわん」など、人や動物の声をまねた言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎせいご",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オノマトペ",
+      "explanation": "音や声、物事の様子を音の形で表す言葉の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おのまとぺ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "擬人法",
+      "explanation": "人でないものに、人間の気持ちや動作を与える表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎじんほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "活喩",
+      "explanation": "物や動物に人らしい振る舞いをさせて描く比喩。",
+      "aliases": [
+        "活喩法"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かつゆ",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "擬物表現",
+      "explanation": "抽象的な考えや感情などを、触れられる物のように描く表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎぶつひょうげん",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category",
+          "https://www.kotorica.net/j-fig/category/hypostatization"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実体化",
+      "explanation": "考えや感情など、形のないものを実物のように捉えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じったいか",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/hypostatization",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "倒置法",
+      "explanation": "普通の語順を入れ替え、ある言葉を印象づける技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうちほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反復法",
+      "explanation": "同じ言葉や形を繰り返して、意味や調子を強める技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんぷくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同語反復",
+      "explanation": "「約束は約束だ」のように、同じ語を繰り返す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうごはんぷく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トートロジー",
+      "explanation": "同じ内容を言い換えて反復すること。論理学では恒真式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とーとろじー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "首尾同語",
+      "explanation": "一つの文や節の始めと終わりに同じ言葉を置く技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅびどうご",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体言止め",
+      "explanation": "文末を名詞などの体言で止め、余韻や強調を生む表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいげんどめ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名詞止め",
+      "explanation": "文や見出しの末尾を動詞などで結ばず名詞で終える形。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいしどめ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喚体句",
+      "explanation": "物の名や短い言葉をそのまま発し、感動を表す一文。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんたいく",
+        "sources": [
+          "https://www.isc.meiji.ac.jp/~katotoru/stdnt-shuuji.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反語",
+      "explanation": "問いや逆の言い方を用い、反対の意味を強く伝える表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はんご",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "皮肉法",
+      "explanation": "言葉の表面の意味と本意にずれを持たせる表現技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひにくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "頓呼法",
+      "explanation": "不在の人や物などに向け、急に呼びかける修辞技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とんこほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パラレリズム",
+      "explanation": "似た文型を並べ、響きや意味の対応を感じさせる技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱられりずむ",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "対句法",
+      "explanation": "対応する形や意味を持つ二つの句を並べる表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ついくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平行構造",
+      "explanation": "同じような文の形を並べ、内容の対応を示す組み立て。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいこうこうぞう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "頭韻法",
+      "explanation": "近い位置にある語の初めの音をそろえる技法。",
+      "aliases": [
+        "頭韻"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とういんほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "脚韻",
+      "explanation": "詩などで複数の行末に似た音を置いて響きをそろえること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃくいん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "省略法",
+      "explanation": "意味が推測できる言葉を意図的に省き、効果を出す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうりゃくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緩叙法",
+      "explanation": "あえて控えめな言い方をして、伝える内容を印象づける技法。",
+      "aliases": [
+        "緩叙"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんじょほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "漸層法",
+      "explanation": "言葉や意味の強さを段階的に高めていく技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんそうほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反漸層法",
+      "explanation": "言葉や意味の強さを、強いものから順に弱めていく技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんぜんそうほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対照法",
+      "explanation": "異なる物事を並べ、互いの性質や差を際立たせる技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいしょうほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アンチテーゼ",
+      "explanation": "ある主張や考え方に対して提示される反対の主張。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんちてーぜ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "敷衍",
+      "explanation": "ある内容をさらに広げたり詳しく述べたりすること。",
+      "aliases": [
+        "敷延"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふえん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "増幅法",
+      "explanation": "説明や具体例などを重ね、中心となる考えを強調する技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうふくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パロディ",
+      "explanation": "よく知られた作品や形式をまね、笑いや批評を生む表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱろでぃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "畳語法",
+      "explanation": "同じ語を続けて繰り返し、強い気持ちや強調を表す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうごほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "畳句法",
+      "explanation": "似た句や同じ句を繰り返して、調子や意味を強める技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "疑惑法",
+      "explanation": "どう語るべきか迷うそぶりを示し、聞き手を引きつける技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎわくほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誇張法",
+      "explanation": "実際より大きく、強く表現して印象づける技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こちょうほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "列挙法",
+      "explanation": "同じ話題に関わる語や具体例を次々に並べる技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れっきょほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "列叙法",
+      "explanation": "関連する物事や言葉を次々と述べ、印象を重ねる技法。",
+      "aliases": [
+        "列叙"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れつじょほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "折句",
+      "explanation": "句や行の頭などを順に読むと別の語や文になる仕掛け。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "史的現在",
+      "explanation": "過去の出来事を現在形で語り、目の前のように描く用法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "してきげんざい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "撞着語法",
+      "explanation": "「静かな叫び」のように、矛盾する言葉を結ぶ技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうちゃくごほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オキシモロン",
+      "explanation": "反対の意味を持つ言葉を結び、印象を生む撞着語法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おきしもろん",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "漸降法",
+      "explanation": "表現の勢いや重要さを、段階を踏んで落とす技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんこうほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黙説",
+      "explanation": "言葉を途切れさせるなど、語らない部分で意味を伝える技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もくせつ",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "頓絶法",
+      "explanation": "言いかけた言葉を急に切り、続きを想像させる技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とんぜつほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逆中断",
+      "explanation": "本来の話の始まりを省き、途中から語り出す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくちゅうだん",
+        "sources": [
+          "https://contents-memo.hatenablog.com/entry/20160417/1461043931"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗示黙過",
+      "explanation": "「触れずにおく」などと言って、かえって話題を示す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんじもっか",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/preterition"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冗語法",
+      "explanation": "意味が重なる言葉をあえて加え、語調や強調を生む技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうごほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転用語法",
+      "explanation": "語を本来とは異なる意味や働きに移して使う技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんようごほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/index/category"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "迂言法",
+      "explanation": "物事を直接名指しせず、複数の言葉で回りくどく表す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うげんほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "伏線",
+      "explanation": "後に起こる出来事に備え、前もって示しておく手がかり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふくせん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "伏線回収",
+      "explanation": "前に出てきた手がかりの意味が後の展開で分かること。",
+      "aliases": [
+        "伏線の回収"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふくせんかいしゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロット",
+      "explanation": "物語の出来事を、因果や順序に沿って組み立てた筋書き。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "三幕構成",
+      "explanation": "物語を導入・対立の展開・解決の三幕で組み立てる形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんまくこうせい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "起承転結",
+      "explanation": "導入、受け継ぎ、変化、結びの順で組み立てる構成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きしょうてんけつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "序破急",
+      "explanation": "導入から変化を加え、最後に勢いを速める三段構成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょはきゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロローグ",
+      "explanation": "物語本編に入る前に、背景やきっかけを示す導入部。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろろーぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "エピローグ",
+      "explanation": "本編の後に置かれ、後日談や結末の補足を描く部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えぴろーぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "モノローグ",
+      "explanation": "登場人物が一人で考えや気持ちを語る独白。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ものろーぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ダイアローグ",
+      "explanation": "二人以上の登場人物が交わす言葉や会話。",
+      "aliases": [
+        "ダイアログ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいあろーぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "地の文",
+      "explanation": "物語で、せりふを除いた描写や説明を担う文章。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じのぶん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カギカッコ",
+      "explanation": "せりふや引用などを囲む「 」の記号。",
+      "aliases": [
+        "かぎかっこ",
+        "鉤括弧"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かぎかっこ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "一人称",
+      "explanation": "「私」などの話し手本人を指す言い方や語り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちにんしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二人称",
+      "explanation": "「あなた」など、語りかける相手を指す言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ににんしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三人称",
+      "explanation": "「彼」「彼女」など話し手と聞き手以外を指す言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんにんしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "全知視点",
+      "explanation": "語り手が複数の人物の心や、離れた場所の事実まで語る視点。",
+      "aliases": [
+        "全知の視点"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんちしてん",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "限定視点",
+      "explanation": "ある登場人物が知覚したことに語る範囲を絞る視点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんていしてん",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "客観視点",
+      "explanation": "第三者の目から見える行動や出来事を中心に描く視点。",
+      "aliases": [
+        "客観的視点"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっかんしてん",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主観視点",
+      "explanation": "ある人物の感じ方や捉え方を通して描く視点。",
+      "aliases": [
+        "主観的視点"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅかんしてん",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "視点人物",
+      "explanation": "読者が、その人物の目や知覚を通して物語を知る登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "してんじんぶつ",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "焦点化",
+      "explanation": "物語で、誰の知覚や知識に沿って情報を伝えるかの区別。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうてんか",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "信頼できない語り手",
+      "explanation": "誤認や偏りなどがあり、語る内容をうのみにできない語り手。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんらいできないかたりて",
+        "sources": [
+          "https://tsukuba.repo.nii.ac.jp/record/23765/files/2.pdf"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意識の流れ",
+      "explanation": "知覚や記憶などが心に移り変わる様子を追う語り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いしきのながれ",
+        "sources": [
+          "https://www.tohoku-gakuin.ac.jp/research/journal/bk2014/pdf/no02_05.pdf",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "回想",
+      "explanation": "現在の場面から離れ、過去の出来事を思い返すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいそう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フラッシュバック",
+      "explanation": "物語で、時間を戻して過去の場面を挿入する手法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらっしゅばっく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "タイムリミット",
+      "explanation": "期限を過ぎると目標を達成できなくなる制限時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいむりみっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "サスペンス",
+      "explanation": "この先どうなるか分からず感じる緊張や不安。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さすぺんす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "叙述トリック",
+      "explanation": "語り方で読者の思い込みを誘い、後の展開で覆す仕掛け。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょじゅつとりっく",
+        "sources": [
+          "https://grandhood.jp/staff-blog/literature/literature02/202109227402.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミスディレクション",
+      "explanation": "読者や観客の注意を、本筋の手がかりから別へそらすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みすでぃれくしょん",
+        "sources": [
+          "https://grandhood.jp/staff-blog/literature/literature02/202109227402.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "マクガフィン",
+      "explanation": "登場人物が追い求め、物語を動かすための品物や目的。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まくがふぃん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "赤にしん",
+      "explanation": "推理で、もっともらしく見えて誤った結論へ導く手がかり。",
+      "aliases": [
+        "レッドヘリング",
+        "レッド・ヘリング",
+        "赤ニシン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あかにしん",
+        "sources": [
+          "https://grandhood.jp/staff-blog/literature/literature02/202109227402.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホワイダニット",
+      "explanation": "事件がなぜ起きたか、動機を中心に解く推理物の型。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほわいだにっと",
+        "sources": [
+          "https://www.is.nagoya-u.ac.jp/dep-ss/phil/kukita/lectures/CriticalThinking2019.pdf#page=81",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "フーダニット",
+      "explanation": "誰が事件を起こしたかを解き明かす推理物の型。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふーだにっと",
+        "sources": [
+          "https://www.is.nagoya-u.ac.jp/dep-ss/phil/kukita/lectures/CriticalThinking2019.pdf#page=81",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハウダニット",
+      "explanation": "事件がどう起きたか、その方法を解く推理物の型。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はうだにっと",
+        "sources": [
+          "https://www.is.nagoya-u.ac.jp/dep-ss/phil/kukita/lectures/CriticalThinking2019.pdf#page=81",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "劇的アイロニー",
+      "explanation": "観客だけが知る事実と人物の認識のずれが生む効果。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げきてきあいろにー",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コミックリリーフ",
+      "explanation": "緊張した場面の間に入れ、空気を和らげる笑いや人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こみっくりりーふ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "ストックキャラクター",
+      "explanation": "役割や性格がよく知られた型に沿う登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すとっくきゃらくたー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "フォイル",
+      "explanation": "ある人物の性格を、対比で際立たせる登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉいる",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "contextPhrases": [
+        "物語のフォイル",
+        "フォイルキャラクター",
+        "フォイル役",
+        "主人公のフォイル"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "サイドキック",
+      "explanation": "主人公などと行動を共にし、活躍を助ける相棒役。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいどきっく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "第二主人公",
+      "explanation": "中心人物に次いで、物語で重要な役割を担う人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいにしゅじんこう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "偽主人公",
+      "explanation": "当初の主人公に見えながら、途中で中心を離れる人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にせしゅじんこう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャラクター・アーク",
+      "explanation": "物語が進むにつれ、人物の価値観や行動が変わる道筋。",
+      "aliases": [
+        "キャラクターアーク"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃらくたー・あーく",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "葛藤",
+      "explanation": "相反する感情や意見がぶつかり、決められない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かっとう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "外的葛藤",
+      "explanation": "人物と他者や社会、環境など外部の力が対立すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がいてきかっとう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内的葛藤",
+      "explanation": "一人の人物の心で、異なる欲求や価値観が対立すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないてきかっとう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "世界観",
+      "explanation": "物語の世界を成り立たせる価値観や設定のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せかいかん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ディストピア",
+      "explanation": "抑圧や不自由さが極端に強まった、理想郷の反対の社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でぃすとぴあ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ユートピア",
+      "explanation": "人々が理想とする、現実にはない社会や場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーとぴあ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "サイバーパンク",
+      "explanation": "高度な情報技術と荒廃した社会を描くＳＦの一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいばーぱんく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "スチームパンク",
+      "explanation": "蒸気機関が独自に発展した世界を描くＳＦの一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すちーむぱんく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハイファンタジー",
+      "explanation": "現実と異なる独立した世界を主な舞台にした幻想作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいふぁんたじー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ローファンタジー",
+      "explanation": "現実に近い世界に魔法などが入り込む幻想作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろーふぁんたじー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "現代ファンタジー",
+      "explanation": "現代に近い社会を舞台に、魔法や超自然を描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんだいふぁんたじー",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異世界",
+      "explanation": "物語で、登場人物が元いた世界とは別にある世界。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いせかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転生",
+      "explanation": "死んだ後に別の生命や人物として生まれ変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんせい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トリップ",
+      "explanation": "創作で、別の時代や世界へ移動する展開を指す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "contextPhrases": [
+        "異世界トリップ",
+        "タイムトリップ",
+        "トリップ小説",
+        "異世界へトリップ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "群像劇",
+      "explanation": "複数の登場人物の物語を交錯させて描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐんぞうげき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グランド・ホテル形式",
+      "explanation": "同じ場所に居合わせた複数の人物を並行して描く形式。",
+      "aliases": [
+        "グランドホテル形式"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらんどほてるけいしき",
+        "sources": [
+          "https://img-lib.musabi.ac.jp/search/document/detail-work/1166"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オムニバス",
+      "explanation": "それぞれ独立した複数の短い作品をまとめた形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おむにばす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "情景描写",
+      "explanation": "場面の景色やその場の様子を具体的に描くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうけいびょうしゃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心情描写",
+      "explanation": "登場人物がそのときに抱いた気持ちを描くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんじょうびょうしゃ",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理描写",
+      "explanation": "登場人物の考えや感情、その変化を描くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんりびょうしゃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行動描写",
+      "explanation": "登場人物の動作や振る舞いを具体的に描くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうびょうしゃ",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "身体描写",
+      "explanation": "姿勢、体つき、手足などの身体の特徴や動きを描くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんたいびょうしゃ",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "五感描写",
+      "explanation": "視覚や聴覚など五つの感覚を通して場面を描くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごかんびょうしゃ",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "外的な反応",
+      "explanation": "周囲が見て取れる、表情や身ぶりなどの反応。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がいてきなはんのう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内的な感覚",
+      "explanation": "鼓動や息苦しさなど、本人の身体の内側で感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないてきなかんかく",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精神的な反応",
+      "explanation": "出来事に触れたときに生じる考えや感情の動き。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいしんてきなはんのう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非言語表現",
+      "explanation": "表情や身ぶりなど、言葉以外の手段で意味を伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひげんごひょうげん",
+        "sources": [
+          "https://ir.library.osaka-u.ac.jp/repo/ouka/all/5842/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "感情のアーチ",
+      "explanation": "作品の進行に沿って登場人物などの感情が変わる道筋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんじょうのあーち",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "箱書き",
+      "explanation": "脚本を書く前に、各場面の内容や流れを整理した構成表。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はこがき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "推敲",
+      "explanation": "書き上げた文章を読み返し、表現や言葉を練り直すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すいこう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "校正",
+      "explanation": "原稿や組版を確認し、誤字や表記の誤りを正すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうせい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ルビ",
+      "explanation": "漢字などの横や上に小さく添える読みや補足。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るび",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "擬態法",
+      "explanation": "擬態語や擬声語を使い、物事の様子を生き生きと描く技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎたいほう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%93%AC%E6%85%8B%E6%B3%95-474307"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "結晶法",
+      "explanation": "抽象的なものを扱える物のように描く修辞技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けっしょうほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/hypostatization"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反照法",
+      "explanation": "作品の最初の文を、末尾でも同じ形で繰り返す技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんしょうほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/hanshoho"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "畳音法",
+      "explanation": "近くの語の境目などに同じ音を重ねる技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうおんほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/parachesis"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "頓降法",
+      "explanation": "重々しい表現から軽い物事へ急に移って落差を生む技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とんこうほう",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/bathos"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "陽否陰述",
+      "explanation": "言わないと宣言しながら、かえって内容に触れる技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ようひいんじゅつ",
+        "sources": [
+          "https://www.kotorica.net/j-fig/category/preterition"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "待望法",
+      "explanation": "肝心な内容をあえて遅らせ、読み手の期待を高める技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいぼうほう",
+        "sources": [
+          "https://ayosuke.blogspot.com/2009/11/blog-post.html?m=1"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
