@@ -825,7 +825,9 @@
     {
       "term": "蜃気楼",
       "explanation": "光の屈折で、遠くの景色が浮いたりゆがんだり見える現象。",
-      "aliases": [],
+      "aliases": [
+        "ミラージュ"
+      ],
       "metadata": {
         "category": "nature",
         "tags": [
@@ -840,7 +842,15 @@
       "conversationTags": [
         "curiosity"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "三菱の",
+        "三菱"
+      ],
+      "excludedSuffixes": [
+        "戦闘機",
+        "を買った"
+      ]
     },
     {
       "term": "陽炎",

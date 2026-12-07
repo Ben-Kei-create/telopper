@@ -1,0 +1,790 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-016-nature-food",
+  "entries": [
+    {
+      "term": "オーロラ",
+      "explanation": "太陽由来の粒子などが大気と作用し、空が光る現象。",
+      "aliases": [
+        "極光"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーろら",
+        "sources": [
+          "https://www.spaceweather.gov/phenomena/aurora"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "excludedSuffixes": [
+        "ソース"
+      ]
+    },
+    {
+      "term": "ダイヤモンドダスト",
+      "explanation": "寒い空気中の細かな氷の結晶が光を反射する現象。",
+      "aliases": [
+        "細氷"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいやもんどだすと",
+        "sources": [
+          "https://cloudatlas.wmo.int/en/diamond-dust.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "サンピラー",
+      "explanation": "太陽の光が氷の結晶に反射し、縦に伸びて見える現象。",
+      "aliases": [
+        "太陽柱"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんぴらー",
+        "sources": [
+          "https://cloudatlas.wmo.int/en/photometeors-other-than-clouds.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "グリーンフラッシュ",
+      "explanation": "日の出入りの際、太陽の縁に緑色が一瞬見える現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐりーんふらっしゅ",
+        "sources": [
+          "https://cloudatlas.wmo.int/en/photometeors-other-than-clouds.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ブロッケン現象",
+      "explanation": "霧などに映った自分の影の周りに光の輪が見える現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶろっけんげんしょう",
+        "sources": [
+          "https://cloudatlas.wmo.int/en/photometeors-other-than-clouds.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セントエルモの火",
+      "explanation": "強い電場の中で、船のマストなどの先が青白く光る現象。",
+      "aliases": [
+        "聖エルモの火"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんとえるものひ",
+        "sources": [
+          "https://www.britannica.com/science/Saint-Elmos-fire",
+          "https://cloudatlas.wmo.int/en/electrometeors.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バイオルミネセンス",
+      "explanation": "夜光虫などの生物が、体内の化学反応で光を出す現象。",
+      "aliases": [
+        "生物発光"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばいおるみねせんす",
+        "sources": [
+          "https://ocean.si.edu/ocean-life/fish/bioluminescence"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "カタトゥンボの雷",
+      "explanation": "ベネズエラのカタトゥンボ川河口付近で頻発する雷。",
+      "aliases": [
+        "カタトゥンボの稲妻"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かたとぅんぼのかみなり",
+        "sources": [
+          "https://doi.org/10.1175/BAMS-D-14-00193.1",
+          "https://www.britannica.com/place/Lake-Maracaibo"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モーセ現象",
+      "explanation": "干潮時に海底が現れ、島などへ渡る道のように見える現象。",
+      "aliases": [
+        "モーゼ現象"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もーせげんしょう",
+        "sources": [
+          "https://whc.unesco.org/en/list/80/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パエリア",
+      "explanation": "米と具材を浅い鍋で炊く、スペイン東部発祥の料理。",
+      "aliases": [
+        "パエリャ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱえりあ",
+        "sources": [
+          "https://www.britannica.com/topic/paella"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トムヤムクン",
+      "explanation": "エビと香草などを使う、辛味と酸味があるタイのスープ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とむやむくん",
+        "sources": [
+          "https://www.tourismthailand.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フォー",
+      "explanation": "米で作った平たい麺。だしと合わせるベトナム料理も指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉー",
+        "sources": [
+          "https://vietnam.travel/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パッタイ",
+      "explanation": "米の麺を卵や野菜などと炒め合わせるタイの料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱったい",
+        "sources": [
+          "https://www.tourismthailand.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ボルシチ",
+      "explanation": "ビーツなどを煮込む、ウクライナや東欧のスープ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼるしち",
+        "sources": [
+          "https://ich.unesco.org/en/USL/culture-of-ukrainian-borscht-cooking-01852"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガパオライス",
+      "explanation": "肉などをホーリーバジルと炒め、ご飯に添えたタイ料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がぱおらいす",
+        "sources": [
+          "https://www.tourismthailand.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ナシゴレン",
+      "explanation": "ご飯を調味料や具材と炒めるインドネシアなどの料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なしごれん",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タコス",
+      "explanation": "トルティーヤに肉や野菜などの具を包むメキシコ料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たこす",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シュラスコ",
+      "explanation": "肉などを串に刺すなどして焼く、ブラジルなどの料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅらすこ",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ロモ・サルタード",
+      "explanation": "牛肉を玉ねぎやトマトと炒めたペルーの料理。",
+      "aliases": [
+        "ロモサルタード"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろもさるたーど",
+        "sources": [
+          "https://www.peru.travel/experiences/gastronomy"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブイヤベース",
+      "explanation": "魚介を香味野菜などと煮る、南フランスのスープ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいやべーす",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラタトゥイユ",
+      "explanation": "なすやズッキーニなどを煮込む南フランスの料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らたとぅいゆ",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クスクス",
+      "explanation": "細かな粒状にした小麦の食品。北アフリカの料理にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くすくす",
+        "sources": [
+          "https://ich.unesco.org/en/RL/knowledge-skills-and-practices-pertaining-to-the-production-and-consumption-of-couscous-01602"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ケバブ",
+      "explanation": "西アジアなどで、肉を焼いた料理を指す幅広い呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けばぶ",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ビビンバ",
+      "explanation": "ご飯にナムルなどをのせ、混ぜて食べる韓国の料理。",
+      "aliases": [
+        "ビビンパ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びびんば",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サムギョプサル",
+      "explanation": "豚のばら肉を焼き、野菜などと食べる韓国の料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さむぎょぷさる",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミーゴレン",
+      "explanation": "麺を野菜などと炒める、インドネシアなどの料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みーごれん",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://ich.unesco.org/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カヌレ",
+      "explanation": "表面をかりっと焼く、溝のある形のボルドーの焼き菓子。",
+      "aliases": [
+        "カヌレ・ド・ボルドー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かぬれ",
+        "sources": [
+          "https://www.bordeaux-tourism.co.uk/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バクラヴァ",
+      "explanation": "薄い生地にナッツを重ね、焼いてシロップを含ませる菓子。",
+      "aliases": [
+        "バクラバ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばくらゔぁ",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ザッハトルテ",
+      "explanation": "あんずジャムを使う、ウィーンのチョコレートケーキ。",
+      "aliases": [
+        "ザッハートルテ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざっはとるて",
+        "sources": [
+          "https://www.sacher.com/en/original-sacher-torte/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エッグタルト",
+      "explanation": "タルト生地に卵のカスタードを入れて焼いた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えっぐたると",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クロテッドクリーム＆スコーン",
+      "explanation": "英国で、濃厚なクリームをスコーンに添える食べ方。",
+      "aliases": [
+        "クロテッドクリームとスコーン"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろてっどくりーむあんどすこーん",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パブロバ",
+      "explanation": "焼いたメレンゲにクリームや果物をのせる菓子。",
+      "aliases": [
+        "パヴロヴァ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱぶろば",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハロハロ",
+      "explanation": "かき氷に豆や果物などを混ぜるフィリピンの冷菓。",
+      "aliases": [
+        "ハロ・ハロ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はろはろ",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トゥルデルニーク",
+      "explanation": "棒に生地を巻いて焼き、砂糖などをまぶす中欧の菓子。",
+      "aliases": [
+        "トゥルデルニク"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とぅるでるにーく",
+        "sources": [
+          "https://www.britannica.com/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チュルチヘラ",
+      "explanation": "ナッツの串状の房を、濃くした果汁で覆うジョージアの菓子。",
+      "aliases": [
+        "チュルチケラ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅるちへら",
+        "sources": [
+          "https://georgia.travel/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マンゴーシュリハンド",
+      "explanation": "水切りヨーグルトにマンゴーを加えたインドの冷菓。",
+      "aliases": [
+        "マンゴー・シュリハンド",
+        "アムラクハンド"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんごーしゅりはんど",
+        "sources": [
+          "https://www.incredibleindia.gov.in/en"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    }
+  ]
+}

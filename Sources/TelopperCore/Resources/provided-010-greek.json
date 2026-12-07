@@ -756,7 +756,9 @@
     {
       "term": "フェニックス",
       "explanation": "死を迎えた後、再び生まれると伝えられる不死鳥。",
-      "aliases": [],
+      "aliases": [
+        "不死鳥"
+      ],
       "metadata": {
         "category": "culture",
         "tags": [

@@ -937,7 +937,7 @@
     },
     {
       "term": "アテネ",
-      "explanation": "古代ギリシャの都市国家の一つで、民主政や学問が栄えた。",
+      "explanation": "ギリシャの首都。民主政を発展させた古代の都市でもある。",
       "aliases": [],
       "metadata": {
         "category": "history",
@@ -947,7 +947,8 @@
         "era": "unspecified",
         "reading": "あてね",
         "sources": [
-          "https://openstax.org/details/books/world-history-volume-1"
+          "https://openstax.org/details/books/world-history-volume-1",
+          "https://www.britannica.com/place/Athens"
         ]
       },
       "conversationTags": [

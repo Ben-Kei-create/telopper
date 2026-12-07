@@ -2960,6 +2960,16 @@
       "conversationTags": [
         "expertise",
         "analysis"
+      ],
+      "excludedPrefixes": [
+        "訂正",
+        "言語教育の",
+        "教師の",
+        "発話の"
+      ],
+      "excludedSuffixes": [
+        "で訂正",
+        "による訂正"
       ]
     },
     {

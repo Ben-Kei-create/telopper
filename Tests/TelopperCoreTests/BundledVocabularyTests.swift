@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 6119)
-        XCTAssertEqual(catalog.terms.count, 6301)
+        XCTAssertEqual(words.count, 6456)
+        XCTAssertEqual(catalog.terms.count, 6638)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -49,6 +49,31 @@ final class BundledVocabularyTests: XCTestCase {
         let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
         XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
         XCTAssertFalse(tableTerms.contains("ドラフト"))
+    }
+
+    func testClassicalPerformanceAndTravelMatchOnlyInTheirContexts() {
+        let catalog = GlossaryCatalog()
+        let ordinary = "顔の面を塗り直した。カイロを貼って、タイを焼いた。道成寺にお参りして羽衣を買った。"
+        let ordinaryTerms = Set(catalog.candidates(in: ordinary).map(\.id))
+        let ambiguous: Set<String> = ["面", "カイロ", "タイ", "道成寺", "羽衣"]
+        XCTAssertTrue(ordinaryTerms.isDisjoint(with: ambiguous))
+
+        let specialized = "能の面を見る。能の道成寺と能の羽衣を観た。タイに旅行して、エジプトのカイロにも行った。"
+        let specializedTerms = Set(catalog.candidates(in: specialized).map(\.id))
+        XCTAssertTrue(specializedTerms.isSuperset(of: ambiguous))
+    }
+
+    func testLanguageVocabularyConsolidatesAliasesAndDistinguishesMeanings() {
+        let catalog = GlossaryCatalog()
+        let language = "中間言語の化石化を調べた。教師のリキャストとアウトプット仮説を学び、シラブルを数えた。"
+        let languageTerms = Set(catalog.candidates(in: language).map(\.id))
+        XCTAssertTrue(languageTerms.isSuperset(of: ["化石化", "訂正リキャスト", "産出仮説", "音節"]))
+        XCTAssertFalse(languageTerms.contains("リキャスト"))
+
+        let ordinary = "化石化した骨を見た。エンジンから異音がした。ゲームの技のリキャストが長い。"
+        let ordinaryTerms = Set(catalog.candidates(in: ordinary).map(\.id))
+        XCTAssertTrue(ordinaryTerms.isDisjoint(with: ["化石化", "異音", "訂正リキャスト"]))
+        XCTAssertTrue(ordinaryTerms.contains("リキャスト"))
     }
 
     func testStageAndMakeupMeaningsRequireContext() {

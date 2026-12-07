@@ -1,0 +1,920 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-016-culture",
+  "entries": [
+    {
+      "term": "シテ",
+      "explanation": "能・狂言で、物語の中心となる主役やその役者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "して",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能のシテ",
+        "シテ方",
+        "狂言のシテ",
+        "シテが舞",
+        "シテとワキ",
+        "シテ役"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "ワキ",
+      "explanation": "能でシテと出会い、対話などで物語を進める役。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わき",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能のワキ",
+        "ワキ方",
+        "ワキが名乗",
+        "シテとワキ",
+        "ワキ役"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "ツレ",
+      "explanation": "能でシテなどに連れ立ち、場面をともにする役。",
+      "aliases": [
+        "シテツレ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つれ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能のツレ",
+        "シテツレ",
+        "ワキツレ",
+        "ツレの役",
+        "ツレを演"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "太郎冠者",
+      "explanation": "狂言で主人に仕える召使いの、代表的な役名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たろうかじゃ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "次郎冠者",
+      "explanation": "狂言などで太郎冠者とともに登場する召使い役。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じろうかじゃ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "すっぱ",
+      "explanation": "狂言で、人をだます者や盗人として登場する役。",
+      "aliases": [
+        "素破"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すっぱ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "狂言のすっぱ",
+        "狂言の素破",
+        "すっぱの役",
+        "すっぱが登場"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "面",
+      "explanation": "能や狂言で、役の姿や心情を表すために掛ける仮面。",
+      "aliases": [
+        "能面",
+        "能の面"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おもて",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能面",
+        "能の面",
+        "狂言の面",
+        "面を掛ける能"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小面",
+      "explanation": "若い女性の姿を表す、能で使われる面の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こおもて",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "般若",
+      "explanation": "能で、強い恨みや悲しみなどで鬼と化した女性を表す面。",
+      "aliases": [
+        "般若の面",
+        "般若面"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんにゃ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "般若の面",
+        "般若面",
+        "能の般若",
+        "般若の能面"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "謡",
+      "explanation": "能で、台詞や物語を節をつけた歌として伝える部分。",
+      "aliases": [
+        "能の謡"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うたい",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能の謡",
+        "謡を習",
+        "謡の稽古",
+        "謡本",
+        "謡をうた"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仕舞",
+      "explanation": "能の一場面を、面や装束を着けず舞う上演形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しまい",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能の仕舞",
+        "仕舞を舞",
+        "仕舞の稽古",
+        "仕舞の会"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鏡の間",
+      "explanation": "能舞台の幕の内側で、役者が支度を整える部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かがみのま",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "橋がかり",
+      "explanation": "能舞台と鏡の間を結び、登場などにも使う通路。",
+      "aliases": [
+        "橋掛かり",
+        "橋掛り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はしがかり",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "松羽目",
+      "explanation": "能舞台を模して、歌舞伎などの舞台奥に置く松の絵の板。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まつばめ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "観世流",
+      "explanation": "シテ方五流の一つで、観阿弥・世阿弥につながる流派。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんぜりゅう",
+        "sources": [
+          "https://www.nohgaku.or.jp/",
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宝生流",
+      "explanation": "能で主役などを担う、シテ方の五流の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうしょうりゅう",
+        "sources": [
+          "https://www.nohgaku.or.jp/",
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金剛流",
+      "explanation": "能で主役などを演じるシテ方の五流の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こんごうりゅう",
+        "sources": [
+          "https://www.nohgaku.or.jp/",
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金春流",
+      "explanation": "能のシテ方五流の一つ。大和の円満井座に由来する。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こんぱるりゅう",
+        "sources": [
+          "https://www.nohgaku.or.jp/",
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喜多流",
+      "explanation": "能のシテ方五流の一つ。喜多七太夫を祖とする。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きたりゅう",
+        "sources": [
+          "https://www.nohgaku.or.jp/",
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "羽衣",
+      "explanation": "漁師が天女に羽衣を返し、その舞を見届ける能の演目。",
+      "aliases": [
+        "天女の羽衣"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はごろも",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能の羽衣",
+        "能の「羽衣」",
+        "能の『羽衣』",
+        "羽衣のシテ",
+        "演目の羽衣",
+        "羽衣を舞"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道成寺",
+      "explanation": "釣鐘をめぐる伝説を題材にした、能を代表する演目。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうじょうじ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "能の道成寺",
+        "能の「道成寺」",
+        "能の『道成寺』",
+        "道成寺のシテ",
+        "道成寺の鐘入り"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "附子",
+      "explanation": "砂糖を毒だと教えられた召使いたちを描く狂言の演目。",
+      "aliases": [
+        "狂言の附子"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶす",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/noh/jp/",
+          "https://www.the-noh.com/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "狂言の附子",
+        "狂言の「附子」",
+        "狂言の『附子』",
+        "附子を観",
+        "演目の附子"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お茶子",
+      "explanation": "上方落語の寄席で、座布団返しなど高座の支度をする人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おちゃこ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "寄席のお茶子",
+        "落語のお茶子",
+        "お茶子が座布団",
+        "高座のお茶子"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熊さん",
+      "explanation": "江戸落語で、長屋の住人などとしてよく登場する人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くまさん",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の熊さん",
+        "熊さんと八っつぁん",
+        "寄席の熊さん",
+        "熊さんが出る落語"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "八五郎",
+      "explanation": "江戸落語で、職人などとして登場する定番の人物名。",
+      "aliases": [
+        "八さん"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はちごろう",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の八五郎",
+        "八五郎と熊さん",
+        "寄席の八五郎",
+        "熊さんと八さん",
+        "落語の八さん"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ご隠居",
+      "explanation": "落語で、物知りとして助言を頼まれる年長者の役。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごいんきょ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語のご隠居",
+        "熊さんとご隠居",
+        "ご隠居が出る落語",
+        "寄席のご隠居"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "与太郎",
+      "explanation": "落語で、のんきで周囲と話が食い違う定番の人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よたろう",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の与太郎",
+        "与太郎が出る落語",
+        "寄席の与太郎",
+        "与太郎噺"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "噺家",
+      "explanation": "落語の噺を、身振りや声で演じて聞かせる人。",
+      "aliases": [
+        "落語家"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はなしか",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "江戸落語",
+      "explanation": "江戸から東京を中心に伝わる落語の語りや演目。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えどらくご",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "死神",
+      "explanation": "寿命を示すろうそくや死神が登場する、古典落語の演目。",
+      "aliases": [
+        "落語の死神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しにがみ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html",
+          "https://www.rakugo-kyokai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "落語の死神",
+        "落語の「死神」",
+        "落語の『死神』",
+        "死神を演じる落語",
+        "落語で死神"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "扇子の要",
+      "explanation": "扇子の骨を根元でまとめ、開閉の軸となる小さな留め具。",
+      "aliases": [
+        "扇の要"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんすのかなめ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "humor",
+        "curiosity"
+      ],
+      "settingTag": "stage",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ニズヘグ",
+      "explanation": "北欧神話で、世界樹の根をかじるとされる竜。",
+      "aliases": [
+        "ニーズヘッグ",
+        "ニドヘグ",
+        "ニーズホッグ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にずへぐ",
+        "sources": [
+          "https://www.britannica.com/topic/Nidhogg"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ウェンディゴ",
+      "explanation": "北米の一部の先住民の伝承に登場する存在の呼び名。",
+      "aliases": [
+        "ウィンディゴ",
+        "ウェンディゴー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うぇんでぃご",
+        "sources": [
+          "https://www.britannica.com/topic/wendigo",
+          "https://www.thecanadianencyclopedia.ca/en/article/windigo"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    }
+  ]
+}

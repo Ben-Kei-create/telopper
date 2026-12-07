@@ -1,0 +1,1333 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-016-places",
+  "entries": [
+    {
+      "term": "フランス",
+      "explanation": "西ヨーロッパにある国。首都はパリで海外領土も持つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらんす",
+        "sources": [
+          "https://www.britannica.com/place/France"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イタリア",
+      "explanation": "地中海へ伸びる半島や島々からなる、首都ローマの国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いたりあ",
+        "sources": [
+          "https://www.britannica.com/place/Italy"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ギリシャ",
+      "explanation": "バルカン半島南部や周辺の島々に広がる国。",
+      "aliases": [
+        "ギリシア"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎりしゃ",
+        "sources": [
+          "https://www.britannica.com/place/Greece"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スイス",
+      "explanation": "アルプス山脈などがあり、海に面していない欧州の国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すいす",
+        "sources": [
+          "https://www.britannica.com/place/Switzerland"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイスランド",
+      "explanation": "北大西洋にある島国。火山や氷河が広がる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいすらんど",
+        "sources": [
+          "https://www.britannica.com/place/Iceland"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エジプト",
+      "explanation": "ナイル川流域を中心とする、アフリカ北東部の国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えじぷと",
+        "sources": [
+          "https://www.britannica.com/place/Egypt"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モロッコ",
+      "explanation": "大西洋と地中海に面する北西アフリカの国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もろっこ",
+        "sources": [
+          "https://www.britannica.com/place/Morocco"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ケニア",
+      "explanation": "東アフリカに位置し、首都をナイロビに置く国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けにあ",
+        "sources": [
+          "https://www.britannica.com/place/Kenya"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ペルー",
+      "explanation": "南米の太平洋側にあり、アンデス山脈が通る国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺるー",
+        "sources": [
+          "https://www.britannica.com/place/Peru"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ボリビア",
+      "explanation": "アンデス山脈とアマゾン流域に広がる南米の内陸国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼりびあ",
+        "sources": [
+          "https://www.britannica.com/place/Bolivia"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブラジル",
+      "explanation": "南米で最も面積が大きい国。首都はブラジリア。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらじる",
+        "sources": [
+          "https://www.britannica.com/place/Brazil"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メキシコ",
+      "explanation": "北米南部にある国。首都はメキシコシティ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めきしこ",
+        "sources": [
+          "https://www.britannica.com/place/Mexico"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タイ",
+      "explanation": "東南アジアにある国。首都はバンコク。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たい",
+        "sources": [
+          "https://www.britannica.com/place/Thailand"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "タイに旅行",
+        "タイに行",
+        "タイの料理",
+        "タイの首都",
+        "タイのバンコク",
+        "タイ旅行",
+        "タイで食べた",
+        "タイの市場"
+      ]
+    },
+    {
+      "term": "ベトナム",
+      "explanation": "東南アジアの南シナ海沿岸に延びる、首都ハノイの国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べとなむ",
+        "sources": [
+          "https://www.britannica.com/place/Vietnam"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ネパール",
+      "explanation": "ヒマラヤ山脈に沿う、インドと中国の間の内陸国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねぱーる",
+        "sources": [
+          "https://www.britannica.com/place/Nepal"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トルコ",
+      "explanation": "アジアとヨーロッパにまたがる、首都アンカラの国。",
+      "aliases": [
+        "トルコ共和国",
+        "テュルキエ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とるこ",
+        "sources": [
+          "https://www.britannica.com/place/Turkey"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニュージーランド",
+      "explanation": "南太平洋にあり、北島・南島を中心とする島国。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にゅーじーらんど",
+        "sources": [
+          "https://www.britannica.com/place/New-Zealand"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パリ",
+      "explanation": "セーヌ川が流れるフランスの首都。ルーヴル美術館がある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱり",
+        "sources": [
+          "https://www.britannica.com/place/Paris"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ローマ",
+      "explanation": "イタリアの首都。古代の遺跡が街の各地に残る。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろーま",
+        "sources": [
+          "https://www.britannica.com/place/Rome",
+          "https://whc.unesco.org/en/list/91/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedSuffixes": [
+        "字",
+        "帝国",
+        "法"
+      ]
+    },
+    {
+      "term": "フィレンツェ",
+      "explanation": "イタリア中部の都市。ルネサンス芸術の中心地の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃれんつぇ",
+        "sources": [
+          "https://www.britannica.com/place/Florence",
+          "https://whc.unesco.org/en/list/174/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴェネツィア",
+      "explanation": "イタリア北東部の潟に築かれ、運河が通る都市。",
+      "aliases": [
+        "ベネチア",
+        "ヴェネチア"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぇねつぃあ",
+        "sources": [
+          "https://www.britannica.com/place/Venice",
+          "https://whc.unesco.org/en/list/394/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チューリッヒ",
+      "explanation": "スイス北部に近い都市で、チューリッヒ湖の北岸にある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅーりっひ",
+        "sources": [
+          "https://www.britannica.com/place/Zurich"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "レイキャヴィク",
+      "explanation": "アイスランド南西部にある首都で、海に面する。",
+      "aliases": [
+        "レイキャビク"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいきゃゔぃく",
+        "sources": [
+          "https://www.britannica.com/place/Reykjavik"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カイロ",
+      "explanation": "ナイル川沿いに広がるエジプトの首都。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいろ",
+        "sources": [
+          "https://www.britannica.com/place/Cairo"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "エジプトのカイロ",
+        "カイロ観光",
+        "カイロに旅行",
+        "カイロ空港",
+        "カイロの街",
+        "カイロ大学",
+        "カイロ市内"
+      ]
+    },
+    {
+      "term": "マラケシュ",
+      "explanation": "モロッコの内陸に位置し、旧市街に市場が広がる都市。",
+      "aliases": [
+        "マラケッシュ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まらけしゅ",
+        "sources": [
+          "https://www.britannica.com/place/Marrakech",
+          "https://whc.unesco.org/en/list/331/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "リマ",
+      "explanation": "太平洋に近いペルーの首都。植民地時代の歴史地区がある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りま",
+        "sources": [
+          "https://www.britannica.com/place/Lima",
+          "https://whc.unesco.org/en/list/500/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バンコク",
+      "explanation": "チャオプラヤー川の下流に広がるタイの首都。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばんこく",
+        "sources": [
+          "https://www.britannica.com/place/Bangkok"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イスタンブール",
+      "explanation": "ボスポラス海峡を挟み、二つの大陸にまたがるトルコの都市。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いすたんぶーる",
+        "sources": [
+          "https://www.britannica.com/place/Istanbul"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ロンドン",
+      "explanation": "テムズ川を中心に広がる英国の首都。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろんどん",
+        "sources": [
+          "https://www.britannica.com/place/London"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニューヨーク",
+      "explanation": "米国東部の都市で、マンハッタンなどの五区からなる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にゅーよーく",
+        "sources": [
+          "https://www.britannica.com/place/New-York-City"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedSuffixes": [
+        "州"
+      ]
+    },
+    {
+      "term": "ロサンゼルス",
+      "explanation": "米国西部の大都市。映画産業で知られる地区もある。",
+      "aliases": [
+        "ロスアンゼルス"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろさんぜるす",
+        "sources": [
+          "https://www.britannica.com/place/Los-Angeles-California"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シドニー",
+      "explanation": "オーストラリア東岸にある、港を中心とした大都市。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しどにー",
+        "sources": [
+          "https://www.britannica.com/place/Sydney-New-South-Wales"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドバイ",
+      "explanation": "アラブ首長国連邦の都市。七つの首長国の名でもある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どばい",
+        "sources": [
+          "https://www.britannica.com/place/Dubai-United-Arab-Emirates"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プラハ",
+      "explanation": "ブルタバ川沿いに広がるチェコの首都。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらは",
+        "sources": [
+          "https://www.britannica.com/place/Prague",
+          "https://whc.unesco.org/en/list/616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バルセロナ",
+      "explanation": "スペイン北東部の都市。ガウディの建築が残る。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばるせろな",
+        "sources": [
+          "https://www.britannica.com/place/Barcelona"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エッフェル塔",
+      "explanation": "一八八九年のパリ万博に向けて建てられた鉄の塔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えっふぇるとう",
+        "sources": [
+          "https://www.toureiffel.paris/en/the-monument/history",
+          "https://www.britannica.com/topic/Eiffel-Tower-Paris-France"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ルーヴル美術館",
+      "explanation": "パリの旧宮殿を利用した美術館。モナ・リザを所蔵する。",
+      "aliases": [
+        "ルーブル美術館"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るーゔるびじゅつかん",
+        "sources": [
+          "https://www.louvre.fr/en"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コロッセオ",
+      "explanation": "古代ローマに造られた、石造りの円形闘技場。",
+      "aliases": [
+        "コロセウム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ころっせお",
+        "sources": [
+          "https://www.britannica.com/topic/Colosseum",
+          "https://colosseo.it/en/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ピサの斜塔",
+      "explanation": "イタリアのピサにある、地盤の影響で傾いた鐘楼。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴさのしゃとう",
+        "sources": [
+          "https://whc.unesco.org/en/list/395/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サグラダ・ファミリア",
+      "explanation": "ガウディが設計を引き継いだバルセロナの聖堂。",
+      "aliases": [
+        "サグラダファミリア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さぐらだふぁみりあ",
+        "sources": [
+          "https://whc.unesco.org/en/list/320/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マチュピチュ",
+      "explanation": "ペルーの山上に残る、石造りのインカ時代の遺跡。",
+      "aliases": [
+        "マチュ・ピチュ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まちゅぴちゅ",
+        "sources": [
+          "https://whc.unesco.org/en/list/274/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ウユニ塩湖",
+      "explanation": "ボリビアの高地に広がる塩原。雨季には水が薄く張る。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うゆにえんこ",
+        "sources": [
+          "https://www.britannica.com/place/Uyuni-Salt-Flat"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギザの大ピラミッド",
+      "explanation": "エジプトのギザにある、クフ王の巨大な墓。",
+      "aliases": [
+        "クフ王のピラミッド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎざのだいぴらみっど",
+        "sources": [
+          "https://whc.unesco.org/en/list/86/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タージ・マハル",
+      "explanation": "インドのアーグラにある、ムガル帝国時代の白い霊廟。",
+      "aliases": [
+        "タージマハル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たーじまはる",
+        "sources": [
+          "https://whc.unesco.org/en/list/252/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アンコールワット",
+      "explanation": "カンボジアにある、クメール王朝時代の大規模な寺院。",
+      "aliases": [
+        "アンコール・ワット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんこーるわっと",
+        "sources": [
+          "https://whc.unesco.org/en/list/668/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モン・サン・ミシェル",
+      "explanation": "フランス北西部の小島にそびえる修道院と周辺の集落。",
+      "aliases": [
+        "モンサンミシェル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんさんみしぇる",
+        "sources": [
+          "https://whc.unesco.org/en/list/80/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サントリーニ島",
+      "explanation": "エーゲ海の火山島。大きなカルデラに面して集落が並ぶ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんとりーにとう",
+        "sources": [
+          "https://www.visitgreece.gr/en/islands/cyclades/santorini"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ノイシュヴァンシュタイン城",
+      "explanation": "ドイツでバイエルン王ルートヴィヒ二世が築かせた城。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のいしゅゔぁんしゅたいんじょう",
+        "sources": [
+          "https://www.neuschwanstein.de/englisch/palace/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グランド・キャニオン",
+      "explanation": "米国でコロラド川などの浸食によって形成された大峡谷。",
+      "aliases": [
+        "グランドキャニオン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらんどきゃにおん",
+        "sources": [
+          "https://whc.unesco.org/en/list/75/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イグアスの滝",
+      "explanation": "アルゼンチンとブラジルの境にまたがる大きな滝群。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いぐあすのたき",
+        "sources": [
+          "https://whc.unesco.org/en/list/303/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブルジュ・ハリファ",
+      "explanation": "ドバイにある、高さ八百二十八メートルの超高層ビル。",
+      "aliases": [
+        "ブルジュハリファ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶるじゅはりふぁ",
+        "sources": [
+          "https://www.burjkhalifa.ae/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シドニー・オペラハウス",
+      "explanation": "シドニーの港に建つ、帆を思わせる屋根の劇場施設。",
+      "aliases": [
+        "シドニーオペラハウス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しどにーおぺらはうす",
+        "sources": [
+          "https://whc.unesco.org/en/list/166/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "自由の女神",
+      "explanation": "米国独立を記念し、フランスから贈られたニューヨークの像。",
+      "aliases": [
+        "自由の女神像"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゆうのめがみ",
+        "sources": [
+          "https://whc.unesco.org/en/list/307/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブルーホール",
+      "explanation": "浅い海などに開いた、深く青く見える円形の穴。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶるーほーる",
+        "sources": [
+          "https://whc.unesco.org/en/list/764/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "ギアナ高地",
+      "explanation": "南米北部に広がる、卓状の山々を含む古い地形。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎあなこうち",
+        "sources": [
+          "https://www.britannica.com/place/Guiana-Highlands"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エンジェルフォール",
+      "explanation": "ベネズエラの卓状の山から流れ落ちる巨大な滝。",
+      "aliases": [
+        "エンジェル・フォール",
+        "サルト・アンヘル"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんじぇるふぉーる",
+        "sources": [
+          "https://whc.unesco.org/en/list/701/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "カッパドキア",
+      "explanation": "トルコ中部にあり、浸食でできた奇岩や岩窟が並ぶ地域。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かっぱどきあ",
+        "sources": [
+          "https://whc.unesco.org/en/list/357/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "プリトヴィツェ湖群",
+      "explanation": "段々に連なる湖と滝がある、クロアチアの国立公園。",
+      "aliases": [
+        "プリトヴィツェ湖群国立公園"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷりとゔぃつぇこぐん",
+        "sources": [
+          "https://whc.unesco.org/en/list/98/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パムッカレ",
+      "explanation": "石灰分を含む温泉が、白い段丘を造ったトルコの景勝地。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱむっかれ",
+        "sources": [
+          "https://whc.unesco.org/en/list/485/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "セノーテ",
+      "explanation": "メキシコのユカタン半島などで、石灰岩の穴にできる泉。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せのーて",
+        "sources": [
+          "https://www.britannica.com/science/cenote"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "ソコトラ島",
+      "explanation": "イエメン領の島。傘形に枝を伸ばす竜血樹が自生する。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そこそらとう",
+        "sources": [
+          "https://whc.unesco.org/en/list/1263/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エタ・アレ火山",
+      "explanation": "溶岩湖で知られる、エチオピア北東部の活火山。",
+      "aliases": [
+        "エルタ・アレ",
+        "エルタ・アレ火山"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えたあれかざん",
+        "sources": [
+          "https://volcano.si.edu/volcano.cfm?vn=221080"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フライガイザー",
+      "explanation": "米国ネバダ州で、掘削跡から熱水が噴き出す場所。",
+      "aliases": [
+        "フライ・ガイザー"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらいがいざー",
+        "sources": [
+          "https://flyranch.burningman.org/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "レーニン氷河",
+      "explanation": "中央アジアのパミール高原にある、レーニン峰の氷河。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れーにんひょうが",
+        "sources": [
+          "https://www.britannica.com/place/Lenin-Peak",
+          "https://www.centralasia-travel.com/en/expeditions/lenin"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

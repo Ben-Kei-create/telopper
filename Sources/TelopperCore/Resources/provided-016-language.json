@@ -1,0 +1,4615 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-016-language",
+  "entries": [
+    {
+      "term": "音読",
+      "explanation": "書かれた文を、実際に声に出して読むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんどく",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シャドーイング",
+      "explanation": "流れる音声のすぐあとを追い、聞こえたとおりに発話する練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃどーいんぐ",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "リピーティング",
+      "explanation": "音声を区切りごとに聞き終えてから、同じように繰り返す練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りぴーてぃんぐ",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "オーバーラッピング",
+      "explanation": "原文を見ながら、録音音声に声を重ねて読む練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーばーらっぴんぐ",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ディクテーション",
+      "explanation": "聞こえた言葉や文を、文字に書き取る練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃくてーしょん",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "多読",
+      "explanation": "言語に慣れるため、無理なく読める文章を数多く読むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たどく",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "多聴",
+      "explanation": "言語の音を理解するため、さまざまな音声を多く聞くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たちょう",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サイトトランスレーション",
+      "explanation": "外国語の文を目で読み、見たそばから口頭で訳す練習。",
+      "aliases": [
+        "サイト・トランスレーション"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいととらんすれーしょん",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "精読",
+      "explanation": "構文や語の意味を調べながら、細部まで丁寧に文章を読むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいどく",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精聴",
+      "explanation": "聞こえた語や音の変化を確かめながら、注意して聞くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいちょう",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "瞬間英作文",
+      "explanation": "短い日本語文に対応する英文を、その場ですぐ作る練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅんかんえいさくぶん",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意識高揚タスク",
+      "explanation": "言語の例を比べ、学習者が規則や特徴に気づくための課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いしきこうようたすく",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "構文ドリル",
+      "explanation": "同じ文の型で語などを入れ替え、繰り返す練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうぶんどりる",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スラッシュリーディング",
+      "explanation": "文を意味のまとまりで区切り、書かれた語順で読む練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すらっしゅりーでぃんぐ",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ワーキングメモリ",
+      "explanation": "情報を一時的に保ち、同時に考えたり操作したりする働き。",
+      "aliases": [
+        "作業記憶",
+        "ワーキングメモリー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わーきんぐめもり",
+        "sources": [
+          "https://doi.org/10.1126/science.1736359",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "音韻ループ",
+      "explanation": "作業記憶を構成し、言葉の音を一時的に保つとされる働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんいんるーぷ",
+        "sources": [
+          "https://doi.org/10.1126/science.1736359",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パラフレーズ",
+      "explanation": "同じ内容を、別の言い方や文の形で表現すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱらふれーず",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "フォニックス",
+      "explanation": "文字と、それに対応する音の規則を使って読みを学ぶ方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉにっくす",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "感情音読",
+      "explanation": "登場人物や話者の感情を声の調子に込めて読む練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんじょうおんどく",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聞き読み",
+      "explanation": "音声を聞くのに合わせ、同じ内容の文章を目で追う練習。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ききよみ",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗唱",
+      "explanation": "文章などを覚え、文字を見ずに声に出して言うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんしょう",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リテンション",
+      "explanation": "言語練習で、聞いた語句を短い間記憶にとどめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りてんしょん",
+        "sources": [
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "通訳のリテンション",
+        "音声のリテンション",
+        "音読のリテンション",
+        "リテンション練習"
+      ]
+    },
+    {
+      "term": "音声知覚",
+      "explanation": "耳で聞いた音の違いを、話し声や言語の単位として捉えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんせいちかく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同化",
+      "explanation": "語の発音で、近くにある音の特徴に別の音が近づく変化。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "音の同化",
+        "音声の同化",
+        "発音の同化",
+        "音韻の同化",
+        "子音の同化"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フラップT",
+      "explanation": "北米英語で、母音の間などのTが舌先の弾く音になる現象。",
+      "aliases": [
+        "フラップティー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらっぷてぃー",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "カランメソッド",
+      "explanation": "問いに素早く答える練習を繰り返す英語教授法。",
+      "aliases": [
+        "カラン・メソッド"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "からんめそっど",
+        "sources": [
+          "https://callan.co.uk/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "音素",
+      "explanation": "その言語で、語の意味の違いを区別する最小の音の単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんそ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異音",
+      "explanation": "同じ音素に属し、環境などによって異なる発音。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "音素の異音",
+        "音韻論の異音",
+        "異音の分布",
+        "同じ音素の異音",
+        "発音の異音"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二重母音",
+      "explanation": "一つの音節の中で、母音の響きが別の母音に移る音。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にじゅうぼいん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モニター仮説",
+      "explanation": "学んだ言語の知識は、発話などの点検に働くという仮説。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もにたーかせつ",
+        "sources": [
+          "https://www.sdkrashen.com/content/books/principles_and_practice.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "習得・学習仮説",
+      "explanation": "無意識の言語習得と意識的な学習を区別する仮説。",
+      "aliases": [
+        "習得学習仮説"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうとくがくしゅうかせつ",
+        "sources": [
+          "https://www.sdkrashen.com/content/books/principles_and_practice.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "情意フィルター仮説",
+      "explanation": "不安や動機などが言語習得を左右すると考える仮説。",
+      "aliases": [
+        "感情フィルター仮説"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょういふぃるたーかせつ",
+        "sources": [
+          "https://www.sdkrashen.com/content/books/principles_and_practice.pdf"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産出仮説",
+      "explanation": "話す・書く過程で表現の不足に気づき、習得が進むという仮説。",
+      "aliases": [
+        "アウトプット仮説"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんしゅつかせつ",
+        "sources": [
+          "https://doi.org/10.1093/applin/16.3.371",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "相互作用仮説",
+      "explanation": "対話で意味を確かめるやり取りが、言語習得を助ける仮説。",
+      "aliases": [
+        "交互作用仮説",
+        "インタラクション仮説"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうごさようかせつ",
+        "sources": [
+          "https://openalex.org/W34578900",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "化石化",
+      "explanation": "第二言語で、学習を続けても特定の言い方が固定する現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かせきか",
+        "sources": [
+          "https://doi.org/10.1515/iral.1972.10.1-4.209",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "言語の化石化",
+        "第二言語の化石化",
+        "文法の化石化",
+        "発音の化石化",
+        "中間言語の化石化",
+        "誤りの化石化"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中間言語",
+      "explanation": "学習者が第二言語を身につける途中で形作る言語体系。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうかんげんご",
+        "sources": [
+          "https://doi.org/10.1515/iral.1972.10.1-4.209",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "母語干渉",
+      "explanation": "母語の発音や文法の影響で、学ぶ言語の使い方がずれること。",
+      "aliases": [
+        "母語の干渉"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼごかんしょう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正の移転",
+      "explanation": "既に知っている言語の知識が、新しい言語の習得に役立つこと。",
+      "aliases": [
+        "正の転移"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいのいてん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "負の移転",
+      "explanation": "既に知っている言語の知識が、新しい言語の習得を妨げること。",
+      "aliases": [
+        "負の転移"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふのいてん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "受容的語彙",
+      "explanation": "聞いたり読んだりしたときに、意味を理解できる語彙。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅようてきごい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産出的語彙",
+      "explanation": "話すときや書くときに、自分から使える語彙。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんしゅつてきごい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意味交渉",
+      "explanation": "会話で分からない点を質問し、意味の理解をすり合わせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いみこうしょう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形式へのフォーカス",
+      "explanation": "意味を伝える活動中に、文法や発音などの形に注意を向けること。",
+      "aliases": [
+        "フォーカス・オン・フォーム"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいしきへのふぉーかす",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意味へのフォーカス",
+      "explanation": "表現の正しさより、内容の理解や伝達を中心にする指導。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いみへのふぉーかす",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "演繹的指導",
+      "explanation": "最初に規則を説明し、次に例や練習で当てはめる指導。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんえきてきしどう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帰納的指導",
+      "explanation": "いくつかの用例を見せ、学習者が規則を見つける指導。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きのうてきしどう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "明示的フィードバック",
+      "explanation": "どこが誤りかや正しい形を、明確に示す指導上の反応。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいじてきふぃーどばっく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗示的フィードバック",
+      "explanation": "会話の中の反応などで、誤りに気づくよう促す働きかけ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんじてきふぃーどばっく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "訂正リキャスト",
+      "explanation": "学習者の発言を、意図を保ったまま正しい形で言い直すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていせいりきゃすと",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "訂正リキャスト",
+        "言語教育のリキャスト",
+        "教師のリキャスト",
+        "リキャストで訂正",
+        "リキャストによる訂正",
+        "発話のリキャスト"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誘導",
+      "explanation": "教師が問いやヒントを出し、学習者自身の言い直しを促すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうどう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "言い直しを誘導",
+        "再発話を誘導",
+        "発話を誘導する指導",
+        "教師の誘導質問"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "明確化要求",
+      "explanation": "理解できない発話を、言い直しなどで明確にするよう頼むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいかくかようきゅう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタ言語的フィードバック",
+      "explanation": "誤りを直接直さず、規則などの手がかりを示す指導上の反応。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めたげんごてきふぃーどばっく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形成的評価",
+      "explanation": "学習の途中で理解を確かめ、次の学習や指導に生かす評価。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいせいてきひょうか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "総括的評価",
+      "explanation": "単元や課程の終わりに、到達した学習の成果を測る評価。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうかつてきひょうか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逆波及効果",
+      "explanation": "試験の内容や方式が、試験に向けた指導や学習に及ぼす影響。",
+      "aliases": [
+        "ウォッシュバック"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくはきゅうこうか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文脈推測",
+      "explanation": "前後の話や状況を手がかりに、未知の語や意味を推測すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんみゃくすいそく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "談話分析",
+      "explanation": "文章や会話のまとまりを、構造や社会的背景から調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんわぶんせき",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語用論",
+      "explanation": "言葉の意味が、状況や話し手の意図とどう結びつくかを学ぶ分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごようろん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意味論",
+      "explanation": "単語や文がどのような意味を持つかを扱う言語学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いみろん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "統語論",
+      "explanation": "語がどのように並び、文や句を作るかを扱う分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうごろん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形態論",
+      "explanation": "語がどんな要素からでき、どのように変化するかを扱う分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいたいろん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音韻論",
+      "explanation": "言語の音がどのような体系や規則を持つかを扱う分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんいんろん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音声学",
+      "explanation": "人が言葉の音を作り、伝え、聞き取るしくみを学ぶ分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんせいがく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会言語学",
+      "explanation": "地域や集団などと、言葉の使い方との関係を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいげんごがく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理言語学",
+      "explanation": "人が言葉を理解し、話し、覚える心の働きを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりげんごがく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知言語学",
+      "explanation": "人の経験や概念の捉え方と言葉の関係を考える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちげんごがく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポモドーロテクニック",
+      "explanation": "作業を短い時間に区切り、休憩を挟んで繰り返す方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽもどーろてくにっく",
+        "sources": [
+          "https://www.pomodorotechnique.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "フロー状態",
+      "explanation": "活動に深く集中し、時間の経過などを意識しにくい状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふろーじょうたい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知負荷",
+      "explanation": "情報処理や課題に取り組む際、心の働きにかかる負担。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちふか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタ認知戦略",
+      "explanation": "学習を計画し、途中や終了後に理解や進み具合を確かめる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めたにんちせんりゃく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知戦略",
+      "explanation": "要約や分類などを使い、情報を処理して学ぶ方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちせんりゃく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "補償戦略",
+      "explanation": "知らない語などを、言い換えや身振りで補う方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほしょうせんりゃく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "外発的動機づけ",
+      "explanation": "報酬や評価など、活動に伴う外からの理由で取り組むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がいはつてきどうきづけ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内発的動機づけ",
+      "explanation": "活動そのものへの興味や楽しさから自分で取り組むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ないはつてきどうきづけ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道具的動機づけ",
+      "explanation": "就職や資格など、実用的な目的のために言語を学ぶ意欲。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうぐてきどうきづけ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "統合的動機づけ",
+      "explanation": "学ぶ言語の文化や話者と関わりたいと思う学習の意欲。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうごうてきどうきづけ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自己効力感",
+      "explanation": "ある課題に必要な行動を、自分なら行えると思う感覚。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じここうりょくかん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "類義語",
+      "explanation": "同じ意味や、互いに近い意味を持つ言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るいぎご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反義語",
+      "explanation": "一つの意味の軸で、互いに反対の関係にある語。",
+      "aliases": [
+        "対義語"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんぎご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上位語",
+      "explanation": "他の語が示す範囲を含む、より広い意味の語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょういご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "下位語",
+      "explanation": "他の語が示す広い範囲の一部を表す、より具体的な語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同音異義語",
+      "explanation": "発音が同じで、意味が異なる二つ以上の言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうおんいぎご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同形異義語",
+      "explanation": "同じつづりや表記を持ち、意味の異なる言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうけいいぎご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定型表現",
+      "explanation": "決まった場面や目的に繰り返し使われる言い回し。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていけいひょうげん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語形変化",
+      "explanation": "時制や数などに応じて一つの語の形が変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごけいへんか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逆成",
+      "explanation": "ある語から語尾などを取り除いた形で新しい語を作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくせい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "頭字語",
+      "explanation": "複数の語の先頭の文字などを組み合わせて作る略語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうじご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "足場かけ",
+      "explanation": "学習者が自力でできるよう、途中の段階で支援を行うこと。",
+      "aliases": [
+        "スキャフォールディング"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あしばかけ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発達の最近接領域",
+      "explanation": "自力では難しくても、人の助けがあれば取り組める発達の範囲。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はったつのさいきんせつりょういき",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピアフィードバック",
+      "explanation": "学習者同士が互いの発表や文章に感想・助言を伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴあふぃーどばっく",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "普遍文法",
+      "explanation": "人間の言語に共通する仕組みが生得的にあると考える理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふへんぶんぽう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "臨界期仮説",
+      "explanation": "言語習得に適した発達上の時期があるとする仮説。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りんかいきかせつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポートフォリオ評価",
+      "explanation": "作品や課題を集め、学習者の成長や達成を確かめる評価。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽーとふぉりおひょうか",
+        "sources": [
+          "https://www.coe.int/en/web/common-european-framework-reference-languages",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "過剰汎化",
+      "explanation": "学んだ規則を、本来適用されない例にまで広げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かじょうはんか",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誤り分析",
+      "explanation": "学習者の誤りを集め、種類や原因などを調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あやまりぶんせき",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コーパス",
+      "explanation": "言葉の使われ方を調べるために集めた文章や音声の資料群。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーぱす",
+        "sources": [
+          "https://www.english-corpora.org/",
+          "https://www.ninjal.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "学術語彙リスト",
+      "explanation": "学術分野の文章に幅広く現れる語をまとめた一覧。",
+      "aliases": [
+        "AWL"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくじゅつごいりすと",
+        "sources": [
+          "https://www.wgtn.ac.nz/lals/resources/academicwordlist"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内容言語統合型学習",
+      "explanation": "教科などの内容と言語を一緒に学ぶ教育の取り組み。",
+      "aliases": [
+        "CLIL"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ないようげんごとうごうがたがくしゅう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語彙的アプローチ",
+      "explanation": "単語の組み合わせや決まった表現を中心とする指導法。",
+      "aliases": [
+        "レキシカルアプローチ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごいてきあぷろーち",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トランスランゲージング",
+      "explanation": "持っている複数言語の資源を柔軟に使って意味を伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とらんすらんげーじんぐ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "コードスイッチング",
+      "explanation": "会話や文章の途中で別の言語や言語変種に切り替えること。",
+      "aliases": [
+        "コード・スイッチング"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーどすいっちんぐ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.coe.int/en/web/common-european-framework-reference-languages"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "共通語としての英語",
+      "explanation": "異なる母語を持つ人々が意思疎通に使う英語。",
+      "aliases": [
+        "リンガフランカとしての英語"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうつうごとしてのえいご",
+        "sources": [
+          "https://www.coe.int/en/web/common-european-framework-reference-languages",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主語",
+      "explanation": "文の中で、動作や状態の主体などを表す成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "述語",
+      "explanation": "文の中で、主語について動作や状態などを述べる成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅつご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目的語",
+      "explanation": "文の中で、動詞が表す動作の対象などを示す成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もくてきご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "補語",
+      "explanation": "主語や目的語、述語などの意味や内容を補う文の成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "主語と補語",
+        "英語の補語",
+        "文法の補語",
+        "主格補語",
+        "目的格補語",
+        "補語が必要"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "修飾語",
+      "explanation": "他の語に情報を加え、意味の範囲や程度などを詳しくする語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうしょくご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "時制",
+      "explanation": "話す時点などを基準に、出来事の時間を示す文法上の区別。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じせい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現在完了形",
+      "explanation": "過去の行為や経験を、現在とのつながりで示す英語の形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんざいかんりょうけい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "過去完了形",
+      "explanation": "ある過去の時点を基準に、それ以前の出来事などを示す形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かこかんりょうけい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "未来完了形",
+      "explanation": "未来の時点までに完了する行為や続く状態を表す形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みらいかんりょうけい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "進行形",
+      "explanation": "基準となる時点で、動作などが進んでいることを表す形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんこうけい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "受動態",
+      "explanation": "動作を受ける側を主語にして表す文の形。",
+      "aliases": [
+        "受け身"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅどうたい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "能動態",
+      "explanation": "行為をする側などを主語にする文法上の形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のうどうたい",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "節",
+      "explanation": "述語を中心に、主語などを伴う文のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "文法の節",
+        "主節と従属節",
+        "節の構造",
+        "節の中に主語",
+        "節の述語",
+        "独立節",
+        "従属節"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "句",
+      "explanation": "いくつかの語がまとまって、一つの文法上の働きをする部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "く",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "文法の句",
+        "節と句",
+        "句と節",
+        "句の構造",
+        "句のまとまり"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "独立分詞構文",
+      "explanation": "分詞のまとまりが、主節とは別の主語を持つ英語の構文。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どくりつぶんしこうぶん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "付加疑問文",
+      "explanation": "文の末尾に短い疑問の形を添え、確認などを求める文。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふかぎもんぶん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "否定疑問文",
+      "explanation": "否定の形を用いて、確認などを求める疑問文。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひていぎもんぶん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仮定法過去",
+      "explanation": "英語で、現在などの事実と異なる仮定を過去形で表す形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かていほうかこ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "原形不定詞",
+      "explanation": "英語で助動詞の後などに現れる、トゥを伴わない動詞の原形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんけいふていし",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "制限的用法",
+      "explanation": "関係節などで、説明する対象の範囲を絞る使い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいげんてきようほう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非制限的用法",
+      "explanation": "対象を特定した上で、関係節などで情報を補足する使い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひせいげんてきようほう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前置詞",
+      "explanation": "名詞などの前に置かれ、位置や時間などの関係を示す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんちし",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "接続詞",
+      "explanation": "語や句、節などを結び、意味や文法上の関係を示す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せつぞくし",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形式主語",
+      "explanation": "英語の文で、意味上の主語の代わりに主語の位置を占める語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいしきしゅご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形式目的語",
+      "explanation": "英語で真の目的語を後に置く際、目的語の位置を埋める語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいしきもくてきご",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現在分詞",
+      "explanation": "英語で動詞にイングを付け、進行や名詞の説明などに用いる形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんざいぶんし",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "過去分詞",
+      "explanation": "英語の動詞の変化形の一つで、完了や受動などに用いる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かこぶんし",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://dictionary.cambridge.org/grammar/british-grammar/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閉鎖音",
+      "explanation": "口の中などで呼気の通り道を一度ふさいで作る子音。",
+      "aliases": [
+        "閉鎖子音"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいさおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "摩擦音",
+      "explanation": "呼気を狭いすき間に通し、摩擦を起こして発音する子音。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まさつおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "破裂音",
+      "explanation": "呼気の通り道を閉じ、それを開くときの破裂を用いる子音。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はれつおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鼻音",
+      "explanation": "息を主に鼻から通して発音する、子音などの分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流音",
+      "explanation": "エルやアールなど、さまざまな発音を含む子音の分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "半母音",
+      "explanation": "母音に近い響きで、音節の中心にはならない音。",
+      "aliases": [
+        "わたり音"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんぼいん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "有声音",
+      "explanation": "声帯を振動させて発音する音。母音や一部の子音が含まれる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうせいおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無声音",
+      "explanation": "声帯を振動させず、息などを使って発音する音。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むせいおん",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シュワ",
+      "explanation": "英語の弱い音節などに出る、力を入れずに発音する母音。",
+      "aliases": [
+        "曖昧母音"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅわ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "音節",
+      "explanation": "母音を中心に、発音のひとまとまりとして聞こえる単位。",
+      "aliases": [
+        "シラブル"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんせつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モーラ",
+      "explanation": "日本語の音の長さを数える単位。促音も一拍と扱う。",
+      "aliases": [
+        "拍"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もーら",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "モーラ",
+        "日本語の拍",
+        "仮名と拍",
+        "拍で数える日本語"
+      ]
+    },
+    {
+      "term": "重音節",
+      "explanation": "長母音や末尾の子音などで、重いと扱われる音節。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうおんせつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "軽音節",
+      "explanation": "短い母音を中心にし、軽いと扱われる音節。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいおんせつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音節構造",
+      "explanation": "音節の中で、母音や子音がどのように並ぶかの仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんせつこうぞう",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "開音節",
+      "explanation": "末尾に子音がなく、母音で終わる音節のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいおんせつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閉音節",
+      "explanation": "末尾に子音があり、そこで閉じる音節のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいおんせつ",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アクセント",
+      "explanation": "語や文の一部を、強さや高さなどで目立たせる発音の特徴。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくせんと",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.internationalphoneticassociation.org/content/ipa-chart"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "語のアクセント",
+        "文のアクセント",
+        "発音のアクセント",
+        "アクセント核",
+        "英語のアクセント",
+        "日本語のアクセント",
+        "高低アクセント"
+      ]
+    },
+    {
+      "term": "処理可能性理論",
+      "explanation": "言語学習で、処理できる構造の順に習得が進むとする理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょりかのうせいりろん",
+        "sources": [
+          "https://doi.org/10.1075/sibil.15",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コンピテンシー",
+      "explanation": "知識や技能を、具体的な場面で発揮する力や行動。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こんぴてんしー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "観点別評価",
+      "explanation": "知識や思考など、定められた観点ごとに学習を評価すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんてんべつひょうか",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学習指導要領",
+      "explanation": "日本の学校で教える内容などを示した、教育課程の基準。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくしゅうしどうようりょう",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ディベート",
+      "explanation": "論題の賛否に分かれ、根拠を挙げて互いの意見を論じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃべーと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ディスカッション",
+      "explanation": "ある議題について、参加者が自由に意見を出し合うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃすかっしょん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "プレゼンテーション",
+      "explanation": "情報や提案を整理し、聞き手に説明して伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれぜんてーしょん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "反転学習",
+      "explanation": "授業前に基礎を学び、授業では応用や議論に取り組む方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんてんがくしゅう",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブレンディッドラーニング",
+      "explanation": "対面授業とオンラインでの活動を組み合わせて学ぶ方式。",
+      "aliases": [
+        "ブレンデッドラーニング"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶれんでぃっどらーにんぐ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "探究学習",
+      "explanation": "自分で問いを立て、調査や分析をして考えを深める学び。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんきゅうがくしゅう",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Cテスト",
+      "explanation": "語の後半などが欠けた文章を埋め、言語力を測る検査。",
+      "aliases": [
+        "C-Test"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーてすと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "達成度テスト",
+      "explanation": "授業や課程で学んだ内容を、どこまで身につけたか測る試験。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たっせいどてすと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "診断的評価",
+      "explanation": "学習の前後に、強みや苦手な点を把握するための評価。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんだんてきひょうか",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "適性テスト",
+      "explanation": "特定の学習や活動に向く能力や特徴を調べる検査。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てきせいてすと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フラッシュカード",
+      "explanation": "単語と意味などを表裏に載せ、答えを思い出す学習カード。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらっしゅかーど",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "語源学習",
+      "explanation": "言葉の成り立ちや共通する語根を手がかりに語彙を学ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごげんがくしゅう",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自動音声評価",
+      "explanation": "録音をソフトで分析し、発音や流暢さなどを自動で評価すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じどうおんせいひょうか",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "AI英会話",
+      "explanation": "AIを相手に、音声や文章で英会話を練習すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーあいえいかいわ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オンライン英会話",
+      "explanation": "ネット通話などを使って英語で話す練習をすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんらいんえいかいわ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "洋書多読",
+      "explanation": "外国語で書かれた本を、理解しやすいものから多く読むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようしょたどく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "英語絵本",
+      "explanation": "英語の文と絵を使い、場面や物語を伝える本。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいごえほん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精読ノート",
+      "explanation": "文章の構造や語の意味を詳しく調べた内容を残すノート。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいどくのーと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誤読分析",
+      "explanation": "読み間違いを集め、読み方や理解のどこでずれたかを調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごどくぶんせき",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗記カード",
+      "explanation": "覚えたい内容を短く記し、裏の答えなどを確認するカード。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんきかーど",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スピーキングテスト",
+      "explanation": "口頭で話す力を、課題への応答などで測る試験。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すぴーきんぐてすと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ライティング添削",
+      "explanation": "書いた文章を読み、文法や表現などの改善点を示すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らいてぃんぐてんさく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "英語日記",
+      "explanation": "日々の出来事や感想を英語で記した日記。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいごにっき",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パラレルリーディング",
+      "explanation": "原文と訳文など、対応する二つの文章を見比べて読むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱられるりーでぃんぐ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ]
+    },
+    {
+      "term": "言語普遍性",
+      "explanation": "個別の言語を越えて見られる、共通した構造や性質。",
+      "aliases": [
+        "言語の普遍性"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんごふへんせい",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "構造的一貫性",
+      "explanation": "文章の段落や要素が、全体の構成の中でつながっている性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうぞうてきいっかんせい",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聴解",
+      "explanation": "音声を聞き、話された内容や意図を理解すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうかい",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発話",
+      "explanation": "話し手が実際に言葉を発することや、その言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はつわ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語彙力",
+      "explanation": "語の意味を理解し、場面に応じて言葉を使い分ける力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごいりょく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文法力",
+      "explanation": "文法の規則を理解し、読み書きや会話で使う力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんぽうりょく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表現力",
+      "explanation": "考えや気持ちを、言葉や動きなどで分かるように伝える力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうげんりょく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "情報活用能力",
+      "explanation": "情報を集め、見極めて整理し、目的に応じて使う力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうほうかつようのうりょく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "思考力",
+      "explanation": "情報や経験をもとに、関係を考えたり判断したりする力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しこうりょく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学習ストラテジー",
+      "explanation": "学習を進めるため、学習者が選んで使う方略。",
+      "aliases": [
+        "学習方略"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくしゅうすとらてじー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "記憶ストラテジー",
+      "explanation": "覚えたい内容を関連づけ、必要なときに思い出す工夫。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きおくすとらてじー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社交的ストラテジー",
+      "explanation": "質問や共同作業など、人との関わりを利用する学び方。",
+      "aliases": [
+        "社会的ストラテジー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃこうてきすとらてじー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "感情的ストラテジー",
+      "explanation": "不安などの感情を調整し、学習を続けるための方略。",
+      "aliases": [
+        "情意ストラテジー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんじょうてきすとらてじー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタ認知",
+      "explanation": "自分の考え方や理解の状態を、意識して捉える働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めたにんち",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学習意欲",
+      "explanation": "課題や新しい内容を、自分から学ぼうとする気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくしゅういよく",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学習習慣",
+      "explanation": "学ぶ時間や方法を決め、日々繰り返している行動。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくしゅうしゅうかん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "国際共通語",
+      "explanation": "異なる言語の話者が、国境を越えて共有する言語。",
+      "aliases": [
+        "国際的共通語"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくさいきょうつうご",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "母語話者",
+      "explanation": "ある言語を、幼い頃から身近な環境で習得した話者。",
+      "aliases": [
+        "ネイティブスピーカー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼごわしゃ",
+        "sources": [
+          "https://www.coe.int/en/web/common-european-framework-reference-languages",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非母語話者",
+      "explanation": "ある言語を母語に持たず、習得して使う話者。",
+      "aliases": [
+        "ノンネイティブスピーカー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひぼごわしゃ",
+        "sources": [
+          "https://www.coe.int/en/web/common-european-framework-reference-languages",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語彙サイズ",
+      "explanation": "ある人が認識したり使ったりできる語の数。",
+      "aliases": [
+        "語彙量"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごいさいず",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語彙レベル",
+      "explanation": "語の難しさや習得段階を、頻度や到達度などで示す区分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごいれべる",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単語帳",
+      "explanation": "単語と意味などを並べて記録し、覚えるのに使う帳面。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんごちょう",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/shotou/new-cs/index.htm",
+          "https://www.teachingenglish.org.uk/professional-development/teachers/professional-development-pathways/pathways-knowing-subject"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音声変化",
+      "explanation": "前後の音や発話の速さなどにより、発音が変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんせいへんか",
+        "sources": [
+          "https://www.ninjal.ac.jp/",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "促音化",
+      "explanation": "日本語で、音の一部が小さい「っ」に当たる発音になること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そくおんか",
+        "sources": [
+          "https://www.ninjal.ac.jp/",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "撥音化",
+      "explanation": "日本語で、音の一部が「ん」に当たる発音になること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はつおんか",
+        "sources": [
+          "https://www.ninjal.ac.jp/",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "連濁",
+      "explanation": "複合語で、後ろの語の最初の清音が濁音に変わる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れんだく",
+        "sources": [
+          "https://www.ninjal.ac.jp/",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "変音",
+      "explanation": "周囲の音や発話の条件により、もとの発音が変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へんおん",
+        "sources": [
+          "https://www.ninjal.ac.jp/",
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "語の変音",
+        "日本語の変音",
+        "変音の規則",
+        "発音の変音"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強調ストレス",
+      "explanation": "伝えたい語などを強く発音し、対比や強調を表すこと。",
+      "aliases": [
+        "強調強勢"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうちょうすとれす",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.ninjal.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文ストレス",
+      "explanation": "文の中で、意味の中心を担う語などを目立たせる強勢。",
+      "aliases": [
+        "文強勢"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんすとれす",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.ninjal.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語ストレス",
+      "explanation": "単語の中で、特定の音節を目立たせて発音する強勢。",
+      "aliases": [
+        "語強勢"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごすとれす",
+        "sources": [
+          "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+          "https://www.ninjal.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
