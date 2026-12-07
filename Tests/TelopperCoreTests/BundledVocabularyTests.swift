@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 2421)
+        XCTAssertEqual(words.count, 3193)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -68,6 +68,26 @@ final class BundledVocabularyTests: XCTestCase {
         let business = "サイトのパンくずを見直す。先方にボールを投げる。決算のBSを見る。"
         let businessIDs = Set(catalog.candidates(in: business).map(\.id))
         XCTAssertTrue(businessIDs.isSuperset(of: ["パンくず", "ボールを投げる", "BS"]))
+    }
+
+    func testStoryVocabularyMatchesAliasesAndMeaningSpecificPhrases() {
+        let catalog = GlossaryCatalog()
+        let fiction = "デウスエクスマキナが別の世界線に現れる。転移魔法だ。"
+        XCTAssertTrue(Set(catalog.candidates(in: fiction).map(\.id)).isSuperset(of: ["デウス・エクス・マキナ", "世界線", "転移"]))
+
+        let ordinary = "工業の歴史について聞く。オラクルのデータベースで調べる。病変が転移した話を読む。"
+        XCTAssertTrue(Set(catalog.candidates(in: ordinary).map(\.id)).isDisjoint(with: ["業", "オラクル", "転移"]))
+    }
+
+    func testSensitiveVocabularyCanBeLookedUpWithoutBecomingAChallengePrompt() throws {
+        let catalog = GlossaryCatalog()
+        let word = try XCTUnwrap(catalog.candidates(in: "自死についての報道を読んだ。").first { $0.id == "自死" })
+        XCTAssertEqual(word.excludedFromChallenge, true)
+        XCTAssertTrue(WordEncyclopedia(sessions: [], catalog: catalog).entries.contains { $0.id == word.id })
+
+        let safe = GlossaryTerm(term: "木漏れ日", explanation: "木々の間を抜ける日差し。")
+        let challenge = WordChallenge(terms: [word, safe], knownTerms: [])
+        XCTAssertEqual(challenge.targets.map(\.id), [safe.id])
     }
 
     func testRareSpellingsAndSlangStayDistinctFromHomonymsAndLongerTerms() {

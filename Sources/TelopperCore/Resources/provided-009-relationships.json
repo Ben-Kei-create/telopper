@@ -1,0 +1,3665 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-009-relationships",
+  "entries": [
+    {
+      "term": "慈愛",
+      "explanation": "相手を大切に思い、心からいたわる深い愛情。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じあい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "愛撫",
+      "explanation": "愛情を示すために、優しくなでたり触れたりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいぶ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "抱擁",
+      "explanation": "腕を回して、人をしっかりと抱きしめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうよう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "接吻",
+      "explanation": "愛情やあいさつなどのため、相手に唇を触れさせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せっぷん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "口づけ",
+      "explanation": "愛情などを示し、相手に唇を触れさせること。",
+      "aliases": [
+        "口付け",
+        "口接け"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くちづけ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ぬくもり",
+      "explanation": "人や物から感じる、やわらかい温かさ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬくもり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "温もり",
+      "explanation": "肌や心に伝わる、ほっとするような温かさ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬくもり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体温",
+      "explanation": "人や動物の体が持つ温度。また、その測定値。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいおん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鼓動",
+      "explanation": "心臓が血液を送り出すたびに生じる動きや音。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こどう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心拍",
+      "explanation": "血液を送り出すために心臓が規則的に動くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんぱく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "脈拍",
+      "explanation": "心臓の動きに合わせて動脈に伝わる拍動。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みゃくはく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "呼吸",
+      "explanation": "空気を吸ったり吐いたりして酸素を取り入れる働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こきゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "息遣い",
+      "explanation": "息をする速さや強さなど、呼吸の様子。",
+      "aliases": [
+        "息づかい"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いきづかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "吐息",
+      "explanation": "口などから吐き出す息。ため息の意味でも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "といき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "溜息",
+      "explanation": "落胆や安堵などのため、思わず深く吐く息。",
+      "aliases": [
+        "溜め息"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ためいき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ため息",
+      "explanation": "気落ちや安堵などの気持ちとともに漏れる長い息。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ためいき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "深呼吸",
+      "explanation": "ふだんよりも深く息を吸い、ゆっくり吐く呼吸。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんこきゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喘ぎ",
+      "explanation": "運動や苦しさなどで、息が荒く途切れる様子。",
+      "aliases": [
+        "あえぎ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あえぎ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喘鳴",
+      "explanation": "呼吸に伴ってヒューヒュー、ゼーゼーと聞こえる音。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんめい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喘ぐ",
+      "explanation": "息が苦しくなって、荒い呼吸をすること。",
+      "aliases": [
+        "あえぐ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あえぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悶絶",
+      "explanation": "意識を失いそうになるほど苦しむこと。強い感情の比喩にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんぜつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悶え苦しむ",
+      "explanation": "痛みやつらさのため身をよじり、ひどく苦しむこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もだえくるしむ",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煩悩",
+      "explanation": "仏教で、欲や怒りなど、心を乱し苦しみを生む働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼんのう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雑念",
+      "explanation": "必要なことに集中しようとするときに浮かぶ余計な考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざつねん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "邪念",
+      "explanation": "物事を正しく見たり行動したりするのを妨げるよこしまな考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃねん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "疑心",
+      "explanation": "本当なのか、信用できるのかと疑う心。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎしん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "疑惑",
+      "explanation": "真実かどうか疑うこと。真相の分からない疑い。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎわく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猜疑",
+      "explanation": "相手の言動に裏があると思い、疑ってかかること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいぎ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "独占欲",
+      "explanation": "人や物などを他者と分けず、自分だけのものにしたい気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どくせんよく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "支配欲",
+      "explanation": "相手の行動や状況を、自分の思うとおりに動かしたい欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しはいよく",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名誉欲",
+      "explanation": "周囲から高い評価を受け、名誉を得たいという欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいよよく",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "物欲",
+      "explanation": "品物や財産を自分のものにしたいという欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶつよく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "性欲",
+      "explanation": "性に関わる、心理的あるいは身体的な欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいよく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "食欲",
+      "explanation": "空腹や感覚などをきっかけに、食べ物を求める欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょくよく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三大欲求",
+      "explanation": "人の基本的な欲求として、食欲・睡眠欲・性欲を挙げる俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんだいよっきゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "自己実現",
+      "explanation": "自分の可能性を生かし、望む生き方や目標を実現すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じこじつげん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "承認欲求",
+      "explanation": "他の人から認められ、価値を認めてほしいという欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうにんよっきゅう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "求愛",
+      "explanation": "恋愛などで、相手に好意を示し受け入れを求めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうあい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "求愛行動",
+      "explanation": "動物などが繁殖相手の関心を引くのに行うしぐさ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうあいこうどう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "求婚",
+      "explanation": "結婚したいという意思を相手に伝えて同意を求めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうこん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誓い",
+      "explanation": "神仏や人、自分自身に対して守ると強く約束すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誓約",
+      "explanation": "取り決めを守ると、相手にはっきり約束すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいやく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "契約",
+      "explanation": "当事者同士が合意し、権利や義務が生じる取り決め。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいやく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同盟",
+      "explanation": "共通の目的のため、国や団体などが協力すると約束すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうめい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "盟約",
+      "explanation": "互いに助け合うなど、誓いを立てて結ぶ約束。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいやく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "契約書",
+      "explanation": "当事者が合意した条件や権利、義務を記す書面。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいやくしょ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "血判",
+      "explanation": "誓いのしるしとして、文書に血で判を押すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けっぱん",
+        "sources": [
+          "https://www.thm.pref.miyagi.jp/exhibition/8729/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "血判状",
+      "explanation": "約束に背かないしるしとして、血判を押した文書。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けっぱんじょう",
+        "sources": [
+          "https://khirin.rekihaku.ac.jp/en/pid/nmjh_rekimin_h/12548230.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "起請文",
+      "explanation": "神仏を証人として、約束に背かないと誓う古い文書。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "archaic"
+        ],
+        "era": "unspecified",
+        "reading": "きしょうもん",
+        "sources": [
+          "https://museum.umic.jp/ikushima/komonjyo/kishoumon.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "密約",
+      "explanation": "外部に知らせず、当事者間だけで交わした約束。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みつやく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "密談",
+      "explanation": "外へ漏れないように、限られた人だけで話すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みつだん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "談合",
+      "explanation": "競争などを行うはずの当事者同士が事前に取り決めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんごう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "謀議",
+      "explanation": "何らかの計略を複数の人がひそかに相談すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうぎ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "密告",
+      "explanation": "他者の行為や所在などを、人に知られず知らせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みっこく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "告発",
+      "explanation": "不正などと考える事柄を、権限のある所や世間に知らせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくはつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "告白",
+      "explanation": "隠していた事実や心の内の思いを打ち明けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくはく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "吐露",
+      "explanation": "胸の内に抱えていた思いや考えを表に出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とろ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "吐き出す",
+      "explanation": "中のものを外へ出すこと。思いを言葉にすることにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はきだす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "打ち明ける",
+      "explanation": "これまで心にしまっていた思いなどを相手に話すこと。",
+      "aliases": [
+        "打明ける"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うちあける",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暴露",
+      "explanation": "隠れていた事実などを明るみに出すこと。",
+      "aliases": [
+        "曝露"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばくろ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発覚",
+      "explanation": "隠れていた事実や行為が発見され、明るみに出ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はっかく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "露呈",
+      "explanation": "隠れていた性質や弱点が、人に分かる形で現れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろてい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "露見",
+      "explanation": "隠していた事や計画が、他の人に知られてしまうこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろけん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表沙汰",
+      "explanation": "内輪の事情が世間に知られ、公の問題になること。",
+      "aliases": [
+        "表ざた"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おもてざた",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "噂",
+      "explanation": "事実かどうか定かでなくても、人づてに広まる話。",
+      "aliases": [
+        "うわさ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うわさ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流言",
+      "explanation": "根拠がはっきりしないまま、世間に広まる話。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうげん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流言飛語",
+      "explanation": "事実の裏付けがないまま、人から人へ広まるうわさ。",
+      "aliases": [
+        "流言蜚語"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうげんひご",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デマ",
+      "explanation": "根拠がないか誤っているのに、人々の間に広まる話。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "虚報",
+      "explanation": "事実とは異なる、偽りの知らせや報道。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誤報",
+      "explanation": "間違った内容を事実と思って伝えた報道や知らせ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "朗報",
+      "explanation": "聞いた人を喜ばせる、明るくうれしい知らせ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろうほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "吉報",
+      "explanation": "良い結果や幸いな出来事を伝える知らせ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きっぽう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悲報",
+      "explanation": "悲しい出来事を伝える知らせ。訃報を指すこともある。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "訃報",
+      "explanation": "誰かが亡くなったことを知らせる連絡や記事。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "吉兆",
+      "explanation": "良いことがこれから起こるとされるしるし。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きっちょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "凶兆",
+      "explanation": "悪いことがこれから起こるとされるしるし。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうちょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悪兆",
+      "explanation": "事態が悪い方に進むと思わせる兆し。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくちょう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "凶作",
+      "explanation": "天候などの影響で、農作物の収穫が極端に少ないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうさく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不作",
+      "explanation": "農作物の収穫量が例年よりも少ないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふさく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豊作",
+      "explanation": "農作物が例年より多く実り、収穫が十分にあること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうさく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豊穣",
+      "explanation": "土地や作物が豊かに実り、収穫に恵まれること。",
+      "aliases": [
+        "豊じょう"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうじょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "収穫",
+      "explanation": "育てた作物を取り入れること。得られた成果にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうかく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実り",
+      "explanation": "草木が実を結ぶこと。また、努力して得た成果。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みのり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "成果",
+      "explanation": "仕事や活動に取り組んで得られた具体的な結果。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいか",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "果実",
+      "explanation": "花が受粉した後などに発達する実。努力の成果にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かじつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代償",
+      "explanation": "何かを得る代わりに、支払ったり失ったりするもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代償行為",
+      "explanation": "もとの欲求が満たせないときに、別の行いで満たすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいしょうこうい",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "報い",
+      "explanation": "自分の行いが原因となって、後から受ける結果。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むくい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "因果応報",
+      "explanation": "よい行いも悪い行いも、それに応じた結果を招くということ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんがおうほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自業自得",
+      "explanation": "自分の行いの結果を自分で受けること。悪い結果に多い。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じごうじとく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自縄自縛",
+      "explanation": "自分の言葉や行動が原因で、自分の自由が失われること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じじょうじばく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "身から出た錆",
+      "explanation": "自分のしたことが原因で、自分が困ることのたとえ。",
+      "aliases": [
+        "身から出たさび"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みからでたさび",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "因果の小車",
+      "explanation": "行いと報いが車輪のように巡るというたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんがのおぐるま",
+        "sources": [
+          "https://jpsearch.go.jp/item/dignl-896667"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宿業",
+      "explanation": "前の生で行った事が、現世に及ぼす力や報い。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅくごう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カルマ",
+      "explanation": "宗教思想で、将来の結果につながる行いを指すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かるま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "洗脳",
+      "explanation": "本人の判断を抑え、考え方や信念を強く変えさせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんのう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マインドコントロール",
+      "explanation": "心理に働きかけ、他者の考えや行動を支配すること。",
+      "aliases": [
+        "マインド・コントロール"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいんどこんとろーる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "傀儡",
+      "explanation": "操り人形。別の人に意のままに動かされる者の比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいらい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "操り人形",
+      "explanation": "手や糸などで動かす人形。人に操られる者のたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あやつりにんぎょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "糸を引く",
+      "explanation": "表に出ないところから、人や出来事を操ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いとをひく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "陰で糸を引",
+        "裏で糸を引",
+        "背後で糸を引",
+        "黒幕が糸を引",
+        "裏から糸を引"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "黒幕",
+      "explanation": "表を動かす人の後ろにいて、ひそかに指図する存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろまく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フィクサー",
+      "explanation": "表に立たず、関係者の調整や取りまとめをする人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃくさー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "影の支配者",
+      "explanation": "公の立場を表に示さず、裏で実権を握る人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かげのしはいしゃ",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "裏社会",
+      "explanation": "表の社会からは見えにくい、非合法な活動の世界。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うらしゃかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "闇社会",
+      "explanation": "公にされない違法な活動などが行われる社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やみしゃかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地下社会",
+      "explanation": "公の目を避けた場所で活動する、隠れた集団や社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちかしゃかい",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アジト",
+      "explanation": "集団が外に知られないようにして活動する拠点。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あじと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "拠所",
+      "explanation": "心の支えや、判断や行いの根拠となるもの。",
+      "aliases": [
+        "拠り所",
+        "よりどころ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よりどころ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本拠地",
+      "explanation": "ある人や組織が活動の中心にする場所や地域。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんきょち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "隠れ家",
+      "explanation": "人目を避けるための場所。人に知られにくい店にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かくれが",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "秘密基地",
+      "explanation": "仲間以外には知られないように使う、活動の拠点。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひみつきち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "退路",
+      "explanation": "危険な場所や状況から引き返すための道。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいろ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "退路を断つ",
+      "explanation": "引き返す手段をなくすこと。覚悟を決めるたとえにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいろをたつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "包囲網",
+      "explanation": "周りを囲むような配置や、方策を組み合わせた囲い。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほういもう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "包囲",
+      "explanation": "対象の周りを取り囲むこと。その状態にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "突破",
+      "explanation": "障害を押しのけて切り抜けることや、ある数値を超えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とっぱ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "突破口",
+      "explanation": "行き詰まった状況を打開するきっかけや手がかり。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とっぱこう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "打破",
+      "explanation": "妨げや古い仕組みを取り除き、先へ進めるようにすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だは",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "死線",
+      "explanation": "生きるか死ぬかの境目。危険な状況のたとえにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しせん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生死",
+      "explanation": "人や生き物が生きることと、死ぬことの双方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "死生観",
+      "explanation": "生きることと死ぬことをどのように考えるかという見方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しせいかん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生死を分ける",
+      "explanation": "わずかな出来事などが、生きるか死ぬかを左右すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいしをわける",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生死の境",
+      "explanation": "生き延びられるか分からないほど危険な状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいしのさかい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "瀕死",
+      "explanation": "病気やけがなどによって命が危うい状態。",
+      "aliases": [
+        "ひん死"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひんし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "瀕死の重傷",
+      "explanation": "一命を取りとめられるか分からないほどの重いけが。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひんしのじゅうしょう",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "致命傷",
+      "explanation": "死に至りうる傷。失敗の決定的な原因のたとえにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちめいしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手負い",
+      "explanation": "人や動物がけがをしていること。そのような者にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ておい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手負いの獅子",
+      "explanation": "傷つきながらも勢いや迫力を残す強い相手のたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ておいのしし",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "満身創痍",
+      "explanation": "全身が傷だらけの状態。疲弊しきった様子にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんしんそうい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボロボロ",
+      "explanation": "物が傷み、形を保ちにくいほど崩れた状態。",
+      "aliases": [
+        "ぼろぼろ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼろぼろ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "傷痕",
+      "explanation": "けがなどが治ってからも皮膚に残っている跡。",
+      "aliases": [
+        "傷跡"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きずあと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "古傷",
+      "explanation": "昔のけがの跡。過ぎたつらい経験にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふるきず",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "刻印",
+      "explanation": "文字や印を物に刻むこと。刻まれた印も指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくいん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "烙印",
+      "explanation": "物に押す焼き印。消えにくい悪評のたとえにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らくいん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聖痕",
+      "explanation": "イエスの傷に対応するとされる、信者の身体の傷痕。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいこん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スティグマ",
+      "explanation": "偏見や差別に結びつき、ある人に付けられる負の印。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すてぃぐま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タトゥー",
+      "explanation": "皮膚に色を入れて描く、文字や模様のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たとぅー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "刺青",
+      "explanation": "皮膚に色を入れて残す絵や模様。いれずみの表記。",
+      "aliases": [
+        "入れ墨"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いれずみ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "紋様",
+      "explanation": "衣服や器などに施された模様。装飾的な図柄。",
+      "aliases": [
+        "文様"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんよう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "紋章",
+      "explanation": "家や団体などを表す印として用いる図柄。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "家紋",
+      "explanation": "家や一族を表すために代々用いられる紋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かもん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "旗印",
+      "explanation": "旗に付ける目印。活動の目標や主義のたとえにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はたじるし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "標識",
+      "explanation": "場所や規則などを分かりやすく知らせるための印。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうしき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シンボル",
+      "explanation": "ある思想や団体などを表す物、図柄、言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんぼる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "偶像",
+      "explanation": "信仰の対象の像。人々が理想化した人物にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐうぞう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アイコン",
+      "explanation": "対象や機能を表す絵や記号。象徴的な人にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいこん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "英雄",
+      "explanation": "大きな功績や勇気のために尊敬を集める人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えいゆう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヒーロー",
+      "explanation": "作品の主人公や、活躍して称賛を受ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひーろー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヒロイン",
+      "explanation": "作品で中心的な役割を持つ女性の登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひろいん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "悪役",
+      "explanation": "物語や演技などで、主人公に敵対する立場の人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくやく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヴィラン",
+      "explanation": "物語の悪役や、主人公と敵対する登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぃらん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "宿敵",
+      "explanation": "これまで何度も対立してきた因縁深い敵。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅくてき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ライバル",
+      "explanation": "同じ目標や立場を巡って、競い合う相手。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らいばる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "好敵手",
+      "explanation": "力量が伯仲し、競うのにふさわしい相手。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうてきしゅ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "因縁の相手",
+      "explanation": "過去の経緯から強い関わりや対立を持つ相手。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんねんのあいて",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "師匠",
+      "explanation": "芸や技術を教え、自分が手本にする先生。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ししょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "弟子",
+      "explanation": "先生や師匠について技術や教えを学ぶ人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "師弟",
+      "explanation": "教える師と、教えを受ける弟子の関係や両者。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "してい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "門下生",
+      "explanation": "一人の先生や流派のもとで教えを受ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんかせい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同門",
+      "explanation": "同じ師匠や流派などのもとで学んだ間柄。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうもん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同門の士",
+      "explanation": "同じ師匠や学びの場に属し、教えを受けた仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうもんのし",
+        "sources": [
+          "https://www.filmart.co.jp/pickup/32616/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同僚",
+      "explanation": "同じ職場などで、ともに仕事をする仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうりょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同輩",
+      "explanation": "年齢や身分、経験の程度がほぼ同じ仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうはい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "後輩",
+      "explanation": "同じ所属先などに、自分より後から入った人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうはい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "先輩",
+      "explanation": "同じ所属先などに、自分より先に入った人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんぱい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "腹心",
+      "explanation": "心から信頼でき、重要な事情を打ち明けられる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふくしん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "右腕",
+      "explanation": "右の腕。ある人が最も頼りにする補佐役にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みぎうで",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "左腕",
+      "explanation": "体の左側の腕。野球では左投げの投手も指す。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひだりうで",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "側近",
+      "explanation": "権限のある人のそばにいて、判断や仕事を助ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そっきん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "近衛",
+      "explanation": "君主のすぐそばに仕え、その身辺の警護を担う役。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "このえ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "親衛隊",
+      "explanation": "君主や指導者などのそばに付き、その警護を担う集団。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんえいたい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "影武者",
+      "explanation": "目立つ人物の身代わりとして、本人のように振る舞う人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かげむしゃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "影",
+      "explanation": "物が光をさえぎってできる暗い形。物事の暗い側面にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かげ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

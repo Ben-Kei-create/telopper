@@ -20,7 +20,10 @@ public struct WordChallenge: Sendable {
 
     public init(terms: [GlossaryTerm], knownTerms: Set<String>) {
         var seen: Set<String> = []
-        let pool = terms.filter { $0.requiresContext != true && !knownTerms.contains($0.id) && seen.insert($0.id).inserted }
+        let pool = terms.filter {
+            $0.requiresContext != true && $0.excludedFromChallenge != true
+                && !knownTerms.contains($0.id) && seen.insert($0.id).inserted
+        }
         targets = Array(pool.prefix(Self.maximumWords))
         goalCount = targets.count
         reserves = Array(pool.dropFirst(Self.maximumWords))

@@ -1,0 +1,2172 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-009-story",
+  "entries": [
+    {
+      "term": "デウス・エクス・マキナ",
+      "explanation": "外から突然現れた存在や力で、物語のもつれを解く仕掛け。",
+      "aliases": [
+        "デウスエクスマキナ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でうすえくすまきな",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A7%E3%81%86%E3%81%99%E3%81%88%E3%81%8F%E3%81%99%E3%81%BE%E3%81%8D%E3%81%AA-3160289",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "メアリー・スー",
+      "explanation": "特別な能力や扱いが目立ち、都合よく描かれたと評される人物。",
+      "aliases": [
+        "メアリースー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めありーすー",
+        "sources": [
+          "https://csc.hus.osaka-u.ac.jp/pdf/thesis/saito_summary.pdf#page=3"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "アンチヒーロー",
+      "explanation": "伝統的な英雄に期待される正義感や高潔さを欠く主人公。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんちひーろー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ダークヒーロー",
+      "explanation": "暗い過去や世間から非難される手段を持つ英雄的な人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だーくひーろー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ツンデレ",
+      "explanation": "普段はそっけないが、ときに照れや好意を見せる人物像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "つんでれ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "ヤンデレ",
+      "explanation": "強い好意や執着から、極端な行動に出る架空の人物像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "やんでれ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "クーデレ",
+      "explanation": "普段は冷静で無表情だが、ときに好意を見せる人物像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "くーでれ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "病み期",
+      "explanation": "気分が落ち込み、心がしんどい時期を表す俗な言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "やみき",
+        "sources": [
+          "https://id.ikubunkan.ed.jp/blog/refusal/mental-health-phase/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "成長劇",
+      "explanation": "主人公が経験を重ね、人として変わっていく物語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいちょうげき",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ビルドゥングスロマン",
+      "explanation": "若い主人公が経験を通して人格を形作る小説。",
+      "aliases": [
+        "ビルドゥングス・ロマン",
+        "教養小説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びるどぅんぐすろまん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "叙事詩",
+      "explanation": "英雄の行動や歴史的な出来事を物語る詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょじし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "抒情詩",
+      "explanation": "話し手の感情や心の動きを中心に表す詩。",
+      "aliases": [
+        "叙情詩"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょじょうし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "私小説",
+      "explanation": "作者自身の実生活や心情を主な題材とする小説。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ししょうせつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "掌編",
+      "explanation": "短編の中でも、数ページほどのごく短い作品。",
+      "aliases": [
+        "掌篇"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうへん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "短編",
+      "explanation": "小説や映画などで、比較的短い長さの作品。",
+      "aliases": [
+        "短篇"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんぺん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中編",
+      "explanation": "小説などで、短編と長編の間にあたる長さの作品。",
+      "aliases": [
+        "中篇"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうへん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長編",
+      "explanation": "小説や映画などで、比較的長い長さの作品。",
+      "aliases": [
+        "長篇"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうへん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "連作短編",
+      "explanation": "共通の人物や設定などでつながる独立した短編。",
+      "aliases": [
+        "連作短篇"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れんさくたんぺん",
+        "sources": [
+          "https://amanaut.co.jp/bookcrunch/mystery-word/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロットアーク",
+      "explanation": "物語の一連の出来事が始まりから決着へ進む道筋。",
+      "aliases": [
+        "プロット・アーク"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろっとあーく",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "サイドストーリー",
+      "explanation": "本筋の傍らで起こる出来事や別の人物を描く物語。",
+      "aliases": [
+        "サイド・ストーリー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいどすとーりー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "外伝",
+      "explanation": "本編から枝分かれし、人物や別の出来事を描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がいでん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スピンオフ",
+      "explanation": "既存作品の人物や設定を取り出して作る別の作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぴんおふ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "二次創作",
+      "explanation": "既存作品の設定や人物などをもとに新しい作品を作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にじそうさく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハイコンセプト",
+      "explanation": "作品の核となる発想が短い説明で伝わる、明快な企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいこんせぷと",
+        "sources": [
+          "https://dictionary.cambridge.org/dictionary/english/high-concept"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "マインドマップ",
+      "explanation": "中心の題から連想される考えを枝のように広げる図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいんどまっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "プロットシート",
+      "explanation": "物語の場面や出来事の順序を整理するための表。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろっとしーと",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "キャラクターシート",
+      "explanation": "登場人物の性格や経歴、能力などをまとめる用紙。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃらくたーしーと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "キャラクターデザイン",
+      "explanation": "登場人物の姿や特徴を考えて、目に見える形にすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃらくたーでざいん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "バックストーリー",
+      "explanation": "物語が始まる前に人物に起きたことや、舞台の来歴。",
+      "aliases": [
+        "バック・ストーリー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばっくすとーりー",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "トラウマ",
+      "explanation": "つらい体験によって残り、その後にも影響する心の傷。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とらうま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "原体験",
+      "explanation": "その後の価値観や行動のもとになった強い印象の体験。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんたいけん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "動機",
+      "explanation": "ある行動を始めるきっかけになった考えや欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "試練",
+      "explanation": "能力や意志が試されるほどの難しい出来事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しれん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クライマックス",
+      "explanation": "物語の緊張や盛り上がりが最も大きくなる場面。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くらいまっくす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "大詰",
+      "explanation": "芝居の最後の幕。物事が決着する直前の段階にもいう。",
+      "aliases": [
+        "大詰め"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおづめ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "結末",
+      "explanation": "物語や出来事が最後にどのようになったかという結果。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けつまつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "後日談",
+      "explanation": "主な出来事が終わった後に何があったかを語る話。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごじつだん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カタルシス",
+      "explanation": "物語などを通じてたまった感情が解放されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたるしす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "クリフハンガー",
+      "explanation": "緊迫した場面で話を区切り、続きが気になるようにする技法。",
+      "aliases": [
+        "クリフ・ハンガー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くりふはんがー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "チェーホフの銃",
+      "explanation": "目立つ形で示した小道具には後の物語で役割を持たせる原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちぇーほふのじゅう",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タイムループ",
+      "explanation": "同じ時間帯を繰り返し体験する、物語などの設定。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいむるーぷ",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/time_loop"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "パラレルワールド",
+      "explanation": "現実などと並行して、異なる出来事が起こる別の世界。",
+      "aliases": [
+        "パラレル・ワールド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱられるわーるど",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/parallel_worlds",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ループもの",
+      "explanation": "同じ時間や出来事を繰り返す展開を中心にした作品。",
+      "aliases": [
+        "ループ物"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るーぷもの",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/time_loop"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "タイムトラベル",
+      "explanation": "過去や未来へ時間を越えて移動すること。",
+      "aliases": [
+        "タイム・トラベル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいむとらべる",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/time_travel",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "タイムスリップ",
+      "explanation": "ある時代にいた人が、別の時代へ移ってしまうこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいむすりっぷ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "因果律",
+      "explanation": "出来事の結果には、それを生む原因があるという考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんがりつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "世界線",
+      "explanation": "創作では、出来事の選択などで分かれる世界の経路。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せかいせん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "別の世界線",
+        "同じ世界線",
+        "世界線が分岐",
+        "世界線を分岐",
+        "世界線を変え",
+        "世界線を移動"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "異能",
+      "explanation": "一般の人にはない、並外れた能力や特殊な力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いのう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異能力",
+      "explanation": "創作で、人物が持つ普通では説明できない特殊な力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いのうりょく",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "魔法体系",
+      "explanation": "作品内で魔法が使える条件、効果、限界を定めた仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まほうたいけい",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "魔術",
+      "explanation": "不思議な力で現実に働きかけるとされる術。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まじゅつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "呪術",
+      "explanation": "儀礼や呪文を通じて、不思議な力に働きかけるという術。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅじゅつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "錬金術",
+      "explanation": "物質を金に変えることなどを目指した古い技術や思想。",
+      "aliases": [
+        "煉金術"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れんきんじゅつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スキル",
+      "explanation": "経験や訓練を通して身につけた技術や能力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すきる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "固有能力",
+      "explanation": "特定の人物や生き物などだけが持つ特別な能力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こゆうのうりょく",
+        "sources": [
+          "https://www.filmart.co.jp/sample/32090/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "召喚",
+      "explanation": "創作では、呪文などで存在を別の場所から呼び出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうかん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "魔物を召喚",
+        "魔法で召喚",
+        "精霊を召喚",
+        "異世界から召喚",
+        "召喚魔法"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "転移",
+      "explanation": "創作では、別の場所や世界へ移動すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "異世界転移",
+        "異世界に転移",
+        "別の世界に転移",
+        "転移魔法"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "チート",
+      "explanation": "ゲームなどで通常の制約を無視する行為や圧倒的な能力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ちーと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "無双",
+      "explanation": "並ぶ相手がいないこと。圧倒的に活躍することにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "むそう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悪役令嬢",
+      "explanation": "恋愛物語などで主人公の恋を妨げる立場に置かれた令嬢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくやくれいじょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "追放",
+      "explanation": "所属する集団や住んでいる場所から追い出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ついほう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ざまぁ",
+      "explanation": "相手の失敗に対して、いい気味だと言う俗な表現。",
+      "aliases": [
+        "ざまあ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ざまぁ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "無自覚",
+      "explanation": "自分の言動や能力などの影響を本人が意識していないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むじかく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "成り上がり",
+      "explanation": "低い地位や立場から、大きくのし上がること。",
+      "aliases": [
+        "成上がり"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なりあがり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハーレム",
+      "explanation": "創作では、主人公を複数の異性が好意で取り囲む構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はーれむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "逆ハーレム",
+      "explanation": "創作では、女性の主人公に複数の男性が好意を寄せる構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゃくはーれむ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "箱庭",
+      "explanation": "箱に小さな庭を作ったもの。閉じた小世界のたとえにもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はこにわ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ディーゼルパンク",
+      "explanation": "ディーゼル機関の時代の技術や美学を膨らませたＳＦ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーぜるぱんく",
+        "sources": [
+          "https://www.inkwell.software/ja/glossary/dieselpunk"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ソーラーパンク",
+      "explanation": "再生可能エネルギーと共生を軸に持続可能な未来を描くＳＦ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そーらーぱんく",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/solarpunk"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "スペースオペラ",
+      "explanation": "広大な宇宙を舞台に、冒険を中心に描くＳＦ。",
+      "aliases": [
+        "スペース・オペラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぺーすおぺら",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/space_opera",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハードSF",
+      "explanation": "自然科学の知見や理論との整合を重視するＳＦ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はーどえすえふ",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/hard_sf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ソフトSF",
+      "explanation": "技術の細部より、人間や社会の変化などを重視するＳＦ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そふとえすえふ",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/soft_sf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ミリタリーSF",
+      "explanation": "軍隊や戦争を物語の中心に据えたＳＦ作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みりたりーえすえふ",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/military_sf"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ダークファンタジー",
+      "explanation": "恐怖や不穏さなど暗い要素を強く取り入れた幻想作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だーくふぁんたじー",
+        "sources": [
+          "https://ns.editeur.org/thema/ja/FMT"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "アーバンファンタジー",
+      "explanation": "現実に近い都市で魔法や怪異が関わる幻想作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーばんふぁんたじー",
+        "sources": [
+          "https://ns.editeur.org/thema/ja/FMX"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "伝奇",
+      "explanation": "古く伝わる不思議な話や、それを題材にした物語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でんき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "和風ファンタジー",
+      "explanation": "日本の歴史や伝承に通じる舞台や設定を使った幻想作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わふうふぁんたじー",
+        "sources": [
+          "https://novema.jp/search/book/2?genre=203"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中華ファンタジー",
+      "explanation": "中国の歴史や伝説に通じる舞台や設定を使った幻想作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうかふぁんたじー",
+        "sources": [
+          "https://novema.jp/index.php/search/book?word=%E4%B8%AD%E8%8F%AF%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "架空歴史",
+      "explanation": "実際の歴史を題材に、起きなかった展開を描く物語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かくうれきし",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/alternate_history"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代替歴史",
+      "explanation": "歴史上の出来事が別の結果になった世界を描く創作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいたいれきし",
+        "sources": [
+          "https://sf-encyclopedia.com/entry/alternate_history"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サイコホラー",
+      "explanation": "人物の心理の揺れや執着などから恐怖を生む作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいこほらー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "サイコサスペンス",
+      "explanation": "人物の心理や不安によって緊張感を積み上げる作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいこさすぺんす",
+        "sources": [
+          "https://amanaut.co.jp/bookcrunch/mystery-word/"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "オカルト",
+      "explanation": "超自然や神秘的な力に関わる思想や現象の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おかると",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "怪談",
+      "explanation": "幽霊や怪異など、恐ろしい不思議な出来事を語る話。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいだん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "伝承",
+      "explanation": "言い伝えや知識、技などを世代を越えて伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でんしょう",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "都市伝説",
+      "explanation": "現代の生活を背景に、事実らしい形で語られるうわさ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "としでんせつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ジュブナイル",
+      "explanation": "主に子どもや少年少女を読者に想定した作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅぶないる",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ヤングアダルト",
+      "explanation": "十代を中心とした読者や、その層に向けた作品。",
+      "aliases": [
+        "ヤング・アダルト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やんぐあだると",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハードボイルド",
+      "explanation": "感情を抑えた文体などで、厳しい現実を描く作風。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はーどぼいるど",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ピカレスク",
+      "explanation": "悪漢を中心人物とし、その人生や社会を描く物語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴかれすく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ミステリー",
+      "explanation": "事件や謎をめぐり、手がかりから真相を探る物語。",
+      "aliases": [
+        "ミステリ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みすてりー",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "新本格",
+      "explanation": "謎解きの論理や仕掛けを重視する日本の推理小説の潮流。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんほんかく",
+        "sources": [
+          "https://amanaut.co.jp/bookcrunch/mystery-word/"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "日常の謎",
+      "explanation": "身近な出来事のささやかな疑問を解くミステリー。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にちじょうのなぞ",
+        "sources": [
+          "https://www.sanyodo.co.jp/news/bksx-25016"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "探偵",
+      "explanation": "依頼や事件を受け、事情や手がかりを調べる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんてい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助手",
+      "explanation": "ある人の仕事に付き添い、必要な作業を助ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょしゅ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "犯人",
+      "explanation": "事件を起こした人。推理物では正体が主な謎になる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はんにん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "被害者",
+      "explanation": "事件や事故などで身体や財産に被害を受けた人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひがいしゃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "容疑者",
+      "explanation": "事件に関与した疑いを持たれている人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ようぎしゃ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "密室",
+      "explanation": "外から出入りできないように閉ざされた部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みっしつ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アリバイ",
+      "explanation": "事件の時刻に、その場所にいなかったという証拠。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ありばい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ダイイングメッセージ",
+      "explanation": "推理物で、亡くなる間際に人物が残した手がかり。",
+      "aliases": [
+        "ダイイング・メッセージ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいいんぐめっせーじ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ],
+        "dictionarySource": "JMdict（表記・読みの参照）"
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ノックスの十戒",
+      "explanation": "読者に公平な謎解きを意識した、ノックスの十の作法。",
+      "aliases": [
+        "ノックスの十誡"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のっくすのじっかい",
+        "sources": [
+          "https://shosetsu-maru.com/essay/knox"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヴァン・ダインの二十則",
+      "explanation": "読者との公平な謎解きなどを説く探偵小説の二十の作法。",
+      "aliases": [
+        "ヴァンダインの二十則"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぁんだいんのにじゅっそく",
+        "sources": [
+          "https://jhnet.sakura.ne.jp/petit/20rule_j.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

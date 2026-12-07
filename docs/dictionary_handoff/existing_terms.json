@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "count": 2790,
+  "count": 3562,
   "terms": [
     {
       "term": "サウナ",
@@ -12173,6 +12173,3280 @@
     },
     {
       "term": "頂点",
+      "aliases": []
+    },
+    {
+      "term": "デウス・エクス・マキナ",
+      "aliases": [
+        "デウスエクスマキナ"
+      ]
+    },
+    {
+      "term": "メアリー・スー",
+      "aliases": [
+        "メアリースー"
+      ]
+    },
+    {
+      "term": "アンチヒーロー",
+      "aliases": []
+    },
+    {
+      "term": "ダークヒーロー",
+      "aliases": []
+    },
+    {
+      "term": "ツンデレ",
+      "aliases": []
+    },
+    {
+      "term": "ヤンデレ",
+      "aliases": []
+    },
+    {
+      "term": "クーデレ",
+      "aliases": []
+    },
+    {
+      "term": "病み期",
+      "aliases": []
+    },
+    {
+      "term": "成長劇",
+      "aliases": []
+    },
+    {
+      "term": "ビルドゥングスロマン",
+      "aliases": [
+        "ビルドゥングス・ロマン",
+        "教養小説"
+      ]
+    },
+    {
+      "term": "叙事詩",
+      "aliases": []
+    },
+    {
+      "term": "抒情詩",
+      "aliases": [
+        "叙情詩"
+      ]
+    },
+    {
+      "term": "私小説",
+      "aliases": []
+    },
+    {
+      "term": "掌編",
+      "aliases": [
+        "掌篇"
+      ]
+    },
+    {
+      "term": "短編",
+      "aliases": [
+        "短篇"
+      ]
+    },
+    {
+      "term": "中編",
+      "aliases": [
+        "中篇"
+      ]
+    },
+    {
+      "term": "長編",
+      "aliases": [
+        "長篇"
+      ]
+    },
+    {
+      "term": "連作短編",
+      "aliases": [
+        "連作短篇"
+      ]
+    },
+    {
+      "term": "プロットアーク",
+      "aliases": [
+        "プロット・アーク"
+      ]
+    },
+    {
+      "term": "サイドストーリー",
+      "aliases": [
+        "サイド・ストーリー"
+      ]
+    },
+    {
+      "term": "外伝",
+      "aliases": []
+    },
+    {
+      "term": "スピンオフ",
+      "aliases": []
+    },
+    {
+      "term": "二次創作",
+      "aliases": []
+    },
+    {
+      "term": "ハイコンセプト",
+      "aliases": []
+    },
+    {
+      "term": "マインドマップ",
+      "aliases": []
+    },
+    {
+      "term": "プロットシート",
+      "aliases": []
+    },
+    {
+      "term": "キャラクターシート",
+      "aliases": []
+    },
+    {
+      "term": "キャラクターデザイン",
+      "aliases": []
+    },
+    {
+      "term": "バックストーリー",
+      "aliases": [
+        "バック・ストーリー"
+      ]
+    },
+    {
+      "term": "トラウマ",
+      "aliases": []
+    },
+    {
+      "term": "原体験",
+      "aliases": []
+    },
+    {
+      "term": "動機",
+      "aliases": []
+    },
+    {
+      "term": "試練",
+      "aliases": []
+    },
+    {
+      "term": "クライマックス",
+      "aliases": []
+    },
+    {
+      "term": "大詰",
+      "aliases": [
+        "大詰め"
+      ]
+    },
+    {
+      "term": "結末",
+      "aliases": []
+    },
+    {
+      "term": "後日談",
+      "aliases": []
+    },
+    {
+      "term": "カタルシス",
+      "aliases": []
+    },
+    {
+      "term": "クリフハンガー",
+      "aliases": [
+        "クリフ・ハンガー"
+      ]
+    },
+    {
+      "term": "チェーホフの銃",
+      "aliases": []
+    },
+    {
+      "term": "タイムループ",
+      "aliases": []
+    },
+    {
+      "term": "パラレルワールド",
+      "aliases": [
+        "パラレル・ワールド"
+      ]
+    },
+    {
+      "term": "ループもの",
+      "aliases": [
+        "ループ物"
+      ]
+    },
+    {
+      "term": "タイムトラベル",
+      "aliases": [
+        "タイム・トラベル"
+      ]
+    },
+    {
+      "term": "タイムスリップ",
+      "aliases": []
+    },
+    {
+      "term": "因果律",
+      "aliases": []
+    },
+    {
+      "term": "世界線",
+      "aliases": []
+    },
+    {
+      "term": "異能",
+      "aliases": []
+    },
+    {
+      "term": "異能力",
+      "aliases": []
+    },
+    {
+      "term": "魔法体系",
+      "aliases": []
+    },
+    {
+      "term": "魔術",
+      "aliases": []
+    },
+    {
+      "term": "呪術",
+      "aliases": []
+    },
+    {
+      "term": "錬金術",
+      "aliases": [
+        "煉金術"
+      ]
+    },
+    {
+      "term": "スキル",
+      "aliases": []
+    },
+    {
+      "term": "固有能力",
+      "aliases": []
+    },
+    {
+      "term": "召喚",
+      "aliases": []
+    },
+    {
+      "term": "転移",
+      "aliases": []
+    },
+    {
+      "term": "チート",
+      "aliases": []
+    },
+    {
+      "term": "無双",
+      "aliases": []
+    },
+    {
+      "term": "悪役令嬢",
+      "aliases": []
+    },
+    {
+      "term": "追放",
+      "aliases": []
+    },
+    {
+      "term": "ざまぁ",
+      "aliases": [
+        "ざまあ"
+      ]
+    },
+    {
+      "term": "無自覚",
+      "aliases": []
+    },
+    {
+      "term": "成り上がり",
+      "aliases": [
+        "成上がり"
+      ]
+    },
+    {
+      "term": "ハーレム",
+      "aliases": []
+    },
+    {
+      "term": "逆ハーレム",
+      "aliases": []
+    },
+    {
+      "term": "箱庭",
+      "aliases": []
+    },
+    {
+      "term": "ディーゼルパンク",
+      "aliases": []
+    },
+    {
+      "term": "ソーラーパンク",
+      "aliases": []
+    },
+    {
+      "term": "スペースオペラ",
+      "aliases": [
+        "スペース・オペラ"
+      ]
+    },
+    {
+      "term": "ハードSF",
+      "aliases": []
+    },
+    {
+      "term": "ソフトSF",
+      "aliases": []
+    },
+    {
+      "term": "ミリタリーSF",
+      "aliases": []
+    },
+    {
+      "term": "ダークファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "アーバンファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "伝奇",
+      "aliases": []
+    },
+    {
+      "term": "和風ファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "中華ファンタジー",
+      "aliases": []
+    },
+    {
+      "term": "架空歴史",
+      "aliases": []
+    },
+    {
+      "term": "代替歴史",
+      "aliases": []
+    },
+    {
+      "term": "サイコホラー",
+      "aliases": []
+    },
+    {
+      "term": "サイコサスペンス",
+      "aliases": []
+    },
+    {
+      "term": "オカルト",
+      "aliases": []
+    },
+    {
+      "term": "怪談",
+      "aliases": []
+    },
+    {
+      "term": "伝承",
+      "aliases": []
+    },
+    {
+      "term": "都市伝説",
+      "aliases": []
+    },
+    {
+      "term": "ジュブナイル",
+      "aliases": []
+    },
+    {
+      "term": "ヤングアダルト",
+      "aliases": [
+        "ヤング・アダルト"
+      ]
+    },
+    {
+      "term": "ハードボイルド",
+      "aliases": []
+    },
+    {
+      "term": "ピカレスク",
+      "aliases": []
+    },
+    {
+      "term": "ミステリー",
+      "aliases": [
+        "ミステリ"
+      ]
+    },
+    {
+      "term": "新本格",
+      "aliases": []
+    },
+    {
+      "term": "日常の謎",
+      "aliases": []
+    },
+    {
+      "term": "探偵",
+      "aliases": []
+    },
+    {
+      "term": "助手",
+      "aliases": []
+    },
+    {
+      "term": "犯人",
+      "aliases": []
+    },
+    {
+      "term": "被害者",
+      "aliases": []
+    },
+    {
+      "term": "容疑者",
+      "aliases": []
+    },
+    {
+      "term": "密室",
+      "aliases": []
+    },
+    {
+      "term": "アリバイ",
+      "aliases": []
+    },
+    {
+      "term": "ダイイングメッセージ",
+      "aliases": [
+        "ダイイング・メッセージ"
+      ]
+    },
+    {
+      "term": "ノックスの十戒",
+      "aliases": [
+        "ノックスの十誡"
+      ]
+    },
+    {
+      "term": "ヴァン・ダインの二十則",
+      "aliases": [
+        "ヴァンダインの二十則"
+      ]
+    },
+    {
+      "term": "宿命",
+      "aliases": []
+    },
+    {
+      "term": "運命",
+      "aliases": []
+    },
+    {
+      "term": "因果",
+      "aliases": []
+    },
+    {
+      "term": "業",
+      "aliases": []
+    },
+    {
+      "term": "宿世",
+      "aliases": []
+    },
+    {
+      "term": "輪廻",
+      "aliases": []
+    },
+    {
+      "term": "贖罪",
+      "aliases": []
+    },
+    {
+      "term": "呪縛",
+      "aliases": []
+    },
+    {
+      "term": "解脱",
+      "aliases": []
+    },
+    {
+      "term": "救済",
+      "aliases": []
+    },
+    {
+      "term": "狂気",
+      "aliases": []
+    },
+    {
+      "term": "偏執",
+      "aliases": []
+    },
+    {
+      "term": "妄執",
+      "aliases": []
+    },
+    {
+      "term": "恩怨",
+      "aliases": []
+    },
+    {
+      "term": "恩愛",
+      "aliases": []
+    },
+    {
+      "term": "渇愛",
+      "aliases": []
+    },
+    {
+      "term": "愛執",
+      "aliases": []
+    },
+    {
+      "term": "夾雑物",
+      "aliases": [
+        "きょう雑物"
+      ]
+    },
+    {
+      "term": "倦怠",
+      "aliases": []
+    },
+    {
+      "term": "虚無感",
+      "aliases": []
+    },
+    {
+      "term": "徒労",
+      "aliases": []
+    },
+    {
+      "term": "焦燥感",
+      "aliases": []
+    },
+    {
+      "term": "不快感",
+      "aliases": []
+    },
+    {
+      "term": "敬畏",
+      "aliases": []
+    },
+    {
+      "term": "痛惜",
+      "aliases": []
+    },
+    {
+      "term": "追悼",
+      "aliases": []
+    },
+    {
+      "term": "鎮魂",
+      "aliases": []
+    },
+    {
+      "term": "終焉",
+      "aliases": [
+        "終えん"
+      ]
+    },
+    {
+      "term": "破滅",
+      "aliases": []
+    },
+    {
+      "term": "破滅的",
+      "aliases": []
+    },
+    {
+      "term": "自暴自棄",
+      "aliases": []
+    },
+    {
+      "term": "自虐",
+      "aliases": []
+    },
+    {
+      "term": "自嘲",
+      "aliases": []
+    },
+    {
+      "term": "自嘲的",
+      "aliases": []
+    },
+    {
+      "term": "卑屈",
+      "aliases": []
+    },
+    {
+      "term": "傲慢",
+      "aliases": []
+    },
+    {
+      "term": "傲岸不遜",
+      "aliases": []
+    },
+    {
+      "term": "傍若無人",
+      "aliases": []
+    },
+    {
+      "term": "横暴",
+      "aliases": []
+    },
+    {
+      "term": "横逆",
+      "aliases": []
+    },
+    {
+      "term": "不遜",
+      "aliases": []
+    },
+    {
+      "term": "不敵",
+      "aliases": []
+    },
+    {
+      "term": "大胆不敵",
+      "aliases": []
+    },
+    {
+      "term": "無慈悲",
+      "aliases": []
+    },
+    {
+      "term": "無情",
+      "aliases": []
+    },
+    {
+      "term": "非情",
+      "aliases": []
+    },
+    {
+      "term": "血も涙もない",
+      "aliases": []
+    },
+    {
+      "term": "残酷",
+      "aliases": []
+    },
+    {
+      "term": "残忍",
+      "aliases": []
+    },
+    {
+      "term": "冷血",
+      "aliases": []
+    },
+    {
+      "term": "閑寂",
+      "aliases": []
+    },
+    {
+      "term": "幽寂",
+      "aliases": []
+    },
+    {
+      "term": "寂寥",
+      "aliases": [
+        "寂りょう"
+      ]
+    },
+    {
+      "term": "寂寥感",
+      "aliases": [
+        "寂りょう感"
+      ]
+    },
+    {
+      "term": "蕭条",
+      "aliases": []
+    },
+    {
+      "term": "荒涼",
+      "aliases": []
+    },
+    {
+      "term": "荒廃",
+      "aliases": []
+    },
+    {
+      "term": "廃墟",
+      "aliases": []
+    },
+    {
+      "term": "静まり返る",
+      "aliases": []
+    },
+    {
+      "term": "静穏",
+      "aliases": []
+    },
+    {
+      "term": "安堵",
+      "aliases": []
+    },
+    {
+      "term": "安息",
+      "aliases": []
+    },
+    {
+      "term": "安息日",
+      "aliases": []
+    },
+    {
+      "term": "休息",
+      "aliases": []
+    },
+    {
+      "term": "休止",
+      "aliases": []
+    },
+    {
+      "term": "静止",
+      "aliases": []
+    },
+    {
+      "term": "凍結",
+      "aliases": []
+    },
+    {
+      "term": "停滞",
+      "aliases": []
+    },
+    {
+      "term": "カオス",
+      "aliases": []
+    },
+    {
+      "term": "無秩序",
+      "aliases": []
+    },
+    {
+      "term": "破綻",
+      "aliases": []
+    },
+    {
+      "term": "失調",
+      "aliases": []
+    },
+    {
+      "term": "錯乱",
+      "aliases": []
+    },
+    {
+      "term": "狂乱",
+      "aliases": []
+    },
+    {
+      "term": "乱心",
+      "aliases": []
+    },
+    {
+      "term": "惑乱",
+      "aliases": []
+    },
+    {
+      "term": "惑溺",
+      "aliases": []
+    },
+    {
+      "term": "迷妄",
+      "aliases": []
+    },
+    {
+      "term": "妄想",
+      "aliases": []
+    },
+    {
+      "term": "幻覚",
+      "aliases": []
+    },
+    {
+      "term": "幻聴",
+      "aliases": []
+    },
+    {
+      "term": "錯視",
+      "aliases": []
+    },
+    {
+      "term": "惑わす",
+      "aliases": []
+    },
+    {
+      "term": "残影",
+      "aliases": []
+    },
+    {
+      "term": "影法師",
+      "aliases": []
+    },
+    {
+      "term": "幻影",
+      "aliases": []
+    },
+    {
+      "term": "夢幻",
+      "aliases": []
+    },
+    {
+      "term": "虚構",
+      "aliases": []
+    },
+    {
+      "term": "虚飾",
+      "aliases": []
+    },
+    {
+      "term": "虚栄",
+      "aliases": []
+    },
+    {
+      "term": "名誉",
+      "aliases": []
+    },
+    {
+      "term": "栄光",
+      "aliases": []
+    },
+    {
+      "term": "栄華",
+      "aliases": []
+    },
+    {
+      "term": "栄枯盛衰",
+      "aliases": []
+    },
+    {
+      "term": "盛者必衰",
+      "aliases": []
+    },
+    {
+      "term": "無常",
+      "aliases": []
+    },
+    {
+      "term": "諸行無常",
+      "aliases": []
+    },
+    {
+      "term": "移ろい",
+      "aliases": [
+        "移ろう"
+      ]
+    },
+    {
+      "term": "変遷",
+      "aliases": []
+    },
+    {
+      "term": "流転",
+      "aliases": []
+    },
+    {
+      "term": "転変",
+      "aliases": []
+    },
+    {
+      "term": "変転",
+      "aliases": []
+    },
+    {
+      "term": "巡り合わせ",
+      "aliases": [
+        "巡り合せ",
+        "めぐり合わせ"
+      ]
+    },
+    {
+      "term": "天命",
+      "aliases": []
+    },
+    {
+      "term": "使命",
+      "aliases": []
+    },
+    {
+      "term": "宿願",
+      "aliases": []
+    },
+    {
+      "term": "念願",
+      "aliases": []
+    },
+    {
+      "term": "祈願",
+      "aliases": []
+    },
+    {
+      "term": "切願",
+      "aliases": []
+    },
+    {
+      "term": "立願",
+      "aliases": []
+    },
+    {
+      "term": "祈祷",
+      "aliases": [
+        "祈とう"
+      ]
+    },
+    {
+      "term": "呪詛",
+      "aliases": []
+    },
+    {
+      "term": "呪い",
+      "aliases": []
+    },
+    {
+      "term": "怨念",
+      "aliases": []
+    },
+    {
+      "term": "怨恨",
+      "aliases": []
+    },
+    {
+      "term": "殺気",
+      "aliases": []
+    },
+    {
+      "term": "威圧",
+      "aliases": []
+    },
+    {
+      "term": "威圧感",
+      "aliases": []
+    },
+    {
+      "term": "圧迫",
+      "aliases": []
+    },
+    {
+      "term": "圧迫感",
+      "aliases": []
+    },
+    {
+      "term": "威風",
+      "aliases": []
+    },
+    {
+      "term": "威厳",
+      "aliases": []
+    },
+    {
+      "term": "威光",
+      "aliases": []
+    },
+    {
+      "term": "後光",
+      "aliases": []
+    },
+    {
+      "term": "神々しい",
+      "aliases": [
+        "神神しい"
+      ]
+    },
+    {
+      "term": "厳か",
+      "aliases": []
+    },
+    {
+      "term": "崇高",
+      "aliases": []
+    },
+    {
+      "term": "高潔",
+      "aliases": []
+    },
+    {
+      "term": "清廉",
+      "aliases": []
+    },
+    {
+      "term": "清廉潔白",
+      "aliases": []
+    },
+    {
+      "term": "廉恥",
+      "aliases": []
+    },
+    {
+      "term": "恥辱",
+      "aliases": []
+    },
+    {
+      "term": "侮辱",
+      "aliases": []
+    },
+    {
+      "term": "屈辱",
+      "aliases": []
+    },
+    {
+      "term": "辱め",
+      "aliases": []
+    },
+    {
+      "term": "無念",
+      "aliases": []
+    },
+    {
+      "term": "無念無想",
+      "aliases": []
+    },
+    {
+      "term": "痛恨",
+      "aliases": []
+    },
+    {
+      "term": "自責の念",
+      "aliases": []
+    },
+    {
+      "term": "自責心",
+      "aliases": []
+    },
+    {
+      "term": "免罪",
+      "aliases": []
+    },
+    {
+      "term": "罪業",
+      "aliases": []
+    },
+    {
+      "term": "罪悪",
+      "aliases": []
+    },
+    {
+      "term": "罪悪感",
+      "aliases": []
+    },
+    {
+      "term": "背徳",
+      "aliases": []
+    },
+    {
+      "term": "背徳感",
+      "aliases": []
+    },
+    {
+      "term": "背信",
+      "aliases": []
+    },
+    {
+      "term": "背信行為",
+      "aliases": []
+    },
+    {
+      "term": "裏切り",
+      "aliases": []
+    },
+    {
+      "term": "謀反",
+      "aliases": []
+    },
+    {
+      "term": "叛逆",
+      "aliases": [
+        "反逆"
+      ]
+    },
+    {
+      "term": "謀略",
+      "aliases": []
+    },
+    {
+      "term": "策略",
+      "aliases": []
+    },
+    {
+      "term": "奸計",
+      "aliases": []
+    },
+    {
+      "term": "罠",
+      "aliases": [
+        "わな"
+      ]
+    },
+    {
+      "term": "トラップ",
+      "aliases": []
+    },
+    {
+      "term": "暗躍",
+      "aliases": []
+    },
+    {
+      "term": "暗合",
+      "aliases": []
+    },
+    {
+      "term": "奇遇",
+      "aliases": []
+    },
+    {
+      "term": "巡り合い",
+      "aliases": [
+        "めぐり合い"
+      ]
+    },
+    {
+      "term": "別離",
+      "aliases": []
+    },
+    {
+      "term": "離別",
+      "aliases": []
+    },
+    {
+      "term": "死別",
+      "aliases": []
+    },
+    {
+      "term": "別れ",
+      "aliases": []
+    },
+    {
+      "term": "惜別",
+      "aliases": []
+    },
+    {
+      "term": "告別",
+      "aliases": []
+    },
+    {
+      "term": "訣別",
+      "aliases": [
+        "決別"
+      ]
+    },
+    {
+      "term": "永久の別れ",
+      "aliases": [
+        "永遠の別れ"
+      ]
+    },
+    {
+      "term": "臨終",
+      "aliases": []
+    },
+    {
+      "term": "断末魔",
+      "aliases": []
+    },
+    {
+      "term": "遺言",
+      "aliases": []
+    },
+    {
+      "term": "遺志",
+      "aliases": []
+    },
+    {
+      "term": "遺髪",
+      "aliases": []
+    },
+    {
+      "term": "遺品",
+      "aliases": []
+    },
+    {
+      "term": "遺稿",
+      "aliases": []
+    },
+    {
+      "term": "遺作",
+      "aliases": []
+    },
+    {
+      "term": "遺影",
+      "aliases": []
+    },
+    {
+      "term": "遺族",
+      "aliases": []
+    },
+    {
+      "term": "遺恨",
+      "aliases": []
+    },
+    {
+      "term": "遺物",
+      "aliases": []
+    },
+    {
+      "term": "遺構",
+      "aliases": []
+    },
+    {
+      "term": "遺跡",
+      "aliases": []
+    },
+    {
+      "term": "歴史",
+      "aliases": []
+    },
+    {
+      "term": "史実",
+      "aliases": []
+    },
+    {
+      "term": "民話",
+      "aliases": []
+    },
+    {
+      "term": "寓話",
+      "aliases": []
+    },
+    {
+      "term": "寓意",
+      "aliases": []
+    },
+    {
+      "term": "象徴",
+      "aliases": []
+    },
+    {
+      "term": "徴候",
+      "aliases": []
+    },
+    {
+      "term": "兆候",
+      "aliases": []
+    },
+    {
+      "term": "兆し",
+      "aliases": [
+        "きざし"
+      ]
+    },
+    {
+      "term": "前兆",
+      "aliases": []
+    },
+    {
+      "term": "前触れ",
+      "aliases": [
+        "前ぶれ"
+      ]
+    },
+    {
+      "term": "前夜",
+      "aliases": []
+    },
+    {
+      "term": "予兆",
+      "aliases": []
+    },
+    {
+      "term": "予感",
+      "aliases": []
+    },
+    {
+      "term": "虫の知らせ",
+      "aliases": []
+    },
+    {
+      "term": "インスピレーション",
+      "aliases": []
+    },
+    {
+      "term": "閃き",
+      "aliases": [
+        "ひらめき"
+      ]
+    },
+    {
+      "term": "直感",
+      "aliases": []
+    },
+    {
+      "term": "第六感",
+      "aliases": [
+        "第6感"
+      ]
+    },
+    {
+      "term": "直観",
+      "aliases": []
+    },
+    {
+      "term": "霊感",
+      "aliases": []
+    },
+    {
+      "term": "予言",
+      "aliases": []
+    },
+    {
+      "term": "託宣",
+      "aliases": []
+    },
+    {
+      "term": "神託",
+      "aliases": []
+    },
+    {
+      "term": "オラクル",
+      "aliases": []
+    },
+    {
+      "term": "啓示",
+      "aliases": []
+    },
+    {
+      "term": "天啓",
+      "aliases": []
+    },
+    {
+      "term": "神啓",
+      "aliases": []
+    },
+    {
+      "term": "霊示",
+      "aliases": []
+    },
+    {
+      "term": "開眼",
+      "aliases": []
+    },
+    {
+      "term": "悟り",
+      "aliases": []
+    },
+    {
+      "term": "開悟",
+      "aliases": []
+    },
+    {
+      "term": "覚悟",
+      "aliases": []
+    },
+    {
+      "term": "決意",
+      "aliases": []
+    },
+    {
+      "term": "決心",
+      "aliases": []
+    },
+    {
+      "term": "断固",
+      "aliases": []
+    },
+    {
+      "term": "断固たる",
+      "aliases": []
+    },
+    {
+      "term": "確固たる",
+      "aliases": []
+    },
+    {
+      "term": "不動",
+      "aliases": []
+    },
+    {
+      "term": "不退転",
+      "aliases": []
+    },
+    {
+      "term": "不屈",
+      "aliases": []
+    },
+    {
+      "term": "不撓不屈",
+      "aliases": [
+        "不とう不屈"
+      ]
+    },
+    {
+      "term": "堅忍不抜",
+      "aliases": []
+    },
+    {
+      "term": "勇猛果敢",
+      "aliases": []
+    },
+    {
+      "term": "果断",
+      "aliases": []
+    },
+    {
+      "term": "果敢",
+      "aliases": []
+    },
+    {
+      "term": "乾坤一擲",
+      "aliases": []
+    },
+    {
+      "term": "一世一代",
+      "aliases": []
+    },
+    {
+      "term": "一生一世",
+      "aliases": []
+    },
+    {
+      "term": "千載一遇",
+      "aliases": []
+    },
+    {
+      "term": "千載難逢",
+      "aliases": []
+    },
+    {
+      "term": "危機一髪",
+      "aliases": []
+    },
+    {
+      "term": "危機",
+      "aliases": []
+    },
+    {
+      "term": "窮地",
+      "aliases": []
+    },
+    {
+      "term": "絶体絶命",
+      "aliases": [
+        "絶対絶命"
+      ]
+    },
+    {
+      "term": "八方塞がり",
+      "aliases": [
+        "八方ふさがり"
+      ]
+    },
+    {
+      "term": "袋の鼠",
+      "aliases": [
+        "袋のネズミ",
+        "袋のねずみ"
+      ]
+    },
+    {
+      "term": "孤立無援",
+      "aliases": []
+    },
+    {
+      "term": "四面楚歌",
+      "aliases": []
+    },
+    {
+      "term": "背水の陣",
+      "aliases": []
+    },
+    {
+      "term": "命懸け",
+      "aliases": [
+        "命がけ"
+      ]
+    },
+    {
+      "term": "決死",
+      "aliases": []
+    },
+    {
+      "term": "必死",
+      "aliases": []
+    },
+    {
+      "term": "死力",
+      "aliases": []
+    },
+    {
+      "term": "渾身の力",
+      "aliases": []
+    },
+    {
+      "term": "万全",
+      "aliases": []
+    },
+    {
+      "term": "万全の態勢",
+      "aliases": [
+        "万全の体勢"
+      ]
+    },
+    {
+      "term": "準備万端",
+      "aliases": []
+    },
+    {
+      "term": "抜かりない",
+      "aliases": [
+        "抜かりがない"
+      ]
+    },
+    {
+      "term": "抜かり",
+      "aliases": []
+    },
+    {
+      "term": "油断",
+      "aliases": []
+    },
+    {
+      "term": "隙",
+      "aliases": []
+    },
+    {
+      "term": "油断大敵",
+      "aliases": []
+    },
+    {
+      "term": "警戒",
+      "aliases": []
+    },
+    {
+      "term": "用心",
+      "aliases": []
+    },
+    {
+      "term": "慎重",
+      "aliases": []
+    },
+    {
+      "term": "周到",
+      "aliases": []
+    },
+    {
+      "term": "用意周到",
+      "aliases": []
+    },
+    {
+      "term": "周密",
+      "aliases": []
+    },
+    {
+      "term": "細密",
+      "aliases": []
+    },
+    {
+      "term": "精巧",
+      "aliases": []
+    },
+    {
+      "term": "精緻",
+      "aliases": []
+    },
+    {
+      "term": "精妙",
+      "aliases": []
+    },
+    {
+      "term": "神妙",
+      "aliases": []
+    },
+    {
+      "term": "奇々怪々",
+      "aliases": [
+        "奇奇怪怪"
+      ]
+    },
+    {
+      "term": "怪異",
+      "aliases": []
+    },
+    {
+      "term": "怪異現象",
+      "aliases": []
+    },
+    {
+      "term": "怪現象",
+      "aliases": []
+    },
+    {
+      "term": "超自然",
+      "aliases": []
+    },
+    {
+      "term": "超能力",
+      "aliases": []
+    },
+    {
+      "term": "霊能力",
+      "aliases": []
+    },
+    {
+      "term": "超常現象",
+      "aliases": []
+    },
+    {
+      "term": "霊異",
+      "aliases": []
+    },
+    {
+      "term": "霊妙",
+      "aliases": []
+    },
+    {
+      "term": "奇跡",
+      "aliases": []
+    },
+    {
+      "term": "神跡",
+      "aliases": []
+    },
+    {
+      "term": "神通力",
+      "aliases": []
+    },
+    {
+      "term": "神通",
+      "aliases": []
+    },
+    {
+      "term": "奇術",
+      "aliases": []
+    },
+    {
+      "term": "魔術",
+      "aliases": []
+    },
+    {
+      "term": "魔法",
+      "aliases": []
+    },
+    {
+      "term": "妖術",
+      "aliases": []
+    },
+    {
+      "term": "幻術",
+      "aliases": []
+    },
+    {
+      "term": "秘術",
+      "aliases": []
+    },
+    {
+      "term": "奥義",
+      "aliases": [
+        "奥儀"
+      ]
+    },
+    {
+      "term": "極意",
+      "aliases": []
+    },
+    {
+      "term": "秘伝",
+      "aliases": []
+    },
+    {
+      "term": "伝授",
+      "aliases": []
+    },
+    {
+      "term": "継承",
+      "aliases": []
+    },
+    {
+      "term": "継承者",
+      "aliases": []
+    },
+    {
+      "term": "後継者",
+      "aliases": []
+    },
+    {
+      "term": "後継",
+      "aliases": []
+    },
+    {
+      "term": "後代",
+      "aliases": []
+    },
+    {
+      "term": "末裔",
+      "aliases": []
+    },
+    {
+      "term": "子孫",
+      "aliases": []
+    },
+    {
+      "term": "血統",
+      "aliases": []
+    },
+    {
+      "term": "血脈",
+      "aliases": []
+    },
+    {
+      "term": "血縁",
+      "aliases": []
+    },
+    {
+      "term": "血族",
+      "aliases": []
+    },
+    {
+      "term": "血生臭い",
+      "aliases": [
+        "血なまぐさい"
+      ]
+    },
+    {
+      "term": "血の味",
+      "aliases": []
+    },
+    {
+      "term": "鮮血",
+      "aliases": []
+    },
+    {
+      "term": "血煙",
+      "aliases": [
+        "血けむり"
+      ]
+    },
+    {
+      "term": "血汐",
+      "aliases": []
+    },
+    {
+      "term": "血潮",
+      "aliases": []
+    },
+    {
+      "term": "血反吐",
+      "aliases": [
+        "血へど"
+      ]
+    },
+    {
+      "term": "流血",
+      "aliases": []
+    },
+    {
+      "term": "流血の惨事",
+      "aliases": []
+    },
+    {
+      "term": "屠殺",
+      "aliases": [
+        "と殺"
+      ]
+    },
+    {
+      "term": "屠る",
+      "aliases": []
+    },
+    {
+      "term": "惨殺",
+      "aliases": []
+    },
+    {
+      "term": "殺戮",
+      "aliases": [
+        "殺りく"
+      ]
+    },
+    {
+      "term": "虐殺",
+      "aliases": []
+    },
+    {
+      "term": "抹殺",
+      "aliases": []
+    },
+    {
+      "term": "粛清",
+      "aliases": []
+    },
+    {
+      "term": "処刑",
+      "aliases": []
+    },
+    {
+      "term": "絞首",
+      "aliases": []
+    },
+    {
+      "term": "斬首",
+      "aliases": []
+    },
+    {
+      "term": "切腹",
+      "aliases": []
+    },
+    {
+      "term": "自決",
+      "aliases": []
+    },
+    {
+      "term": "自害",
+      "aliases": []
+    },
+    {
+      "term": "自死",
+      "aliases": []
+    },
+    {
+      "term": "殉職",
+      "aliases": []
+    },
+    {
+      "term": "殉教",
+      "aliases": []
+    },
+    {
+      "term": "身代わり",
+      "aliases": [
+        "身替わり"
+      ]
+    },
+    {
+      "term": "生贄",
+      "aliases": [
+        "生け贄",
+        "いけにえ"
+      ]
+    },
+    {
+      "term": "人柱",
+      "aliases": []
+    },
+    {
+      "term": "犠牲",
+      "aliases": []
+    },
+    {
+      "term": "犠牲者",
+      "aliases": []
+    },
+    {
+      "term": "献身",
+      "aliases": []
+    },
+    {
+      "term": "奉仕",
+      "aliases": []
+    },
+    {
+      "term": "無私",
+      "aliases": []
+    },
+    {
+      "term": "滅私奉公",
+      "aliases": []
+    },
+    {
+      "term": "純粋",
+      "aliases": []
+    },
+    {
+      "term": "純潔",
+      "aliases": []
+    },
+    {
+      "term": "純真",
+      "aliases": []
+    },
+    {
+      "term": "無垢",
+      "aliases": []
+    },
+    {
+      "term": "天真爛漫",
+      "aliases": []
+    },
+    {
+      "term": "無邪気",
+      "aliases": []
+    },
+    {
+      "term": "無知",
+      "aliases": []
+    },
+    {
+      "term": "無知蒙昧",
+      "aliases": []
+    },
+    {
+      "term": "愚昧",
+      "aliases": []
+    },
+    {
+      "term": "暗愚",
+      "aliases": []
+    },
+    {
+      "term": "愚鈍",
+      "aliases": []
+    },
+    {
+      "term": "愚か",
+      "aliases": []
+    },
+    {
+      "term": "愚行",
+      "aliases": []
+    },
+    {
+      "term": "蛮行",
+      "aliases": []
+    },
+    {
+      "term": "愚挙",
+      "aliases": []
+    },
+    {
+      "term": "狂挙",
+      "aliases": []
+    },
+    {
+      "term": "暴挙",
+      "aliases": []
+    },
+    {
+      "term": "暴走",
+      "aliases": []
+    },
+    {
+      "term": "暴動",
+      "aliases": []
+    },
+    {
+      "term": "暴乱",
+      "aliases": []
+    },
+    {
+      "term": "蜂起",
+      "aliases": []
+    },
+    {
+      "term": "反乱",
+      "aliases": [
+        "叛乱"
+      ]
+    },
+    {
+      "term": "クーデター",
+      "aliases": []
+    },
+    {
+      "term": "革命",
+      "aliases": []
+    },
+    {
+      "term": "易姓革命",
+      "aliases": []
+    },
+    {
+      "term": "動乱",
+      "aliases": []
+    },
+    {
+      "term": "戦乱",
+      "aliases": []
+    },
+    {
+      "term": "合戦",
+      "aliases": []
+    },
+    {
+      "term": "決戦",
+      "aliases": []
+    },
+    {
+      "term": "開戦",
+      "aliases": []
+    },
+    {
+      "term": "終戦",
+      "aliases": []
+    },
+    {
+      "term": "休戦",
+      "aliases": []
+    },
+    {
+      "term": "停戦",
+      "aliases": []
+    },
+    {
+      "term": "和睦",
+      "aliases": []
+    },
+    {
+      "term": "降伏",
+      "aliases": [
+        "降服"
+      ]
+    },
+    {
+      "term": "服従",
+      "aliases": []
+    },
+    {
+      "term": "屈服",
+      "aliases": []
+    },
+    {
+      "term": "屈従",
+      "aliases": []
+    },
+    {
+      "term": "奴隷",
+      "aliases": []
+    },
+    {
+      "term": "従属",
+      "aliases": []
+    },
+    {
+      "term": "隷属",
+      "aliases": []
+    },
+    {
+      "term": "支配",
+      "aliases": []
+    },
+    {
+      "term": "統治",
+      "aliases": []
+    },
+    {
+      "term": "総括",
+      "aliases": []
+    },
+    {
+      "term": "統括",
+      "aliases": []
+    },
+    {
+      "term": "掌握",
+      "aliases": []
+    },
+    {
+      "term": "牛耳る",
+      "aliases": []
+    },
+    {
+      "term": "君臨",
+      "aliases": []
+    },
+    {
+      "term": "覇権",
+      "aliases": []
+    },
+    {
+      "term": "覇者",
+      "aliases": []
+    },
+    {
+      "term": "王者",
+      "aliases": []
+    },
+    {
+      "term": "覇王",
+      "aliases": []
+    },
+    {
+      "term": "帝王",
+      "aliases": []
+    },
+    {
+      "term": "皇帝",
+      "aliases": []
+    },
+    {
+      "term": "君主",
+      "aliases": []
+    },
+    {
+      "term": "君主制",
+      "aliases": []
+    },
+    {
+      "term": "独裁",
+      "aliases": []
+    },
+    {
+      "term": "独裁者",
+      "aliases": []
+    },
+    {
+      "term": "専制",
+      "aliases": []
+    },
+    {
+      "term": "専制政治",
+      "aliases": []
+    },
+    {
+      "term": "権力",
+      "aliases": []
+    },
+    {
+      "term": "権威",
+      "aliases": []
+    },
+    {
+      "term": "権能",
+      "aliases": []
+    },
+    {
+      "term": "権限",
+      "aliases": []
+    },
+    {
+      "term": "威勢",
+      "aliases": []
+    },
+    {
+      "term": "勢力",
+      "aliases": []
+    },
+    {
+      "term": "勢力図",
+      "aliases": []
+    },
+    {
+      "term": "群雄割拠",
+      "aliases": []
+    },
+    {
+      "term": "戦国",
+      "aliases": []
+    },
+    {
+      "term": "乱世",
+      "aliases": []
+    },
+    {
+      "term": "泰平",
+      "aliases": []
+    },
+    {
+      "term": "太平",
+      "aliases": []
+    },
+    {
+      "term": "太平の世",
+      "aliases": [
+        "泰平の世"
+      ]
+    },
+    {
+      "term": "治世",
+      "aliases": []
+    },
+    {
+      "term": "善政",
+      "aliases": []
+    },
+    {
+      "term": "仁政",
+      "aliases": []
+    },
+    {
+      "term": "暴政",
+      "aliases": []
+    },
+    {
+      "term": "悪政",
+      "aliases": []
+    },
+    {
+      "term": "地獄",
+      "aliases": []
+    },
+    {
+      "term": "阿鼻叫喚",
+      "aliases": []
+    },
+    {
+      "term": "阿鼻地獄",
+      "aliases": []
+    },
+    {
+      "term": "修羅場",
+      "aliases": []
+    },
+    {
+      "term": "修羅",
+      "aliases": []
+    },
+    {
+      "term": "血の池地獄",
+      "aliases": []
+    },
+    {
+      "term": "煉獄",
+      "aliases": [
+        "錬獄"
+      ]
+    },
+    {
+      "term": "煉獄の炎",
+      "aliases": []
+    },
+    {
+      "term": "黄泉",
+      "aliases": []
+    },
+    {
+      "term": "冥府",
+      "aliases": []
+    },
+    {
+      "term": "冥界",
+      "aliases": []
+    },
+    {
+      "term": "黄泉の国",
+      "aliases": []
+    },
+    {
+      "term": "黄泉路",
+      "aliases": []
+    },
+    {
+      "term": "あの世",
+      "aliases": [
+        "彼の世"
+      ]
+    },
+    {
+      "term": "彼岸",
+      "aliases": []
+    },
+    {
+      "term": "此岸",
+      "aliases": []
+    },
+    {
+      "term": "現世",
+      "aliases": []
+    },
+    {
+      "term": "浮世",
+      "aliases": []
+    },
+    {
+      "term": "塵世",
+      "aliases": []
+    },
+    {
+      "term": "俗世",
+      "aliases": []
+    },
+    {
+      "term": "俗世間",
+      "aliases": []
+    },
+    {
+      "term": "浮世離れ",
+      "aliases": [
+        "浮世ばなれ"
+      ]
+    },
+    {
+      "term": "隠遁",
+      "aliases": []
+    },
+    {
+      "term": "隠者",
+      "aliases": []
+    },
+    {
+      "term": "隠遁生活",
+      "aliases": []
+    },
+    {
+      "term": "世捨て人",
+      "aliases": [
+        "世捨人"
+      ]
+    },
+    {
+      "term": "遁世",
+      "aliases": []
+    },
+    {
+      "term": "出家",
+      "aliases": []
+    },
+    {
+      "term": "脱俗",
+      "aliases": []
+    },
+    {
+      "term": "超然",
+      "aliases": []
+    },
+    {
+      "term": "孤高",
+      "aliases": []
+    },
+    {
+      "term": "孤立",
+      "aliases": []
+    },
+    {
+      "term": "独り",
+      "aliases": []
+    },
+    {
+      "term": "孤独",
+      "aliases": []
+    },
+    {
+      "term": "独白",
+      "aliases": []
+    },
+    {
+      "term": "述懐",
+      "aliases": []
+    },
+    {
+      "term": "追想",
+      "aliases": []
+    },
+    {
+      "term": "懐旧",
+      "aliases": []
+    },
+    {
+      "term": "懐古",
+      "aliases": []
+    },
+    {
+      "term": "望郷",
+      "aliases": []
+    },
+    {
+      "term": "ノスタルジー",
+      "aliases": []
+    },
+    {
+      "term": "風景",
+      "aliases": []
+    },
+    {
+      "term": "風光",
+      "aliases": []
+    },
+    {
+      "term": "風物",
+      "aliases": []
+    },
+    {
+      "term": "景観",
+      "aliases": []
+    },
+    {
+      "term": "絶景",
+      "aliases": []
+    },
+    {
+      "term": "奇景",
+      "aliases": []
+    },
+    {
+      "term": "秘境",
+      "aliases": []
+    },
+    {
+      "term": "勝地",
+      "aliases": []
+    },
+    {
+      "term": "霊峰",
+      "aliases": []
+    },
+    {
+      "term": "霊山",
+      "aliases": []
+    },
+    {
+      "term": "深山",
+      "aliases": []
+    },
+    {
+      "term": "幽谷",
+      "aliases": []
+    },
+    {
+      "term": "渓谷",
+      "aliases": [
+        "溪谷"
+      ]
+    },
+    {
+      "term": "深林",
+      "aliases": []
+    },
+    {
+      "term": "密林",
+      "aliases": []
+    },
+    {
+      "term": "樹海",
+      "aliases": []
+    },
+    {
+      "term": "樹木",
+      "aliases": []
+    },
+    {
+      "term": "大樹",
+      "aliases": []
+    },
+    {
+      "term": "古木",
+      "aliases": []
+    },
+    {
+      "term": "枯木",
+      "aliases": [
+        "枯れ木"
+      ]
+    },
+    {
+      "term": "枯れ葉",
+      "aliases": [
+        "枯葉"
+      ]
+    },
+    {
+      "term": "落葉",
+      "aliases": []
+    },
+    {
+      "term": "紅葉",
+      "aliases": []
+    },
+    {
+      "term": "新緑",
+      "aliases": []
+    },
+    {
+      "term": "青葉",
+      "aliases": []
+    },
+    {
+      "term": "若葉",
+      "aliases": []
+    },
+    {
+      "term": "花芽",
+      "aliases": []
+    },
+    {
+      "term": "蕾",
+      "aliases": [
+        "つぼみ"
+      ]
+    },
+    {
+      "term": "開花",
+      "aliases": []
+    },
+    {
+      "term": "満開",
+      "aliases": []
+    },
+    {
+      "term": "狂い咲き",
+      "aliases": []
+    },
+    {
+      "term": "咲き誇る",
+      "aliases": []
+    },
+    {
+      "term": "散り際",
+      "aliases": []
+    },
+    {
+      "term": "落花",
+      "aliases": []
+    },
+    {
+      "term": "徒花",
+      "aliases": []
+    },
+    {
+      "term": "あだ花",
+      "aliases": []
+    },
+    {
+      "term": "枯死",
+      "aliases": []
+    },
+    {
+      "term": "枯渇",
+      "aliases": []
+    },
+    {
+      "term": "干ばつ",
+      "aliases": [
+        "旱魃"
+      ]
+    },
+    {
+      "term": "恵みの雨",
+      "aliases": []
+    },
+    {
+      "term": "慈雨",
+      "aliases": []
+    },
+    {
+      "term": "恵雨",
+      "aliases": []
+    },
+    {
+      "term": "慈愛",
+      "aliases": []
+    },
+    {
+      "term": "愛撫",
+      "aliases": []
+    },
+    {
+      "term": "抱擁",
+      "aliases": []
+    },
+    {
+      "term": "接吻",
+      "aliases": []
+    },
+    {
+      "term": "口づけ",
+      "aliases": [
+        "口付け",
+        "口接け"
+      ]
+    },
+    {
+      "term": "ぬくもり",
+      "aliases": []
+    },
+    {
+      "term": "温もり",
+      "aliases": []
+    },
+    {
+      "term": "体温",
+      "aliases": []
+    },
+    {
+      "term": "鼓動",
+      "aliases": []
+    },
+    {
+      "term": "心拍",
+      "aliases": []
+    },
+    {
+      "term": "脈拍",
+      "aliases": []
+    },
+    {
+      "term": "呼吸",
+      "aliases": []
+    },
+    {
+      "term": "息遣い",
+      "aliases": [
+        "息づかい"
+      ]
+    },
+    {
+      "term": "吐息",
+      "aliases": []
+    },
+    {
+      "term": "溜息",
+      "aliases": [
+        "溜め息"
+      ]
+    },
+    {
+      "term": "ため息",
+      "aliases": []
+    },
+    {
+      "term": "深呼吸",
+      "aliases": []
+    },
+    {
+      "term": "喘ぎ",
+      "aliases": [
+        "あえぎ"
+      ]
+    },
+    {
+      "term": "喘鳴",
+      "aliases": []
+    },
+    {
+      "term": "喘ぐ",
+      "aliases": [
+        "あえぐ"
+      ]
+    },
+    {
+      "term": "悶絶",
+      "aliases": []
+    },
+    {
+      "term": "悶え苦しむ",
+      "aliases": []
+    },
+    {
+      "term": "煩悩",
+      "aliases": []
+    },
+    {
+      "term": "雑念",
+      "aliases": []
+    },
+    {
+      "term": "邪念",
+      "aliases": []
+    },
+    {
+      "term": "疑心",
+      "aliases": []
+    },
+    {
+      "term": "疑惑",
+      "aliases": []
+    },
+    {
+      "term": "猜疑",
+      "aliases": []
+    },
+    {
+      "term": "独占欲",
+      "aliases": []
+    },
+    {
+      "term": "支配欲",
+      "aliases": []
+    },
+    {
+      "term": "名誉欲",
+      "aliases": []
+    },
+    {
+      "term": "物欲",
+      "aliases": []
+    },
+    {
+      "term": "性欲",
+      "aliases": []
+    },
+    {
+      "term": "食欲",
+      "aliases": []
+    },
+    {
+      "term": "三大欲求",
+      "aliases": []
+    },
+    {
+      "term": "自己実現",
+      "aliases": []
+    },
+    {
+      "term": "承認欲求",
+      "aliases": []
+    },
+    {
+      "term": "求愛",
+      "aliases": []
+    },
+    {
+      "term": "求愛行動",
+      "aliases": []
+    },
+    {
+      "term": "求婚",
+      "aliases": []
+    },
+    {
+      "term": "誓い",
+      "aliases": []
+    },
+    {
+      "term": "誓約",
+      "aliases": []
+    },
+    {
+      "term": "契約",
+      "aliases": []
+    },
+    {
+      "term": "同盟",
+      "aliases": []
+    },
+    {
+      "term": "盟約",
+      "aliases": []
+    },
+    {
+      "term": "契約書",
+      "aliases": []
+    },
+    {
+      "term": "血判",
+      "aliases": []
+    },
+    {
+      "term": "血判状",
+      "aliases": []
+    },
+    {
+      "term": "起請文",
+      "aliases": []
+    },
+    {
+      "term": "密約",
+      "aliases": []
+    },
+    {
+      "term": "密談",
+      "aliases": []
+    },
+    {
+      "term": "談合",
+      "aliases": []
+    },
+    {
+      "term": "謀議",
+      "aliases": []
+    },
+    {
+      "term": "密告",
+      "aliases": []
+    },
+    {
+      "term": "告発",
+      "aliases": []
+    },
+    {
+      "term": "告白",
+      "aliases": []
+    },
+    {
+      "term": "吐露",
+      "aliases": []
+    },
+    {
+      "term": "吐き出す",
+      "aliases": []
+    },
+    {
+      "term": "打ち明ける",
+      "aliases": [
+        "打明ける"
+      ]
+    },
+    {
+      "term": "暴露",
+      "aliases": [
+        "曝露"
+      ]
+    },
+    {
+      "term": "発覚",
+      "aliases": []
+    },
+    {
+      "term": "露呈",
+      "aliases": []
+    },
+    {
+      "term": "露見",
+      "aliases": []
+    },
+    {
+      "term": "表沙汰",
+      "aliases": [
+        "表ざた"
+      ]
+    },
+    {
+      "term": "噂",
+      "aliases": [
+        "うわさ"
+      ]
+    },
+    {
+      "term": "流言",
+      "aliases": []
+    },
+    {
+      "term": "流言飛語",
+      "aliases": [
+        "流言蜚語"
+      ]
+    },
+    {
+      "term": "デマ",
+      "aliases": []
+    },
+    {
+      "term": "虚報",
+      "aliases": []
+    },
+    {
+      "term": "誤報",
+      "aliases": []
+    },
+    {
+      "term": "朗報",
+      "aliases": []
+    },
+    {
+      "term": "吉報",
+      "aliases": []
+    },
+    {
+      "term": "悲報",
+      "aliases": []
+    },
+    {
+      "term": "訃報",
+      "aliases": []
+    },
+    {
+      "term": "吉兆",
+      "aliases": []
+    },
+    {
+      "term": "凶兆",
+      "aliases": []
+    },
+    {
+      "term": "悪兆",
+      "aliases": []
+    },
+    {
+      "term": "凶作",
+      "aliases": []
+    },
+    {
+      "term": "不作",
+      "aliases": []
+    },
+    {
+      "term": "豊作",
+      "aliases": []
+    },
+    {
+      "term": "豊穣",
+      "aliases": [
+        "豊じょう"
+      ]
+    },
+    {
+      "term": "収穫",
+      "aliases": []
+    },
+    {
+      "term": "実り",
+      "aliases": []
+    },
+    {
+      "term": "成果",
+      "aliases": []
+    },
+    {
+      "term": "果実",
+      "aliases": []
+    },
+    {
+      "term": "代償",
+      "aliases": []
+    },
+    {
+      "term": "代償行為",
+      "aliases": []
+    },
+    {
+      "term": "報い",
+      "aliases": []
+    },
+    {
+      "term": "因果応報",
+      "aliases": []
+    },
+    {
+      "term": "自業自得",
+      "aliases": []
+    },
+    {
+      "term": "自縄自縛",
+      "aliases": []
+    },
+    {
+      "term": "身から出た錆",
+      "aliases": [
+        "身から出たさび"
+      ]
+    },
+    {
+      "term": "因果の小車",
+      "aliases": []
+    },
+    {
+      "term": "宿業",
+      "aliases": []
+    },
+    {
+      "term": "カルマ",
+      "aliases": []
+    },
+    {
+      "term": "洗脳",
+      "aliases": []
+    },
+    {
+      "term": "マインドコントロール",
+      "aliases": [
+        "マインド・コントロール"
+      ]
+    },
+    {
+      "term": "傀儡",
+      "aliases": []
+    },
+    {
+      "term": "操り人形",
+      "aliases": []
+    },
+    {
+      "term": "糸を引く",
+      "aliases": []
+    },
+    {
+      "term": "黒幕",
+      "aliases": []
+    },
+    {
+      "term": "フィクサー",
+      "aliases": []
+    },
+    {
+      "term": "影の支配者",
+      "aliases": []
+    },
+    {
+      "term": "裏社会",
+      "aliases": []
+    },
+    {
+      "term": "闇社会",
+      "aliases": []
+    },
+    {
+      "term": "地下社会",
+      "aliases": []
+    },
+    {
+      "term": "アジト",
+      "aliases": []
+    },
+    {
+      "term": "拠所",
+      "aliases": [
+        "拠り所",
+        "よりどころ"
+      ]
+    },
+    {
+      "term": "本拠地",
+      "aliases": []
+    },
+    {
+      "term": "隠れ家",
+      "aliases": []
+    },
+    {
+      "term": "秘密基地",
+      "aliases": []
+    },
+    {
+      "term": "退路",
+      "aliases": []
+    },
+    {
+      "term": "退路を断つ",
+      "aliases": []
+    },
+    {
+      "term": "包囲網",
+      "aliases": []
+    },
+    {
+      "term": "包囲",
+      "aliases": []
+    },
+    {
+      "term": "突破",
+      "aliases": []
+    },
+    {
+      "term": "突破口",
+      "aliases": []
+    },
+    {
+      "term": "打破",
+      "aliases": []
+    },
+    {
+      "term": "死線",
+      "aliases": []
+    },
+    {
+      "term": "生死",
+      "aliases": []
+    },
+    {
+      "term": "死生観",
+      "aliases": []
+    },
+    {
+      "term": "生死を分ける",
+      "aliases": []
+    },
+    {
+      "term": "生死の境",
+      "aliases": []
+    },
+    {
+      "term": "瀕死",
+      "aliases": [
+        "ひん死"
+      ]
+    },
+    {
+      "term": "瀕死の重傷",
+      "aliases": []
+    },
+    {
+      "term": "致命傷",
+      "aliases": []
+    },
+    {
+      "term": "手負い",
+      "aliases": []
+    },
+    {
+      "term": "手負いの獅子",
+      "aliases": []
+    },
+    {
+      "term": "満身創痍",
+      "aliases": []
+    },
+    {
+      "term": "ボロボロ",
+      "aliases": [
+        "ぼろぼろ"
+      ]
+    },
+    {
+      "term": "傷痕",
+      "aliases": [
+        "傷跡"
+      ]
+    },
+    {
+      "term": "古傷",
+      "aliases": []
+    },
+    {
+      "term": "刻印",
+      "aliases": []
+    },
+    {
+      "term": "烙印",
+      "aliases": []
+    },
+    {
+      "term": "聖痕",
+      "aliases": []
+    },
+    {
+      "term": "スティグマ",
+      "aliases": []
+    },
+    {
+      "term": "タトゥー",
+      "aliases": []
+    },
+    {
+      "term": "刺青",
+      "aliases": [
+        "入れ墨"
+      ]
+    },
+    {
+      "term": "紋様",
+      "aliases": [
+        "文様"
+      ]
+    },
+    {
+      "term": "紋章",
+      "aliases": []
+    },
+    {
+      "term": "家紋",
+      "aliases": []
+    },
+    {
+      "term": "旗印",
+      "aliases": []
+    },
+    {
+      "term": "標識",
+      "aliases": []
+    },
+    {
+      "term": "シンボル",
+      "aliases": []
+    },
+    {
+      "term": "偶像",
+      "aliases": []
+    },
+    {
+      "term": "アイコン",
+      "aliases": []
+    },
+    {
+      "term": "英雄",
+      "aliases": []
+    },
+    {
+      "term": "ヒーロー",
+      "aliases": []
+    },
+    {
+      "term": "ヒロイン",
+      "aliases": []
+    },
+    {
+      "term": "悪役",
+      "aliases": []
+    },
+    {
+      "term": "ヴィラン",
+      "aliases": []
+    },
+    {
+      "term": "宿敵",
+      "aliases": []
+    },
+    {
+      "term": "ライバル",
+      "aliases": []
+    },
+    {
+      "term": "好敵手",
+      "aliases": []
+    },
+    {
+      "term": "因縁の相手",
+      "aliases": []
+    },
+    {
+      "term": "師匠",
+      "aliases": []
+    },
+    {
+      "term": "弟子",
+      "aliases": []
+    },
+    {
+      "term": "師弟",
+      "aliases": []
+    },
+    {
+      "term": "門下生",
+      "aliases": []
+    },
+    {
+      "term": "同門",
+      "aliases": []
+    },
+    {
+      "term": "同門の士",
+      "aliases": []
+    },
+    {
+      "term": "同僚",
+      "aliases": []
+    },
+    {
+      "term": "同輩",
+      "aliases": []
+    },
+    {
+      "term": "後輩",
+      "aliases": []
+    },
+    {
+      "term": "先輩",
+      "aliases": []
+    },
+    {
+      "term": "腹心",
+      "aliases": []
+    },
+    {
+      "term": "右腕",
+      "aliases": []
+    },
+    {
+      "term": "左腕",
+      "aliases": []
+    },
+    {
+      "term": "側近",
+      "aliases": []
+    },
+    {
+      "term": "近衛",
+      "aliases": []
+    },
+    {
+      "term": "親衛隊",
+      "aliases": []
+    },
+    {
+      "term": "影武者",
+      "aliases": []
+    },
+    {
+      "term": "影",
       "aliases": []
     }
   ]

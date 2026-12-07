@@ -15,6 +15,8 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
     public var requiresContext: Bool?
     /// Conservative compound boundaries for reviewed additions; never infer kana homonyms.
     public var matchesWholeKanjiWord: Bool?
+    /// Keep this word available for lookups and captions without proposing it as a challenge prompt.
+    public var excludedFromChallenge: Bool?
     private let excludedSuffixes: [String]?
     private let excludedPrefixes: [String]?
 
@@ -26,7 +28,7 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
                 aliases: [String] = [], metadata: GlossaryMetadata? = nil,
                 settingTag: ConversationSetting? = nil, periodTag: ConversationPeriod? = nil,
                 excludedSuffixes: [String]? = nil, excludedPrefixes: [String]? = nil, contextPhrases: [String]? = nil, requiresContext: Bool? = nil,
-                matchesWholeKanjiWord: Bool? = nil) {
+                matchesWholeKanjiWord: Bool? = nil, excludedFromChallenge: Bool? = nil) {
         self.term = term
         self.conversationTags = conversationTags
         self.explanation = explanation
@@ -39,6 +41,7 @@ public struct GlossaryTerm: Identifiable, Codable, Equatable, Sendable {
         self.contextPhrases = contextPhrases
         self.requiresContext = requiresContext
         self.matchesWholeKanjiWord = matchesWholeKanjiWord
+        self.excludedFromChallenge = excludedFromChallenge
     }
 
     var blockedSuffixes: [String] { excludedSuffixes ?? [] }

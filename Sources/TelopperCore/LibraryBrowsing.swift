@@ -8,7 +8,8 @@ public enum KanaSection: String, CaseIterable, Identifiable, Sendable {
         return (reading.isEmpty ? term.term : reading)
             .precomposedStringWithCompatibilityMapping
             .applyingTransform(.hiraganaToKatakana, reverse: true)?
-            .folding(options: [.diacriticInsensitive, .caseInsensitive], locale: Locale(identifier: "ja_JP")) ?? term.term
+            .folding(options: [.diacriticInsensitive, .caseInsensitive], locale: Locale(identifier: "ja_JP"))
+            .replacingOccurrences(of: "ゔ", with: "う") ?? term.term
     }
     public static func section(for term: GlossaryTerm) -> Self {
         guard let first = sortKey(for: term).unicodeScalars.first else { return .other }
