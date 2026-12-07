@@ -1,0 +1,2324 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-015-variety",
+  "entries": [
+    {
+      "term": "GM",
+      "explanation": "TRPGで、場面やルールを管理して進行を担う人。",
+      "aliases": [
+        "ゲームマスター"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じーえむ",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "ゲームマスター",
+        "TRPGのGM",
+        "GMが判定",
+        "GMがダイス",
+        "卓のGM",
+        "GMをやる"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "KP",
+      "explanation": "クトゥルフ神話TRPGなどで進行役を指す呼び名。",
+      "aliases": [
+        "キーパー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けーぴー",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "クトゥルフのKP",
+        "卓のKP",
+        "TRPGのKP",
+        "KPが判定",
+        "KPを担当",
+        "キーパーが判定",
+        "卓のキーパー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "PL",
+      "explanation": "TRPGで、人物を演じてゲームに参加する人。",
+      "aliases": [
+        "プレイヤー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーえる",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "TRPGのPL",
+        "卓のPL",
+        "PLのキャラクター",
+        "PLとして参加",
+        "PL向けハンドアウト",
+        "卓のプレイヤー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ダイスロール",
+      "explanation": "結果を決めるためにサイコロを振るゲーム内の操作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいすろーる",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "技能チェック",
+      "explanation": "技能を使う行動が成功するか、ルールに沿って判定すること。",
+      "aliases": [
+        "技能判定"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎのうちぇっく",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クリティカル判定",
+      "explanation": "ダイスの出目などで、通常より優れた成功になる判定。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりてぃかるはんてい",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "クリティカル判定",
+        "ダイスでクリティカル",
+        "判定でクリティカル",
+        "出目がクリティカル",
+        "クリティカルが出た",
+        "クリティカルロール",
+        "判定で大成功",
+        "技能判定が大成功"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ファンブル",
+      "explanation": "ダイスの出目などで、通常より悪い失敗になる判定。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁんぶる",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "ダイスでファンブル",
+        "判定でファンブル",
+        "ファンブル判定",
+        "判定で大失敗",
+        "ダイスで大失敗"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "SAN値",
+      "explanation": "クトゥルフ神話TRPGで、正気度を表す数値。",
+      "aliases": [
+        "正気度",
+        "サン値"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんち",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "SAN値",
+        "サン値",
+        "正気度判定",
+        "正気度ロール",
+        "正気度が下がる"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狂気状態",
+      "explanation": "クトゥルフ神話TRPGで、正気度の低下に伴う状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうきじょうたい",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シナリオ",
+      "explanation": "TRPGで、状況や登場人物などを用意した遊びの筋書き。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しなりお",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "TRPGのシナリオ",
+        "シナリオを回す",
+        "シナリオを遊ぶ",
+        "卓のシナリオ",
+        "セッション用シナリオ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ハンドアウト",
+      "explanation": "プレイヤーに配る、役割や背景などをまとめた資料。",
+      "aliases": [
+        "HO"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんどあうと",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "ハンドアウト",
+        "TRPGのHO",
+        "HOを配",
+        "HOを渡",
+        "公開HO",
+        "卓のHO"
+      ],
+      "requiresContext": true,
+      "excludedPrefixes": [
+        "秘密"
+      ]
+    },
+    {
+      "term": "秘密HO",
+      "explanation": "決められたプレイヤー本人だけに渡される役割などの資料。",
+      "aliases": [
+        "秘密ハンドアウト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひみつえいちおー",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タイマンシナリオ",
+      "explanation": "進行役と一人の参加者で遊ぶことを想定したシナリオ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいまんしなりお",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "オフ卓",
+      "explanation": "参加者が同じ場所に集まって遊ぶTRPGの会。",
+      "aliases": [
+        "オフライン卓"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おふたく",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オン卓",
+      "explanation": "通話やチャットなど、ネット上で遊ぶTRPGの会。",
+      "aliases": [
+        "オンライン卓"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんたく",
+        "sources": [
+          "https://product.kadokawa.co.jp/cthulhu/",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マチネ",
+      "explanation": "演劇やミュージカルなどで、昼間に行う公演。",
+      "aliases": [
+        "昼公演"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まちね",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "ソワレ",
+      "explanation": "演劇やミュージカルなどで、夕方から夜に行う公演。",
+      "aliases": [
+        "夜公演"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そわれ",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "バミリ",
+      "explanation": "演者や道具の位置を示す、床に貼るテープなどの目印。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばみり",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "板付き",
+      "explanation": "幕が開くときなどに、演者がすでに舞台にいる状態。",
+      "aliases": [
+        "板付"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いたつき",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "上手",
+      "explanation": "舞台を客席から見たときの右側に当たる方。",
+      "aliases": [
+        "舞台上手"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かみて",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "舞台上手",
+        "舞台の上手",
+        "上手袖",
+        "舞台上手袖",
+        "上手から登場",
+        "上手にはけ",
+        "上手にハケ",
+        "上手の袖",
+        "舞台の上手と下手"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "下手",
+      "explanation": "舞台を客席から見たときの左側に当たる方。",
+      "aliases": [
+        "舞台下手"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しもて",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "舞台下手",
+        "舞台の下手",
+        "下手袖",
+        "舞台下手袖",
+        "下手から登場",
+        "下手にはけ",
+        "下手にハケ",
+        "下手の袖",
+        "舞台の上手と下手"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "舞台監督",
+      "explanation": "稽古や本番で、舞台の進行やスタッフ間の調整を担う人。",
+      "aliases": [
+        "舞監"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶたいかんとく",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "アンサンブル",
+      "explanation": "舞台で、群衆などの役や歌・踊りで全体を支える出演者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんさんぶる",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "舞台のアンサンブル",
+        "アンサンブルキャスト",
+        "ミュージカルのアンサンブル",
+        "アンサンブルで出演"
+      ],
+      "requiresContext": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "殺陣",
+      "explanation": "芝居などで、立ち回りを演技として見せる振り付け。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たて",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "立ち位置",
+      "explanation": "稽古や本番で、演者が舞台上で立つよう決められた位置。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たちいち",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "舞台の立ち位置",
+        "稽古で立ち位置",
+        "場当たりで立ち位置",
+        "バミリで立ち位置",
+        "演者の立ち位置"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "場当たり",
+      "explanation": "本番の舞台で立ち位置や照明などのきっかけを確かめる稽古。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばあたり",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage",
+      "excludedSuffixes": [
+        "的"
+      ]
+    },
+    {
+      "term": "ゲネプロ",
+      "explanation": "本番と同じ流れや装いで行う、全体を通した最終稽古。",
+      "aliases": [
+        "ゲネラルプローベ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げねぷろ",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "千秋楽",
+      "explanation": "演劇などで、同じ演目を続けて行う興行の最終日。",
+      "aliases": [
+        "千穐楽"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんしゅうらく",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "大千秋楽",
+      "explanation": "巡演などで、全日程を通して最後となる公演。",
+      "aliases": [
+        "大千穐楽"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいせんしゅうらく",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "カーテンコール",
+      "explanation": "終演後、出演者が拍手に応えて舞台に出て挨拶すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かーてんこーる",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "スタンディングオベーション",
+      "explanation": "観客が席から立ち上がり、拍手で演者をたたえること。",
+      "aliases": [
+        "スタオベ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたんでぃんぐおべーしょん",
+        "sources": [
+          "https://www.nntt.jac.go.jp/guide/",
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "settingTag": "stage"
+    },
+    {
+      "term": "単勝",
+      "explanation": "選んだ馬が一着になったときに的中する馬券。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんしょう",
+        "sources": [
+          "https://www.jra.go.jp/kouza/baken/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "複勝",
+      "explanation": "選んだ馬が原則三着以内、頭数により二着以内で的中する馬券。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくしょう",
+        "sources": [
+          "https://www.jra.go.jp/kouza/baken/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "馬連",
+      "explanation": "一着と二着の馬の組み合わせを、順不同で当てる馬券。",
+      "aliases": [
+        "馬番号二連勝複式"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うまれん",
+        "sources": [
+          "https://www.jra.go.jp/kouza/baken/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "馬単",
+      "explanation": "一着と二着の馬を、着順どおりに当てる馬券。",
+      "aliases": [
+        "馬番号二連勝単式"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うまたん",
+        "sources": [
+          "https://www.jra.go.jp/kouza/baken/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三連複",
+      "explanation": "一着から三着までの馬の組み合わせを、順不同で当てる馬券。",
+      "aliases": [
+        "3連複"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんれんぷく",
+        "sources": [
+          "https://www.jra.go.jp/kouza/baken/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三連単",
+      "explanation": "一着から三着までの馬を、着順どおりに当てる馬券。",
+      "aliases": [
+        "3連単"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんれんたん",
+        "sources": [
+          "https://www.jra.go.jp/kouza/baken/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パドック",
+      "explanation": "競走前に出走する馬が周回し、観客が姿を見られる場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱどっく",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "競馬のパドック",
+        "パドックで馬",
+        "出走馬はパドック",
+        "パドックの馬",
+        "パドックを周回",
+        "パドックを見る"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "オッズ",
+      "explanation": "投票券が的中したときの、投票額に対する払戻金の倍率。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おっず",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "競馬の本命",
+      "explanation": "競馬の予想で、一着になる可能性を最も高く見る馬。",
+      "aliases": [
+        "本命馬"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいばのほんめい",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "競馬の本命",
+        "レースの本命",
+        "本命馬",
+        "本命にした馬"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "競馬の対抗",
+      "explanation": "競馬の予想で、本命馬に次いで有力と考える馬。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいばのたいこう",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "競馬の対抗",
+        "レースの対抗",
+        "対抗に挙げた馬"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "穴馬",
+      "explanation": "人気が低くても、好成績を収める可能性があると見る馬。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あなうま",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大穴",
+      "explanation": "競馬などで、人気が非常に低い馬や大きく予想外の結果。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おおあな",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "競馬の大穴",
+        "大穴を当て",
+        "大穴が一着",
+        "大穴馬",
+        "大穴の予想"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万馬券",
+      "explanation": "百円あたりの払戻金が一万円以上となる馬券。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まんばけん",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "逃げ",
+      "explanation": "競馬で序盤から先頭に立ち、そのまま運ぶ走り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にげ",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "逃げ馬",
+        "逃げの脚質",
+        "競馬の逃げ",
+        "逃げ切り勝ちをした馬",
+        "逃げて一着",
+        "逃げの競馬"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "先行",
+      "explanation": "競馬で序盤から前方につけ、先頭近くで運ぶ走り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんこう",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "先行馬",
+        "先行の脚質",
+        "競馬の先行",
+        "先行して直線",
+        "先行策を取る馬"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "差し",
+      "explanation": "競馬で集団の中ほどなどから、終盤に前の馬を抜く走り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さし",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "差し馬",
+        "差しの脚質",
+        "競馬の差し",
+        "差しが決まって一着",
+        "直線で差し切った馬"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "追い込み",
+      "explanation": "競馬で後方に控え、レースの終盤で前を追い抜く走り方。",
+      "aliases": [
+        "追込",
+        "追込み"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おいこみ",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "追い込み馬",
+        "追込馬",
+        "追い込みの脚質",
+        "競馬の追い込み",
+        "追込脚質",
+        "追い込みで一着"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インコース",
+      "explanation": "競馬やボートレースなどで、コースの内側に当たる位置。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんこーす",
+        "sources": [
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フライング",
+      "explanation": "許された時刻などより前にスタートしたと判定されること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらいんぐ",
+        "sources": [
+          "https://www.boatrace.jp/",
+          "https://www.jra.go.jp/kouza/yougo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "フライングスタート",
+        "スタートでフライング",
+        "ボートレースのフライング",
+        "フライング判定",
+        "発走のフライング"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ピットイン",
+      "explanation": "競走中などに、整備や補給のため車両がピットへ入ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴっといん",
+        "sources": [
+          "https://motorsports.jaf.or.jp/enjoy"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイヤグラム",
+      "explanation": "列車の動きを、時刻と駅などの位置の関係で示す図。",
+      "aliases": [
+        "列車運行図表"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいやぐらむ",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "鉄道のダイヤグラム",
+        "列車運行図表",
+        "列車のダイヤグラム",
+        "運行ダイヤグラム",
+        "ダイヤグラムを引く"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ダイヤ改正",
+      "explanation": "列車の運転時刻や本数などの計画を見直して変えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいやかいせい",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "始発",
+      "explanation": "その日最初の列車や、ある列車が最初に発車する駅。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しはつ",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "終電",
+      "explanation": "一日のうちで、ある方向や行き先へ向かう最後の列車。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうでん",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "回送列車",
+      "explanation": "車両を移動させるため、乗客を扱わずに走る列車。",
+      "aliases": [
+        "回送電車"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいそうれっしゃ",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単線",
+      "explanation": "上りと下りの列車が、同じ一本の線路を共用する区間。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんせん",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "複線",
+      "explanation": "上りと下りの列車などが、二本の線路を使い分ける区間。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくせん",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電化区間",
+      "explanation": "架線などで電力を供給し、電車を走らせられる区間。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんかくかん",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "みどりの窓口",
+      "explanation": "JRの駅で、指定席券などの購入や変更を扱う窓口。",
+      "aliases": [
+        "緑の窓口"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みどりのまどぐち",
+        "sources": [
+          "https://www.jreast.co.jp/kippu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "振替輸送",
+      "explanation": "列車が運休した際などに、他の路線で乗客を運ぶ対応。",
+      "aliases": [
+        "振り替え輸送"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふりかえゆそう",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自動改札",
+      "explanation": "切符やICカードなどを機械で確認し、通行を管理する仕組み。",
+      "aliases": [
+        "自動改札機"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じどうかいさつ",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホームドア",
+      "explanation": "ホームの線路側に設け、乗降時に開閉する安全のための扉。",
+      "aliases": [
+        "可動式ホーム柵"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほーむどあ",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ワンマン運転",
+      "explanation": "車掌を配置せず、運転士一人で列車などを運行する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わんまんうんてん",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.mlit.go.jp/tetudo/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "特急券",
+      "explanation": "乗車券とは別に、特急に乗るために必要となる切符。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とっきゅうけん",
+        "sources": [
+          "https://www.jreast.co.jp/kippu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "指定席",
+      "explanation": "券などで座席が事前に割り当てられている席。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "していせき",
+        "sources": [
+          "https://www.jreast.co.jp/kippu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由席",
+      "explanation": "座る場所が事前に決まらず、空席を選んで座れる席。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゆうせき",
+        "sources": [
+          "https://www.jreast.co.jp/kippu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カスタマーサクセス",
+      "explanation": "顧客が商品やサービスで目的を達成できるよう支える活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かすたまーさくせす",
+        "sources": [
+          "https://www.salesforce.com/jp/marketing/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "CVR",
+      "explanation": "訪問やクリックのうち、購入などの成果に至った割合。",
+      "aliases": [
+        "コンバージョン率"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーぶいあーる",
+        "sources": [
+          "https://support.google.com/google-ads/answer/2684489?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "CPA",
+      "explanation": "広告などで、一件の獲得にかかった平均費用。",
+      "aliases": [
+        "顧客獲得単価",
+        "コンバージョン単価"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーぴーえー",
+        "sources": [
+          "https://support.google.com/google-ads/answer/6396841?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "顧客獲得単価",
+        "広告のCPA",
+        "CPAを下げる",
+        "コンバージョン単価",
+        "目標CPA",
+        "CPAが高い"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "LTV",
+      "explanation": "一人の顧客との取引全体で見込む、売上や利益の指標。",
+      "aliases": [
+        "顧客生涯価値"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えるてぃーぶい",
+        "sources": [
+          "https://www.shopify.com/jp/blog/what-is-customer-lifetime-value"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "顧客生涯価値",
+        "顧客のLTV",
+        "LTVを伸ばす",
+        "ECのLTV",
+        "広告のLTV"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "リターゲティング",
+      "explanation": "サイトを以前訪れた人などに、再び広告を届ける方法。",
+      "aliases": [
+        "リターゲティング広告"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りたーげてぃんぐ",
+        "sources": [
+          "https://support.google.com/google-ads/answer/2453998?hl=ja"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "D2C",
+      "explanation": "メーカーなどが、自社の商品を消費者へ直接販売する形態。",
+      "aliases": [
+        "D to C"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーつーしー",
+        "sources": [
+          "https://www.shopify.com/jp/blog",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "購買ファンネル",
+      "explanation": "認知から購買へ進むにつれ、対象が絞られる様子を示す図。",
+      "aliases": [
+        "購買漏斗"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうばいふぁんねる",
+        "sources": [
+          "https://www.salesforce.com/jp/marketing/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベースメイク",
+      "explanation": "下地やファンデーションなどで、肌の色や質感を整える化粧。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べーすめいく",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コンシーラー",
+      "explanation": "色むらなど、肌の一部を目立ちにくくする化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんしーらー",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハイライト",
+      "explanation": "明るい色や光沢を使って、顔の一部を高く見せる化粧。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいらいと",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "メイクのハイライト",
+        "頬にハイライト",
+        "鼻筋にハイライト",
+        "ハイライトを頬",
+        "ハイライトを鼻筋",
+        "ハイライトを顔"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "シェーディング",
+      "explanation": "顔の輪郭などに影を足して、立体感を出す化粧。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しぇーでぃんぐ",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "顔のシェーディング",
+        "メイクのシェーディング",
+        "輪郭にシェーディング",
+        "ノーズシェーディング",
+        "シェーディングを輪郭"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アイシャドウ",
+      "explanation": "まぶたなどに色や光沢を付け、目元を彩る化粧品。",
+      "aliases": [
+        "アイシャドー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいしゃどう",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイライナー",
+      "explanation": "まつ毛の生え際などに線を引き、目元を際立たせる化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいらいなー",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マスカラ",
+      "explanation": "まつ毛を濃く見せたり、長さやカールを加えたりする化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ますから",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "リップティント",
+      "explanation": "色が唇に残るよう工夫された色付きのリップ化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りっぷてぃんと",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "導入美容液",
+      "explanation": "洗顔後、化粧水などの前に使うよう設計された美容液。",
+      "aliases": [
+        "ブースター美容液"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうにゅうびようえき",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レチノール",
+      "explanation": "ビタミンAの一種で、化粧品などに配合される成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れちのーる",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/",
+          "https://pubchem.ncbi.nlm.nih.gov/compound/Retinol"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ナイアシンアミド",
+      "explanation": "ビタミンB3の一形態で、化粧品などに使われる成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないあしんあみど",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/",
+          "https://pubchem.ncbi.nlm.nih.gov/compound/Nicotinamide"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トーンアップ",
+      "explanation": "化粧などで、肌を明るく見せることを指す呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とーんあっぷ",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "トーンアップ下地",
+        "肌をトーンアップ",
+        "トーンアップ効果のある下地",
+        "メイクでトーンアップ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "まつ毛パーマ",
+      "explanation": "まつ毛にカールをつけ、形を整える美容の施術。",
+      "aliases": [
+        "まつげパーマ",
+        "まつパ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まつげぱーま",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アートメイク",
+      "explanation": "皮膚に色素を入れ、眉などの形や色を描く施術。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーとめいく",
+        "sources": [
+          "https://www.fda.gov/cosmetics/cosmetic-products/tattoos-permanent-makeup-fact-sheet"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "大向う",
+      "explanation": "歌舞伎で客席後方や、そこから声を掛ける観客を指す語。",
+      "aliases": [
+        "大向こう"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おおむこう",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/",
+          "https://www.kabuki-bito.jp/special/knowledge/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "見得を切る",
+      "explanation": "歌舞伎で、役者が動きを止めて印象的な姿勢を取ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みえをきる",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/",
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "花道",
+      "explanation": "歌舞伎で、客席の中を通って舞台につながる通路。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はなみち",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/",
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "歌舞伎の花道",
+        "舞台の花道",
+        "花道から登場",
+        "役者が花道",
+        "花道を歩く役者"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "黒衣",
+      "explanation": "歌舞伎で黒い衣装をまとい、舞台上で役者を補助する人。",
+      "aliases": [
+        "黒子"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろご",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/",
+          "https://www.kabuki-bito.jp/special/knowledge/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "歌舞伎の黒衣",
+        "黒衣が舞台",
+        "舞台の黒衣",
+        "歌舞伎の黒子",
+        "舞台の黒子"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    },
+    {
+      "term": "千両役者",
+      "explanation": "芝居で人気と力量があり、看板を担う役者を指す呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんりょうやくしゃ",
+        "sources": [
+          "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/",
+          "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc20/geino/rakugo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "settingTag": "stage"
+    }
+  ]
+}

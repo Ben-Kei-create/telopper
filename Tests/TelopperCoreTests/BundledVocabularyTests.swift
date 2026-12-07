@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 6026)
-        XCTAssertEqual(catalog.terms.count, 6208)
+        XCTAssertEqual(words.count, 6119)
+        XCTAssertEqual(catalog.terms.count, 6301)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -49,6 +49,31 @@ final class BundledVocabularyTests: XCTestCase {
         let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
         XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
         XCTAssertFalse(tableTerms.contains("ドラフト"))
+    }
+
+    func testStageAndMakeupMeaningsRequireContext() {
+        let catalog = GlossaryCatalog()
+        let everyday = "上手に歌ったけど、絵は下手。新しい枕を買った。会社の主任に動画のハイライトを見せた。"
+        let everydayTerms = Set(catalog.candidates(in: everyday).map(\.id))
+        let ambiguous: Set<String> = ["上手", "下手", "マクラ", "主任", "ハイライト"]
+        XCTAssertTrue(everydayTerms.isDisjoint(with: ambiguous))
+
+        let specialist = "舞台上手にバミリを貼る。下手袖から出た噺家が寄席のトリ。落語の枕が始まった。頬にハイライトを入れる。"
+        let specialistTerms = Set(catalog.candidates(in: specialist).map(\.id))
+        XCTAssertTrue(specialistTerms.isSuperset(of: ambiguous.union(["バミリ"])))
+    }
+
+    func testTrpgAndRacingMeaningsKeepExistingEverydayWords() {
+        let catalog = GlossaryCatalog()
+        let games = "TRPGのGMがキャラシを確認した。ダイスでクリティカルが出た。競馬の本命は三番。"
+        let gameTerms = Set(catalog.candidates(in: games).map(\.id))
+        XCTAssertTrue(gameTerms.isSuperset(of: ["GM", "キャラクターシート", "クリティカル判定", "競馬の本命"]))
+        XCTAssertTrue(gameTerms.isDisjoint(with: ["クリティカル", "本命"]))
+
+        let everyday = "クリティカルな障害が出た。本命はあの人だ。"
+        let everydayTerms = Set(catalog.candidates(in: everyday).map(\.id))
+        XCTAssertTrue(everydayTerms.isSuperset(of: ["クリティカル", "本命"]))
+        XCTAssertTrue(everydayTerms.isDisjoint(with: ["クリティカル判定", "競馬の本命"]))
     }
 
     func testGameAndFilmMeaningsRequireTheirOwnContext() {

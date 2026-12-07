@@ -554,7 +554,9 @@
     {
       "term": "キャラクターシート",
       "explanation": "登場人物の性格や経歴、能力などをまとめる用紙。",
-      "aliases": [],
+      "aliases": [
+        "キャラシ"
+      ],
       "metadata": {
         "category": "culture",
         "tags": [
@@ -563,7 +565,8 @@
         "era": "unspecified",
         "reading": "きゃらくたーしーと",
         "sources": [
-          "https://www.edrdg.org/jmdict/j_jmdict.html"
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
         ],
         "dictionarySource": "JMdict（表記・読みの参照）"
       },

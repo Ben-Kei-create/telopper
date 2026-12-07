@@ -1014,7 +1014,14 @@
       "conversationTags": [
         "empathy"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "競馬の",
+        "レースの"
+      ],
+      "excludedSuffixes": [
+        "にした馬"
+      ]
     },
     {
       "term": "キープ",
