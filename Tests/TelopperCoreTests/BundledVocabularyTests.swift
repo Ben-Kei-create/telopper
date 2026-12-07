@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 1456)
+        XCTAssertEqual(words.count, 1706)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -26,6 +26,33 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(catalog.candidates(in: "電車に乗った。人気があるね。").contains { $0.id == "電車" })
         XCTAssertFalse(catalog.candidates(in: "スーパーヒーロー").contains { $0.id == "スーパー" })
         XCTAssertTrue(catalog.candidates(in: "スーパーに寄ろう").contains { $0.id == "スーパー" })
+    }
+
+    func testHeiseiWordsUseReleaseAndTrendDatesInTheEncyclopedia() throws {
+        let catalog = GlossaryCatalog()
+        let caption = "セガサターンで遊んだ。チョベリバ。センター問合せしてみる。"
+        let words = catalog.candidates(in: caption)
+        let console = try XCTUnwrap(words.first { $0.id == "セガサターン" })
+        XCTAssertEqual(console.era, .heisei)
+        XCTAssertEqual(console.metadata?.associatedYears, [1994])
+        XCTAssertTrue(VocabularyTimeline.trendYears(in: console).isEmpty)
+        XCTAssertEqual(VocabularyTimeline.generationDistance(for: console, birthDecade: 1970, currentYear: 2026), 4)
+        let slang = try XCTUnwrap(words.first { $0.id == "チョベリバ" })
+        XCTAssertEqual(slang.era, .heisei)
+        XCTAssertEqual(VocabularyTimeline.trendYears(in: slang), [1996])
+        XCTAssertTrue(words.contains { $0.id == "センター問い合わせ" })
+    }
+
+    func testHeiseiVocabularyProtectsAmbiguousPhrasesAndProductNames() {
+        let catalog = GlossaryCatalog()
+        let everyday = catalog.candidates(in: "売上は35億。パラパラ漫画を描く。ありのままでいいよ。").map(\.id)
+        XCTAssertTrue(Set(everyday).isDisjoint(with: ["35億", "パラパラ", "ありのままで"]))
+        let eras = catalog.candidates(in: "ディスコでパラパラを踊った。ブルゾンちえみの35億を思い出す。").map(\.id)
+        XCTAssertTrue(Set(eras).isSuperset(of: ["パラパラ", "35億"]))
+
+        let devices = catalog.candidates(in: "Wii Uで遊んだ。プレステ2もあった。着うたフルも聴いた。").map(\.id)
+        XCTAssertTrue(Set(devices).isSuperset(of: ["Wii U", "PlayStation 2", "着うたフル"]))
+        XCTAssertTrue(Set(devices).isDisjoint(with: ["Wii", "PlayStation", "着うた"]))
     }
 
     func testRareSpellingsAndSlangStayDistinctFromHomonymsAndLongerTerms() {

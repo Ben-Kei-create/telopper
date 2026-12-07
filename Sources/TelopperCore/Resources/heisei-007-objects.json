@@ -1,0 +1,1944 @@
+{
+  "schemaVersion": 1,
+  "batchId": "heisei-007-objects",
+  "entries": [
+    {
+      "term": "メガCD",
+      "explanation": "メガドライブにつないでＣＤのゲームを遊ぶ周辺機器。",
+      "aliases": [
+        "メガシーディー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "めがしーでぃー",
+        "sources": [
+          "https://www.sega.jp/history/hard/mega-cd/"
+        ],
+        "associatedYears": [
+          1991
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ゲームギア",
+      "explanation": "カラー液晶を備え、テレビも見られたセガの携帯機。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "げーむぎあ",
+        "sources": [
+          "https://www.sega.jp/history/hard/gamegear/"
+        ],
+        "associatedYears": [
+          1990
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "セガサターン",
+      "explanation": "ＣＤのゲームを使うセガの32ビット家庭用ゲーム機。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "せがさたーん",
+        "sources": [
+          "https://www.sega.jp/history/hard/segasaturn/"
+        ],
+        "associatedYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "スーパー32X",
+      "explanation": "メガドライブの処理能力を高めたセガの拡張機器。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "すーぱーさんじゅうにえっくす",
+        "sources": [
+          "https://www.sega.jp/history/hard/super32x/"
+        ],
+        "associatedYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ドリームキャスト",
+      "explanation": "通信機能を内蔵し、ネット対戦もできたセガの家庭用機。",
+      "aliases": [
+        "ドリキャス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "どりーむきゃすと",
+        "sources": [
+          "https://www.sega.jp/history/hard/dreamcast/"
+        ],
+        "associatedYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "PlayStation",
+      "explanation": "ＣＤのソフトで遊ぶソニーの初代家庭用ゲーム機。",
+      "aliases": [
+        "プレイステーション",
+        "プレステ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぷれいすてーしょん",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/"
+        ],
+        "associatedYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedSuffixes": [
+        " 2",
+        " 3",
+        " 4",
+        " 5",
+        " VR",
+        " ポータブル",
+        "・ポータブル",
+        "2",
+        "3",
+        "4",
+        "5",
+        "VR"
+      ]
+    },
+    {
+      "term": "PlayStation 2",
+      "explanation": "ゲームソフトに加えＤＶＤも再生できた２代目の機種。",
+      "aliases": [
+        "プレイステーション2",
+        "プレステ2",
+        "PS2"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぷれいすてーしょんつー",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/2000-ps2-psp/"
+        ],
+        "associatedYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PSP",
+      "explanation": "ゲームのほか映像や音楽も楽しめたソニーの携帯機。",
+      "aliases": [
+        "プレイステーション・ポータブル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぴーえすぴー",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/2000-ps2-psp/"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PlayStation 3",
+      "explanation": "ブルーレイディスクを採用した３代目のゲーム機。",
+      "aliases": [
+        "プレイステーション3",
+        "プレステ3",
+        "PS3"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぷれいすてーしょんすりー",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/2007-ps3-ps-vita/"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PS Vita",
+      "explanation": "タッチ操作と２本のスティックを備えたソニーの携帯機。",
+      "aliases": [
+        "PSVita",
+        "プレイステーションヴィータ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぴーえすゔぃーた",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/2007-ps3-ps-vita/"
+        ],
+        "associatedYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PlayStation 4",
+      "explanation": "ネットでプレイ映像を共有できる４代目のゲーム機。",
+      "aliases": [
+        "プレイステーション4",
+        "プレステ4",
+        "PS4"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぷれいすてーしょんふぉー",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/2013-ps4-ps-vr/"
+        ],
+        "associatedYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PlayStation VR",
+      "explanation": "頭に着けてゲームの仮想空間を体験する表示機器。",
+      "aliases": [
+        "プレイステーションVR",
+        "PS VR",
+        "PSVR"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぷれいすてーしょんぶいあーる",
+        "sources": [
+          "https://www.playstation.com/ja-jp/playstation-history/2013-ps4-ps-vr/"
+        ],
+        "associatedYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "NINTENDO64",
+      "explanation": "３Ｄのゲームを遊びやすくした任天堂の家庭用ゲーム機。",
+      "aliases": [
+        "ニンテンドー64",
+        "任天堂64"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどうろくじゅうよん",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ゲームボーイアドバンス",
+      "explanation": "任天堂の、横長の本体にカラー画面を備えた携帯機。",
+      "aliases": [
+        "GBA"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "げーむぼーいあどばんす",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニンテンドー ゲームキューブ",
+      "explanation": "立方体に近い形で、小型の光ディスクを使う家庭用機。",
+      "aliases": [
+        "ニンテンドーゲームキューブ",
+        "ゲームキューブ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどーげーむきゅーぶ",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニンテンドーDS",
+      "explanation": "２画面とタッチペンを備えた任天堂の携帯ゲーム機。",
+      "aliases": [
+        "任天堂DS",
+        "Nintendo DS"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどーでぃーえす",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Wii",
+      "explanation": "リモコンを振る動作でも遊べる任天堂の家庭用ゲーム機。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "うぃー",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "excludedSuffixes": [
+        " U"
+      ]
+    },
+    {
+      "term": "ニンテンドーDSi",
+      "explanation": "カメラを内蔵し、撮った写真で遊べるＤＳの機種。",
+      "aliases": [
+        "Nintendo DSi"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどーでぃーえすあい",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニンテンドー3DS",
+      "explanation": "専用の眼鏡なしで画面を立体視できる任天堂の携帯機。",
+      "aliases": [
+        "任天堂3DS",
+        "Nintendo 3DS"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどーすりーでぃーえす",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedPrefixes": [
+        "new",
+        "new "
+      ]
+    },
+    {
+      "term": "Wii U",
+      "explanation": "タッチ画面付きコントローラーを備えた家庭用機。",
+      "aliases": [
+        "WiiU",
+        "ウィーユー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "うぃーゆー",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Newニンテンドー3DS",
+      "explanation": "立体視の調整機能や追加ボタンを備えた３ＤＳの機種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にゅーにんてんどーすりーでぃーえす",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Miitomo",
+      "explanation": "似顔絵キャラのＭｉｉで交流できた任天堂のアプリ。",
+      "aliases": [
+        "ミートモ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "みーとも",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "Nintendo Switch",
+      "explanation": "テレビにつないでも、持ち歩いても遊べるゲーム機。",
+      "aliases": [
+        "ニンテンドースイッチ",
+        "任天堂スイッチ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどーすいっち",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "excludedSuffixes": [
+        " Online",
+        "オンライン",
+        " 2",
+        "2"
+      ]
+    },
+    {
+      "term": "Nintendo Switch Online",
+      "explanation": "Ｓｗｉｔｃｈでネット対戦などを利用できるサービス。",
+      "aliases": [
+        "ニンテンドースイッチオンライン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にんてんどーすいっちおんらいん",
+        "sources": [
+          "https://www.nintendo.co.jp/corporate/history/index.html"
+        ],
+        "associatedYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ポケットモンスター 赤・緑",
+      "explanation": "捕まえたポケモンを育てて交換できる初代ゲーム。",
+      "aliases": [
+        "ポケモン赤緑",
+        "ポケットモンスター赤緑"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーあかみどり",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポケモンカードGB",
+      "explanation": "ポケモンカードの対戦をゲームボーイで遊ぶソフト。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけもんかーどじーびー",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ピカチュウげんきでちゅう",
+      "explanation": "マイクでピカチュウに話しかけて遊ぶ家庭用ゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぴかちゅうげんきでちゅう",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "ポケットモンスター 金・銀",
+      "explanation": "現実の時計に合わせて昼夜が変わるシリーズ第２作。",
+      "aliases": [
+        "ポケモン金銀",
+        "ポケットモンスター金銀"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーきんぎん",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポケットモンスター ルビー・サファイア",
+      "explanation": "ホウエン地方を旅するゲームボーイアドバンスの作品。",
+      "aliases": [
+        "ポケモンルビーサファイア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーるびーさふぁいあ",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポケモン不思議のダンジョン",
+      "explanation": "ポケモンになって、形の変わる迷宮を探検するゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけもんふしぎのだんじょん",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポケットモンスター ダイヤモンド・パール",
+      "explanation": "シンオウ地方でポケモンを探すニンテンドーＤＳの作品。",
+      "aliases": [
+        "ポケモンダイヤモンドパール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーだいやもんどぱーる",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポケットモンスター ブラック・ホワイト",
+      "explanation": "イッシュ地方を舞台にしたニンテンドーＤＳの作品。",
+      "aliases": [
+        "ポケモンブラックホワイト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーぶらっくほわいと",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポケットモンスター X・Y",
+      "explanation": "カロス地方を描いたニンテンドー３ＤＳの作品。",
+      "aliases": [
+        "ポケモンXY"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーえっくすわい",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポケットモンスター サン・ムーン",
+      "explanation": "アローラ地方の島々を巡るニンテンドー３ＤＳの作品。",
+      "aliases": [
+        "ポケモンサンムーン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけっともんすたーさんむーん",
+        "sources": [
+          "https://www.pokemon.co.jp/game/"
+        ],
+        "associatedYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "たまごっち",
+      "explanation": "卵形の小型画面で生き物のお世話をする携帯玩具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "たまごっち",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/",
+          "https://www.jiyu.co.jp/singo/index.php?eid=00014"
+        ],
+        "associatedYears": [
+          1996
+        ],
+        "trendYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ハイパーヨーヨー",
+      "explanation": "回転を保ったまま多彩な技に挑める競技向けのヨーヨー。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "はいぱーよーよー",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "デジタルモンスター",
+      "explanation": "モンスターを育て、端末同士で対戦させる携帯玩具。",
+      "aliases": [
+        "デジモン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "でじたるもんすたー",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "爆転シュート ベイブレード",
+      "explanation": "部品を組み替えて対戦する初期のベイブレード。",
+      "aliases": [
+        "ベイブレード",
+        "爆転シュートベイブレード"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ばくてんしゅーとべいぶれーど",
+        "sources": [
+          "https://beyblade.takaratomy.co.jp/history/index.html"
+        ],
+        "associatedYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "メタルファイト "
+      ]
+    },
+    {
+      "term": "びっくら？たまご",
+      "explanation": "湯でとけると中から小さなおもちゃが出てくる入浴剤。",
+      "aliases": [
+        "びっくらたまご"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "びっくらたまご",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "データカードダス",
+      "explanation": "カードを読み込んで映像のゲームで遊ぶ筐体。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "でーたかーどだす",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "無限プチプチ",
+      "explanation": "気泡緩衝材をつぶす手触りや音を楽しむ玩具。",
+      "aliases": [
+        "∞プチプチ",
+        "むげんプチプチ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "むげんぷちぷち",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタルファイト ベイブレード",
+      "explanation": "金属製の部品を採用した第２世代の対戦こま。",
+      "aliases": [
+        "メタルファイトベイブレード"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "めたるふぁいとべいぶれーど",
+        "sources": [
+          "https://beyblade.takaratomy.co.jp/history/index.html"
+        ],
+        "associatedYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ドラゴンボールヒーローズ",
+      "explanation": "カードの配置や移動で戦うアーケードゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "どらごんぼーるひーろーず",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "アイカツ！",
+      "explanation": "衣装カードを使い、アイドルを育てて遊ぶ作品。",
+      "aliases": [
+        "アイカツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "あいかつ",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ベイブレードバースト",
+      "explanation": "対戦中にこまが分解する仕掛けを加えた対戦こま。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "べいぶれーどばーすと",
+        "sources": [
+          "https://beyblade.takaratomy.co.jp/history/index.html"
+        ],
+        "associatedYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "キャラパキ",
+      "explanation": "板状のチョコを割り、キャラクターを取り出す菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "きゃらぱき",
+        "sources": [
+          "https://www.bandai.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "iモード",
+      "explanation": "対応する携帯電話でメールやウェブを使えたサービス。",
+      "aliases": [
+        "アイモード"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "あいもーど",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/",
+          "https://www.jiyu.co.jp/singo/index.php?eid=00016"
+        ],
+        "associatedYears": [
+          1999
+        ],
+        "trendYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "FOMA",
+      "explanation": "ドコモが2001年に本格提供を始めた第３世代通信。",
+      "aliases": [
+        "フォーマ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "ふぉーま",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/"
+        ],
+        "associatedYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "DCMX",
+      "explanation": "携帯電話から利用できたドコモのクレジットサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "でぃーしーえむえっくす",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "iD決済",
+      "explanation": "店頭端末にカードや携帯端末をかざして払う方式。",
+      "aliases": [
+        "アイディー決済"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "あいでぃーけっさい",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/"
+        ],
+        "associatedYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "Xi",
+      "explanation": "ドコモが提供を始めたＬＴＥ通信サービスの名前。",
+      "aliases": [
+        "クロッシィ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "くろっしぃ",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/"
+        ],
+        "associatedYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "ムーバ",
+      "explanation": "2012年にサービスを終えたドコモの第２世代携帯。",
+      "aliases": [
+        "mova"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "むーば",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/"
+        ],
+        "associatedYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "mixi",
+      "explanation": "日記や趣味のコミュニティで交流する国産ＳＮＳ。",
+      "aliases": [
+        "ミクシィ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "みくしぃ",
+        "sources": [
+          "https://mixi.co.jp/company/history/",
+          "https://www.jiyu.co.jp/singo/index.php?eid=00023"
+        ],
+        "associatedYears": [
+          2004
+        ],
+        "trendYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "dポイント",
+      "explanation": "ドコモや提携店でためたり使ったりできるポイント。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "でぃーぽいんと",
+        "sources": [
+          "https://www.docomo.ne.jp/corporate/about/outline/history/"
+        ],
+        "associatedYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "スカイメロディ",
+      "explanation": "電話機に着信メロディを配信したデジタルホンのサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "すかいめろでぃ",
+        "sources": [
+          "https://www.softbank.jp/corp/aboutus/profile/history/"
+        ],
+        "associatedYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "J-SH04",
+      "explanation": "本体のカメラで撮った写真を送れるシャープ製携帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "じぇいえすえいちぜろよん",
+        "sources": [
+          "https://www.softbank.jp/corp/aboutus/profile/history/"
+        ],
+        "associatedYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Yahoo! BB",
+      "explanation": "電話線を利用するＡＤＳＬから始まったネット接続サービス。",
+      "aliases": [
+        "Yahoo BB",
+        "ヤフーBB"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "やふーびーびー",
+        "sources": [
+          "https://www.softbank.jp/corp/aboutus/profile/history/"
+        ],
+        "associatedYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "LOVE定額",
+      "explanation": "決まった相手との通話やメールを定額にした携帯のプラン。",
+      "aliases": [
+        "ラブ定額"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "らぶていがく",
+        "sources": [
+          "https://www.softbank.jp/corp/aboutus/profile/history/"
+        ],
+        "associatedYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "AQUOSケータイ",
+      "explanation": "ワンセグと回転画面を特徴としたシャープ製の携帯電話。",
+      "aliases": [
+        "アクオスケータイ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "あくおすけーたい",
+        "sources": [
+          "https://www.softbank.jp/corp/aboutus/profile/history/"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "cdmaOne",
+      "explanation": "日本の携帯網にも使われたデジタル移動通信方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "しーでぃーえむえーわん",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "着うた",
+      "explanation": "携帯電話に本物の歌声や演奏を着信音として設定できたサービス。",
+      "aliases": [
+        "着歌"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ちゃくうた",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedSuffixes": [
+        "フル"
+      ]
+    },
+    {
+      "term": "INFOBAR",
+      "explanation": "色の違う四角いキーが並ぶａｕのデザイン携帯。",
+      "aliases": [
+        "インフォバー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "いんふぉばー",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          2003
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "EZナビウォーク",
+      "explanation": "地図とＧＰＳを使って徒歩の道順を案内した携帯サービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "いーぜっとなびうぉーく",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          2003
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "着うたフル",
+      "explanation": "楽曲１曲をそのまま携帯電話にダウンロードできたサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ちゃくうたふる",
+        "sources": [
+          "https://www.kddi.com/corporate/news_release/2006/0524a/"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワンセグ",
+      "explanation": "地デジの一部を使い、携帯などで見られるテレビ放送。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "わんせぐ",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "LISMO",
+      "explanation": "携帯電話とパソコンで曲を管理して聴けた音楽サービス。",
+      "aliases": [
+        "リスモ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "りすも",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ]
+    },
+    {
+      "term": "au WALLET",
+      "explanation": "ＫＤＤＩが始めたチャージ式カードなどの決済サービス。",
+      "aliases": [
+        "auウォレット"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "えーゆーうぉれっと",
+        "sources": [
+          "https://www.kddi.com/corporate/history/"
+        ],
+        "associatedYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "Suica",
+      "explanation": "改札にかざして電車に乗れるＪＲ東日本のＩＣカード。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "すいか",
+        "sources": [
+          "https://www.jreast.co.jp/press/2001_1/20010904/index.html"
+        ],
+        "associatedYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "excludedPrefixes": [
+        "モバイル"
+      ]
+    },
+    {
+      "term": "モバイルSuica",
+      "explanation": "対応する携帯端末を改札にかざして使うＳｕｉｃａ。",
+      "aliases": [
+        "モバイルスイカ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "もばいるすいか",
+        "sources": [
+          "https://www.jreast.co.jp/e/press/20051101/index.html"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "PASMO",
+      "explanation": "鉄道とバスの両方で使える首都圏のＩＣカード。",
+      "aliases": [
+        "パスモ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぱすも",
+        "sources": [
+          "https://www.pasmo.co.jp/src/info/files/ja_press_20061221_2.pdf"
+        ],
+        "associatedYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "モバオク",
+      "explanation": "携帯電話から売買できるオークションサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "もばおく",
+        "sources": [
+          "https://dena.com/jp/company/history.html"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モバゲータウン",
+      "explanation": "携帯電話でゲームや交流を楽しめたサービス。",
+      "aliases": [
+        "モバゲー",
+        "Mobage"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "もばげーたうん",
+        "sources": [
+          "https://dena.com/jp/company/history.html"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ]
+    },
+    {
+      "term": "モンスターストライク",
+      "explanation": "モンスターを指ではじき、敵にぶつけるスマホゲーム。",
+      "aliases": [
+        "モンスト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "もんすたーすとらいく",
+        "sources": [
+          "https://mixi.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "家族アルバム みてね",
+      "explanation": "子どもの写真や動画を家族で共有できるアルバムアプリ。",
+      "aliases": [
+        "家族アルバムみてね"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "かぞくあるばむみてね",
+        "sources": [
+          "https://mixi.co.jp/company/history/"
+        ],
+        "associatedYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ニコニコ動画",
+      "explanation": "投稿されたコメントを再生画面に重ねる動画サイト。",
+      "aliases": [
+        "ニコ動"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "にこにこどうが",
+        "sources": [
+          "https://dwango.co.jp/news/5133989530566656/?lang=ja"
+        ],
+        "associatedYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "LINE",
+      "explanation": "スマートフォンなどでメッセージや通話を使えるアプリ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "らいん",
+        "sources": [
+          "https://www.lycorp.co.jp/en/company/history/line"
+        ],
+        "associatedYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "contextPhrases": [
+        "ラインで送る",
+        "ラインで連絡"
+      ],
+      "excludedSuffixes": [
+        " NEWS",
+        "ニュース",
+        "スタンプ"
+      ]
+    },
+    {
+      "term": "LINEスタンプ",
+      "explanation": "画像やイラストで気持ちを伝えるＬＩＮＥの機能。",
+      "aliases": [
+        "ラインスタンプ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "らいんすたんぷ",
+        "sources": [
+          "https://www.lycorp.co.jp/en/company/history/line"
+        ],
+        "associatedYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "LINE NEWS",
+      "explanation": "ＬＩＮＥの画面などから読めるニュースサービス。",
+      "aliases": [
+        "LINEニュース",
+        "ラインニュース"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "らいんにゅーす",
+        "sources": [
+          "https://www.lycorp.co.jp/en/company/history/line"
+        ],
+        "associatedYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メルカリ",
+      "explanation": "スマホから個人同士で売買ができるフリマアプリ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "めるかり",
+        "sources": [
+          "https://about.mercari.com/press/news/articles/20180702_mercarinumbers/"
+        ],
+        "associatedYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

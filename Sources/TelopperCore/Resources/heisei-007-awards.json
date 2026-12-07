@@ -1,0 +1,3524 @@
+{
+  "schemaVersion": 1,
+  "batchId": "heisei-007-awards",
+  "entries": [
+    {
+      "term": "Hanako",
+      "explanation": "街の店や流行を特集したマガジンハウスの雑誌。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "はなこ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00006"
+        ],
+        "trendYears": [
+          1989
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "雑誌のHanako",
+        "雑誌のハナコ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "デューダする",
+      "explanation": "転職情報誌の名から広まった、転職すること。",
+      "aliases": [
+        "DODAする"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "でゅーだする",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00006"
+        ],
+        "trendYears": [
+          1989
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "イカ天",
+      "explanation": "アマチュアバンドが演奏を競った深夜番組の通称。",
+      "aliases": [
+        "いか天"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いかてん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00006"
+        ],
+        "trendYears": [
+          1989
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "こんなん出ましたけど",
+      "explanation": "占い師の泉アツノがテレビで使った決めぜりふ。",
+      "aliases": [
+        "こんなん出ましたけど〜"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "こんなんでましたけど",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00006"
+        ],
+        "trendYears": [
+          1989
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ファジィ",
+      "explanation": "きっちり分けられない曖昧さを扱う考え方。",
+      "aliases": [
+        "ファジー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ふぁじぃ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00007"
+        ],
+        "trendYears": [
+          1990
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ちびまる子ちゃん",
+      "explanation": "さくらももこが小学生と家族の日常を描いた作品。",
+      "aliases": [
+        "ちびまるこちゃん"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ちびまるこちゃん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00007"
+        ],
+        "trendYears": [
+          1990
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バブル経済",
+      "explanation": "株や土地の価格が実体経済以上に膨らんだ状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ばぶるけいざい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00007"
+        ],
+        "trendYears": [
+          1990
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パスポートサイズ",
+      "explanation": "旅券ほどの小ささを売りにしたビデオカメラの宣伝文句。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぱすぽーとさいず",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00007"
+        ],
+        "trendYears": [
+          1990
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "じゃあ〜りませんか",
+      "explanation": "チャーリー浜が使った、語尾を伸ばすギャグ。",
+      "aliases": [
+        "じゃあーりませんか"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じゃあーりませんか",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00008"
+        ],
+        "trendYears": [
+          1991
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "紺ブレ",
+      "explanation": "仕事着にも普段着にも合わせられる紺色のブレザー。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "こんぶれ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00008"
+        ],
+        "trendYears": [
+          1991
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "僕は死にましぇん",
+      "explanation": "ドラマ『101回目のプロポーズ』で知られるせりふ。",
+      "aliases": [
+        "僕は死にましぇ〜ん"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぼくはしにましぇん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00008"
+        ],
+        "trendYears": [
+          1991
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ダンス甲子園",
+      "explanation": "高校生らがダンスを競ったテレビ番組の企画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "だんすこうしえん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00008"
+        ],
+        "trendYears": [
+          1991
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地球にやさしい",
+      "explanation": "環境への負担が少ないとうたうときの言い回し。",
+      "aliases": [
+        "地球に優しい"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ちきゅうにやさしい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00008"
+        ],
+        "trendYears": [
+          1991
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冬彦さん",
+      "explanation": "ドラマ『ずっとあなたが好きだった』の登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ふゆひこさん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00009"
+        ],
+        "trendYears": [
+          1992
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "複合不況",
+      "explanation": "資産価格の下落など複数の要因が重なった不景気。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ふくごうふきょう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00009"
+        ],
+        "trendYears": [
+          1992
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宇宙授業",
+      "explanation": "宇宙飛行士が軌道上から実験などを伝える授業。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "うちゅうじゅぎょう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00009"
+        ],
+        "trendYears": [
+          1992
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ツイン・ピークス",
+      "explanation": "米国の小さな町を舞台にしたテレビドラマ。",
+      "aliases": [
+        "ツインピークス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ついんぴーくす",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00009"
+        ],
+        "trendYears": [
+          1992
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "Jリーグ",
+      "explanation": "1993年に開幕した日本のプロサッカーリーグ。",
+      "aliases": [
+        "ジェイリーグ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じぇいりーぐ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00010"
+        ],
+        "trendYears": [
+          1993
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ウゴウゴ・ルーガ",
+      "explanation": "コンピューターの映像を多用した子ども向け番組。",
+      "aliases": [
+        "ウゴウゴルーガ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "うごうごるーが",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00010"
+        ],
+        "trendYears": [
+          1993
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "聞いてないよォ",
+      "explanation": "ダチョウ倶楽部が広めた、予想外へのツッコミ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "きいてないよぉ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00010"
+        ],
+        "trendYears": [
+          1993
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "規制緩和",
+      "explanation": "法律などの制限をゆるめ、事業を始めやすくすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "きせいかんわ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00010"
+        ],
+        "trendYears": [
+          1993
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お立ち台",
+      "explanation": "ディスコでは客がのぼって踊るための高い台。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "おたちだい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00010"
+        ],
+        "trendYears": [
+          1993
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "contextPhrases": [
+        "ディスコのお立ち台",
+        "ジュリアナのお立ち台"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同情するならカネをくれ",
+      "explanation": "ドラマ『家なき子』のすずが放つ決めぜりふ。",
+      "aliases": [
+        "同情するなら金をくれ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "どうじょうするならかねをくれ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00011"
+        ],
+        "trendYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "価格破壊",
+      "explanation": "値下げによって、それまでの相場が大きく崩れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かかくはかい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00011"
+        ],
+        "trendYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "就職氷河期",
+      "explanation": "バブル崩壊後、新卒の就職が難しかった時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "しゅうしょくひょうがき",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00011"
+        ],
+        "trendYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "関空",
+      "explanation": "大阪湾の人工島に開港した関西国際空港の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かんくう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00011"
+        ],
+        "trendYears": [
+          1994
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "がんばろうKOBE",
+      "explanation": "阪神・淡路大震災後の復興を応援した合言葉。",
+      "aliases": [
+        "がんばろう神戸"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "がんばろうこうべ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00012"
+        ],
+        "trendYears": [
+          1995
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ライフライン",
+      "explanation": "水道や電気など、暮らしを支える設備や仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "らいふらいん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00012"
+        ],
+        "trendYears": [
+          1995
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "インターネット",
+      "explanation": "世界中のコンピューターをつなぐ通信網。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いんたーねっと",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00012"
+        ],
+        "trendYears": [
+          1995
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "自分で自分をほめたい",
+      "explanation": "五輪マラソンの有森裕子が自分の健闘をたたえた言葉。",
+      "aliases": [
+        "自分で自分を褒めたい"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じぶんでじぶんをほめたい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メークドラマ",
+      "explanation": "長嶋茂雄監督が優勝へ逆転を期して使った言葉。",
+      "aliases": [
+        "メイクドラマ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "めーくどらま",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ルーズソックス",
+      "explanation": "足首までたるませて履く、ゆとりのある靴下。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "るーずそっくす",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ]
+    },
+    {
+      "term": "チョベリバ",
+      "explanation": "ものすごく悪いときに使った「超ベリーバッド」の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ちょべりば",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "チョベリグ",
+      "explanation": "とても良いことを指す「超ベリーグッド」の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ちょべりぐ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "アムラー",
+      "explanation": "安室奈美恵の髪型や服装をまねた若者の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "あむらー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00013"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガーデニング",
+      "explanation": "庭や鉢植えで草花を育て、好みの景色をつくること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "がーでにんぐ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00014"
+        ],
+        "trendYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ]
+    },
+    {
+      "term": "もののけ姫",
+      "explanation": "人と森の生き物の争いを描いた宮崎駿のアニメ映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "もののけひめ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00014"
+        ],
+        "trendYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイブーム",
+      "explanation": "ほかの人の流行とは別に、自分が今はまっているもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "まいぶーむ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00014"
+        ],
+        "trendYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ]
+    },
+    {
+      "term": "日本版ビッグバン",
+      "explanation": "銀行や証券の取引を自由化した日本の金融改革。",
+      "aliases": [
+        "日本版ビッグ・バン"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "にほんばんびっぐばん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00014"
+        ],
+        "trendYears": [
+          1997
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハマの大魔神",
+      "explanation": "横浜ベイスターズの抑え投手、佐々木主浩の愛称。",
+      "aliases": [
+        "浜の大魔神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "はまのだいまじん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00015"
+        ],
+        "trendYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ショムニ",
+      "explanation": "会社の庶務二課に配属された社員たちを描く作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "しょむに",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00015"
+        ],
+        "trendYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "貸し渋り",
+      "explanation": "金融機関が企業などへの新規融資に消極的になること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かししぶり",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00015"
+        ],
+        "trendYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボキャ貧",
+      "explanation": "使える言葉の種類が少ないことを表す俗語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぼきゃひん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00015"
+        ],
+        "trendYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "老人力",
+      "explanation": "もの忘れなど加齢による変化を前向きに呼ぶ造語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ろうじんりょく",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00015"
+        ],
+        "trendYears": [
+          1998
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雑草魂",
+      "explanation": "上原浩治が掲げた、逆境に負けず挑む気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ざっそうだましい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00016"
+        ],
+        "trendYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブッチホン",
+      "explanation": "小渕恵三首相が自ら電話をかけることについた愛称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぶっちほん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00016"
+        ],
+        "trendYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "だんご3兄弟",
+      "explanation": "串に刺さった三つの団子を兄弟に見立てた歌。",
+      "aliases": [
+        "だんご三兄弟"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "だんごさんきょうだい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00016"
+        ],
+        "trendYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "2000年問題",
+      "explanation": "西暦の下二桁を使う機器で誤作動が心配された問題。",
+      "aliases": [
+        "西暦2000年問題"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "にせんねんもんだい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00016"
+        ],
+        "trendYears": [
+          1999
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "おっはー",
+      "explanation": "香取慎吾演じる慎吾ママが広めた朝のあいさつ。",
+      "aliases": [
+        "おっは〜"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "おっはー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00017"
+        ],
+        "trendYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "IT革命",
+      "explanation": "情報通信技術が暮らしや産業を大きく変えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "あいてぃーかくめい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00017"
+        ],
+        "trendYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "最高で金、最低でも金",
+      "explanation": "柔道の田村亮子が五輪の優勝への決意を表した言葉。",
+      "aliases": [
+        "最高で金最低でも金"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "さいこうできんさいていでもきん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00017"
+        ],
+        "trendYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パラパラ",
+      "explanation": "ユーロビートに合わせ、主に腕を動かして踊るダンス。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぱらぱら",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00017"
+        ],
+        "trendYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "contextPhrases": [
+        "パラパラを踊",
+        "パラパラダンス",
+        "パラパラを練習"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ジコチュー",
+      "explanation": "自分の都合や考えを優先する「自己中心的」の略。",
+      "aliases": [
+        "ジコ中",
+        "ジコチュウ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じこちゅー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00017"
+        ],
+        "trendYears": [
+          2000
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "聖域なき改革",
+      "explanation": "見直しの対象に例外を設けない小泉内閣の合言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "せいいきなきかいかく",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00018"
+        ],
+        "trendYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "骨太の方針",
+      "explanation": "政府が経済や財政の大きな方向を示す方針。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ほねぶとのほうしん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00018"
+        ],
+        "trendYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "米百俵",
+      "explanation": "届いた米を教育に充てた長岡藩の話にちなむ言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "こめひゃっぴょう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00018"
+        ],
+        "trendYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブロードバンド",
+      "explanation": "大量のデータを速くやりとりできる通信回線。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぶろーどばんど",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00018"
+        ],
+        "trendYears": [
+          2001
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "中津江村",
+      "explanation": "日韓Ｗ杯でカメルーン代表が合宿した大分の村。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "なかつえむら",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00019"
+        ],
+        "trendYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タマちゃん",
+      "explanation": "2002年に多摩川で見つかり話題になったアザラシ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "たまちゃん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00019"
+        ],
+        "trendYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "多摩川のタマちゃん",
+        "アザラシのタマちゃん"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ベッカム様",
+      "explanation": "日韓Ｗ杯で注目された英国選手ベッカムの愛称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "べっかむさま",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00019"
+        ],
+        "trendYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "貸し剥がし",
+      "explanation": "金融機関が貸した資金の返済を強く求めること。",
+      "aliases": [
+        "貸しはがし"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かしはがし",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00019"
+        ],
+        "trendYears": [
+          2002
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なんでだろう〜",
+      "explanation": "テツandトモが身近な疑問を歌にしたネタ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "なんでだろう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00020"
+        ],
+        "trendYears": [
+          2003
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "contextPhrases": [
+        "なんでだろう〜",
+        "テツアンドトモのなんでだろう",
+        "テツトモのなんでだろう"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "マニフェスト",
+      "explanation": "選挙で実行する政策や目標を示した公約。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "まにふぇすと",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00020"
+        ],
+        "trendYears": [
+          2003
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "勝ちたいんや",
+      "explanation": "阪神の星野仙一監督が勝利への意欲を示した言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かちたいんや",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00020"
+        ],
+        "trendYears": [
+          2003
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バカの壁",
+      "explanation": "自分と異なる見方が通じにくい理由を論じた養老孟司の本。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ばかのかべ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00020"
+        ],
+        "trendYears": [
+          2003
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チョー気持ちいい",
+      "explanation": "競泳の北島康介がアテネ五輪の優勝後に口にした言葉。",
+      "aliases": [
+        "超気持ちいい"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ちょーきもちいい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00021"
+        ],
+        "trendYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セカチュー",
+      "explanation": "小説や映画『世界の中心で、愛をさけぶ』の略称。",
+      "aliases": [
+        "セカチュウ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "せかちゅー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00021"
+        ],
+        "trendYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "冬ソナ",
+      "explanation": "韓国の恋愛ドラマ『冬のソナタ』の略称。",
+      "aliases": [
+        "冬のソナタ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ふゆそな",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00021"
+        ],
+        "trendYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サプライズ",
+      "explanation": "相手が予期していない出来事や、驚かせる演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "さぷらいず",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00021"
+        ],
+        "trendYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "小泉劇場",
+      "explanation": "小泉政権の発信や演出を劇場になぞらえた言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "こいずみげきじょう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00022"
+        ],
+        "trendYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "想定内",
+      "explanation": "事前に考えていた可能性の範囲に収まること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "そうていない",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00022"
+        ],
+        "trendYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "想定外",
+      "explanation": "事前に考えていた可能性の範囲を超えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "そうていがい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00022"
+        ],
+        "trendYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クールビズ",
+      "explanation": "冷房を控え、服装を軽くして夏を過ごす取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "くーるびず",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00022"
+        ],
+        "trendYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ブログ",
+      "explanation": "記事を時系列で載せる日記風のウェブサイト。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぶろぐ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00022"
+        ],
+        "trendYears": [
+          2005
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "イナバウアー",
+      "explanation": "左右の足を前後に開き、刃を平行にして滑る技。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いなばうあー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00023"
+        ],
+        "trendYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "脳トレ",
+      "explanation": "計算やパズルなどで頭を働かせる練習の略称。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "のうとれ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00023"
+        ],
+        "trendYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハンカチ王子",
+      "explanation": "甲子園で青いハンカチを使った斎藤佑樹の愛称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "はんかちおうじ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00023"
+        ],
+        "trendYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "格差社会",
+      "explanation": "収入や教育機会などに大きな差がある社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かくさしゃかい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00023"
+        ],
+        "trendYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタボリックシンドローム",
+      "explanation": "内臓脂肪の蓄積に血圧や代謝の異常が重なる状態。",
+      "aliases": [
+        "メタボ"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "めたぼりっくしんどろーむ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00023"
+        ],
+        "trendYears": [
+          2006
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "どげんかせんといかん",
+      "explanation": "どうにかしなければ、という意味で広まった言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "どげんかせんといかん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00024"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ハニカミ王子",
+      "explanation": "プロツアーで高校生優勝を飾った石川遼の愛称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "はにかみおうじ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00024"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "そんなの関係ねぇ",
+      "explanation": "小島よしおが振り付けとともに繰り返すギャグ。",
+      "aliases": [
+        "そんなの関係ねえ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "そんなのかんけいねぇ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00024"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "どんだけぇ〜",
+      "explanation": "驚きやあきれを込めて程度の大きさを強調する言葉。",
+      "aliases": [
+        "どんだけぇ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "どんだけぇ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00024"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "鈍感力",
+      "explanation": "周りの目や言葉を気にしすぎず過ごす力。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "どんかんりょく",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00024"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猛暑日",
+      "explanation": "その日の最高気温が35度以上に達した日。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "もうしょび",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00024"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アラフォー",
+      "explanation": "40歳前後を表す「アラウンドフォーティー」の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "あらふぉー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00025"
+        ],
+        "trendYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ゲリラ豪雨",
+      "explanation": "狭い範囲に突然、短時間で強く降る雨の通称。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "げりらごうう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00025"
+        ],
+        "trendYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名ばかり管理職",
+      "explanation": "権限や待遇が乏しいのに管理職とされる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "なばかりかんりしょく",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00025"
+        ],
+        "trendYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "こども店長",
+      "explanation": "加藤清史郎が自動車のテレビＣＭで演じた役。",
+      "aliases": [
+        "子ども店長",
+        "子供店長"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "こどもてんちょう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00026"
+        ],
+        "trendYears": [
+          2009
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "事業仕分け",
+      "explanation": "行政の事業を点検し、予算や存廃を判断すること。",
+      "aliases": [
+        "事業仕分"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じぎょうしわけ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00026"
+        ],
+        "trendYears": [
+          2009
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ファストファッション",
+      "explanation": "流行の服を短期間で企画し、手ごろな値段で売る業態。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ふぁすとふぁっしょん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00026"
+        ],
+        "trendYears": [
+          2009
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "歴女",
+      "explanation": "歴史上の人物や時代に関心を持つ女性の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "れきじょ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00026"
+        ],
+        "trendYears": [
+          2009
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "派遣切り",
+      "explanation": "派遣労働者の契約を途中で打ち切るなどすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "はけんぎり",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00026"
+        ],
+        "trendYears": [
+          2009
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲゲゲの〜",
+      "explanation": "漫画家・水木しげるの家庭を描いた朝ドラにちなむ語。",
+      "aliases": [
+        "ゲゲゲの女房"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "げげげの",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00027"
+        ],
+        "trendYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "いい質問ですねぇ",
+      "explanation": "池上彰が解説番組で質問に答える前の定番のひと言。",
+      "aliases": [
+        "いい質問ですねえ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いいしつもんですねぇ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00027"
+        ],
+        "trendYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イクメン",
+      "explanation": "子どもの世話や教育に積極的に関わる男性。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いくめん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00027"
+        ],
+        "trendYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "女子会",
+      "explanation": "主に女性同士で集まって食事などを楽しむ会。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じょしかい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00027"
+        ],
+        "trendYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "食べるラー油",
+      "explanation": "にんにくなどの具も一緒に食べられるラー油。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "たべるらーゆ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00027"
+        ],
+        "trendYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無縁社会",
+      "explanation": "地域や家族とのつながりが薄れ、孤立しやすい社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "むえんしゃかい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00027"
+        ],
+        "trendYears": [
+          2010
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なでしこジャパン",
+      "explanation": "2011年のＷ杯で優勝したサッカー女子日本代表。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "なでしこじゃぱん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00028"
+        ],
+        "trendYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ドヤ顔",
+      "explanation": "成果を得意げに見せる「どうだ」という顔つき。",
+      "aliases": [
+        "どや顔"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "どやがお",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00028"
+        ],
+        "trendYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帰宅難民",
+      "explanation": "災害で交通機関が止まり、自宅に戻れなくなった人。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "きたくなんみん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00028"
+        ],
+        "trendYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "こだまでしょうか",
+      "explanation": "金子みすゞの詩の一節で、震災後に流れたＣＭの言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "こだまでしょうか",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00028"
+        ],
+        "trendYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ラブ注入",
+      "explanation": "楽しんごが両腕でハートを作って言うギャグ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "らぶちゅうにゅう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00028"
+        ],
+        "trendYears": [
+          2011
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワイルドだろぉ",
+      "explanation": "スギちゃんが豪快さを自慢するネタの決めぜりふ。",
+      "aliases": [
+        "ワイルドだろう"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "わいるどだろぉ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "iPS細胞",
+      "explanation": "体の細胞を、多様な細胞になれる状態に戻したもの。",
+      "aliases": [
+        "アイピーエス細胞"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "あいぴーえすさいぼう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "LCC",
+      "explanation": "機内サービスなどを絞って価格を抑える航空会社。",
+      "aliases": [
+        "格安航空会社"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "えるしーしー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "終活",
+      "explanation": "人生の終わりに備えて身の回りや希望を整理すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "しゅうかつ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手ぶらで帰らせるわけにはいかない",
+      "explanation": "競泳の五輪リレーで松田丈志が仲間を思って語った言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "てぶらでかえらせるわけにはいかない",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "東京ソラマチ",
+      "explanation": "東京スカイツリーの足元にある商業施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "とうきょうそらまち",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "爆弾低気圧",
+      "explanation": "気圧が短い時間で急激に下がる温帯低気圧。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ばくだんていきあつ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00029"
+        ],
+        "trendYears": [
+          2012
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "今でしょ！",
+      "explanation": "林修が学習をいつ始めるか問うＣＭで出した答え。",
+      "aliases": [
+        "今でしょ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いまでしょ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お・も・て・な・し",
+      "explanation": "東京五輪招致のスピーチで一音ずつ区切って発した言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "おもてなし",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "contextPhrases": [
+        "東京五輪のおもてなし",
+        "滝川クリステルのおもてなし"
+      ]
+    },
+    {
+      "term": "じぇじぇじぇ",
+      "explanation": "朝ドラ『あまちゃん』で広まった驚きの声。",
+      "aliases": [
+        "ジェジェジェ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "じぇじぇじぇ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "倍返し",
+      "explanation": "受けた仕打ちを倍にして返す『半沢直樹』の決めぜりふ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ばいがえし",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アベノミクス",
+      "explanation": "金融緩和などを柱にした安倍政権の経済政策。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "あべのみくす",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ]
+    },
+    {
+      "term": "ご当地キャラ",
+      "explanation": "地域の名物や歴史を広めるために作ったキャラクター。",
+      "aliases": [
+        "ご当地キャラクター"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ごとうちきゃら",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00030"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ダメよ〜ダメダメ",
+      "explanation": "日本エレキテル連合のコントで繰り返されるせりふ。",
+      "aliases": [
+        "ダメよダメダメ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "だめよだめだめ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00031"
+        ],
+        "trendYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "ありのままで",
+      "explanation": "映画『アナと雪の女王』の劇中歌の日本語題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ありのままで",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00031"
+        ],
+        "trendYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "contextPhrases": [
+        "アナ雪のありのままで",
+        "レット・イット・ゴー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "カープ女子",
+      "explanation": "広島東洋カープを応援する女性ファンの呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かーぷじょし",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00031"
+        ],
+        "trendYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "壁ドン",
+      "explanation": "相手のそばにある壁に手をつく、漫画などの演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かべどん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00031"
+        ],
+        "trendYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "妖怪ウォッチ",
+      "explanation": "時計型の道具で妖怪を見つけるゲームやアニメ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ようかいうぉっち",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00031"
+        ],
+        "trendYears": [
+          2014
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "爆買い",
+      "explanation": "店の商品を一度に驚くほど大量に買うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ばくがい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00032"
+        ],
+        "trendYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トリプルスリー",
+      "explanation": "野球で打率３割、30本塁打、30盗塁を同じ年に達成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "とりぷるすりー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00032"
+        ],
+        "trendYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "五郎丸ポーズ",
+      "explanation": "ラグビーの五郎丸歩がキック前に手を合わせた動作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ごろうまるぽーず",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00032"
+        ],
+        "trendYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドローン",
+      "explanation": "人が乗らず、遠隔操作や自動制御で飛ぶ機体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "どろーん",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00032"
+        ],
+        "trendYears": [
+          2015
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "神ってる",
+      "explanation": "人並み外れた活躍や幸運が続くことをたたえる表現。",
+      "aliases": [
+        "神っている"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "かみってる",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00033"
+        ],
+        "trendYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聖地巡礼",
+      "explanation": "ファンが好きな作品の舞台になった場所を訪ねること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "せいちじゅんれい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00033"
+        ],
+        "trendYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイナス金利",
+      "explanation": "金利がゼロを下回り、預ける側が負担する状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "まいなすきんり",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00033"
+        ],
+        "trendYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポケモンGO",
+      "explanation": "実際の街を歩きながらポケモンを探すスマホゲーム。",
+      "aliases": [
+        "ポケモンゴー",
+        "Pokémon GO"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぽけもんごー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00033"
+        ],
+        "trendYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "PPAP",
+      "explanation": "ピコ太郎がペンと果物を組み合わせて歌う短い曲。",
+      "aliases": [
+        "ペンパイナッポーアッポーペン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぴーぴーえーぴー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00033"
+        ],
+        "trendYears": [
+          2016
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "インスタ映え",
+      "explanation": "写真にしたとき、インスタグラムで見栄えがすること。",
+      "aliases": [
+        "インスタばえ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いんすたばえ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00034"
+        ],
+        "trendYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "忖度",
+      "explanation": "相手が口にしない考えや気持ちをくみ取ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "そんたく",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00034"
+        ],
+        "trendYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "35億",
+      "explanation": "ブルゾンちえみが恋愛ネタで挙げる世界の男性の数。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "さんじゅうごおく",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00034"
+        ],
+        "trendYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "contextPhrases": [
+        "ブルゾンちえみの35億",
+        "ブルゾンちえみの三十五億"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "睡眠負債",
+      "explanation": "足りない睡眠が日ごとに積み重なっていくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "すいみんふさい",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00034"
+        ],
+        "trendYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プレミアムフライデー",
+      "explanation": "月末の金曜日に早めの退社などを促す取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぷれみあむふらいでー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00034"
+        ],
+        "trendYears": [
+          2017
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "そだねー",
+      "explanation": "カーリング女子日本代表のやり取りから広まった相づち。",
+      "aliases": [
+        "そだね〜"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "そだねー",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "eスポーツ",
+      "explanation": "対戦型のビデオゲームを使って勝敗を競う競技。",
+      "aliases": [
+        "イースポーツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "いーすぽーつ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "半端ないって",
+      "explanation": "大迫勇也のプレーを見た対戦相手が驚いて言った言葉。",
+      "aliases": [
+        "ハンパないって"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "はんぱないって",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "おっさんずラブ",
+      "explanation": "職場の仲間たちの恋愛を描いたテレビドラマ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "おっさんずらぶ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ]
+    },
+    {
+      "term": "ご飯論法",
+      "explanation": "言葉の意味をずらして質問に正面から答えない話法。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ごはんろんぽう",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "災害級の暑さ",
+      "explanation": "災害と同じほど備えが必要な厳しい暑さを指す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "さいがいきゅうのあつさ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボーっと生きてんじゃねーよ",
+      "explanation": "素朴な疑問に答えられないとチコちゃんが言うせりふ。",
+      "aliases": [
+        "ぼーっと生きてんじゃねーよ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぼーっといきてんじゃねーよ",
+        "sources": [
+          "https://www.jiyu.co.jp/singo/index.php?eid=00035"
+        ],
+        "trendYears": [
+          2018
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

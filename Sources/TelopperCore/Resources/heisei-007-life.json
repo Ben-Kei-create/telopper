@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batchId": "heisei-007-life",
+  "entries": [
+    {
+      "term": "ガラケー",
+      "explanation": "国内向けの機能が発達した、主にスマホ以前の携帯電話。",
+      "aliases": [
+        "ガラケ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "がらけー",
+        "sources": [
+          "https://spark-journal.kddi.com/tsunagu/ts2607/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バリ3",
+      "explanation": "電波の強さを示す携帯のアンテナ表示が３本立つこと。",
+      "aliases": [
+        "バリサン"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "ばりさん",
+        "sources": [
+          "https://newsdig.tbs.co.jp/articles/-/1467604?page=3"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "写メ",
+      "explanation": "携帯のカメラで撮った写真。写真付きメールからの略。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "しゃめ",
+        "sources": [
+          "https://newsdig.tbs.co.jp/articles/-/1467604?page=3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "着メロ",
+      "explanation": "電話やメールが来たときに鳴る、設定したメロディ。",
+      "aliases": [
+        "着信メロディ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ちゃくめろ",
+        "sources": [
+          "https://newsdig.tbs.co.jp/articles/-/1467604?page=3"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "光るアンテナ",
+      "explanation": "着信などで点灯し、携帯の飾りにもなったアンテナ。",
+      "aliases": [
+        "光るケータイアンテナ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ひかるあんてな",
+        "sources": [
+          "https://newsdig.tbs.co.jp/articles/-/1467604?page=3"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワン切り",
+      "explanation": "携帯に一度だけ着信を残して電話を切ること。",
+      "aliases": [
+        "ワンギリ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "わんぎり",
+        "sources": [
+          "https://newsdig.tbs.co.jp/articles/-/1467604?page=3"
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デコ電",
+      "explanation": "シールやビーズなどで飾り付けた携帯電話。",
+      "aliases": [
+        "デコケータイ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "でこでん",
+        "sources": [
+          "https://newsdig.tbs.co.jp/articles/-/1467604?page=3"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "センター問い合わせ",
+      "explanation": "携帯からメールサーバーに新着がないか確認する機能。",
+      "aliases": [
+        "センター問合せ",
+        "センター問合わせ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "せんたーといあわせ",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000000004.000014969.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "赤外線通信",
+      "explanation": "携帯同士を近づけ、連絡先や写真を送る機能。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "せきがいせんつうしん",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000000004.000014969.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロフィールサイト",
+      "explanation": "自己紹介や好きなものを載せて交流するウェブサイト。",
+      "aliases": [
+        "プロフサイト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぷろふぃーるさいと",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000000004.000014969.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ケータイ小説",
+      "explanation": "携帯電話で書いたり読んだりするのに向いた小説。",
+      "aliases": [
+        "携帯小説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "けーたいしょうせつ",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000000004.000014969.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポエム待ち受け",
+      "explanation": "友情や恋愛の言葉を載せた携帯の待ち受け画像。",
+      "aliases": [
+        "ポエムの待ち受け",
+        "ポエムの待受"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽえむまちうけ",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000000004.000014969.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メルアド",
+      "explanation": "メールの送受信に必要なメールアドレスの略。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "めるあど",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000000004.000014969.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "3和音着メロ",
+      "explanation": "一度に３つの音を鳴らせる携帯電話の着信メロディ。",
+      "aliases": [
+        "3和音の着メロ",
+        "三和音着メロ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "さんわおんちゃくめろ",
+        "sources": [
+          "https://spark-journal.kddi.com/tsunagu/ts2607/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ロッドアンテナ",
+      "explanation": "昔の携帯電話などに付いていた伸び縮みするアンテナ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "ろっどあんてな",
+        "sources": [
+          "https://spark-journal.kddi.com/tsunagu/ts2607/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポケベル",
+      "explanation": "呼び出しや数字のメッセージを受け取った携帯端末。",
+      "aliases": [
+        "ポケットベル"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "ぽけべる",
+        "sources": [
+          "https://www.docomo.ne.jp/info/news_release/page/20050425a.html"
+        ],
+        "trendYears": [
+          1996
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "デコメール",
+      "explanation": "背景や文字の色を変えたり絵を入れたりできるメール。",
+      "aliases": [
+        "デコメ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "でこめーる",
+        "sources": [
+          "https://www.docomo.ne.jp/info/news_release/page/20041117a_1.html"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ]
+    },
+    {
+      "term": "ミニディスク",
+      "explanation": "樹脂のケースに収まった、小型の録音用ディスク。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "みにでぃすく",
+        "sources": [
+          "https://www.sony.com/ja/SonyInfo/News/Press/200209/02-0902/"
+        ],
+        "associatedYears": [
+          1992
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "MDウォークマン",
+      "explanation": "ミニディスクの音楽を持ち歩いて聴けるソニーの携帯機。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "えむでぃーうぉーくまん",
+        "sources": [
+          "https://www.sony.com/ja/SonyInfo/News/Press/200209/02-0902/"
+        ],
+        "associatedYears": [
+          1992
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ]
+    },
+    {
+      "term": "Hi-MD",
+      "explanation": "記憶容量を増やし、音楽以外にも使えたＭＤの規格。",
+      "aliases": [
+        "ハイMD"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "heisei",
+        "reading": "はいえむでぃー",
+        "sources": [
+          "https://www.sony.com/ja/SonyInfo/News/Press/200401/04-001/"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "パケ・ホーダイ",
+      "explanation": "携帯のデータ通信料を定額にしたドコモのプラン。",
+      "aliases": [
+        "パケホーダイ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぱけほーだい",
+        "sources": [
+          "https://www.docomo.ne.jp/info/news_release/page/20040728c.html"
+        ],
+        "associatedYears": [
+          2004
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ギャル文字",
+      "explanation": "似た形の文字や記号を組み合わせてかなを表す書き方。",
+      "aliases": [
+        "ギャルもじ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぎゃるもじ",
+        "sources": [
+          "https://imidas.jp/ryuko/detail/N-05-1-503-05.html"
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "KY",
+      "explanation": "場の雰囲気を読み取れない、という意味の略語。",
+      "aliases": [
+        "ケーワイ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "けーわい",
+        "sources": [
+          "https://imidas.jp/ryuko/detail/N-101-0035.html"
+        ],
+        "trendYears": [
+          2007
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "excludedSuffixes": [
+        "語"
+      ]
+    },
+    {
+      "term": "KY語",
+      "explanation": "言葉をローマ字にし、頭文字を並べた若者の略語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "けーわいご",
+        "sources": [
+          "https://imidas.jp/ryuko/detail/N-101-0281.html"
+        ],
+        "associatedYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高校デビュー",
+      "explanation": "高校入学を機に、服装や振る舞いをがらりと変えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "こうこうでびゅー",
+        "sources": [
+          "https://imidas.jp/ryuko/detail/N-101-0281.html"
+        ],
+        "associatedYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キチョる",
+      "explanation": "内緒のことなどをほかの人にばらすという渋谷の俗語。",
+      "aliases": [
+        "きちょる"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "heisei",
+        "reading": "きちょる",
+        "sources": [
+          "https://imidas.jp/ryuko/detail/N-101-0509.html"
+        ],
+        "associatedYears": [
+          2008
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ]
+    },
+    {
+      "term": "激おこぷんぷん丸",
+      "explanation": "すごく怒っている気持ちをおどけて表す言い方。",
+      "aliases": [
+        "激おこプンプン丸",
+        "激オコぷんぷん丸"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "heisei",
+        "reading": "げきおこぷんぷんまる",
+        "sources": [
+          "https://www.oricon.co.jp/special/642/"
+        ],
+        "trendYears": [
+          2013
+        ]
+      },
+      "conversationTags": [
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポケウォーカー",
+      "explanation": "ゲームからポケモンを連れ出して歩ける歩数計。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "heisei",
+        "reading": "ぽけうぉーかー",
+        "sources": [
+          "https://www.pokemon.co.jp/game/ds/hgss/"
+        ],
+        "associatedYears": [
+          2009
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}
