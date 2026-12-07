@@ -1,0 +1,1101 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-history",
+  "entries": [
+    {
+      "term": "大化の改新",
+      "explanation": "六四五年の政変を機に進めた、天皇中心の国づくりの改革。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "たいかのかいしん",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "壬申の乱",
+      "explanation": "六七二年に皇位をめぐって大海人皇子と大友皇子が争った戦い。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "じんしんのらん",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平城京",
+      "explanation": "七一〇年に今の奈良市付近に置かれた古代日本の都。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "へいじょうきょう",
+        "sources": [
+          "https://www.nabunken.go.jp/heijo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平安京",
+      "explanation": "七九四年に今の京都市を中心に造られた日本の都。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "へいあんきょう",
+        "sources": [
+          "https://www.city.kyoto.lg.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "摂関政治",
+      "explanation": "平安時代に藤原氏が摂政や関白の立場で権力を握った政治。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "せっかんせいじ",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "院政",
+      "explanation": "退位した上皇などが院において政治を主導する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "いんせい",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "源平合戦",
+      "explanation": "平安時代末に、源氏方と平氏方が各地で争った戦い。",
+      "aliases": [
+        "源平の合戦"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "げんぺいかっせん",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鎌倉幕府",
+      "explanation": "源頼朝が鎌倉を拠点に開いた、武士による政権。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "かまくらばくふ",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "承久の乱",
+      "explanation": "後鳥羽上皇が鎌倉幕府の打倒を図り、敗れた戦い。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "じょうきゅうのらん",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "建武の新政",
+      "explanation": "鎌倉幕府の滅亡後に、後醍醐天皇が進めた政治。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "けんむのしんせい",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "室町幕府",
+      "explanation": "足利尊氏が開き、京都を拠点に置いた武家政権。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "むろまちばくふ",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "応仁の乱",
+      "explanation": "将軍家や有力な守護家の対立から京都を中心に起きた戦乱。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "おうにんのらん",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "戦国時代",
+      "explanation": "大名が各地で領地や勢力を争った、室町時代後半の時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "せんごくじだい",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "楽市楽座",
+      "explanation": "座の独占や市場の課税などを緩め、商業を活発にする政策。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "らくいちらくざ",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "太閤検地",
+      "explanation": "豊臣秀吉が田畑と収穫量を統一の基準で調べた事業。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "たいこうけんち",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "刀狩",
+      "explanation": "豊臣秀吉らが農民などから武器を取り上げた政策。",
+      "aliases": [
+        "刀狩り"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "かたながり",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "江戸幕府",
+      "explanation": "徳川家康が江戸に開き、幕末まで続いた武家政権。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "えどばくふ",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "参勤交代",
+      "explanation": "江戸時代に大名が領地と江戸を定期的に往復した制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "さんきんこうたい",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鎖国",
+      "explanation": "江戸幕府が海外渡航や外国との交流を制限した体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "さこく",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "幕末",
+      "explanation": "開国をめぐる変化から、江戸幕府が終わるまでの時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "ばくまつ",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "尊王攘夷",
+      "explanation": "天皇を尊び、外国の勢力を退けようとする幕末などの思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "そんのうじょうい",
+        "sources": [
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大政奉還",
+      "explanation": "徳川慶喜が政権を朝廷に返すことを申し出た出来事。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "たいせいほうかん",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "明治維新",
+      "explanation": "江戸幕府が終わり、新政府のもとで国の制度が変わった過程。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "めいじいしん",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "殖産興業",
+      "explanation": "明治政府が工場や交通を整え、近代産業を育てた政策。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "しょくさんこうぎょう",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "富国強兵",
+      "explanation": "産業を育てて国を豊かにし、軍事力を強める政策。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "ふこくきょうへい",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文明開化",
+      "explanation": "明治初期に西洋の文化や制度が入って暮らしが変わったこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "ぶんめいかいか",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由民権運動",
+      "explanation": "明治時代に国会の開設や国民の政治参加を求めた運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "じゆうみんけんうんどう",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://www.rekihaku.ac.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "日清戦争",
+      "explanation": "朝鮮をめぐる対立などから、日本と清の間で起きた戦争。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "にっしんせんそう",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "日露戦争",
+      "explanation": "朝鮮や満州をめぐる対立から、日本とロシアの間で起きた戦争。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "meijiTaisho",
+        "reading": "にちろせんそう",
+        "sources": [
+          "https://www.ndl.go.jp/modern/",
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "第一次世界大戦",
+      "explanation": "一九一四年に始まり、欧州を中心に世界へ広がった戦争。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいいちじせかいたいせん",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "第二次世界大戦",
+      "explanation": "一九三九年に欧州で始まり、世界各地に及んだ戦争。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいにじせかいたいせん",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冷戦",
+      "explanation": "第二次大戦後、米国とソ連を中心に陣営が対立した時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいせん",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベルリンの壁",
+      "explanation": "東西ベルリンを分け、一九八九年に開放された壁。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べるりんのかべ",
+        "sources": [
+          "https://www.berliner-mauer-gedenkstaette.de/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産業革命",
+      "explanation": "機械を使う工場制生産が広がり、社会や経済が変わったこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんぎょうかくめい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フランス革命",
+      "explanation": "一七八九年に始まり、身分制や王政が変わる契機となった革命。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらんすかくめい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アメリカ独立戦争",
+      "explanation": "北米の十三植民地がイギリスからの独立を求めて戦った戦争。",
+      "aliases": [
+        "米独立戦争"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あめりかどくりつせんそう",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ルネサンス",
+      "explanation": "古代ギリシャやローマに学び、欧州で芸術や学問が栄えた動き。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るねさんす",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "大航海時代",
+      "explanation": "欧州の航海者が海路を広げ、各地との交流が変化した時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいこうかいじだい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宗教改革",
+      "explanation": "十六世紀の欧州で教会が見直され、新しい宗派が生まれた運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうきょうかいかく",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "十字軍",
+      "explanation": "中世に西欧のキリスト教徒が聖地奪回などを掲げて行った遠征。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうじぐん",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シルクロード",
+      "explanation": "絹などが行き交い、ユーラシア各地を結んだ交易路の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しるくろーど",
+        "sources": [
+          "https://en.unesco.org/silkroad/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パックス・ロマーナ",
+      "explanation": "ローマ帝国で統治が安定し、比較的平穏が続いた時代。",
+      "aliases": [
+        "パックスロマーナ"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱっくすろまーな",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メソポタミア文明",
+      "explanation": "チグリス川とユーフラテス川の流域に栄えた古代文明。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めそぽたみあぶんめい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エジプト文明",
+      "explanation": "ナイル川沿いに発達し、ピラミッドなどを残した古代文明。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えじぷとぶんめい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インダス文明",
+      "explanation": "インダス川流域などで計画的な都市を築いた古代文明。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんだすぶんめい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黄河文明",
+      "explanation": "黄河流域を中心とする、中国の古代文化や文明の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうがぶんめい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アテネ",
+      "explanation": "古代ギリシャの都市国家の一つで、民主政や学問が栄えた。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あてね",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スパルタ",
+      "explanation": "古代ギリシャの都市国家の一つ。市民の軍事教育で知られる。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぱるた",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アレクサンドロス大王",
+      "explanation": "マケドニアから遠征し、西アジアなどに勢力を広げた王。",
+      "aliases": [
+        "アレキサンダー大王"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あれくさんどろすだいおう",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ローマ帝国",
+      "explanation": "古代ローマが皇帝を中心に、地中海の広い地域を治めた国。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろーまていこく",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ビザンツ帝国",
+      "explanation": "コンスタンティノープルを都とした東ローマ帝国の別名。",
+      "aliases": [
+        "東ローマ帝国"
+      ],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びざんつていこく",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モンゴル帝国",
+      "explanation": "チンギス・ハンが築き、ユーラシアに勢力を広げた帝国。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もんごるていこく",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オスマン帝国",
+      "explanation": "アナトリアから勢力を広げ、欧州や西アジアを治めた帝国。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おすまんていこく",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハプスブルク家",
+      "explanation": "神聖ローマ皇帝などを出し、欧州各地を治めた王家。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はぷすぶるくけ",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

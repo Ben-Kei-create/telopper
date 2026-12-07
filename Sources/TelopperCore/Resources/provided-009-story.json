@@ -713,6 +713,16 @@
       },
       "conversationTags": [
         "ideas"
+      ],
+      "excludedPrefixes": [
+        "植生の",
+        "遷移の",
+        "森林の",
+        "生態学の",
+        "群集の"
+      ],
+      "excludedSuffixes": [
+        "群集"
       ]
     },
     {

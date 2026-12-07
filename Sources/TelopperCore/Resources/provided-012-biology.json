@@ -1,0 +1,1391 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-biology",
+  "entries": [
+    {
+      "term": "細胞膜",
+      "explanation": "細胞を包み、内外を隔てて物質の出入りを調節する膜。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいぼうまく",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "細胞壁",
+      "explanation": "植物などの細胞膜の外側で形を支える丈夫な層。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいぼうへき",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "細胞核",
+      "explanation": "真核細胞で、遺伝情報の大部分を保管する構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいぼうかく",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミトコンドリア",
+      "explanation": "細胞が使うＡＴＰを多く作る細胞内の小器官。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みとこんどりあ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "葉緑体",
+      "explanation": "植物や藻類で、光を使って有機物を作る細胞小器官。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようりょくたい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リボソーム",
+      "explanation": "伝令ＲＮＡの情報を読み、タンパク質を作る構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りぼそーむ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "小胞体",
+      "explanation": "細胞内でタンパク質や脂質の合成に関わる膜の網。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうほうたい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゴルジ体",
+      "explanation": "タンパク質などを加工し、行き先ごとに振り分ける構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごるじたい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "液胞",
+      "explanation": "植物などの細胞内で、水分や物質をためる膜の袋。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えきほう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中心体",
+      "explanation": "多くの動物細胞で、微小管を組織する中心となる構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうしんたい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ATP",
+      "explanation": "細胞内でエネルギーの受け渡しを担う物質。",
+      "aliases": [
+        "アデノシン三リン酸"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーてぃーぴー",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "解糖系",
+      "explanation": "ブドウ糖を分解し、少量のＡＴＰなどを得る反応の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいとうけい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クエン酸回路",
+      "explanation": "栄養由来の分子を分解し、電子の運び手などを作る反応の輪。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くえんさんかいろ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電子伝達系",
+      "explanation": "電子を受け渡し、その力をＡＴＰの合成などに使う仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんしでんたつけい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カルビン回路",
+      "explanation": "光合成で二酸化炭素を取り込み、糖の材料を作る反応の輪。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かるびんかいろ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "DNA",
+      "explanation": "多くの生き物で遺伝情報を保存する物質。",
+      "aliases": [
+        "デオキシリボ核酸"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーえぬえー",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "RNA",
+      "explanation": "情報の運搬やタンパク質合成などに関わる核酸。",
+      "aliases": [
+        "リボ核酸"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あーるえぬえー",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "転写",
+      "explanation": "ＤＮＡの塩基配列をもとにＲＮＡが作られること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんしゃ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "DNAの転写",
+        "転写でRNA",
+        "RNAへの転写",
+        "転写されたRNA",
+        "遺伝子の転写"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "翻訳",
+      "explanation": "伝令ＲＮＡの配列に従い、アミノ酸をつなぐこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほんやく",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "RNAの翻訳",
+        "翻訳でタンパク質",
+        "遺伝情報の翻訳",
+        "リボソームで翻訳",
+        "翻訳されたタンパク質"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セントラルドグマ",
+      "explanation": "遺伝情報がＤＮＡからＲＮＡやタンパク質へ伝わる考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんとらるどぐま",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "塩基配列",
+      "explanation": "ＤＮＡやＲＮＡを構成する塩基が並ぶ順序。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんきはいれつ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アデニン",
+      "explanation": "ＤＮＡやＲＮＡに含まれる塩基の一つ。記号はＡ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あでにん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "チミン",
+      "explanation": "主にＤＮＡに含まれ、アデニンと対になる塩基。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちみん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "シトシン",
+      "explanation": "ＤＮＡなどに含まれ、グアニンと対になる塩基。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しとしん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "グアニン",
+      "explanation": "ＤＮＡなどに含まれ、シトシンと対になる塩基。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐあにん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ウラシル",
+      "explanation": "ＲＮＡでは通常、チミンの代わりに使われる塩基。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うらしる",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ゲノム",
+      "explanation": "生き物や細胞が持つ、ひとまとまりの遺伝情報全体。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げのむ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "有糸分裂",
+      "explanation": "複製した染色体を、二つの新しい核に均等に分ける過程。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうしぶんれつ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "相同染色体",
+      "explanation": "形や遺伝子の位置がよく似ている、一対の染色体。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうどうせんしょくたい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "受精",
+      "explanation": "雌雄などの生殖細胞が合わさり、一つの細胞になること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅせい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発生",
+      "explanation": "受精卵などから、形や働きの異なる組織ができる過程。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっせい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "胚の発生",
+        "受精卵の発生",
+        "個体の発生",
+        "発生生物学"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "胚",
+      "explanation": "体の構造が形成されていく、発生の初期段階の個体。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "外胚葉",
+      "explanation": "胚の外側の層。神経系や表皮などのもとになる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がいはいよう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中胚葉",
+      "explanation": "胚の中間の層で、筋肉や骨などのもとになる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうはいよう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内胚葉",
+      "explanation": "胚の内側の層で、消化管の内側などのもとになる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ないはいよう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反射弓",
+      "explanation": "刺激を受けてから反射で動くまでに通る神経の経路。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんしゃきゅう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "受容器",
+      "explanation": "光や音などの刺激を受け取り、信号に変える構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅようき",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "効果器",
+      "explanation": "神経の指令を受けて働く筋肉や分泌腺などの器官。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうかき",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シナプス",
+      "explanation": "神経細胞から次の細胞へ信号が渡る接続部。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しなぷす",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ニューロン",
+      "explanation": "刺激を受け取り、信号を伝える神経系の細胞。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にゅーろん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "軸索",
+      "explanation": "神経細胞から伸び、電気信号を遠くへ送る突起。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じくさく",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "樹状突起",
+      "explanation": "神経細胞に枝分かれして伸び、信号を受け取る突起。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅじょうとっき",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神経伝達物質",
+      "explanation": "神経細胞から放たれ、隣の細胞に信号を伝える物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんけいでんたつぶっしつ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドーパミン",
+      "explanation": "行動の意欲や運動の調節などに関わる神経伝達物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どーぱみん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "セロトニン",
+      "explanation": "睡眠や気分など、さまざまな働きに関わる神経伝達物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せろとにん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ノルアドレナリン",
+      "explanation": "覚醒や緊張時の反応などに関わる神経伝達物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のるあどれなりん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ホルモン",
+      "explanation": "ある組織で作られ、別の細胞や器官の働きを調節する物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほるもん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "インスリン",
+      "explanation": "血糖値を下げる方向に働く、すい臓で作られるホルモン。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんすりん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "グルカゴン",
+      "explanation": "すい臓で作られ、血糖値を上げる方向に働くホルモン。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐるかごん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アドレナリン",
+      "explanation": "緊張などの際に心拍や血糖値の調節に関わるホルモン。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あどれなりん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "脳下垂体",
+      "explanation": "脳の下にあり、複数のホルモンを出して体を調節する器官。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のうかすいたい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "走性",
+      "explanation": "生き物が光や化学物質などの刺激に応じて移動する性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうせい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一次生産者",
+      "explanation": "植物など、無機物から有機物を作る生き物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いちじせいさんしゃ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "分解者",
+      "explanation": "死骸や排出物などの有機物を分解する生き物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかいしゃ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "食物網",
+      "explanation": "食べる側と食べられる側の関係が網状につながったもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょくもつもう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バイオーム",
+      "explanation": "気候などに応じて成立する、広域の生物群集のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばいおーむ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "植生",
+      "explanation": "ある場所を覆う植物の集まりと、その生え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょくせい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遷移",
+      "explanation": "時間がたつにつれ、ある場所の生物群集が移り変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんい",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "極盛相",
+      "explanation": "植生の遷移が進み、比較的安定した群集に達した状態。",
+      "aliases": [
+        "極相"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょくせいそう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クライマックス群集",
+      "explanation": "遷移が進んだ後に維持される、比較的安定した生物群集。",
+      "aliases": [
+        "極相群集"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くらいまっくすぐんしゅう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "クライマックス群集",
+        "植生のクライマックス",
+        "遷移のクライマックス",
+        "森林のクライマックス",
+        "生態学のクライマックス",
+        "群集のクライマックス"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "在来種",
+      "explanation": "人に持ち込まれる以前から、その地域に自然に分布する種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ざいらいしゅ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "適応",
+      "explanation": "生き物が環境に合う形や性質を備え、生きやすくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てきおう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自然選択",
+      "explanation": "環境に合う形質ほど子孫に残りやすくなる働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぜんせんたく",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自然淘汰",
+      "explanation": "生存や繁殖の差で、世代を通して形質の割合が変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぜんとうた",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "系統樹",
+      "explanation": "生き物などの共通祖先からの分岐を示す枝分かれ図。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいとうじゅ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,1372 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-computing",
+  "entries": [
+    {
+      "term": "アルゴリズム",
+      "explanation": "問題を解くための処理を、順に並べた手順。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるごりずむ",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "オブジェクト指向",
+      "explanation": "データと操作をまとめた単位を組み合わせて設計する考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おぶじぇくとしこう",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カプセル化",
+      "explanation": "内部のデータや処理を隠し、決められた操作だけを公開すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かぷせるか",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "継承",
+      "explanation": "既存の型の性質や操作を、別の型が引き継ぐ仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいしょう",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "型の継承",
+        "クラスの継承",
+        "クラスを継承",
+        "親クラスから継承",
+        "コードの継承"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "多態性",
+      "explanation": "同じ操作を呼んでも、対象の型に応じて処理が変わる性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たたいせい",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポリモーフィズム",
+      "explanation": "共通の操作が、対象の型に合った処理を呼び出す仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽりもーふぃずむ",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "抽象化",
+      "explanation": "細かな違いを省き、共通する性質や働きを取り出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうしょうか",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リファクタリング",
+      "explanation": "外から見た動作を保ったまま、コードの構造を整えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りふぁくたりんぐ",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "デザインパターン",
+      "explanation": "開発で繰り返し現れる設計上の問題への解決例。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でざいんぱたーん",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html",
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "データ構造",
+      "explanation": "データを扱いやすいよう、関係を持たせて整理する形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でーたこうぞう",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配列",
+      "explanation": "値を順に並べ、位置を示す番号で取り出せるデータ構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいれつ",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スタック",
+      "explanation": "最後に入れた要素から順に取り出すデータ構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたっく",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "データのスタック",
+        "スタック構造",
+        "スタックに積",
+        "スタックから取り出",
+        "LIFOのスタック"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "キュー",
+      "explanation": "早く入れた要素から順に取り出す待ち行列型のデータ構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゅー",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "データのキュー",
+        "処理のキュー",
+        "キューに追加",
+        "キューから取り出",
+        "FIFOのキュー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ハッシュテーブル",
+      "explanation": "キーのハッシュ値を使い、ひもづく値を探すデータ構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっしゅてーぶる",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "二分木",
+      "explanation": "一つの節から下へ伸びる枝が二本までの木構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にぶんぎ",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グラフ理論",
+      "explanation": "点と点を結ぶ線で表した関係を研究する数学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらふりろん",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "探索アルゴリズム",
+      "explanation": "ある条件に合う値や経路を見つけるための手順。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんさくあるごりずむ",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ソートアルゴリズム",
+      "explanation": "値を大きさなどの決めた順序に並べ替える手順。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そーとあるごりずむ",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "動的計画法",
+      "explanation": "小さな問題の結果を保存し、組み合わせて全体を解く方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうてきけいかくほう",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "貪欲法",
+      "explanation": "毎回その時点で最も有利な選択をして解を作る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どんよくほう",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "再帰呼び出し",
+      "explanation": "関数が問題を小さくしながら、自分自身を呼び出すこと。",
+      "aliases": [
+        "再帰呼出し"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいきよびだし",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バックトラック",
+      "explanation": "候補を試し、条件に合わなければ前の選択まで戻る探索法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばっくとらっく",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "メモリリーク",
+      "explanation": "使い終えたメモリが解放されず、使用量が増えていく問題。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めもりりーく",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ポインタ",
+      "explanation": "メモリ上の位置などを示す値。参照先の操作に使う。",
+      "aliases": [
+        "ポインター"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽいんた",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ガベージコレクション",
+      "explanation": "参照されなくなったデータの領域を自動で回収する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がべーじこれくしょん",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "コンパイラ",
+      "explanation": "プログラムを別の形式へまとめて変換するソフトウェア。",
+      "aliases": [
+        "コンパイラー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こんぱいら",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "インタプリタ",
+      "explanation": "プログラムの文や中間命令を読み取りながら実行する仕組み。",
+      "aliases": [
+        "インタープリタ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんたぷりた",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "アセンブラ",
+      "explanation": "アセンブリ言語の命令を機械語に変換するソフトウェア。",
+      "aliases": [
+        "アセンブラー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あせんぶら",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "バイトコード",
+      "explanation": "仮想マシンなどが実行できる、中間形式のコード。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばいとこーど",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "仮想マシン",
+      "explanation": "ソフトウェアなどで作る、独立して動くコンピューター環境。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かそうましん",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オペレーティングシステム",
+      "explanation": "機器やアプリの動作を管理する基本ソフトウェア。",
+      "aliases": [
+        "OS"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おぺれーてぃんぐしすてむ",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "カーネル",
+      "explanation": "基本ソフトの中核で、機器やメモリなどを管理する部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かーねる",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "マルチスレッド",
+      "explanation": "複数の実行の流れを一つの処理単位の中で扱う方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるちすれっど",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "排他制御",
+      "explanation": "共有データなどを同時に操作して矛盾しないよう制御すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいたせいぎょ",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デッドロック",
+      "explanation": "処理同士が相手の解放を待ち続け、先へ進めない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でっどろっく",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "セマフォ",
+      "explanation": "同時に資源を使える処理の数をカウントで管理する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せまふぉ",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ミューテックス",
+      "explanation": "共有資源を、同時には一つの処理だけが使える仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みゅーてっくす",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "非同期処理",
+      "explanation": "処理の結果を待っている間も、別の処理を進められる方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひどうきしょり",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イベントループ",
+      "explanation": "発生したイベントを待ち受け、順次取り出して処理する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いべんとるーぷ",
+        "sources": [
+          "https://docs.python.org/ja/3/glossary.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ソケット通信",
+      "explanation": "プログラム間で通信の端点を通してデータを送受信すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そけっとつうしん",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロトコル",
+      "explanation": "機器同士が通信するための形式や手順を決めた規約。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろとこる",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "パケット",
+      "explanation": "ネットワークで送るため、小さく区切ったデータの単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱけっと",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ルーティング",
+      "explanation": "ネット上でデータを宛先へ送る経路を決めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るーてぃんぐ",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "サブネットマスク",
+      "explanation": "ＩＰアドレスのうち、ネットワークを示す部分が分かる値。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さぶねっとますく",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ドメイン名",
+      "explanation": "ウェブサイトなどを識別する、階層構造を持つ名前。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どめいんめい",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "DNS",
+      "explanation": "ドメイン名からＩＰアドレスなどを調べる仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーえぬえす",
+        "sources": [
+          "https://developer.mozilla.org/ja/docs/Glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "暗号化",
+      "explanation": "内容を鍵なしでは読み取れない形に変換すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんごうか",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "公開鍵",
+      "explanation": "公開鍵方式で、相手などに公開して使う側の鍵。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうかいかぎ",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "秘密鍵",
+      "explanation": "暗号化や署名などで使い、所有者が非公開にしておく鍵。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひみつかぎ",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハッシュ関数",
+      "explanation": "データを一定の規則で短い値に変換する関数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっしゅかんすう",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デジタル署名",
+      "explanation": "電子データの作成者や改ざんの有無を確かめる仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でじたるしょめい",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブロックチェーン",
+      "explanation": "取引などの記録を順に連結し、複数の参加者で共有する台帳。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶろっくちぇーん",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "スマートコントラクト",
+      "explanation": "決めた条件に従い、台帳上で処理を自動実行する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すまーとこんとらくと",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ゼロ知識証明",
+      "explanation": "秘密の中身を知らせず、ある事実が正しいと示す方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜろちしきしょうめい",
+        "sources": [
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サイバー攻撃",
+      "explanation": "ネットを通じて機器やデータに被害を与える行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいばーこうげき",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マルウェア",
+      "explanation": "機器や情報に被害を与える目的の悪意あるソフトウェア。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まるうぇあ",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ランサムウェア",
+      "explanation": "データを利用できなくして、金銭などを要求する不正ソフト。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らんさむうぇあ",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "フィッシング",
+      "explanation": "信頼できる相手を装い、個人情報などをだまし取る行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃっしんぐ",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "フィッシング詐欺",
+        "フィッシング対策",
+        "フィッシングメール",
+        "フィッシングサイト",
+        "フィッシング攻撃"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "クロスサイトスクリプティング",
+      "explanation": "サイトの利用者のブラウザで不正な処理が起こる脆弱性。",
+      "aliases": [
+        "XSS"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くろすさいとすくりぷてぃんぐ",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "SQLインジェクション",
+      "explanation": "外部からデータベースに意図しない操作が及ぶ脆弱性。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすきゅーえるいんじぇくしょん",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ファイアウォール",
+      "explanation": "決められた規則に従い、通す通信と遮断する通信を分ける装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁいあうぉーる",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "侵入検知システム",
+      "explanation": "ネットワークなどを監視し、不審な通信や操作を検知する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんにゅうけんちしすてむ",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "脆弱性",
+      "explanation": "システムや設計にあり、安全性が損なわれる原因となる弱点。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜいじゃくせい",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ペネトレーションテスト",
+      "explanation": "許可を得た範囲でシステムの安全性を確かめる試験。",
+      "aliases": [
+        "侵入テスト"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぺねとれーしょんてすと",
+        "sources": [
+          "https://www.ipa.go.jp/security/kokokara/index.html",
+          "https://csrc.nist.gov/glossary"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 3607)
+        XCTAssertEqual(words.count, 4324)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -100,6 +100,22 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(Set(catalog.candidates(in: everyday).map(\.id)).isDisjoint(with: ["ルー", "ガープ", "ジュピター"]))
         let mythology = "ルーの槍。悪魔ガープ。雷神ジュピター。"
         XCTAssertTrue(Set(catalog.candidates(in: mythology).map(\.id)).isSuperset(of: ["ルー", "ガープ", "ジュピター"]))
+    }
+
+    func testScienceAndEverydayHomonymsReachTheirOwnEntries() {
+        let catalog = GlossaryCatalog()
+        for (caption, expected, excluded) in [
+            ("カレーのルーを溶かす。", "ルウ", "ルー"),
+            ("ケルト神話のルーの槍。", "ルー", "ルウ"),
+            ("森林のクライマックス群集を調べる。", "クライマックス群集", "クライマックス"),
+            ("物語のクライマックスを読む。", "クライマックス", "クライマックス群集"),
+            ("フィッシングメールに注意する。", "フィッシング", "釣り"),
+            ("海でフィッシングをした。", "釣り", "フィッシング"),
+        ] {
+            let ids = Set(catalog.candidates(in: caption).map(\.id))
+            XCTAssertTrue(ids.contains(expected), caption)
+            XCTAssertFalse(ids.contains(excluded), caption)
+        }
     }
 
     func testSensitiveVocabularyCanBeLookedUpWithoutBecomingAChallengePrompt() throws {

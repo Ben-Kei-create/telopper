@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "count": 3976,
+  "count": 4693,
   "terms": [
     {
       "term": "サウナ",
@@ -17695,6 +17695,3050 @@
       "aliases": [
         "クローズド・クエスチョン"
       ]
+    },
+    {
+      "term": "運動量",
+      "aliases": []
+    },
+    {
+      "term": "角運動量",
+      "aliases": []
+    },
+    {
+      "term": "慣性モーメント",
+      "aliases": []
+    },
+    {
+      "term": "作用反作用",
+      "aliases": [
+        "作用・反作用"
+      ]
+    },
+    {
+      "term": "万有引力",
+      "aliases": []
+    },
+    {
+      "term": "遠心力",
+      "aliases": []
+    },
+    {
+      "term": "向心力",
+      "aliases": []
+    },
+    {
+      "term": "弾性力",
+      "aliases": []
+    },
+    {
+      "term": "空気抵抗",
+      "aliases": []
+    },
+    {
+      "term": "終端速度",
+      "aliases": []
+    },
+    {
+      "term": "単振動",
+      "aliases": []
+    },
+    {
+      "term": "波動",
+      "aliases": []
+    },
+    {
+      "term": "縦波",
+      "aliases": []
+    },
+    {
+      "term": "横波",
+      "aliases": []
+    },
+    {
+      "term": "位相",
+      "aliases": []
+    },
+    {
+      "term": "干渉",
+      "aliases": []
+    },
+    {
+      "term": "全反射",
+      "aliases": []
+    },
+    {
+      "term": "屈折率",
+      "aliases": []
+    },
+    {
+      "term": "プリズム",
+      "aliases": []
+    },
+    {
+      "term": "スペクトル線",
+      "aliases": []
+    },
+    {
+      "term": "ドップラーシフト",
+      "aliases": []
+    },
+    {
+      "term": "周波数",
+      "aliases": []
+    },
+    {
+      "term": "波長",
+      "aliases": []
+    },
+    {
+      "term": "振幅",
+      "aliases": []
+    },
+    {
+      "term": "共鳴",
+      "aliases": []
+    },
+    {
+      "term": "電荷",
+      "aliases": []
+    },
+    {
+      "term": "クーロン力",
+      "aliases": []
+    },
+    {
+      "term": "電場",
+      "aliases": [
+        "電界"
+      ]
+    },
+    {
+      "term": "磁場",
+      "aliases": [
+        "磁界"
+      ]
+    },
+    {
+      "term": "電磁誘導",
+      "aliases": []
+    },
+    {
+      "term": "誘導起電力",
+      "aliases": []
+    },
+    {
+      "term": "ローレンツ力",
+      "aliases": []
+    },
+    {
+      "term": "電位",
+      "aliases": []
+    },
+    {
+      "term": "電圧",
+      "aliases": []
+    },
+    {
+      "term": "電流",
+      "aliases": []
+    },
+    {
+      "term": "静電容量",
+      "aliases": []
+    },
+    {
+      "term": "インダクタンス",
+      "aliases": []
+    },
+    {
+      "term": "コイル",
+      "aliases": []
+    },
+    {
+      "term": "交流",
+      "aliases": []
+    },
+    {
+      "term": "直流",
+      "aliases": []
+    },
+    {
+      "term": "インピーダンス",
+      "aliases": []
+    },
+    {
+      "term": "電磁波",
+      "aliases": []
+    },
+    {
+      "term": "マイクロ波",
+      "aliases": []
+    },
+    {
+      "term": "テラヘルツ波",
+      "aliases": []
+    },
+    {
+      "term": "光子",
+      "aliases": []
+    },
+    {
+      "term": "フォトン",
+      "aliases": []
+    },
+    {
+      "term": "電子雲",
+      "aliases": []
+    },
+    {
+      "term": "波動関数",
+      "aliases": []
+    },
+    {
+      "term": "不確定性原理",
+      "aliases": []
+    },
+    {
+      "term": "クォーク",
+      "aliases": []
+    },
+    {
+      "term": "レプトン",
+      "aliases": []
+    },
+    {
+      "term": "ヒッグス粒子",
+      "aliases": []
+    },
+    {
+      "term": "ニュートリノ",
+      "aliases": []
+    },
+    {
+      "term": "ダークエナジー",
+      "aliases": [
+        "ダークエネルギー"
+      ]
+    },
+    {
+      "term": "位置エネルギー",
+      "aliases": []
+    },
+    {
+      "term": "運動エネルギー",
+      "aliases": []
+    },
+    {
+      "term": "力学的エネルギー保存則",
+      "aliases": []
+    },
+    {
+      "term": "比熱",
+      "aliases": []
+    },
+    {
+      "term": "熱容量",
+      "aliases": []
+    },
+    {
+      "term": "熱伝導",
+      "aliases": []
+    },
+    {
+      "term": "熱対流",
+      "aliases": []
+    },
+    {
+      "term": "熱放射",
+      "aliases": [
+        "熱輻射"
+      ]
+    },
+    {
+      "term": "理想気体",
+      "aliases": []
+    },
+    {
+      "term": "アボガドロ定数",
+      "aliases": []
+    },
+    {
+      "term": "ボイル・シャルルの法則",
+      "aliases": []
+    },
+    {
+      "term": "絶対温度",
+      "aliases": []
+    },
+    {
+      "term": "アイソトープ",
+      "aliases": [
+        "同位体"
+      ]
+    },
+    {
+      "term": "質量数",
+      "aliases": []
+    },
+    {
+      "term": "原子番号",
+      "aliases": []
+    },
+    {
+      "term": "価電子",
+      "aliases": []
+    },
+    {
+      "term": "イオン化エネルギー",
+      "aliases": []
+    },
+    {
+      "term": "電子親和力",
+      "aliases": []
+    },
+    {
+      "term": "電気陰性度",
+      "aliases": []
+    },
+    {
+      "term": "共有結合",
+      "aliases": []
+    },
+    {
+      "term": "イオン結合",
+      "aliases": []
+    },
+    {
+      "term": "金属結合",
+      "aliases": []
+    },
+    {
+      "term": "水素結合",
+      "aliases": []
+    },
+    {
+      "term": "ファンデルワールス力",
+      "aliases": []
+    },
+    {
+      "term": "配位結合",
+      "aliases": []
+    },
+    {
+      "term": "錯イオン",
+      "aliases": []
+    },
+    {
+      "term": "触媒作用",
+      "aliases": []
+    },
+    {
+      "term": "酵素反応",
+      "aliases": []
+    },
+    {
+      "term": "反応速度",
+      "aliases": []
+    },
+    {
+      "term": "活性化エネルギー",
+      "aliases": []
+    },
+    {
+      "term": "化学平衡",
+      "aliases": []
+    },
+    {
+      "term": "ルシャトリエの原理",
+      "aliases": []
+    },
+    {
+      "term": "電離度",
+      "aliases": []
+    },
+    {
+      "term": "中和滴定",
+      "aliases": []
+    },
+    {
+      "term": "酸化数",
+      "aliases": []
+    },
+    {
+      "term": "酸化剤",
+      "aliases": []
+    },
+    {
+      "term": "還元剤",
+      "aliases": []
+    },
+    {
+      "term": "イオン化傾向",
+      "aliases": []
+    },
+    {
+      "term": "電解",
+      "aliases": []
+    },
+    {
+      "term": "電気分解",
+      "aliases": []
+    },
+    {
+      "term": "陽極",
+      "aliases": []
+    },
+    {
+      "term": "陰極",
+      "aliases": []
+    },
+    {
+      "term": "正極",
+      "aliases": []
+    },
+    {
+      "term": "負極",
+      "aliases": []
+    },
+    {
+      "term": "炭化水素",
+      "aliases": []
+    },
+    {
+      "term": "アルカン",
+      "aliases": []
+    },
+    {
+      "term": "アルケン",
+      "aliases": []
+    },
+    {
+      "term": "アルキン",
+      "aliases": []
+    },
+    {
+      "term": "芳香族",
+      "aliases": []
+    },
+    {
+      "term": "ベンゼン環",
+      "aliases": []
+    },
+    {
+      "term": "エステル",
+      "aliases": []
+    },
+    {
+      "term": "カルボン酸",
+      "aliases": []
+    },
+    {
+      "term": "アルコール",
+      "aliases": []
+    },
+    {
+      "term": "エーテル",
+      "aliases": []
+    },
+    {
+      "term": "ケトン",
+      "aliases": []
+    },
+    {
+      "term": "アルデヒド",
+      "aliases": []
+    },
+    {
+      "term": "フェノール",
+      "aliases": []
+    },
+    {
+      "term": "アミノ酸",
+      "aliases": []
+    },
+    {
+      "term": "ペプチド結合",
+      "aliases": []
+    },
+    {
+      "term": "単糖",
+      "aliases": []
+    },
+    {
+      "term": "多糖",
+      "aliases": []
+    },
+    {
+      "term": "セルロース",
+      "aliases": []
+    },
+    {
+      "term": "デンプン",
+      "aliases": [
+        "澱粉"
+      ]
+    },
+    {
+      "term": "脂肪酸",
+      "aliases": []
+    },
+    {
+      "term": "加硫",
+      "aliases": []
+    },
+    {
+      "term": "蒸留",
+      "aliases": []
+    },
+    {
+      "term": "分留",
+      "aliases": []
+    },
+    {
+      "term": "抽出",
+      "aliases": []
+    },
+    {
+      "term": "再結晶",
+      "aliases": []
+    },
+    {
+      "term": "ペーパークロマトグラフィー",
+      "aliases": []
+    },
+    {
+      "term": "指示薬",
+      "aliases": []
+    },
+    {
+      "term": "フェノールフタレイン",
+      "aliases": []
+    },
+    {
+      "term": "メチルオレンジ",
+      "aliases": []
+    },
+    {
+      "term": "コロイド",
+      "aliases": []
+    },
+    {
+      "term": "チンダル現象",
+      "aliases": []
+    },
+    {
+      "term": "ブラウン運動",
+      "aliases": []
+    },
+    {
+      "term": "透析",
+      "aliases": []
+    },
+    {
+      "term": "塩析",
+      "aliases": []
+    },
+    {
+      "term": "細胞膜",
+      "aliases": []
+    },
+    {
+      "term": "細胞壁",
+      "aliases": []
+    },
+    {
+      "term": "細胞核",
+      "aliases": []
+    },
+    {
+      "term": "ミトコンドリア",
+      "aliases": []
+    },
+    {
+      "term": "葉緑体",
+      "aliases": []
+    },
+    {
+      "term": "リボソーム",
+      "aliases": []
+    },
+    {
+      "term": "小胞体",
+      "aliases": []
+    },
+    {
+      "term": "ゴルジ体",
+      "aliases": []
+    },
+    {
+      "term": "液胞",
+      "aliases": []
+    },
+    {
+      "term": "中心体",
+      "aliases": []
+    },
+    {
+      "term": "ATP",
+      "aliases": [
+        "アデノシン三リン酸"
+      ]
+    },
+    {
+      "term": "解糖系",
+      "aliases": []
+    },
+    {
+      "term": "クエン酸回路",
+      "aliases": []
+    },
+    {
+      "term": "電子伝達系",
+      "aliases": []
+    },
+    {
+      "term": "カルビン回路",
+      "aliases": []
+    },
+    {
+      "term": "DNA",
+      "aliases": [
+        "デオキシリボ核酸"
+      ]
+    },
+    {
+      "term": "RNA",
+      "aliases": [
+        "リボ核酸"
+      ]
+    },
+    {
+      "term": "転写",
+      "aliases": []
+    },
+    {
+      "term": "翻訳",
+      "aliases": []
+    },
+    {
+      "term": "セントラルドグマ",
+      "aliases": []
+    },
+    {
+      "term": "塩基配列",
+      "aliases": []
+    },
+    {
+      "term": "アデニン",
+      "aliases": []
+    },
+    {
+      "term": "チミン",
+      "aliases": []
+    },
+    {
+      "term": "シトシン",
+      "aliases": []
+    },
+    {
+      "term": "グアニン",
+      "aliases": []
+    },
+    {
+      "term": "ウラシル",
+      "aliases": []
+    },
+    {
+      "term": "ゲノム",
+      "aliases": []
+    },
+    {
+      "term": "有糸分裂",
+      "aliases": []
+    },
+    {
+      "term": "相同染色体",
+      "aliases": []
+    },
+    {
+      "term": "受精",
+      "aliases": []
+    },
+    {
+      "term": "発生",
+      "aliases": []
+    },
+    {
+      "term": "胚",
+      "aliases": []
+    },
+    {
+      "term": "外胚葉",
+      "aliases": []
+    },
+    {
+      "term": "中胚葉",
+      "aliases": []
+    },
+    {
+      "term": "内胚葉",
+      "aliases": []
+    },
+    {
+      "term": "反射弓",
+      "aliases": []
+    },
+    {
+      "term": "受容器",
+      "aliases": []
+    },
+    {
+      "term": "効果器",
+      "aliases": []
+    },
+    {
+      "term": "シナプス",
+      "aliases": []
+    },
+    {
+      "term": "ニューロン",
+      "aliases": []
+    },
+    {
+      "term": "軸索",
+      "aliases": []
+    },
+    {
+      "term": "樹状突起",
+      "aliases": []
+    },
+    {
+      "term": "神経伝達物質",
+      "aliases": []
+    },
+    {
+      "term": "ドーパミン",
+      "aliases": []
+    },
+    {
+      "term": "セロトニン",
+      "aliases": []
+    },
+    {
+      "term": "ノルアドレナリン",
+      "aliases": []
+    },
+    {
+      "term": "ホルモン",
+      "aliases": []
+    },
+    {
+      "term": "インスリン",
+      "aliases": []
+    },
+    {
+      "term": "グルカゴン",
+      "aliases": []
+    },
+    {
+      "term": "アドレナリン",
+      "aliases": []
+    },
+    {
+      "term": "脳下垂体",
+      "aliases": []
+    },
+    {
+      "term": "走性",
+      "aliases": []
+    },
+    {
+      "term": "一次生産者",
+      "aliases": []
+    },
+    {
+      "term": "分解者",
+      "aliases": []
+    },
+    {
+      "term": "食物網",
+      "aliases": []
+    },
+    {
+      "term": "バイオーム",
+      "aliases": []
+    },
+    {
+      "term": "植生",
+      "aliases": []
+    },
+    {
+      "term": "遷移",
+      "aliases": []
+    },
+    {
+      "term": "極盛相",
+      "aliases": [
+        "極相"
+      ]
+    },
+    {
+      "term": "クライマックス群集",
+      "aliases": [
+        "極相群集"
+      ]
+    },
+    {
+      "term": "在来種",
+      "aliases": []
+    },
+    {
+      "term": "適応",
+      "aliases": []
+    },
+    {
+      "term": "自然選択",
+      "aliases": []
+    },
+    {
+      "term": "自然淘汰",
+      "aliases": []
+    },
+    {
+      "term": "系統樹",
+      "aliases": []
+    },
+    {
+      "term": "造山運動",
+      "aliases": []
+    },
+    {
+      "term": "プレート境界",
+      "aliases": []
+    },
+    {
+      "term": "海溝型地震",
+      "aliases": []
+    },
+    {
+      "term": "断層型地震",
+      "aliases": []
+    },
+    {
+      "term": "P波",
+      "aliases": []
+    },
+    {
+      "term": "S波",
+      "aliases": []
+    },
+    {
+      "term": "初期微動",
+      "aliases": []
+    },
+    {
+      "term": "主要動",
+      "aliases": []
+    },
+    {
+      "term": "初期微動継続時間",
+      "aliases": []
+    },
+    {
+      "term": "マグマ溜まり",
+      "aliases": [
+        "マグマだまり"
+      ]
+    },
+    {
+      "term": "火砕流",
+      "aliases": []
+    },
+    {
+      "term": "火山灰",
+      "aliases": []
+    },
+    {
+      "term": "火山岩",
+      "aliases": []
+    },
+    {
+      "term": "深成岩",
+      "aliases": []
+    },
+    {
+      "term": "玄武岩",
+      "aliases": []
+    },
+    {
+      "term": "安山岩",
+      "aliases": []
+    },
+    {
+      "term": "流紋岩",
+      "aliases": []
+    },
+    {
+      "term": "花崗岩",
+      "aliases": []
+    },
+    {
+      "term": "閃緑岩",
+      "aliases": []
+    },
+    {
+      "term": "斑レイ岩",
+      "aliases": [
+        "斑れい岩"
+      ]
+    },
+    {
+      "term": "柱状節理",
+      "aliases": []
+    },
+    {
+      "term": "堆積岩",
+      "aliases": []
+    },
+    {
+      "term": "砂岩",
+      "aliases": []
+    },
+    {
+      "term": "泥岩",
+      "aliases": []
+    },
+    {
+      "term": "礫岩",
+      "aliases": [
+        "れき岩"
+      ]
+    },
+    {
+      "term": "石灰岩",
+      "aliases": []
+    },
+    {
+      "term": "チャート",
+      "aliases": []
+    },
+    {
+      "term": "示準化石",
+      "aliases": []
+    },
+    {
+      "term": "示相化石",
+      "aliases": []
+    },
+    {
+      "term": "地質年代",
+      "aliases": []
+    },
+    {
+      "term": "カンブリア紀",
+      "aliases": []
+    },
+    {
+      "term": "古生代",
+      "aliases": []
+    },
+    {
+      "term": "中生代",
+      "aliases": []
+    },
+    {
+      "term": "新生代",
+      "aliases": []
+    },
+    {
+      "term": "ジュラ紀",
+      "aliases": []
+    },
+    {
+      "term": "白亜紀",
+      "aliases": []
+    },
+    {
+      "term": "アンモナイト",
+      "aliases": []
+    },
+    {
+      "term": "恐竜",
+      "aliases": []
+    },
+    {
+      "term": "三葉虫",
+      "aliases": []
+    },
+    {
+      "term": "温室効果ガス",
+      "aliases": []
+    },
+    {
+      "term": "フロンガス",
+      "aliases": []
+    },
+    {
+      "term": "気圧配置",
+      "aliases": []
+    },
+    {
+      "term": "西高東低",
+      "aliases": []
+    },
+    {
+      "term": "前線",
+      "aliases": []
+    },
+    {
+      "term": "温暖前線",
+      "aliases": []
+    },
+    {
+      "term": "寒冷前線",
+      "aliases": []
+    },
+    {
+      "term": "停滞前線",
+      "aliases": []
+    },
+    {
+      "term": "閉塞前線",
+      "aliases": []
+    },
+    {
+      "term": "季節風",
+      "aliases": []
+    },
+    {
+      "term": "モンスーン",
+      "aliases": []
+    },
+    {
+      "term": "太陽風",
+      "aliases": []
+    },
+    {
+      "term": "コロナ",
+      "aliases": []
+    },
+    {
+      "term": "フレア",
+      "aliases": []
+    },
+    {
+      "term": "黒点",
+      "aliases": []
+    },
+    {
+      "term": "日食",
+      "aliases": []
+    },
+    {
+      "term": "月食",
+      "aliases": []
+    },
+    {
+      "term": "年周視差",
+      "aliases": []
+    },
+    {
+      "term": "潮汐力",
+      "aliases": []
+    },
+    {
+      "term": "満潮",
+      "aliases": []
+    },
+    {
+      "term": "干潮",
+      "aliases": []
+    },
+    {
+      "term": "大潮",
+      "aliases": []
+    },
+    {
+      "term": "小潮",
+      "aliases": []
+    },
+    {
+      "term": "小惑星",
+      "aliases": []
+    },
+    {
+      "term": "彗星",
+      "aliases": []
+    },
+    {
+      "term": "流星",
+      "aliases": []
+    },
+    {
+      "term": "天の川銀河",
+      "aliases": []
+    },
+    {
+      "term": "局所銀河群",
+      "aliases": []
+    },
+    {
+      "term": "宇宙背景放射",
+      "aliases": [
+        "宇宙マイクロ波背景放射"
+      ]
+    },
+    {
+      "term": "ビッグバン",
+      "aliases": []
+    },
+    {
+      "term": "ハッブルの法則",
+      "aliases": []
+    },
+    {
+      "term": "赤方偏移",
+      "aliases": []
+    },
+    {
+      "term": "仮説",
+      "aliases": []
+    },
+    {
+      "term": "検証",
+      "aliases": []
+    },
+    {
+      "term": "対照実験",
+      "aliases": []
+    },
+    {
+      "term": "独立変数",
+      "aliases": []
+    },
+    {
+      "term": "従属変数",
+      "aliases": []
+    },
+    {
+      "term": "制御変数",
+      "aliases": []
+    },
+    {
+      "term": "系統誤差",
+      "aliases": []
+    },
+    {
+      "term": "偶然誤差",
+      "aliases": []
+    },
+    {
+      "term": "有効数字",
+      "aliases": []
+    },
+    {
+      "term": "再現性",
+      "aliases": []
+    },
+    {
+      "term": "プレパラート",
+      "aliases": []
+    },
+    {
+      "term": "顕微鏡",
+      "aliases": []
+    },
+    {
+      "term": "対物レンズ",
+      "aliases": []
+    },
+    {
+      "term": "接眼レンズ",
+      "aliases": []
+    },
+    {
+      "term": "ビーカー",
+      "aliases": []
+    },
+    {
+      "term": "フラスコ",
+      "aliases": []
+    },
+    {
+      "term": "メスシリンダー",
+      "aliases": []
+    },
+    {
+      "term": "ピペット",
+      "aliases": []
+    },
+    {
+      "term": "ビュレット",
+      "aliases": []
+    },
+    {
+      "term": "蒸発皿",
+      "aliases": []
+    },
+    {
+      "term": "坩堝",
+      "aliases": [
+        "るつぼ"
+      ]
+    },
+    {
+      "term": "ガスバーナー",
+      "aliases": []
+    },
+    {
+      "term": "薬紙",
+      "aliases": []
+    },
+    {
+      "term": "上皿天秤",
+      "aliases": [
+        "上皿てんびん"
+      ]
+    },
+    {
+      "term": "電子天秤",
+      "aliases": [
+        "電子てんびん"
+      ]
+    },
+    {
+      "term": "遠心分離機",
+      "aliases": []
+    },
+    {
+      "term": "オートクレーブ",
+      "aliases": []
+    },
+    {
+      "term": "ドラフト",
+      "aliases": []
+    },
+    {
+      "term": "pHメーター",
+      "aliases": []
+    },
+    {
+      "term": "分光光度計",
+      "aliases": []
+    },
+    {
+      "term": "ガスクロマトグラフィー",
+      "aliases": []
+    },
+    {
+      "term": "NMR",
+      "aliases": [
+        "核磁気共鳴"
+      ]
+    },
+    {
+      "term": "質量分析計",
+      "aliases": []
+    },
+    {
+      "term": "X線回折",
+      "aliases": []
+    },
+    {
+      "term": "走査型電子顕微鏡",
+      "aliases": []
+    },
+    {
+      "term": "透過型電子顕微鏡",
+      "aliases": []
+    },
+    {
+      "term": "アルゴリズム",
+      "aliases": []
+    },
+    {
+      "term": "オブジェクト指向",
+      "aliases": []
+    },
+    {
+      "term": "カプセル化",
+      "aliases": []
+    },
+    {
+      "term": "継承",
+      "aliases": []
+    },
+    {
+      "term": "多態性",
+      "aliases": []
+    },
+    {
+      "term": "ポリモーフィズム",
+      "aliases": []
+    },
+    {
+      "term": "抽象化",
+      "aliases": []
+    },
+    {
+      "term": "リファクタリング",
+      "aliases": []
+    },
+    {
+      "term": "デザインパターン",
+      "aliases": []
+    },
+    {
+      "term": "データ構造",
+      "aliases": []
+    },
+    {
+      "term": "配列",
+      "aliases": []
+    },
+    {
+      "term": "スタック",
+      "aliases": []
+    },
+    {
+      "term": "キュー",
+      "aliases": []
+    },
+    {
+      "term": "ハッシュテーブル",
+      "aliases": []
+    },
+    {
+      "term": "二分木",
+      "aliases": []
+    },
+    {
+      "term": "グラフ理論",
+      "aliases": []
+    },
+    {
+      "term": "探索アルゴリズム",
+      "aliases": []
+    },
+    {
+      "term": "ソートアルゴリズム",
+      "aliases": []
+    },
+    {
+      "term": "動的計画法",
+      "aliases": []
+    },
+    {
+      "term": "貪欲法",
+      "aliases": []
+    },
+    {
+      "term": "再帰呼び出し",
+      "aliases": [
+        "再帰呼出し"
+      ]
+    },
+    {
+      "term": "バックトラック",
+      "aliases": []
+    },
+    {
+      "term": "メモリリーク",
+      "aliases": []
+    },
+    {
+      "term": "ポインタ",
+      "aliases": [
+        "ポインター"
+      ]
+    },
+    {
+      "term": "ガベージコレクション",
+      "aliases": []
+    },
+    {
+      "term": "コンパイラ",
+      "aliases": [
+        "コンパイラー"
+      ]
+    },
+    {
+      "term": "インタプリタ",
+      "aliases": [
+        "インタープリタ"
+      ]
+    },
+    {
+      "term": "アセンブラ",
+      "aliases": [
+        "アセンブラー"
+      ]
+    },
+    {
+      "term": "バイトコード",
+      "aliases": []
+    },
+    {
+      "term": "仮想マシン",
+      "aliases": []
+    },
+    {
+      "term": "オペレーティングシステム",
+      "aliases": [
+        "OS"
+      ]
+    },
+    {
+      "term": "カーネル",
+      "aliases": []
+    },
+    {
+      "term": "マルチスレッド",
+      "aliases": []
+    },
+    {
+      "term": "排他制御",
+      "aliases": []
+    },
+    {
+      "term": "デッドロック",
+      "aliases": []
+    },
+    {
+      "term": "セマフォ",
+      "aliases": []
+    },
+    {
+      "term": "ミューテックス",
+      "aliases": []
+    },
+    {
+      "term": "非同期処理",
+      "aliases": []
+    },
+    {
+      "term": "イベントループ",
+      "aliases": []
+    },
+    {
+      "term": "ソケット通信",
+      "aliases": []
+    },
+    {
+      "term": "プロトコル",
+      "aliases": []
+    },
+    {
+      "term": "パケット",
+      "aliases": []
+    },
+    {
+      "term": "ルーティング",
+      "aliases": []
+    },
+    {
+      "term": "サブネットマスク",
+      "aliases": []
+    },
+    {
+      "term": "ドメイン名",
+      "aliases": []
+    },
+    {
+      "term": "DNS",
+      "aliases": []
+    },
+    {
+      "term": "暗号化",
+      "aliases": []
+    },
+    {
+      "term": "公開鍵",
+      "aliases": []
+    },
+    {
+      "term": "秘密鍵",
+      "aliases": []
+    },
+    {
+      "term": "ハッシュ関数",
+      "aliases": []
+    },
+    {
+      "term": "デジタル署名",
+      "aliases": []
+    },
+    {
+      "term": "ブロックチェーン",
+      "aliases": []
+    },
+    {
+      "term": "スマートコントラクト",
+      "aliases": []
+    },
+    {
+      "term": "ゼロ知識証明",
+      "aliases": []
+    },
+    {
+      "term": "サイバー攻撃",
+      "aliases": []
+    },
+    {
+      "term": "マルウェア",
+      "aliases": []
+    },
+    {
+      "term": "ランサムウェア",
+      "aliases": []
+    },
+    {
+      "term": "フィッシング",
+      "aliases": []
+    },
+    {
+      "term": "クロスサイトスクリプティング",
+      "aliases": [
+        "XSS"
+      ]
+    },
+    {
+      "term": "SQLインジェクション",
+      "aliases": []
+    },
+    {
+      "term": "ファイアウォール",
+      "aliases": []
+    },
+    {
+      "term": "侵入検知システム",
+      "aliases": []
+    },
+    {
+      "term": "脆弱性",
+      "aliases": []
+    },
+    {
+      "term": "ペネトレーションテスト",
+      "aliases": [
+        "侵入テスト"
+      ]
+    },
+    {
+      "term": "オイラーの公式",
+      "aliases": []
+    },
+    {
+      "term": "素数",
+      "aliases": []
+    },
+    {
+      "term": "素因数分解",
+      "aliases": []
+    },
+    {
+      "term": "フェルマーの最終定理",
+      "aliases": []
+    },
+    {
+      "term": "リーマン予想",
+      "aliases": []
+    },
+    {
+      "term": "確率変数",
+      "aliases": []
+    },
+    {
+      "term": "条件付き確率",
+      "aliases": []
+    },
+    {
+      "term": "ベイズの定理",
+      "aliases": []
+    },
+    {
+      "term": "カイ二乗検定",
+      "aliases": [
+        "カイ２乗検定"
+      ]
+    },
+    {
+      "term": "回帰分析",
+      "aliases": []
+    },
+    {
+      "term": "主成分分析",
+      "aliases": []
+    },
+    {
+      "term": "ベクトル空間",
+      "aliases": []
+    },
+    {
+      "term": "固有値",
+      "aliases": []
+    },
+    {
+      "term": "固有ベクトル",
+      "aliases": []
+    },
+    {
+      "term": "行列式",
+      "aliases": []
+    },
+    {
+      "term": "線形代数",
+      "aliases": []
+    },
+    {
+      "term": "群論",
+      "aliases": []
+    },
+    {
+      "term": "環論",
+      "aliases": []
+    },
+    {
+      "term": "体論",
+      "aliases": []
+    },
+    {
+      "term": "トポロジー",
+      "aliases": []
+    },
+    {
+      "term": "位相空間",
+      "aliases": []
+    },
+    {
+      "term": "微分方程式",
+      "aliases": []
+    },
+    {
+      "term": "複素解析",
+      "aliases": []
+    },
+    {
+      "term": "フーリエ解析",
+      "aliases": []
+    },
+    {
+      "term": "ラプラス変換",
+      "aliases": []
+    },
+    {
+      "term": "集合論",
+      "aliases": []
+    },
+    {
+      "term": "カントールのパラドックス",
+      "aliases": []
+    },
+    {
+      "term": "ゲーデルの不完全性定理",
+      "aliases": []
+    },
+    {
+      "term": "公理系",
+      "aliases": []
+    },
+    {
+      "term": "証明論",
+      "aliases": []
+    },
+    {
+      "term": "計算可能性理論",
+      "aliases": []
+    },
+    {
+      "term": "チューリングマシン",
+      "aliases": []
+    },
+    {
+      "term": "NP完全問題",
+      "aliases": []
+    },
+    {
+      "term": "P対NP問題",
+      "aliases": [
+        "P vs NP"
+      ]
+    },
+    {
+      "term": "暗号論",
+      "aliases": []
+    },
+    {
+      "term": "情報理論",
+      "aliases": []
+    },
+    {
+      "term": "ハフマン符号",
+      "aliases": []
+    },
+    {
+      "term": "誤り訂正符号",
+      "aliases": []
+    },
+    {
+      "term": "大化の改新",
+      "aliases": []
+    },
+    {
+      "term": "壬申の乱",
+      "aliases": []
+    },
+    {
+      "term": "平城京",
+      "aliases": []
+    },
+    {
+      "term": "平安京",
+      "aliases": []
+    },
+    {
+      "term": "摂関政治",
+      "aliases": []
+    },
+    {
+      "term": "院政",
+      "aliases": []
+    },
+    {
+      "term": "源平合戦",
+      "aliases": [
+        "源平の合戦"
+      ]
+    },
+    {
+      "term": "鎌倉幕府",
+      "aliases": []
+    },
+    {
+      "term": "承久の乱",
+      "aliases": []
+    },
+    {
+      "term": "建武の新政",
+      "aliases": []
+    },
+    {
+      "term": "室町幕府",
+      "aliases": []
+    },
+    {
+      "term": "応仁の乱",
+      "aliases": []
+    },
+    {
+      "term": "戦国時代",
+      "aliases": []
+    },
+    {
+      "term": "楽市楽座",
+      "aliases": []
+    },
+    {
+      "term": "太閤検地",
+      "aliases": []
+    },
+    {
+      "term": "刀狩",
+      "aliases": [
+        "刀狩り"
+      ]
+    },
+    {
+      "term": "江戸幕府",
+      "aliases": []
+    },
+    {
+      "term": "参勤交代",
+      "aliases": []
+    },
+    {
+      "term": "鎖国",
+      "aliases": []
+    },
+    {
+      "term": "幕末",
+      "aliases": []
+    },
+    {
+      "term": "尊王攘夷",
+      "aliases": []
+    },
+    {
+      "term": "大政奉還",
+      "aliases": []
+    },
+    {
+      "term": "明治維新",
+      "aliases": []
+    },
+    {
+      "term": "殖産興業",
+      "aliases": []
+    },
+    {
+      "term": "富国強兵",
+      "aliases": []
+    },
+    {
+      "term": "文明開化",
+      "aliases": []
+    },
+    {
+      "term": "自由民権運動",
+      "aliases": []
+    },
+    {
+      "term": "日清戦争",
+      "aliases": []
+    },
+    {
+      "term": "日露戦争",
+      "aliases": []
+    },
+    {
+      "term": "第一次世界大戦",
+      "aliases": []
+    },
+    {
+      "term": "第二次世界大戦",
+      "aliases": []
+    },
+    {
+      "term": "冷戦",
+      "aliases": []
+    },
+    {
+      "term": "ベルリンの壁",
+      "aliases": []
+    },
+    {
+      "term": "産業革命",
+      "aliases": []
+    },
+    {
+      "term": "フランス革命",
+      "aliases": []
+    },
+    {
+      "term": "アメリカ独立戦争",
+      "aliases": [
+        "米独立戦争"
+      ]
+    },
+    {
+      "term": "ルネサンス",
+      "aliases": []
+    },
+    {
+      "term": "大航海時代",
+      "aliases": []
+    },
+    {
+      "term": "宗教改革",
+      "aliases": []
+    },
+    {
+      "term": "十字軍",
+      "aliases": []
+    },
+    {
+      "term": "シルクロード",
+      "aliases": []
+    },
+    {
+      "term": "パックス・ロマーナ",
+      "aliases": [
+        "パックスロマーナ"
+      ]
+    },
+    {
+      "term": "メソポタミア文明",
+      "aliases": []
+    },
+    {
+      "term": "エジプト文明",
+      "aliases": []
+    },
+    {
+      "term": "インダス文明",
+      "aliases": []
+    },
+    {
+      "term": "黄河文明",
+      "aliases": []
+    },
+    {
+      "term": "アテネ",
+      "aliases": []
+    },
+    {
+      "term": "スパルタ",
+      "aliases": []
+    },
+    {
+      "term": "アレクサンドロス大王",
+      "aliases": [
+        "アレキサンダー大王"
+      ]
+    },
+    {
+      "term": "ローマ帝国",
+      "aliases": []
+    },
+    {
+      "term": "ビザンツ帝国",
+      "aliases": [
+        "東ローマ帝国"
+      ]
+    },
+    {
+      "term": "モンゴル帝国",
+      "aliases": []
+    },
+    {
+      "term": "オスマン帝国",
+      "aliases": []
+    },
+    {
+      "term": "ハプスブルク家",
+      "aliases": []
+    },
+    {
+      "term": "ソクラテス",
+      "aliases": []
+    },
+    {
+      "term": "プラトン",
+      "aliases": []
+    },
+    {
+      "term": "アリストテレス",
+      "aliases": []
+    },
+    {
+      "term": "デカルト",
+      "aliases": []
+    },
+    {
+      "term": "スピノザ",
+      "aliases": []
+    },
+    {
+      "term": "ライプニッツ",
+      "aliases": []
+    },
+    {
+      "term": "ロック",
+      "aliases": []
+    },
+    {
+      "term": "ヒューム",
+      "aliases": []
+    },
+    {
+      "term": "カント",
+      "aliases": []
+    },
+    {
+      "term": "ヘーゲル",
+      "aliases": []
+    },
+    {
+      "term": "ショーペンハウエル",
+      "aliases": [
+        "ショーペンハウアー"
+      ]
+    },
+    {
+      "term": "キルケゴール",
+      "aliases": []
+    },
+    {
+      "term": "ニーチェ",
+      "aliases": []
+    },
+    {
+      "term": "ハイデガー",
+      "aliases": []
+    },
+    {
+      "term": "サルトル",
+      "aliases": []
+    },
+    {
+      "term": "ウィトゲンシュタイン",
+      "aliases": [
+        "ヴィトゲンシュタイン"
+      ]
+    },
+    {
+      "term": "フーコー",
+      "aliases": []
+    },
+    {
+      "term": "デリダ",
+      "aliases": []
+    },
+    {
+      "term": "ベンサム",
+      "aliases": []
+    },
+    {
+      "term": "ミル",
+      "aliases": []
+    },
+    {
+      "term": "プラグマティズム",
+      "aliases": []
+    },
+    {
+      "term": "パース",
+      "aliases": []
+    },
+    {
+      "term": "ジェームズ",
+      "aliases": []
+    },
+    {
+      "term": "デューイ",
+      "aliases": []
+    },
+    {
+      "term": "儒教",
+      "aliases": []
+    },
+    {
+      "term": "仏教",
+      "aliases": []
+    },
+    {
+      "term": "道教",
+      "aliases": []
+    },
+    {
+      "term": "イスラム教",
+      "aliases": [
+        "イスラーム教"
+      ]
+    },
+    {
+      "term": "キリスト教",
+      "aliases": []
+    },
+    {
+      "term": "ヒンドゥー教",
+      "aliases": []
+    },
+    {
+      "term": "ユダヤ教",
+      "aliases": []
+    },
+    {
+      "term": "ゾロアスター教",
+      "aliases": []
+    },
+    {
+      "term": "ジャイナ教",
+      "aliases": []
+    },
+    {
+      "term": "シーク教",
+      "aliases": []
+    },
+    {
+      "term": "神道",
+      "aliases": []
+    },
+    {
+      "term": "大乗仏教",
+      "aliases": []
+    },
+    {
+      "term": "上座部仏教",
+      "aliases": []
+    },
+    {
+      "term": "空手",
+      "aliases": []
+    },
+    {
+      "term": "柔道",
+      "aliases": []
+    },
+    {
+      "term": "剣道",
+      "aliases": []
+    },
+    {
+      "term": "弓道",
+      "aliases": []
+    },
+    {
+      "term": "合気道",
+      "aliases": []
+    },
+    {
+      "term": "相撲",
+      "aliases": []
+    },
+    {
+      "term": "なぎなた",
+      "aliases": [
+        "薙刀"
+      ]
+    },
+    {
+      "term": "居合道",
+      "aliases": []
+    },
+    {
+      "term": "少林寺拳法",
+      "aliases": []
+    },
+    {
+      "term": "ボクシング",
+      "aliases": []
+    },
+    {
+      "term": "キックボクシング",
+      "aliases": []
+    },
+    {
+      "term": "ムエタイ",
+      "aliases": []
+    },
+    {
+      "term": "テコンドー",
+      "aliases": [
+        "跆拳道"
+      ]
+    },
+    {
+      "term": "カポエイラ",
+      "aliases": []
+    },
+    {
+      "term": "ブラジリアン柔術",
+      "aliases": []
+    },
+    {
+      "term": "総合格闘技",
+      "aliases": [
+        "MMA"
+      ]
+    },
+    {
+      "term": "レスリング",
+      "aliases": []
+    },
+    {
+      "term": "フェンシング",
+      "aliases": []
+    },
+    {
+      "term": "陸上競技",
+      "aliases": [
+        "陸上"
+      ]
+    },
+    {
+      "term": "水泳",
+      "aliases": []
+    },
+    {
+      "term": "体操",
+      "aliases": []
+    },
+    {
+      "term": "新体操",
+      "aliases": []
+    },
+    {
+      "term": "フィギュアスケート",
+      "aliases": []
+    },
+    {
+      "term": "スピードスケート",
+      "aliases": []
+    },
+    {
+      "term": "カーリング",
+      "aliases": []
+    },
+    {
+      "term": "アイスホッケー",
+      "aliases": []
+    },
+    {
+      "term": "スキー",
+      "aliases": []
+    },
+    {
+      "term": "スノーボード",
+      "aliases": []
+    },
+    {
+      "term": "ゴルフ",
+      "aliases": []
+    },
+    {
+      "term": "テニス",
+      "aliases": []
+    },
+    {
+      "term": "バドミントン",
+      "aliases": []
+    },
+    {
+      "term": "卓球",
+      "aliases": []
+    },
+    {
+      "term": "スカッシュ",
+      "aliases": []
+    },
+    {
+      "term": "ラグビー",
+      "aliases": []
+    },
+    {
+      "term": "アメリカンフットボール",
+      "aliases": [
+        "アメフト"
+      ]
+    },
+    {
+      "term": "クリケット",
+      "aliases": []
+    },
+    {
+      "term": "ラクロス",
+      "aliases": []
+    },
+    {
+      "term": "ハンドボール",
+      "aliases": []
+    },
+    {
+      "term": "バスケットボール",
+      "aliases": [
+        "バスケ"
+      ]
+    },
+    {
+      "term": "バレーボール",
+      "aliases": [
+        "バレー"
+      ]
+    },
+    {
+      "term": "サッカー",
+      "aliases": []
+    },
+    {
+      "term": "野球",
+      "aliases": []
+    },
+    {
+      "term": "ソフトボール",
+      "aliases": []
+    },
+    {
+      "term": "ボート",
+      "aliases": [
+        "ローイング"
+      ]
+    },
+    {
+      "term": "カヌー",
+      "aliases": []
+    },
+    {
+      "term": "ヨット",
+      "aliases": []
+    },
+    {
+      "term": "サーフィン",
+      "aliases": []
+    },
+    {
+      "term": "スケートボード",
+      "aliases": [
+        "スケボー"
+      ]
+    },
+    {
+      "term": "BMX",
+      "aliases": []
+    },
+    {
+      "term": "モータースポーツ",
+      "aliases": []
+    },
+    {
+      "term": "ラリー",
+      "aliases": []
+    },
+    {
+      "term": "パルクール",
+      "aliases": []
+    },
+    {
+      "term": "クライミング",
+      "aliases": []
+    },
+    {
+      "term": "ボルダリング",
+      "aliases": []
+    },
+    {
+      "term": "トレイルランニング",
+      "aliases": [
+        "トレラン"
+      ]
+    },
+    {
+      "term": "オリエンテーリング",
+      "aliases": []
+    },
+    {
+      "term": "パラグライダー",
+      "aliases": []
+    },
+    {
+      "term": "スカイダイビング",
+      "aliases": []
+    },
+    {
+      "term": "スキューバダイビング",
+      "aliases": []
+    },
+    {
+      "term": "フリーダイビング",
+      "aliases": []
+    },
+    {
+      "term": "釣り",
+      "aliases": [
+        "魚釣り"
+      ]
+    },
+    {
+      "term": "キャニオニング",
+      "aliases": []
+    },
+    {
+      "term": "ラフティング",
+      "aliases": []
+    },
+    {
+      "term": "キャンプ",
+      "aliases": []
+    },
+    {
+      "term": "登山",
+      "aliases": []
+    },
+    {
+      "term": "ハイキング",
+      "aliases": []
+    },
+    {
+      "term": "ワンダーフォーゲル",
+      "aliases": [
+        "ワンゲル"
+      ]
+    },
+    {
+      "term": "燻製",
+      "aliases": []
+    },
+    {
+      "term": "干物",
+      "aliases": []
+    },
+    {
+      "term": "漬物",
+      "aliases": []
+    },
+    {
+      "term": "塩漬け",
+      "aliases": []
+    },
+    {
+      "term": "酢漬け",
+      "aliases": []
+    },
+    {
+      "term": "糖漬け",
+      "aliases": []
+    },
+    {
+      "term": "低温調理",
+      "aliases": []
+    },
+    {
+      "term": "直火焼き",
+      "aliases": []
+    },
+    {
+      "term": "強火",
+      "aliases": []
+    },
+    {
+      "term": "中火",
+      "aliases": []
+    },
+    {
+      "term": "弱火",
+      "aliases": []
+    },
+    {
+      "term": "とろ火",
+      "aliases": []
+    },
+    {
+      "term": "湯煎",
+      "aliases": [
+        "湯せん"
+      ]
+    },
+    {
+      "term": "蒸し煮",
+      "aliases": []
+    },
+    {
+      "term": "炒め物",
+      "aliases": [
+        "炒めもの"
+      ]
+    },
+    {
+      "term": "揚げ物",
+      "aliases": [
+        "揚げもの"
+      ]
+    },
+    {
+      "term": "素揚げ",
+      "aliases": []
+    },
+    {
+      "term": "天ぷら",
+      "aliases": [
+        "天麩羅"
+      ]
+    },
+    {
+      "term": "フライ",
+      "aliases": []
+    },
+    {
+      "term": "カツ",
+      "aliases": []
+    },
+    {
+      "term": "シチュー",
+      "aliases": []
+    },
+    {
+      "term": "コンソメ",
+      "aliases": []
+    },
+    {
+      "term": "ブイヨン",
+      "aliases": []
+    },
+    {
+      "term": "フォン",
+      "aliases": []
+    },
+    {
+      "term": "ルウ",
+      "aliases": [
+        "カレールウ",
+        "カレールー"
+      ]
+    },
+    {
+      "term": "ソース",
+      "aliases": []
+    },
+    {
+      "term": "ドレッシング",
+      "aliases": []
+    },
+    {
+      "term": "マヨネーズ",
+      "aliases": []
+    },
+    {
+      "term": "ケチャップ",
+      "aliases": []
+    },
+    {
+      "term": "マスタード",
+      "aliases": []
+    },
+    {
+      "term": "タバスコ",
+      "aliases": []
+    },
+    {
+      "term": "醤油",
+      "aliases": [
+        "しょうゆ"
+      ]
+    },
+    {
+      "term": "味噌",
+      "aliases": [
+        "みそ"
+      ]
+    },
+    {
+      "term": "味醂",
+      "aliases": [
+        "みりん"
+      ]
+    },
+    {
+      "term": "料理酒",
+      "aliases": []
+    },
+    {
+      "term": "米酢",
+      "aliases": []
+    },
+    {
+      "term": "穀物酢",
+      "aliases": []
+    },
+    {
+      "term": "黒酢",
+      "aliases": []
+    },
+    {
+      "term": "バルサミコ酢",
+      "aliases": []
+    },
+    {
+      "term": "オリーブオイル",
+      "aliases": [
+        "オリーブ油"
+      ]
+    },
+    {
+      "term": "ごま油",
+      "aliases": [
+        "胡麻油"
+      ]
+    },
+    {
+      "term": "サラダ油",
+      "aliases": []
+    },
+    {
+      "term": "ラード",
+      "aliases": []
+    },
+    {
+      "term": "ヘット",
+      "aliases": [
+        "牛脂"
+      ]
+    },
+    {
+      "term": "マーガリン",
+      "aliases": []
+    },
+    {
+      "term": "ショートニング",
+      "aliases": []
+    },
+    {
+      "term": "生クリーム",
+      "aliases": []
+    },
+    {
+      "term": "サワークリーム",
+      "aliases": []
+    },
+    {
+      "term": "ヨーグルト",
+      "aliases": []
+    },
+    {
+      "term": "小麦粉",
+      "aliases": []
+    },
+    {
+      "term": "強力粉",
+      "aliases": []
+    },
+    {
+      "term": "薄力粉",
+      "aliases": []
+    },
+    {
+      "term": "中力粉",
+      "aliases": []
+    },
+    {
+      "term": "米粉",
+      "aliases": []
+    },
+    {
+      "term": "片栗粉",
+      "aliases": []
+    },
+    {
+      "term": "コーンスターチ",
+      "aliases": []
+    },
+    {
+      "term": "ベーキングパウダー",
+      "aliases": []
+    },
+    {
+      "term": "ドライイースト",
+      "aliases": []
+    },
+    {
+      "term": "砂糖",
+      "aliases": []
+    },
+    {
+      "term": "黒糖",
+      "aliases": []
+    },
+    {
+      "term": "グラニュー糖",
+      "aliases": []
+    },
+    {
+      "term": "粉糖",
+      "aliases": [
+        "粉砂糖"
+      ]
+    },
+    {
+      "term": "蜂蜜",
+      "aliases": [
+        "はちみつ"
+      ]
+    },
+    {
+      "term": "メープルシロップ",
+      "aliases": []
+    },
+    {
+      "term": "水飴",
+      "aliases": [
+        "水あめ"
+      ]
+    },
+    {
+      "term": "昆布出汁",
+      "aliases": [
+        "昆布だし"
+      ]
+    },
+    {
+      "term": "鰹節",
+      "aliases": [
+        "かつお節"
+      ]
+    },
+    {
+      "term": "煮干し",
+      "aliases": []
+    },
+    {
+      "term": "椎茸出汁",
+      "aliases": [
+        "しいたけだし"
+      ]
+    },
+    {
+      "term": "鶏ガラ",
+      "aliases": [
+        "鶏がら"
+      ]
+    },
+    {
+      "term": "豚骨",
+      "aliases": []
+    },
+    {
+      "term": "牛骨",
+      "aliases": []
+    },
+    {
+      "term": "香味野菜",
+      "aliases": []
+    },
+    {
+      "term": "ショウガ",
+      "aliases": [
+        "生姜"
+      ]
+    },
+    {
+      "term": "ネギ",
+      "aliases": [
+        "葱"
+      ]
+    },
+    {
+      "term": "パセリ",
+      "aliases": []
+    },
+    {
+      "term": "セロリ",
+      "aliases": []
+    },
+    {
+      "term": "ローリエ",
+      "aliases": [
+        "ローレル",
+        "月桂樹の葉"
+      ]
+    },
+    {
+      "term": "タイム",
+      "aliases": []
+    },
+    {
+      "term": "ローズマリー",
+      "aliases": []
+    },
+    {
+      "term": "バジル",
+      "aliases": []
+    },
+    {
+      "term": "オレガノ",
+      "aliases": []
+    },
+    {
+      "term": "セージ",
+      "aliases": []
+    },
+    {
+      "term": "タラゴン",
+      "aliases": []
+    },
+    {
+      "term": "ディル",
+      "aliases": []
+    },
+    {
+      "term": "ミント",
+      "aliases": []
+    },
+    {
+      "term": "シソ",
+      "aliases": [
+        "紫蘇"
+      ]
+    },
+    {
+      "term": "ミョウガ",
+      "aliases": [
+        "茗荷"
+      ]
+    },
+    {
+      "term": "ワサビ",
+      "aliases": [
+        "山葵"
+      ]
+    },
+    {
+      "term": "カラシ",
+      "aliases": [
+        "からし"
+      ]
+    },
+    {
+      "term": "七味唐辛子",
+      "aliases": [
+        "七味とうがらし"
+      ]
+    },
+    {
+      "term": "一味唐辛子",
+      "aliases": [
+        "一味とうがらし"
+      ]
+    },
+    {
+      "term": "コショウ",
+      "aliases": [
+        "胡椒"
+      ]
+    },
+    {
+      "term": "黒コショウ",
+      "aliases": [
+        "黒胡椒"
+      ]
+    },
+    {
+      "term": "白コショウ",
+      "aliases": [
+        "白胡椒"
+      ]
+    },
+    {
+      "term": "ピンクペッパー",
+      "aliases": []
+    },
+    {
+      "term": "パプリカパウダー",
+      "aliases": []
+    },
+    {
+      "term": "クミン",
+      "aliases": []
+    },
+    {
+      "term": "コリアンダー",
+      "aliases": []
+    },
+    {
+      "term": "ターメリック",
+      "aliases": []
+    },
+    {
+      "term": "カルダモン",
+      "aliases": []
+    },
+    {
+      "term": "シナモン",
+      "aliases": []
+    },
+    {
+      "term": "クローブ",
+      "aliases": [
+        "丁子"
+      ]
+    },
+    {
+      "term": "ナツメグ",
+      "aliases": []
+    },
+    {
+      "term": "メース",
+      "aliases": []
+    },
+    {
+      "term": "スターアニス",
+      "aliases": [
+        "八角"
+      ]
+    },
+    {
+      "term": "花椒",
+      "aliases": [
+        "ホアジャオ"
+      ]
+    },
+    {
+      "term": "山椒",
+      "aliases": [
+        "サンショウ"
+      ]
+    },
+    {
+      "term": "サフラン",
+      "aliases": []
+    },
+    {
+      "term": "バニラビーンズ",
+      "aliases": []
+    },
+    {
+      "term": "カカオマス",
+      "aliases": []
+    },
+    {
+      "term": "ココアバター",
+      "aliases": [
+        "カカオバター"
+      ]
+    },
+    {
+      "term": "クーベルチュール",
+      "aliases": []
+    },
+    {
+      "term": "アイシング",
+      "aliases": []
+    },
+    {
+      "term": "マジパン",
+      "aliases": []
+    },
+    {
+      "term": "フォンダン",
+      "aliases": []
+    },
+    {
+      "term": "キャラメル",
+      "aliases": []
+    },
+    {
+      "term": "プラリネ",
+      "aliases": []
+    },
+    {
+      "term": "ガナッシュ",
+      "aliases": []
+    },
+    {
+      "term": "ヌガー",
+      "aliases": []
+    },
+    {
+      "term": "メレンゲ",
+      "aliases": []
+    },
+    {
+      "term": "マカロン",
+      "aliases": []
+    },
+    {
+      "term": "シュー生地",
+      "aliases": []
+    },
+    {
+      "term": "パイ生地",
+      "aliases": []
+    },
+    {
+      "term": "タルト生地",
+      "aliases": []
+    },
+    {
+      "term": "スポンジケーキ",
+      "aliases": []
+    },
+    {
+      "term": "パウンドケーキ",
+      "aliases": []
+    },
+    {
+      "term": "シフォンケーキ",
+      "aliases": []
+    },
+    {
+      "term": "クッキー",
+      "aliases": []
+    },
+    {
+      "term": "サブレ",
+      "aliases": []
+    },
+    {
+      "term": "ビスケット",
+      "aliases": []
+    },
+    {
+      "term": "スコーン",
+      "aliases": []
+    },
+    {
+      "term": "パンケーキ",
+      "aliases": []
+    },
+    {
+      "term": "ワッフル",
+      "aliases": []
+    },
+    {
+      "term": "クレープ",
+      "aliases": []
+    },
+    {
+      "term": "ドーナツ",
+      "aliases": [
+        "ドーナッツ"
+      ]
+    },
+    {
+      "term": "チュロス",
+      "aliases": []
+    },
+    {
+      "term": "エクレア",
+      "aliases": []
+    },
+    {
+      "term": "ミルフィーユ",
+      "aliases": []
+    },
+    {
+      "term": "タルト",
+      "aliases": []
+    },
+    {
+      "term": "プリン",
+      "aliases": []
+    },
+    {
+      "term": "ゼリー",
+      "aliases": []
+    },
+    {
+      "term": "ババロア",
+      "aliases": []
+    },
+    {
+      "term": "ムース",
+      "aliases": []
+    },
+    {
+      "term": "パンナコッタ",
+      "aliases": []
+    },
+    {
+      "term": "ティラミス",
+      "aliases": []
+    },
+    {
+      "term": "コンポート",
+      "aliases": []
+    },
+    {
+      "term": "ジャム",
+      "aliases": []
+    },
+    {
+      "term": "マーマレード",
+      "aliases": []
+    },
+    {
+      "term": "グラニテ",
+      "aliases": []
+    },
+    {
+      "term": "シャーベット",
+      "aliases": []
+    },
+    {
+      "term": "ジェラート",
+      "aliases": []
+    },
+    {
+      "term": "アイスクリーム",
+      "aliases": []
     }
   ]
 }

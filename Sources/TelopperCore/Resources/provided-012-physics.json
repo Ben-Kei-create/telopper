@@ -1,0 +1,1417 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-physics",
+  "entries": [
+    {
+      "term": "運動量",
+      "explanation": "物体の質量に速度を掛けた、運動の向きと大きさを表す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うんどうりょう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "角運動量",
+      "explanation": "物体が基準点の周りを回転するとき、その勢いと向きを示す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくうんどうりょう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "慣性モーメント",
+      "explanation": "物体の回転の変えにくさ。質量と軸からの距離に依存する。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんせいもーめんと",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "作用反作用",
+      "explanation": "二つの物体が互いに同じ大きさで逆向きの力を及ぼすこと。",
+      "aliases": [
+        "作用・反作用"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さようはんさよう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万有引力",
+      "explanation": "質量を持つ物体同士が、互いを引きつける力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばんゆういんりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遠心力",
+      "explanation": "回転する場所から見たときに外向きに働く見かけの力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんしんりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "向心力",
+      "explanation": "曲がって進む物体を軌道の内側へ向ける力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうしんりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "弾性力",
+      "explanation": "変形した物体が元の形に戻ろうとする力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんせいりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "空気抵抗",
+      "explanation": "空気の中を動く物体に、動きと逆向きに働く力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くうきていこう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "終端速度",
+      "explanation": "落下物にかかる力がつり合い、速さが一定になったときの値。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうたんそくど",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単振動",
+      "explanation": "元に戻す力が変位に比例するときの周期的な振動。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんしんどう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "波動",
+      "explanation": "揺れや変化が、ある場所から周りへ伝わっていく現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はどう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "縦波",
+      "explanation": "揺れる方向が、波の進む方向と同じ直線上にある波。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たてなみ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "横波",
+      "explanation": "揺れる方向が、波の進む向きと垂直になっている波。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よこなみ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "位相",
+      "explanation": "振動や波の一周期のうち、どの段階にいるかを表す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いそう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "波の位相",
+        "振動の位相",
+        "位相がずれる",
+        "位相差",
+        "交流の位相"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "干渉",
+      "explanation": "波が重なり、振れが強くなったり弱くなったりする現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんしょう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "波の干渉",
+        "光の干渉",
+        "音波の干渉",
+        "干渉縞",
+        "波が干渉"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "全反射",
+      "explanation": "境界に達した光が外へ屈折せず、すべて反射する現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんはんしゃ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "屈折率",
+      "explanation": "真空中の光速を、ある物質中の光速で割った値。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くっせつりつ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プリズム",
+      "explanation": "光を屈折させ、色ごとに分けることもできる透明な光学部品。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷりずむ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "スペクトル線",
+      "explanation": "物質が特定の波長の光を出すか吸うときに現れる線状の模様。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すぺくとるせん",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドップラーシフト",
+      "explanation": "波の発生源と観測者の相対的な動きで周波数がずれること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どっぷらーしふと",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "周波数",
+      "explanation": "振動や波が一定の時間内に繰り返す回数。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうはすう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "波長",
+      "explanation": "波の山から次の山までなど、同じ位相の間の距離。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はちょう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "振幅",
+      "explanation": "振動するものが、中心の位置から最も離れたときの幅。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんぷく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "共鳴",
+      "explanation": "振動しやすい周波数で外から刺激され、振れが大きくなる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうめい",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電荷",
+      "explanation": "物体が電気的な力を受けたり及ぼしたりする性質を示す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんか",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クーロン力",
+      "explanation": "電荷の間に働く、引き合ったり反発したりする電気の力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くーろんりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電場",
+      "explanation": "電荷に電気の力が働く空間。各点で向きと強さが決まる。",
+      "aliases": [
+        "電界"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんば",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "磁場",
+      "explanation": "磁石や運動する電荷などに磁気の力が働く空間。",
+      "aliases": [
+        "磁界"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じば",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電磁誘導",
+      "explanation": "回路を通る磁束の変化で、電圧が生じる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんじゆうどう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誘導起電力",
+      "explanation": "回路を通る磁束が変わったとき、電磁誘導で生じる電圧。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうどうきでんりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ローレンツ力",
+      "explanation": "電場や磁場によって、電荷を持つ粒子が受ける力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーれんつりょく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電位",
+      "explanation": "基準点に対し、単位電荷が持つ電気的な位置エネルギー。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんい",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電圧",
+      "explanation": "二点の間の電位の差。回路で電流を流す働きがある。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんあつ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電流",
+      "explanation": "回路の断面を単位時間に通り抜ける電荷の量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんりゅう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "静電容量",
+      "explanation": "電位差に対し、どれだけ電荷を蓄えられるかを表す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいでんようりょう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インダクタンス",
+      "explanation": "電流の変化に対して、誘導起電力がどれほど生じるかを表す量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんだくたんす",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "コイル",
+      "explanation": "導線を巻いた部品。電流を流すと磁場を作る。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こいる",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "交流",
+      "explanation": "電流や電圧の向きが周期的に入れ替わる電気。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうりゅう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "交流電源",
+        "交流電流",
+        "交流回路",
+        "交流と直流",
+        "交流の電圧",
+        "家庭用交流"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "直流",
+      "explanation": "流れる向きが時間によって入れ替わらない電流。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょくりゅう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インピーダンス",
+      "explanation": "交流の流れにくさ。大きさと位相のずれに関わる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんぴーだんす",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "電磁波",
+      "explanation": "電場と磁場の変化が伝わる波。光や電波を含む。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんじは",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイクロ波",
+      "explanation": "電波の中でも波長が短く、通信や加熱などに使われる波。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まいくろは",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テラヘルツ波",
+      "explanation": "電波と赤外線の間にあり、毎秒兆回ほど振動する電磁波。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てらへるつは",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "光子",
+      "explanation": "光などの電磁波が、まとまった量としてやり取りされる単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうし",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フォトン",
+      "explanation": "光などの電磁波のエネルギーを担う粒子。光子のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉとん",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "電子雲",
+      "explanation": "原子の電子がどこに見つかりやすいかを雲状に示したもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんしうん",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "波動関数",
+      "explanation": "量子の状態を記述し、観測結果の確率を求めるための関数。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はどうかんすう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不確定性原理",
+      "explanation": "位置と運動量などの不確かさを、同時に小さくできない原理。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふかくていせいげんり",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クォーク",
+      "explanation": "陽子や中性子などを構成する素粒子。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くぉーく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "レプトン",
+      "explanation": "電子やニュートリノなど、強い相互作用を受けない素粒子。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れぷとん",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ヒッグス粒子",
+      "explanation": "素粒子の質量に関わるヒッグス場の振動に対応する粒子。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひっぐすりゅうし",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ニュートリノ",
+      "explanation": "電荷を持たず、物質とめったに反応しない軽い素粒子。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にゅーとりの",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ダークエナジー",
+      "explanation": "宇宙の膨張が加速する原因として考えられているもの。",
+      "aliases": [
+        "ダークエネルギー"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だーくえなじー",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-3"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "位置エネルギー",
+      "explanation": "高さやばねの伸びなど、物体の位置や配置によるエネルギー。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いちえねるぎー",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "運動エネルギー",
+      "explanation": "動いている物体が、その質量や速さに応じて持つエネルギー。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うんどうえねるぎー",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "力学的エネルギー保存則",
+      "explanation": "摩擦などの損失がなければ、運動と位置のエネルギーの和は一定。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りきがくてきえねるぎーほぞんそく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "比熱",
+      "explanation": "物質の単位質量あたり、温度を一度上げるのに必要な熱量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひねつ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熱容量",
+      "explanation": "物体全体の温度を一度上げるのに必要な熱量。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねつようりょう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熱伝導",
+      "explanation": "物質内の高温部分から低温部分へ、熱が伝わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねつでんどう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熱対流",
+      "explanation": "液体や気体そのものが移動することで、熱が運ばれること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねつたいりゅう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熱放射",
+      "explanation": "温度を持つ物体が、熱エネルギーを電磁波として放つこと。",
+      "aliases": [
+        "熱輻射"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねつほうしゃ",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "理想気体",
+      "explanation": "分子同士の体積や相互作用を無視して考える気体の模型。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りそうきたい",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アボガドロ定数",
+      "explanation": "一モルに含まれる原子や分子などの個数を表す定数。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あぼがどろていすう",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボイル・シャルルの法則",
+      "explanation": "物質量が一定の気体で、圧力と体積の積が絶対温度に比例。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼいるしゃるるのほうそく",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "絶対温度",
+      "explanation": "絶対零度をゼロとする温度。単位にケルビンを使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜったいおんど",
+        "sources": [
+          "https://openstax.org/details/books/university-physics-volume-2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

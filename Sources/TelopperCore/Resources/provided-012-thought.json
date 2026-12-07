@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-thought",
+  "entries": [
+    {
+      "term": "ソクラテス",
+      "explanation": "問いを重ねて、人が自分の考えを吟味するよう促した哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そくらてす",
+        "sources": [
+          "https://plato.stanford.edu/entries/socrates/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プラトン",
+      "explanation": "ソクラテスの弟子で、対話篇を著した古代ギリシャの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらとん",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アリストテレス",
+      "explanation": "論理学や倫理学など多くの分野を論じた古代ギリシャの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ありすとてれす",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "デカルト",
+      "explanation": "疑う行為から確かな知識の出発点を探ったフランスの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でかると",
+        "sources": [
+          "https://plato.stanford.edu/entries/descartes/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スピノザ",
+      "explanation": "神と自然を一つの実体として論じたオランダの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぴのざ",
+        "sources": [
+          "https://plato.stanford.edu/entries/spinoza/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ライプニッツ",
+      "explanation": "単子の哲学を提唱し、微積分法にも関わったドイツの思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らいぷにっつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/leibniz/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ロック",
+      "explanation": "知識を経験に基づいて考え、政治で自由を重視した哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろっく",
+        "sources": [
+          "https://plato.stanford.edu/entries/locke/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ジョン・ロック",
+        "ジョンロック",
+        "哲学者ロック",
+        "ロックの社会契約",
+        "ロックの経験論"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ヒューム",
+      "explanation": "人の認識や因果の理解を経験から論じたスコットランドの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひゅーむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/hume/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カント",
+      "explanation": "人間が何を知り、どう行動できるかを論じたドイツの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんと",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘーゲル",
+      "explanation": "精神や歴史を、矛盾を経て発展する過程として論じた哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へーげる",
+        "sources": [
+          "https://plato.stanford.edu/entries/hegel/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ショーペンハウエル",
+      "explanation": "世界を意志と表象から捉えたドイツの哲学者。",
+      "aliases": [
+        "ショーペンハウアー"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょーぺんはうえる",
+        "sources": [
+          "https://plato.stanford.edu/entries/schopenhauer/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "キルケゴール",
+      "explanation": "一人の人間の選択や信仰を重視したデンマークの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きるけごーる",
+        "sources": [
+          "https://plato.stanford.edu/entries/kierkegaard/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニーチェ",
+      "explanation": "道徳や価値を問い直し、超人などを論じたドイツの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にーちぇ",
+        "sources": [
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハイデガー",
+      "explanation": "人間のあり方を手掛かりに、存在を問い直したドイツの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいでがー",
+        "sources": [
+          "https://plato.stanford.edu/entries/heidegger/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サルトル",
+      "explanation": "人間の自由と選択に伴う責任を論じたフランスの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さるとる",
+        "sources": [
+          "https://plato.stanford.edu/entries/sartre/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ウィトゲンシュタイン",
+      "explanation": "言葉が意味を持つ仕組みを問い直した哲学者。",
+      "aliases": [
+        "ヴィトゲンシュタイン"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うぃとげんしゅたいん",
+        "sources": [
+          "https://plato.stanford.edu/entries/wittgenstein/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フーコー",
+      "explanation": "知識と権力の関係を、制度の歴史などから調べた思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふーこー",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ミシェル・フーコー",
+        "ミシェルフーコー",
+        "フーコーの権力論",
+        "思想家のフーコー",
+        "哲学者フーコー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "デリダ",
+      "explanation": "文章の前提や意味の揺れを読み解く脱構築で知られる思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でりだ",
+        "sources": [
+          "https://plato.stanford.edu/entries/derrida/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ベンサム",
+      "explanation": "人々の幸福の総量を重んじる功利主義を論じた思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べんさむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/bentham/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミル",
+      "explanation": "功利主義を発展させ、個人の自由を論じた英国の思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みる",
+        "sources": [
+          "https://plato.stanford.edu/entries/mill/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ジョン・スチュアート・ミル",
+        "ジョンスチュアートミル",
+        "哲学者ミル",
+        "ミルの功利主義",
+        "ミルの自由論"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "プラグマティズム",
+      "explanation": "考えの意味や価値を、実際に生む結果から捉える思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらぐまてぃずむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/pragmatism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パース",
+      "explanation": "記号の理論に取り組み、プラグマティズムを始めた哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱーす",
+        "sources": [
+          "https://plato.stanford.edu/entries/peirce/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "哲学者パース",
+        "チャールズ・サンダース・パース",
+        "パースの記号論",
+        "パースのプラグマティズム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ジェームズ",
+      "explanation": "プラグマティズムを広めた米国の哲学者、心理学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じぇーむず",
+        "sources": [
+          "https://plato.stanford.edu/entries/james/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ウィリアム・ジェームズ",
+        "ウィリアムジェームズ",
+        "哲学者ジェームズ",
+        "ジェームズのプラグマティズム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "デューイ",
+      "explanation": "経験を通じて学ぶことを重視した米国の哲学者、教育思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でゅーい",
+        "sources": [
+          "https://plato.stanford.edu/entries/dewey/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "儒教",
+      "explanation": "孔子の教えをもとに、仁や礼など人の生き方を説く思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Confucianism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仏教",
+      "explanation": "釈迦の教えに始まり、苦しみから解放される道を説く宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶっきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Buddhism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道教",
+      "explanation": "中国に生まれ、道や仙人の思想などと結びついた宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どうきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Daoism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イスラム教",
+      "explanation": "唯一の神を信じ、預言者ムハンマドの伝えた教えを重んじる宗教。",
+      "aliases": [
+        "イスラーム教"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いすらむきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Islam"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キリスト教",
+      "explanation": "イエスをキリストと信じ、その教えを中心とする宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きりすときょう",
+        "sources": [
+          "https://www.britannica.com/topic/Christianity"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヒンドゥー教",
+      "explanation": "インドを中心に広がる、多様な神々や教えを持つ宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひんどぅーきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Hinduism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ユダヤ教",
+      "explanation": "唯一の神との契約を重んじ、律法を柱とする宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆだやきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Judaism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゾロアスター教",
+      "explanation": "古代イランに起こり、アフラ・マズダーを重んじる宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぞろあすたーきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Zoroastrianism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ジャイナ教",
+      "explanation": "インドに生まれ、生き物を傷つけない不殺生を重んじる宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃいなきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Jainism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シーク教",
+      "explanation": "インド北西部に生まれ、唯一の神や平等を説く宗教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しーくきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Sikhism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神道",
+      "explanation": "自然や祖先などに神を見いだし、祭りを行う日本の信仰。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんとう",
+        "sources": [
+          "https://www.britannica.com/topic/Shinto"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大乗仏教",
+      "explanation": "広く人々を救う菩薩の道などを重んじる仏教の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいじょうぶっきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Mahayana"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上座部仏教",
+      "explanation": "パーリ語の経典を重んじ、南アジアなどに広がる仏教。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうざぶぶっきょう",
+        "sources": [
+          "https://www.britannica.com/topic/Theravada"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,1380 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-chemistry",
+  "entries": [
+    {
+      "term": "アイソトープ",
+      "explanation": "陽子数が同じで、中性子数が異なる原子。同位体ともいう。",
+      "aliases": [
+        "同位体"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいそとーぷ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "質量数",
+      "explanation": "原子核に含まれる陽子と中性子を足した個数。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しつりょうすう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "原子番号",
+      "explanation": "原子核の陽子の数。どの元素かを決める数。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんしばんごう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "価電子",
+      "explanation": "原子が他の原子と結びつくときに関わる電子。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かでんし",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イオン化エネルギー",
+      "explanation": "気体中の原子などから電子を取り去るのに必要なエネルギー。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いおんかえねるぎー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電子親和力",
+      "explanation": "気体中の原子が電子を受け取るときのエネルギー変化。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんししんわりょく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電気陰性度",
+      "explanation": "結合した原子が共有電子を引き寄せる力の目安。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんきいんせいど",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "共有結合",
+      "explanation": "原子同士が電子を共有することでできる結合。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうゆうけつごう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イオン結合",
+      "explanation": "正と負の電荷を持つイオンが引き合う結合。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いおんけつごう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金属結合",
+      "explanation": "金属の陽イオンと動き回る電子の引力による結合。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんぞくけつごう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水素結合",
+      "explanation": "電子が偏った水素原子と、他の原子の間の引き合い。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すいそけつごう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ファンデルワールス力",
+      "explanation": "分子などの間で、電荷の偏りにより生じる弱い力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁんでるわーるすりょく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配位結合",
+      "explanation": "結合に使う電子の組を、一方だけが提供する共有結合。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいいけつごう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "錯イオン",
+      "explanation": "金属イオンなどの周りに分子やイオンが結びついたイオン。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さくいおん",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "触媒作用",
+      "explanation": "物質が反応の途中に関わり、全体の反応を速める働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょくばいさよう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "酵素反応",
+      "explanation": "酵素が触媒として働き、速く進む化学反応。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうそはんのう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反応速度",
+      "explanation": "濃度の変化などによって表す、化学反応の進む速さ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんのうそくど",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "活性化エネルギー",
+      "explanation": "反応が進むために越える必要があるエネルギーの壁。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かっせいかえねるぎー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "化学平衡",
+      "explanation": "正逆の反応の速さが等しく、濃度が変わらない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かがくへいこう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ルシャトリエの原理",
+      "explanation": "平衡が乱れる変化に対し、その変化を弱める方向に進む原理。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るしゃとりえのげんり",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電離度",
+      "explanation": "電解質のうち、イオンに分かれている割合。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんりど",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中和滴定",
+      "explanation": "酸と塩基が中和する量から、一方の濃度を求める方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうわてきてい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "酸化数",
+      "explanation": "結合の電子の所属を仮定し、原子に割り振る電荷の数字。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんかすう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "酸化剤",
+      "explanation": "他の物質から電子を受け取り、相手を酸化させる物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんかざい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "還元剤",
+      "explanation": "他の物質に電子を渡し、相手を還元させる物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんげんざい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イオン化傾向",
+      "explanation": "金属が電子を失って陽イオンになりやすい度合い。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いおんかけいこう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電解",
+      "explanation": "電気を通し、電極で化学反応を起こす電気分解の略。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんかい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電気分解",
+      "explanation": "電気を通すことで、電極に酸化や還元を起こすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんきぶんかい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "陽極",
+      "explanation": "電気分解などで、物質が電子を失う酸化が起きる電極。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようきょく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "陰極",
+      "explanation": "電気分解などで、物質が電子を受け取る還元が起きる電極。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんきょく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正極",
+      "explanation": "二つの電極のうち、電位が高い方の電極。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいきょく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "負極",
+      "explanation": "二つの電極のうち、電位が低い方の電極。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふきょく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "炭化水素",
+      "explanation": "炭素と水素の二種類の元素だけからなる化合物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんかすいそ",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アルカン",
+      "explanation": "炭素同士が単結合でつながる、鎖状の飽和炭化水素。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるかん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アルケン",
+      "explanation": "炭素同士の二重結合を持つ鎖状の炭化水素。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるけん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アルキン",
+      "explanation": "炭素同士に三重結合がある鎖状の炭化水素。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるきん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "芳香族",
+      "explanation": "電子が環に広がって安定した化合物の一群。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうこうぞく",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベンゼン環",
+      "explanation": "ベンゼンに見られる、六つの炭素が輪になった構造。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べんぜんかん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エステル",
+      "explanation": "カルボン酸とアルコールなどからできる結合を持つ化合物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすてる",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "カルボン酸",
+      "explanation": "炭素に酸素と水酸基が結びつくカルボキシ基を持つ酸。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かるぼんさん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アルコール",
+      "explanation": "炭素に水酸基が結合する有機化合物。酒の成分もその一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるこーる",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "エーテル",
+      "explanation": "二つの炭化水素基が酸素一つを挟む構造の化合物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーてる",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ケトン",
+      "explanation": "酸素と二重結合した炭素が二つの炭素基を結ぶ化合物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けとん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アルデヒド",
+      "explanation": "鎖の端などに、炭素と酸素の二重結合を含む基を持つ物質。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あるでひど",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "フェノール",
+      "explanation": "ベンゼン環に水酸基が直接つく化合物。また、その仲間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇのーる",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アミノ酸",
+      "explanation": "アミノ基と酸性の基を持つ化合物。タンパク質の材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あみのさん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ペプチド結合",
+      "explanation": "アミノ酸同士がつながるときにできる結合。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぺぷちどけつごう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単糖",
+      "explanation": "それ以上小さな糖に分けられない糖の単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんとう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "多糖",
+      "explanation": "単糖が多数つながった糖。デンプンなどがある。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たとう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セルロース",
+      "explanation": "植物の細胞壁などを支える、ブドウ糖が連なった多糖。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せるろーす",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "デンプン",
+      "explanation": "植物がエネルギーを蓄えるときに作る、ブドウ糖の多糖。",
+      "aliases": [
+        "澱粉"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんぷん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "脂肪酸",
+      "explanation": "炭化水素の鎖にカルボキシ基がつく、脂質の構成成分。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぼうさん",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "加硫",
+      "explanation": "ゴムの分子に橋を掛け、弾力や強度を高める処理。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かりゅう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蒸留",
+      "explanation": "液体を気体にして冷やし、沸点の違いで成分を分ける方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうりゅう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "分留",
+      "explanation": "繰り返し蒸留し、沸点の近い成分も分ける方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんりゅう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "抽出",
+      "explanation": "混合物から、特定の成分を選んで取り出すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうしゅつ",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "再結晶",
+      "explanation": "一度溶かした物質を再び結晶にし、不純物を分ける方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいけっしょう",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ペーパークロマトグラフィー",
+      "explanation": "紙の上を移動する速さの違いで混合物を分ける分析法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぺーぱーくろまとぐらふぃー",
+        "sources": [
+          "https://openstax.org/details/books/organic-chemistry"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "指示薬",
+      "explanation": "色の変化などで液体の性質や反応の進み具合を示す薬品。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しじやく",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フェノールフタレイン",
+      "explanation": "酸性や中性で無色、一般的なアルカリ性で赤くなる指示薬。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇのーるふたれいん",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "メチルオレンジ",
+      "explanation": "酸性が強いと赤く、弱まると黄に変わる指示薬。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めちるおれんじ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "コロイド",
+      "explanation": "小さな粒子が液体などに広がり、すぐには沈まない状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ころいど",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "チンダル現象",
+      "explanation": "コロイドに光を当てると、散乱で光の道筋が見える現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちんだるげんしょう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ブラウン運動",
+      "explanation": "流体に浮く微粒子が分子の衝突で不規則に動く現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらうんうんどう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "透析",
+      "explanation": "膜を通れる成分と通れない成分を分ける方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうせき",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "塩析",
+      "explanation": "塩を加えることで、溶けていた物質が溶液から分かれる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんせき",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

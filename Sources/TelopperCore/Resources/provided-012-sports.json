@@ -1,0 +1,1420 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-sports",
+  "entries": [
+    {
+      "term": "空手",
+      "explanation": "沖縄の武術をもとに、型や組手を学ぶ日本の武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からて",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "柔道",
+      "explanation": "相手と組み合い、投げ技や固め技を競う日本の武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうどう",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "剣道",
+      "explanation": "防具を着けて竹刀を使い、有効な打突を競う武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けんどう",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "弓道",
+      "explanation": "和弓を使い、射法や礼法を重んじて的に矢を射る武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうどう",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合気道",
+      "explanation": "相手の動きとの調和を重んじ、型で学ぶ日本の武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいきどう",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "相撲",
+      "explanation": "土俵の外に出るか、足裏以外が地面に触れると負ける競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すもう",
+        "sources": [
+          "https://www.sumo.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なぎなた",
+      "explanation": "長い柄と曲がった刃を模した用具を使う日本の武道。",
+      "aliases": [
+        "薙刀"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なぎなた",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "居合道",
+      "explanation": "刀を抜くところから納めるまでの型を学ぶ日本の武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いあいどう",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "少林寺拳法",
+      "explanation": "日本で創始され、技の修練と心身の鍛錬を重んじる武道。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうりんじけんぽう",
+        "sources": [
+          "https://www.nipponbudokan.or.jp/",
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボクシング",
+      "explanation": "リングでグローブを着け、拳の打ち合いで勝敗を決める競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼくしんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "キックボクシング",
+      "explanation": "拳だけでなく蹴りも使い、リングなどで勝敗を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きっくぼくしんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ムエタイ",
+      "explanation": "タイの伝統に由来し、拳や蹴りなどを使う立ち技競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むえたい",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "テコンドー",
+      "explanation": "韓国に由来し、蹴り技が特徴となる武道・スポーツ。",
+      "aliases": [
+        "跆拳道"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てこんどー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カポエイラ",
+      "explanation": "ブラジルで育まれ、音楽に合わせて動く武術と文化。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かぽえいら",
+        "sources": [
+          "https://ich.unesco.org/en/RL/capoeira-circle-00892"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブラジリアン柔術",
+      "explanation": "ブラジルで発展した、寝技の比重が大きい組み技競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらじりあんじゅうじゅつ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "総合格闘技",
+      "explanation": "打撃と組み技の両方を認める格闘スポーツ。",
+      "aliases": [
+        "MMA"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうごうかくとうぎ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レスリング",
+      "explanation": "相手を押さえ込むことや技の得点で勝敗を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れすりんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フェンシング",
+      "explanation": "専用の剣型の用具を使い、相手への有効な接触を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇんしんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "陸上競技",
+      "explanation": "走る、跳ぶ、投げるなどの運動を記録や順位で競う競技。",
+      "aliases": [
+        "陸上"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りくじょうきょうぎ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水泳",
+      "explanation": "水の中を泳ぐ運動。競技では一定の距離の速さを競う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すいえい",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体操",
+      "explanation": "体を動かす運動。競技では器具や床で演技を競う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいそう",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "新体操",
+      "explanation": "音楽に合わせ、リボンや輪などを使って演技する競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんたいそう",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フィギュアスケート",
+      "explanation": "氷の上でジャンプや回転を組み合わせ、演技を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃぎゅあすけーと",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スピードスケート",
+      "explanation": "氷の上をスケートで滑り、決められた距離の速さを競う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぴーどすけーと",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カーリング",
+      "explanation": "氷の上で石を滑らせ、円の中心に近づけて得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かーりんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイスホッケー",
+      "explanation": "氷の上でスティックを使い、パックを相手のゴールへ入れる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいすほっけー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スキー",
+      "explanation": "細長い板を両足に付けて雪上を滑る運動や競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すきー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スノーボード",
+      "explanation": "一枚の板に両足を固定し、雪の斜面などを滑る競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すのーぼーど",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ゴルフ",
+      "explanation": "クラブで球を打ち、少ない打数で穴に入れることを競う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごるふ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "テニス",
+      "explanation": "ラケットで球をネット越しに打ち合い、得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てにす",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バドミントン",
+      "explanation": "ラケットでシャトルをネット越しに打ち合う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばどみんとん",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "卓球",
+      "explanation": "台の上で小さな球を打ち合い、得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たっきゅう",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スカッシュ",
+      "explanation": "壁に囲まれたコートで、前の壁へ交互に球を打つ競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すかっしゅ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラグビー",
+      "explanation": "だ円形の球を運び、トライやキックなどで得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らぐびー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アメリカンフットボール",
+      "explanation": "だ円形の球を前へ運び、相手側の得点区域などを目指す。",
+      "aliases": [
+        "アメフト"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あめりかんふっとぼーる",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クリケット",
+      "explanation": "二つのチームで交代して打ち、走るなどして得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くりけっと",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラクロス",
+      "explanation": "先に網のあるスティックで球を扱い、ゴールを狙う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らくろす",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハンドボール",
+      "explanation": "手で球を投げたり運んだりして、相手のゴールを狙う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はんどぼーる",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バスケットボール",
+      "explanation": "球を運び、高い位置にあるリングに入れて得点を競う。",
+      "aliases": [
+        "バスケ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばすけっとぼーる",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バレーボール",
+      "explanation": "ネットを挟み、球を相手のコートに落として得点する競技。",
+      "aliases": [
+        "バレー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばれーぼーる",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サッカー",
+      "explanation": "主に足で球を扱い、相手のゴールに入れて得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっかー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "野球",
+      "explanation": "攻守を交代しながら、球を打って本塁へ戻る得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やきゅう",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ソフトボール",
+      "explanation": "野球より大きな球を使い、攻守を交代して得点を競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そふとぼーる",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ボート",
+      "explanation": "競技ではオールで艇をこぎ、一定の距離の速さを競う。",
+      "aliases": [
+        "ローイング"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼーと",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カヌー",
+      "explanation": "手に持ったパドルで細長い艇をこいで進む水上競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かぬー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヨット",
+      "explanation": "帆に風を受けて走る小型の船。また、その競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よっと",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サーフィン",
+      "explanation": "板の上に乗り、波が進む力を利用して滑るスポーツ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さーふぃん",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スケートボード",
+      "explanation": "車輪の付いた板に乗り、滑走しながら技などを競う。",
+      "aliases": [
+        "スケボー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すけーとぼーど",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "BMX",
+      "explanation": "小型自転車で障害のあるコースを走ったり技を競ったりする。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びーえむえっくす",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モータースポーツ",
+      "explanation": "自動車やオートバイなど、動力付きの車を使う競技の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もーたーすぽーつ",
+        "sources": [
+          "https://motorsports.jaf.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラリー",
+      "explanation": "自動車などで指定された区間を走り、タイムなどを競う競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らりー",
+        "sources": [
+          "https://motorsports.jaf.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ラリー競技",
+        "ラリーカー",
+        "モータースポーツのラリー",
+        "自動車ラリー",
+        "ラリーレース"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "パルクール",
+      "explanation": "街や施設の障害物を越えながら、効率よく移動する運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱるくーる",
+        "sources": [
+          "https://www.gymnastics.sport/site/discipline.php?disc=14"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クライミング",
+      "explanation": "岩や人工壁などを手足を使って登るスポーツ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くらいみんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ボルダリング",
+      "explanation": "ロープを使わず、比較的低い岩や人工の壁を登る競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼるだりんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トレイルランニング",
+      "explanation": "山道や林道など、舗装されていない道を走る競技。",
+      "aliases": [
+        "トレラン"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とれいるらんにんぐ",
+        "sources": [
+          "https://worldathletics.org/disciplines/mountain-and-trail-running/trail-running"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オリエンテーリング",
+      "explanation": "地図などを手掛かりに指定地点を巡り、時間などを競う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりえんてーりんぐ",
+        "sources": [
+          "https://www.orienteering.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パラグライダー",
+      "explanation": "柔らかな翼に体をつり下げて滑空する道具やスポーツ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱらぐらいだー",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スカイダイビング",
+      "explanation": "上空から降下し、パラシュートで着地するスポーツ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すかいだいびんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スキューバダイビング",
+      "explanation": "水中で呼吸できる器材を身につけて潜る活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すきゅーばだいびんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フリーダイビング",
+      "explanation": "水中で呼吸器を使わず、息を止めて潜る競技や活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふりーだいびんぐ",
+        "sources": [
+          "https://www.joc.or.jp/sports/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "釣り",
+      "explanation": "魚を釣ること。レジャーや競技として楽しむこともある。",
+      "aliases": [
+        "魚釣り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つり",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "釣りをする",
+        "魚釣り",
+        "海でフィッシング",
+        "海のフィッシング",
+        "船でフィッシング",
+        "ルアーフィッシング",
+        "フライフィッシング"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャニオニング",
+      "explanation": "渓谷を歩いたり泳いだりして流れに沿って下る活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃにおにんぐ",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラフティング",
+      "explanation": "複数人でゴムボートをこぎ、川を下る活動や競技。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らふてぃんぐ",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "キャンプ",
+      "explanation": "屋外にテントなどを張り、泊まったり過ごしたりする活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃんぷ",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "登山",
+      "explanation": "山に登ること。自然と親しんだり山頂を目指したりする。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とざん",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハイキング",
+      "explanation": "自然の中などを比較的気軽に歩いて楽しむ活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいきんぐ",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ワンダーフォーゲル",
+      "explanation": "山野を歩き、自然と親しむことを重んじる活動。",
+      "aliases": [
+        "ワンゲル"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わんだーふぉーげる",
+        "sources": [
+          "https://www.japan-sports.or.jp/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    }
+  ]
+}

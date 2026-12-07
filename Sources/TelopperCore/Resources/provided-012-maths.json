@@ -1,0 +1,805 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-maths",
+  "entries": [
+    {
+      "term": "オイラーの公式",
+      "explanation": "複素数の指数関数と正弦・余弦を結びつける等式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おいらーのこうしき",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "素数",
+      "explanation": "二以上の整数で、一とその数自身だけで割り切れる数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そすう",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "素因数分解",
+      "explanation": "二以上の整数を、素数の積の形に書き表すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そいんすうぶんかい",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フェルマーの最終定理",
+      "explanation": "三乗以上で、正整数二つのべきの和は同じ次数のべきにならない。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇるまーのさいしゅうていり",
+        "sources": [
+          "https://mathworld.wolfram.com/FermatsLastTheorem.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リーマン予想",
+      "explanation": "ゼータ関数の自明でない零点の実部が二分の一だとする予想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りーまんよそう",
+        "sources": [
+          "https://www.claymath.org/millennium-problems/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "確率変数",
+      "explanation": "確率的に得られる結果に、数値を割り当てる関数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくりつへんすう",
+        "sources": [
+          "https://openstax.org/details/books/introductory-statistics-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "条件付き確率",
+      "explanation": "ある出来事が起きたと分かったとき、別のことが起きる確率。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうけんつきかくりつ",
+        "sources": [
+          "https://openstax.org/details/books/introductory-statistics-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベイズの定理",
+      "explanation": "得られた結果を使い、原因などの確率を更新する式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べいずのていり",
+        "sources": [
+          "https://openstax.org/details/books/introductory-statistics-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カイ二乗検定",
+      "explanation": "観測数と予想数のずれなどをカイ二乗分布で調べる方法。",
+      "aliases": [
+        "カイ２乗検定"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいにじょうけんてい",
+        "sources": [
+          "https://openstax.org/details/books/introductory-statistics-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "回帰分析",
+      "explanation": "ある値を他の変数からどの程度説明できるかを調べる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいきぶんせき",
+        "sources": [
+          "https://openstax.org/details/books/introductory-statistics-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主成分分析",
+      "explanation": "多くの変数の違いを、少数の新しい軸にまとめる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅせいぶんぶんせき",
+        "sources": [
+          "https://openstax.org/details/books/introductory-statistics-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベクトル空間",
+      "explanation": "ベクトル同士の和や定数倍を行えるよう定めた集合。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べくとるくうかん",
+        "sources": [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "固有値",
+      "explanation": "変換で固有ベクトルが何倍になるかを表す値。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こゆうち",
+        "sources": [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "固有ベクトル",
+      "explanation": "線形変換で自分の定数倍になるゼロでないベクトル。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こゆうべくとる",
+        "sources": [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行列式",
+      "explanation": "正方行列から求まり、体積の倍率や逆変換の有無を示す値。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょうれつしき",
+        "sources": [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "線形代数",
+      "explanation": "ベクトルや行列、線形変換などを扱う数学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんけいだいすう",
+        "sources": [
+          "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "群論",
+      "explanation": "一種類の演算でまとまる群を研究する数学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐんろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "環論",
+      "explanation": "足し算と掛け算を備えた環を研究する数学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体論",
+      "explanation": "四則演算ができる集合である体を研究する数学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トポロジー",
+      "explanation": "連続的に変形しても変わらない図形などの性質を調べる数学。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とぽろじー",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "位相空間",
+      "explanation": "点の集合に開集合を定め、近さや連続性を扱える空間。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いそうくうかん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "微分方程式",
+      "explanation": "未知の関数とその変化率との関係を表す方程式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びぶんほうていしき",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "複素解析",
+      "explanation": "複素数を変数とする関数の性質を研究する数学。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくそかいせき",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フーリエ解析",
+      "explanation": "波や信号を異なる周波数の成分に分ける解析。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふーりえかいせき",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラプラス変換",
+      "explanation": "時間で変わる関数を別の変数の関数へ移す積分変換。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らぷらすへんかん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "集合論",
+      "explanation": "対象をまとめた集合と、その関係を研究する数学。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうごうろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カントールのパラドックス",
+      "explanation": "全ての集合の集合を仮定すると、濃度の比較で生じる矛盾。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんとーるのぱらどっくす",
+        "sources": [
+          "https://mathworld.wolfram.com/CantorsParadox.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ゲーデルの不完全性定理",
+      "explanation": "算術を含む一定の体系では、体系内で決着しない命題がある。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げーでるのふかんぜんせいていり",
+        "sources": [
+          "https://plato.stanford.edu/entries/goedel-incompleteness/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "公理系",
+      "explanation": "証明の出発点として認められた公理の組み合わせ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうりけい",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "証明論",
+      "explanation": "推論の規則や、形式的な証明そのものを調べる理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうめいろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "計算可能性理論",
+      "explanation": "手順に従ってどんな問題を解けるかという限界を調べる理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいさんかのうせいりろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チューリングマシン",
+      "explanation": "記号の読み書きで計算の手順を記述する理論上の機械。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅーりんぐましん",
+        "sources": [
+          "https://plato.stanford.edu/entries/turing-machine/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "NP完全問題",
+      "explanation": "ＮＰに属し、ＮＰのどの問題も多項式時間で変換できる問題。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えぬぴーかんぜんもんだい",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "P対NP問題",
+      "explanation": "解答を速く確認できる問題が、同じく速く解けるかという問い。",
+      "aliases": [
+        "P vs NP"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーたいえぬぴーもんだい",
+        "sources": [
+          "https://www.claymath.org/millennium-problems/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗号論",
+      "explanation": "情報を守る暗号の仕組みや安全性を研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんごうろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "情報理論",
+      "explanation": "情報の量や、伝送・圧縮の限界を数学で扱う理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうほうりろん",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハフマン符号",
+      "explanation": "現れやすい記号ほど短い符号を与える圧縮用の符号。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はふまんふごう",
+        "sources": [
+          "https://xlinux.nist.gov/dads/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "誤り訂正符号",
+      "explanation": "情報に冗長さを加え、読み取りや伝送の誤りを直す符号。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あやまりていせいふごう",
+        "sources": [
+          "https://mathworld.wolfram.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

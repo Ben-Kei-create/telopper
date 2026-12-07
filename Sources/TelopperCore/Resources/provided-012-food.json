@@ -1,0 +1,3392 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-food",
+  "entries": [
+    {
+      "term": "燻製",
+      "explanation": "食材を煙に当て、香りを付けたり保存性を高めたりしたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くんせい",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "干物",
+      "explanation": "魚などを干し、水分を減らして保存しやすくした食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひもの",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "漬物",
+      "explanation": "野菜などを塩やぬか、調味液に漬けて作る食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つけもの",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "塩漬け",
+      "explanation": "食材を塩や塩水に漬け、味を付けたり保存したりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しおづけ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "酢漬け",
+      "explanation": "食材を酢や酢入りの調味液に漬けたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すづけ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "糖漬け",
+      "explanation": "果物などを砂糖や糖液に漬けて作る食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうづけ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "低温調理",
+      "explanation": "食材を比較的低い温度で時間をかけて加熱する調理法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていおんちょうり",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "直火焼き",
+      "explanation": "炎や炭火の熱を直接当てて食材を焼く調理法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じかびやき",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強火",
+      "explanation": "調理で火力を強くし、短時間に熱を加える火加減。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つよび",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中火",
+      "explanation": "強火と弱火の中間にあたる調理時の火加減。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうび",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "弱火",
+      "explanation": "調理で火力を弱め、急に温度が上がらない火加減。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よわび",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "とろ火",
+      "explanation": "ごく弱い火で、煮立てずにじっくり熱を加える火加減。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とろび",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湯煎",
+      "explanation": "容器を湯に当て、中身を間接的に温めること。",
+      "aliases": [
+        "湯せん"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆせん",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蒸し煮",
+      "explanation": "蓋をして少量の汁や食材の水分を使い、蒸すように煮る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むしに",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "炒め物",
+      "explanation": "鍋などで食材を動かしながら加熱して作る料理。",
+      "aliases": [
+        "炒めもの"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いためもの",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "揚げ物",
+      "explanation": "油の中で食材を加熱し、中まで火を通した料理。",
+      "aliases": [
+        "揚げもの"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あげもの",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "素揚げ",
+      "explanation": "衣や粉をつけず、食材をそのまま揚げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すあげ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天ぷら",
+      "explanation": "魚や野菜などに小麦粉の衣をつけて油で揚げた料理。",
+      "aliases": [
+        "天麩羅"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんぷら",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フライ",
+      "explanation": "食材にパン粉などの衣をつけて油で揚げた料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらい",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "フライの衣",
+        "フライを揚げ",
+        "エビフライ",
+        "アジフライ",
+        "カキフライ",
+        "魚のフライ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "カツ",
+      "explanation": "肉や魚などにパン粉をつけて揚げるカツレツの略。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かつ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シチュー",
+      "explanation": "肉や野菜などを、汁ごとじっくり煮込んだ料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しちゅー",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コンソメ",
+      "explanation": "肉や野菜などから味を取り、澄ませたスープ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんそめ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブイヨン",
+      "explanation": "肉や骨、野菜などを水から煮て取る西洋料理のだし。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶいよん",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フォン",
+      "explanation": "肉や骨、野菜などから取る、ソースの土台になるだし。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉん",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ソース用のフォン",
+        "フォンを取る",
+        "仔牛のフォン",
+        "フォン・ド・ヴォー",
+        "フォンのだし"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ルウ",
+      "explanation": "小麦粉と油脂を加熱した料理の土台。カレーなどに使う。",
+      "aliases": [
+        "カレールウ",
+        "カレールー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るう",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://housefoods.jp/recipe/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "カレーのルー",
+        "シチューのルー",
+        "カレールウ",
+        "カレールー",
+        "シチュールウ",
+        "シチュールー",
+        "ルーを溶かす",
+        "ルーを煮込む"
+      ]
+    },
+    {
+      "term": "ソース",
+      "explanation": "料理にかけたり絡めたりして風味を加える調味料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そーす",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドレッシング",
+      "explanation": "主にサラダにかけて味をつける液状の調味料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どれっしんぐ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マヨネーズ",
+      "explanation": "卵や酢、油などを混ぜて乳化させた調味料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まよねーず",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ケチャップ",
+      "explanation": "主にトマトを煮つめ、香辛料などを加えた調味料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けちゃっぷ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マスタード",
+      "explanation": "からし菜の種を原料とし、辛みや香りを加える調味料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ますたーど",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タバスコ",
+      "explanation": "唐辛子や酢などから作られる、辛みのあるソースの商標。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たばすこ",
+        "sources": [
+          "https://www.tabasco.com/hot-sauces/original-red-sauce/"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "醤油",
+      "explanation": "主に大豆と小麦を発酵させて作る液体の調味料。",
+      "aliases": [
+        "しょうゆ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうゆ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "味噌",
+      "explanation": "大豆に塩と麹を加え、発酵させて作る調味料。",
+      "aliases": [
+        "みそ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みそ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "味醂",
+      "explanation": "もち米などが原料の、甘みや照りを加える調味料。",
+      "aliases": [
+        "みりん"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みりん",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "料理酒",
+      "explanation": "料理の香りやうま味を引き出すための酒。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りょうりしゅ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "米酢",
+      "explanation": "米が主な原料で、発酵させて作る食用の酢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こめず",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "穀物酢",
+      "explanation": "米や小麦などの穀物を原料にした食用の酢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくもつす",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黒酢",
+      "explanation": "玄米などを使い、熟成などで色が濃くなった酢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろず",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バルサミコ酢",
+      "explanation": "ブドウ果汁を煮つめて用いる、甘みのある酢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばるさみこす",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オリーブオイル",
+      "explanation": "オリーブの果実から搾って作られる食用油。",
+      "aliases": [
+        "オリーブ油"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりーぶおいる",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ごま油",
+      "explanation": "ゴマの種子から搾った油。焙煎したものは香りが強い。",
+      "aliases": [
+        "胡麻油"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごまあぶら",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サラダ油",
+      "explanation": "低温でも固まりにくく、加熱せずに使える精製植物油。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さらだあぶら",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラード",
+      "explanation": "豚の脂肪から取った、調理や製菓に使われる油脂。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らーど",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘット",
+      "explanation": "牛の脂肪から取った、調理などに使われる油脂。",
+      "aliases": [
+        "牛脂"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へっと",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マーガリン",
+      "explanation": "植物油などに水分を混ぜ、バターに似せた食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まーがりん",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ショートニング",
+      "explanation": "菓子などにさくっとした食感を出すための加工油脂。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょーとにんぐ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "生クリーム",
+      "explanation": "牛乳などから得られる、脂肪分の多い部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なまくりーむ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サワークリーム",
+      "explanation": "クリームに乳酸菌を加えて発酵させた酸味のある食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さわーくりーむ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヨーグルト",
+      "explanation": "牛乳などを乳酸菌で発酵させた酸味のある食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よーぐると",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "小麦粉",
+      "explanation": "小麦をひいて作る粉。パンや麺などの材料になる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こむぎこ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "強力粉",
+      "explanation": "タンパク質が多い小麦粉。こねたときに弾力が出やすい。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうりきこ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薄力粉",
+      "explanation": "タンパク質が少ない小麦粉。ケーキなどに使われる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくりきこ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中力粉",
+      "explanation": "タンパク質の量が薄力粉と強力粉の中間の小麦粉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうりきこ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "米粉",
+      "explanation": "米を細かくひいた粉。菓子やパンなどに用いる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こめこ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "片栗粉",
+      "explanation": "料理のとろみなどに使う粉。現在は主にジャガイモ由来。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたくりこ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コーンスターチ",
+      "explanation": "トウモロコシから取り出したデンプンの粉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こーんすたーち",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ベーキングパウダー",
+      "explanation": "気体を生じさせ、菓子の生地を膨らませる粉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べーきんぐぱうだー",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドライイースト",
+      "explanation": "パン生地などを発酵させる酵母を乾燥させたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どらいいーすと",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "砂糖",
+      "explanation": "サトウキビなどから取る、ショ糖を主成分とする甘味料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さとう",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "黒糖",
+      "explanation": "サトウキビの搾り汁を煮つめて作る、色と風味の濃い砂糖。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくとう",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グラニュー糖",
+      "explanation": "白くさらさらした粒状の砂糖で、癖が少ない。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらにゅーとう",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "粉糖",
+      "explanation": "砂糖を細かな粉末にした、製菓などに使う材料。",
+      "aliases": [
+        "粉砂糖"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふんとう",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蜂蜜",
+      "explanation": "ミツバチが花の蜜を集め、巣の中に蓄えたもの。",
+      "aliases": [
+        "はちみつ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はちみつ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メープルシロップ",
+      "explanation": "カエデの樹液を煮つめて作る香りのある甘い液体。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めーぷるしろっぷ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "水飴",
+      "explanation": "デンプンを分解して作る、粘り気のある甘い液体。",
+      "aliases": [
+        "水あめ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずあめ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "昆布出汁",
+      "explanation": "昆布を水に浸すなどして、うま味を取り出しただし。",
+      "aliases": [
+        "昆布だし"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんぶだし",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鰹節",
+      "explanation": "カツオの身を加熱して乾燥させた、だしなどに使う食品。",
+      "aliases": [
+        "かつお節"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かつおぶし",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮干し",
+      "explanation": "小魚などを煮てから乾燥させ、だしにも使う食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にぼし",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "椎茸出汁",
+      "explanation": "干しシイタケなどから、香りやうま味を取っただし。",
+      "aliases": [
+        "しいたけだし"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しいたけだし",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鶏ガラ",
+      "explanation": "肉を外した鶏の骨や軟骨など。だしの材料になる。",
+      "aliases": [
+        "鶏がら"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりがら",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豚骨",
+      "explanation": "豚の骨。煮込むとスープのうま味の材料になる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とんこつ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "牛骨",
+      "explanation": "牛の骨。煮出すとうま味のあるだしの材料になる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎゅうこつ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "香味野菜",
+      "explanation": "料理に香りや風味を加えるために使う野菜。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうみやさい",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ショウガ",
+      "explanation": "辛みと香りがある地下茎を、薬味などに使う植物。",
+      "aliases": [
+        "生姜"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうが",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ネギ",
+      "explanation": "白い茎や緑の葉を、加熱したり薬味にしたりする野菜。",
+      "aliases": [
+        "葱"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねぎ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パセリ",
+      "explanation": "縮れた葉などを持ち、料理の香り付けに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱせり",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "セロリ",
+      "explanation": "筋のある太い葉柄を食べる、香りの強い野菜。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せろり",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ローリエ",
+      "explanation": "月桂樹の葉。煮込み料理の香り付けに使う。",
+      "aliases": [
+        "ローレル",
+        "月桂樹の葉"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろーりえ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タイム",
+      "explanation": "細かな葉に香りを持ち、肉料理などに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいむ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ハーブのタイム",
+        "タイムの葉",
+        "香草のタイム",
+        "タイムを刻",
+        "タイムを加え"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ローズマリー",
+      "explanation": "針のような葉に強い香りがあり、焼き物などに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろーずまりー",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バジル",
+      "explanation": "葉に甘く爽やかな香りがあり、パスタなどに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばじる",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オレガノ",
+      "explanation": "葉の香りをピザやトマト料理などに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おれがの",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "セージ",
+      "explanation": "やや渋みのある香りを持ち、肉料理などに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せーじ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タラゴン",
+      "explanation": "葉に甘い香りがあり、ソースや酢の香り付けに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たらごん",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ディル",
+      "explanation": "糸のように細い葉を持ち、魚料理などに使うハーブ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でぃる",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミント",
+      "explanation": "葉に清涼感のある香りがあり、飲料や菓子に使う植物。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みんと",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シソ",
+      "explanation": "緑や紫の葉を持ち、薬味や漬物などに使う香味野菜。",
+      "aliases": [
+        "紫蘇"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しそ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミョウガ",
+      "explanation": "花のつぼみに独特の香りがあり、薬味などに使う植物。",
+      "aliases": [
+        "茗荷"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みょうが",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ワサビ",
+      "explanation": "すりおろすと鼻に抜ける辛みが生じる香辛料。",
+      "aliases": [
+        "山葵"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わさび",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カラシ",
+      "explanation": "からし菜の種を原料とする、鼻に抜ける辛みの調味料。",
+      "aliases": [
+        "からし"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からし",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "七味唐辛子",
+      "explanation": "唐辛子に山椒やゴマなどを加えた混合香辛料。",
+      "aliases": [
+        "七味とうがらし"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しちみとうがらし",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一味唐辛子",
+      "explanation": "唐辛子だけを粉にした、辛みを足す香辛料。",
+      "aliases": [
+        "一味とうがらし"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちみとうがらし",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コショウ",
+      "explanation": "コショウの実を加工して作る、辛みと香りのある香辛料。",
+      "aliases": [
+        "胡椒"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こしょう",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "黒コショウ",
+      "explanation": "コショウの実を皮ごと乾かす、香りの強い香辛料。",
+      "aliases": [
+        "黒胡椒"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろこしょう",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白コショウ",
+      "explanation": "コショウの実の皮を除いて乾かした香辛料。",
+      "aliases": [
+        "白胡椒"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しろこしょう",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピンクペッパー",
+      "explanation": "赤や桃色の実が見た目のアクセントになる香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴんくぺっぱー",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パプリカパウダー",
+      "explanation": "甘みのある赤いトウガラシを乾燥させて粉にした香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱぷりかぱうだー",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クミン",
+      "explanation": "種のような実を使う、カレーなどでおなじみの香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くみん",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コリアンダー",
+      "explanation": "葉や実を使う香草。葉はパクチーとも呼ばれる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こりあんだー",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ターメリック",
+      "explanation": "ウコンの地下茎を粉にした、黄色い香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たーめりっく",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カルダモン",
+      "explanation": "さやの中の種に爽やかな芳香がある香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かるだもん",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シナモン",
+      "explanation": "ニッケイ類の樹皮から取る、甘い香りの香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しなもん",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クローブ",
+      "explanation": "チョウジのつぼみを乾燥させた、強い香りの香辛料。",
+      "aliases": [
+        "丁子"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろーぶ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ナツメグ",
+      "explanation": "ニクズクの種子から作る、甘く温かみのある香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なつめぐ",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メース",
+      "explanation": "ニクズクの種子を包む赤い部分を乾かした香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めーす",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "香辛料のメース",
+        "スパイスのメース",
+        "メースの香り",
+        "メースとナツメグ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "スターアニス",
+      "explanation": "星形の実に甘い香りがある香辛料。八角ともいう。",
+      "aliases": [
+        "八角"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すたーあにす",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "花椒",
+      "explanation": "中国料理で使う、舌がしびれるような香りの香辛料。",
+      "aliases": [
+        "ホアジャオ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほあじゃお",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "山椒",
+      "explanation": "葉や実に爽やかな香りとしびれる辛みを持つ植物。",
+      "aliases": [
+        "サンショウ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんしょう",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サフラン",
+      "explanation": "花のめしべから取り、料理を黄色く色付けする香辛料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さふらん",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バニラビーンズ",
+      "explanation": "バニラのさやを加工した、菓子などの香り付けの材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばにらびーんず",
+        "sources": [
+          "https://www.sbfoods.co.jp/sbsoken/",
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カカオマス",
+      "explanation": "焙煎したカカオ豆の中身をすりつぶしたチョコの原料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かかおます",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ココアバター",
+      "explanation": "カカオ豆から取る、チョコレートの口どけを作る油脂。",
+      "aliases": [
+        "カカオバター"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ここあばたー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クーベルチュール",
+      "explanation": "カカオバターを多く含み、製菓の被覆などに使うチョコ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くーべるちゅーる",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイシング",
+      "explanation": "粉砂糖などを合わせ、菓子の表面に塗る飾り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいしんぐ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マジパン",
+      "explanation": "すりつぶしたアーモンドに砂糖を混ぜた菓子や飾り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まじぱん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フォンダン",
+      "explanation": "砂糖の細かな結晶を含む、菓子の被覆などに使う糖衣。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉんだん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "キャラメル",
+      "explanation": "砂糖を加熱して色や香りを出したもの。菓子の名にもなる。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃらめる",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プラリネ",
+      "explanation": "ナッツに加熱した砂糖を絡めたもの。すりつぶしても使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらりね",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガナッシュ",
+      "explanation": "チョコレートと生クリームなどを混ぜ合わせたなめらかな材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がなっしゅ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヌガー",
+      "explanation": "砂糖や水飴などを固め、ナッツなどを加えた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬがー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メレンゲ",
+      "explanation": "卵白を泡立てたもの。焼き菓子の材料などに使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めれんげ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マカロン",
+      "explanation": "アーモンド粉入りの丸い生地に、クリームなどを挟む菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まかろん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シュー生地",
+      "explanation": "焼くと中が空洞になり、シュークリームなどに使う生地。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅーきじ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パイ生地",
+      "explanation": "粉と油脂で作り、焼くと層やさくっとした食感が出る生地。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱいきじ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タルト生地",
+      "explanation": "型に敷いて焼き、具やクリームを載せる土台になる生地。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たるときじ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スポンジケーキ",
+      "explanation": "卵の泡などを利用し、ふんわりと焼き上げた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぽんじけーき",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パウンドケーキ",
+      "explanation": "粉やバター、砂糖、卵を使う、目の詰まった焼き菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱうんどけーき",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シフォンケーキ",
+      "explanation": "卵白の泡などを使い、軽く柔らかく焼き上げた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しふぉんけーき",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クッキー",
+      "explanation": "小麦粉や油脂、砂糖などを混ぜて焼いた小さな菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くっきー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サブレ",
+      "explanation": "バターなどを使い、さくさくと崩れる食感を出した焼き菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さぶれ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ビスケット",
+      "explanation": "小麦粉などの生地を焼いた、乾いた食感の菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びすけっと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スコーン",
+      "explanation": "粉や油脂などを合わせて焼く、英国などの菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すこーん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パンケーキ",
+      "explanation": "粉や卵などを混ぜた生地を、平たい鍋で焼く菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱんけーき",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ワッフル",
+      "explanation": "格子模様がつく型で生地を焼き上げた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わっふる",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クレープ",
+      "explanation": "粉、卵、牛乳などの生地を薄く広げて焼いた料理や菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くれーぷ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドーナツ",
+      "explanation": "小麦粉などの生地を油で揚げた菓子。輪形などがある。",
+      "aliases": [
+        "ドーナッツ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どーなつ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "チュロス",
+      "explanation": "細長い棒状などに絞った生地を揚げた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅろす",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エクレア",
+      "explanation": "細長いシュー生地にクリームを詰め、上に糖衣などを塗る菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えくれあ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミルフィーユ",
+      "explanation": "薄く焼いたパイを、クリームなどと交互に重ねた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みるふぃーゆ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タルト",
+      "explanation": "器の形に焼いた生地へ、果物やクリームなどを載せた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たると",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プリン",
+      "explanation": "卵や牛乳などを混ぜて加熱し、柔らかく固めた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷりん",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ゼリー",
+      "explanation": "果汁や砂糖液などを、ゼラチンなどで弾力のある形に固めた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜりー",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ババロア",
+      "explanation": "卵や牛乳、クリームなどをゼラチンで固めた冷たい菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばばろあ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ムース",
+      "explanation": "泡立てた材料を含ませ、軽くなめらかに仕上げた料理や菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むーす",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パンナコッタ",
+      "explanation": "クリームなどを温め、ゼラチンで固めたイタリアの菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱんなこった",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ティラミス",
+      "explanation": "コーヒーを含ませた生地とチーズクリームを重ねた菓子。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぃらみす",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コンポート",
+      "explanation": "果物を砂糖液などで煮て、形を残した甘い料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんぽーと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ジャム",
+      "explanation": "果物などを砂糖と煮つめ、粘りのある状態にした食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃむ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マーマレード",
+      "explanation": "かんきつの果肉や果皮を砂糖と煮つめたジャム。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まーまれーど",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グラニテ",
+      "explanation": "果汁などを凍らせ、粒の粗い氷状にした冷菓。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらにて",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シャーベット",
+      "explanation": "果汁などを凍らせて作る、氷の食感を持つ冷菓。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゃーべっと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ジェラート",
+      "explanation": "イタリアの冷菓。牛乳や果物などを使い、きめが細かい。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じぇらーと",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイスクリーム",
+      "explanation": "牛乳などを使い、空気を含ませながら凍らせた冷菓。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいすくりーむ",
+        "sources": [
+          "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_01110.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    }
+  ]
+}

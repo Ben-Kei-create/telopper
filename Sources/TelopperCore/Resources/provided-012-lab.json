@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-lab",
+  "entries": [
+    {
+      "term": "仮説",
+      "explanation": "観察結果などを説明するために立てた、検証できる仮の説明。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かせつ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "検証",
+      "explanation": "観察や実験などの結果を基に、考えや主張を確かめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けんしょう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対照実験",
+      "explanation": "調べたい条件を変えた群と、比較のための群を比べる実験。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいしょうじっけん",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "独立変数",
+      "explanation": "影響を調べるため、実験などで条件として変える変数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どくりつへんすう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "従属変数",
+      "explanation": "別の条件が変わった結果として、測定される変数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうぞくへんすう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "制御変数",
+      "explanation": "調べたい効果に影響しないよう、一定に保つなどする変数。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいぎょへんすう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "系統誤差",
+      "explanation": "測定方法や装置などにより、結果が一定方向へ偏る誤差。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいとうごさ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "偶然誤差",
+      "explanation": "繰り返し測るたびに向きや大きさが不規則に変わる誤差。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐうぜんごさ",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "有効数字",
+      "explanation": "測定値の中で、精度を表すために意味を持つ桁の数字。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうこうすうじ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "再現性",
+      "explanation": "同じ手順や条件で試すと、同様の結果が得られる性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいげんせい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プレパラート",
+      "explanation": "顕微鏡で観察するためにスライドガラスに載せた標本。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれぱらーと",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "顕微鏡",
+      "explanation": "肉眼では見にくい小さな対象を拡大して観察する装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けんびきょう",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対物レンズ",
+      "explanation": "顕微鏡などで対象の近くにあり、像を作るレンズ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいぶつれんず",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "接眼レンズ",
+      "explanation": "顕微鏡などで、目の側にあり像を拡大するレンズ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せつがんれんず",
+        "sources": [
+          "https://openstax.org/details/books/biology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ビーカー",
+      "explanation": "液体を入れたり混ぜたりする、注ぎ口のある円筒の容器。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーかー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "フラスコ",
+      "explanation": "液体を入れたり反応に使ったりする、首が細い実験容器。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらすこ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "メスシリンダー",
+      "explanation": "液体の体積を測る、目盛りの付いた細長い円筒。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めすしりんだー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ピペット",
+      "explanation": "少量の液体を吸い取り、移し替えるための器具。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴぺっと",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ビュレット",
+      "explanation": "目盛りと栓があり、出した液体の量を測る管状の器具。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びゅれっと",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "蒸発皿",
+      "explanation": "溶液の溶媒を蒸発させるために使う浅い耐熱の皿。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょうはつざら",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "坩堝",
+      "explanation": "高い温度で物質を溶かすなどのための耐熱容器。",
+      "aliases": [
+        "るつぼ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るつぼ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ガスバーナー",
+      "explanation": "燃料ガスで炎を作り、実験器具や物質を加熱する器具。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がすばーなー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "薬紙",
+      "explanation": "少量の粉末などを量るとき、天秤の皿に敷く紙。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やくし",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上皿天秤",
+      "explanation": "皿の上の物と分銅をつり合わせて質量を測る器具。",
+      "aliases": [
+        "上皿てんびん"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うわざらてんびん",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電子天秤",
+      "explanation": "質量を電気的に測り、数字で表示する装置。",
+      "aliases": [
+        "電子てんびん"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんしてんびん",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遠心分離機",
+      "explanation": "高速回転により、液体に混ざる成分を分ける装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんしんぶんりき",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オートクレーブ",
+      "explanation": "高圧の蒸気などを使い、加熱や滅菌を行う密閉装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーとくれーぶ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ドラフト",
+      "explanation": "有害な蒸気などを外へ排気する、実験用の囲い。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どらふと",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "ドラフトチャンバー",
+        "実験室のドラフト",
+        "実験用のドラフト",
+        "ドラフト内で試薬"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "pHメーター",
+      "explanation": "溶液の酸性やアルカリ性の目安となるｐＨを測る装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーえいちめーたー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "分光光度計",
+      "explanation": "波長ごとに、試料が光をどれだけ吸うかを測る装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんこうこうどけい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ガスクロマトグラフィー",
+      "explanation": "気体の流れに乗せた成分を分ける分析法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がすくろまとぐらふぃー",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "NMR",
+      "explanation": "磁場中の原子核が示す共鳴を測り、分子などを調べる方法。",
+      "aliases": [
+        "核磁気共鳴"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えぬえむあーる",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "質量分析計",
+      "explanation": "イオンの質量と電荷の比を測り、物質を調べる装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しつりょうぶんせきけい",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "X線回折",
+      "explanation": "結晶などでＸ線が散乱してできる模様から構造を調べる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えっくすせんかいせつ",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "走査型電子顕微鏡",
+      "explanation": "細い電子線で表面を調べ、凹凸などを画像にする装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうさがたでんしけんびきょう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "透過型電子顕微鏡",
+      "explanation": "薄い試料を通った電子を集め、内部を拡大して見る装置。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうかがたでんしけんびきょう",
+        "sources": [
+          "https://openstax.org/details/books/chemistry-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

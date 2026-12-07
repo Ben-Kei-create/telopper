@@ -1,0 +1,1559 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-012-earth",
+  "entries": [
+    {
+      "term": "造山運動",
+      "explanation": "地殻が変形したり持ち上がったりして山地を作る過程。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうざんうんどう",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プレート境界",
+      "explanation": "地球表面を覆う岩板同士が、接したり離れたりする場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれーときょうかい",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "海溝型地震",
+      "explanation": "海溝付近の沈み込むプレートなどに関係して起きる地震。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいこうがたじしん",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "断層型地震",
+      "explanation": "陸地などの断層のずれによって起きる地震。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんそうがたじしん",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "P波",
+      "explanation": "地震波のうち速く伝わり、初期微動を起こす縦波。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーは",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-3-measuring-earthquakes/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "S波",
+      "explanation": "Ｐ波より遅く伝わり、主要動を起こす地震の横波。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすは",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-3-measuring-earthquakes/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "初期微動",
+      "explanation": "地震の初めにＰ波が届いて感じられる小さな揺れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょきびどう",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主要動",
+      "explanation": "初期微動の後にＳ波などが届いて起こる大きな揺れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅようどう",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "初期微動継続時間",
+      "explanation": "観測地点にＰ波が届いてからＳ波が届くまでの時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょきびどうけいぞくじかん",
+        "sources": [
+          "https://opentextbc.ca/physicalgeology2ed/chapter/11-1-what-is-an-earthquake/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マグマ溜まり",
+      "explanation": "火山の地下などで、マグマが集まっている場所。",
+      "aliases": [
+        "マグマだまり"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まぐまだまり",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "火砕流",
+      "explanation": "火山噴出物と高温の気体が斜面を速く流れ下る現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かさいりゅう",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "火山灰",
+      "explanation": "噴火で放出される、直径二ミリ未満の細かな破片。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かざんばい",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "火山岩",
+      "explanation": "地表付近でマグマが急に冷え固まってできた岩石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かざんがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "深成岩",
+      "explanation": "地下深くでマグマがゆっくり冷え固まってできた岩石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんせいがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "玄武岩",
+      "explanation": "ケイ酸分が比較的少なく、黒っぽいことの多い火山岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんぶがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "安山岩",
+      "explanation": "ケイ酸分が玄武岩と流紋岩の中間くらいの火山岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんざんがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流紋岩",
+      "explanation": "ケイ酸分が多く、流れたような模様が出ることのある火山岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうもんがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "花崗岩",
+      "explanation": "石英や長石などの結晶が見える、ケイ酸分の多い深成岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かこうがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閃緑岩",
+      "explanation": "安山岩に近い成分を持ち、地下でゆっくり固まった深成岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんりょくがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "斑レイ岩",
+      "explanation": "玄武岩に近い成分を持ち、地下でゆっくり固まった深成岩。",
+      "aliases": [
+        "斑れい岩"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんれいがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "柱状節理",
+      "explanation": "溶岩などが冷えて縮み、岩石に柱を区切る割れ目ができたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうじょうせつり",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "堆積岩",
+      "explanation": "砂や泥、生物の殻などが積み重なって固まった岩石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいせきがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "砂岩",
+      "explanation": "主に砂の大きさの粒が積もって固まった堆積岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "泥岩",
+      "explanation": "主に砂より細かな泥の粒が固まった堆積岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でいがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "礫岩",
+      "explanation": "主に丸みのある小石などが集まって固まった堆積岩。",
+      "aliases": [
+        "れき岩"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れきがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "石灰岩",
+      "explanation": "主に炭酸カルシウムでできた堆積岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せっかいがん",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チャート",
+      "explanation": "主に二酸化ケイ素でできた硬い堆積岩。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃーと",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "岩石のチャート",
+        "チャートという岩石",
+        "チャートの地層",
+        "チャート層",
+        "チャートの露頭"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "示準化石",
+      "explanation": "地層が堆積した時代を絞り込むのに役立つ化石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しじゅんかせき",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "示相化石",
+      "explanation": "地層が堆積した当時の環境を知る手掛かりになる化石。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しそうかせき",
+        "sources": [
+          "https://www.gsj.jp/geology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地質年代",
+      "explanation": "地球の歴史を地層や化石の変化などで分けた時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちしつねんだい",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カンブリア紀",
+      "explanation": "古生代の初めで、海の動物の化石が急に多様になる時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんぶりあき",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "古生代",
+      "explanation": "カンブリア紀に始まり、ペルム紀の終わりまで続いた時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こせいだい",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中生代",
+      "explanation": "三畳紀から白亜紀までにあたり、恐竜が繁栄した時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうせいだい",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "新生代",
+      "explanation": "白亜紀の終わりから現在まで続く地質時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんせいだい",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ジュラ紀",
+      "explanation": "三畳紀と白亜紀の間で、恐竜が多様化した地質時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゅらき",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白亜紀",
+      "explanation": "ジュラ紀の後にあたり、中生代の最後をなす時代。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はくあき",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アンモナイト",
+      "explanation": "渦巻き形などの殻を持ち、絶滅した海の頭足類。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんもないと",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "恐竜",
+      "explanation": "中生代に多様化した爬虫類の一群。鳥もその系統に属する。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうりゅう",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三葉虫",
+      "explanation": "体の背側が縦に三つに分かれる、古生代の節足動物。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんようちゅう",
+        "sources": [
+          "https://www.gsj.jp/geology/",
+          "https://stratigraphy.org/chart/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "温室効果ガス",
+      "explanation": "地表からの赤外線を吸収し、大気を温める気体。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんしつこうかがす",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フロンガス",
+      "explanation": "冷媒などに使われてきた、フッ素を含む化合物の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふろんがす",
+        "sources": [
+          "https://www.env.go.jp/earth/furon/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "気圧配置",
+      "explanation": "高気圧や低気圧がどこに分布しているかという状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きあつはいち",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "西高東低",
+      "explanation": "日本の西に高気圧、東に低気圧が並ぶ冬型の気圧配置。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいこうとうてい",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前線",
+      "explanation": "性質が異なる二つの気団の境目が地表と交わる線。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんせん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "気象の前線",
+        "前線が通過",
+        "前線が停滞",
+        "前線の影響で雨",
+        "天気図の前線"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "温暖前線",
+      "explanation": "暖かい気団が冷たい気団の上へ乗り上げながら進む境界。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんだんぜんせん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寒冷前線",
+      "explanation": "冷たい気団が暖かい気団の下へ潜り込みながら進む境界。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんれいぜんせん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "停滞前線",
+      "explanation": "暖気と寒気がせめぎ合い、ほとんど動かない前線。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていたいぜんせん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閉塞前線",
+      "explanation": "寒冷前線が温暖前線に追いついてできる前線。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へいそくぜんせん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "季節風",
+      "explanation": "季節の変化に伴い、主な向きが変わる風。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きせつふう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モンスーン",
+      "explanation": "季節に応じて向きが変わる風。降雨の季節にも関わる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もんすーん",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/yougo_hp/mokuji.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "太陽風",
+      "explanation": "太陽から宇宙空間へ流れ出す、電荷を持つ粒子の流れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいようふう",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コロナ",
+      "explanation": "太陽の表面の外側に広がる、非常に高温で薄い大気。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ころな",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "太陽コロナ",
+        "太陽のコロナ",
+        "恒星のコロナ",
+        "太陽の外層コロナ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "フレア",
+      "explanation": "太陽表面付近でエネルギーが急に放出される爆発現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれあ",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "太陽フレア",
+        "太陽のフレア",
+        "太陽面のフレア",
+        "恒星フレア"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "黒点",
+      "explanation": "太陽表面で周囲より温度が低く、暗く見える部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくてん",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "日食",
+      "explanation": "月が太陽の前を通り、太陽の一部や全部が隠れる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にっしょく",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "月食",
+      "explanation": "月が地球の影を通り、月の一部や全部が暗くなる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げっしょく",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "年周視差",
+      "explanation": "地球が公転することで、近くの天体の向きが変わって見えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ねんしゅうしさ",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "潮汐力",
+      "explanation": "場所による重力の差が、物体を伸ばすように働く力。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうせきりょく",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "満潮",
+      "explanation": "潮の満ち引きで、海面が高くなるとき。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まんちょう",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "干潮",
+      "explanation": "潮の満ち引きで、海面が低くなるとき。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんちょう",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大潮",
+      "explanation": "満潮と干潮の水位差が大きくなる時期の潮のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おおしお",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小潮",
+      "explanation": "満潮と干潮の水位差が小さくなる時期の潮のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こしお",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小惑星",
+      "explanation": "太陽を回る惑星より小さな天体。主に岩石などからなる。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうわくせい",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "彗星",
+      "explanation": "氷やちりを含む小天体。太陽に近づくと尾を伸ばすことがある。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すいせい",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流星",
+      "explanation": "宇宙の小さな粒が大気に入り、空を横切って光る現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうせい",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天の川銀河",
+      "explanation": "太陽系が属する、恒星やガスなどの巨大な集団。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あまのがわぎんが",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "局所銀河群",
+      "explanation": "天の川銀河やアンドロメダ銀河などを含む近傍の銀河の集まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょくしょぎんがぐん",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宇宙背景放射",
+      "explanation": "初期宇宙の光が冷え、今も全方向から届く電磁波。",
+      "aliases": [
+        "宇宙マイクロ波背景放射"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うちゅうはいけいほうしゃ",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ビッグバン",
+      "explanation": "宇宙が非常に熱く密な状態から膨張したとする考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びっぐばん",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ハッブルの法則",
+      "explanation": "遠方の銀河ほど、距離に比例して速く遠ざかるという関係。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はっぶるのほうそく",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "赤方偏移",
+      "explanation": "観測された光の波長が、元より長い方へずれること。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せきほうへんい",
+        "sources": [
+          "https://openstax.org/details/books/astronomy-2e",
+          "https://www.nao.ac.jp/faq/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
