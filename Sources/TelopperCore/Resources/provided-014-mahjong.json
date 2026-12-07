@@ -1,0 +1,2617 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-014-mahjong",
+  "entries": [
+    {
+      "term": "立直",
+      "explanation": "門前で聴牌したとき、点棒を出して宣言する役。",
+      "aliases": [
+        "リーチ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りーち",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "立直",
+        "リーチをかけ",
+        "リーチを掛け",
+        "リーチした",
+        "リーチ宣言",
+        "リーチする",
+        "麻雀のリーチ",
+        "リーチ一発",
+        "追っかけリーチ",
+        "リーチが入"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "一発",
+      "explanation": "立直後、鳴きを挟まず最初の自分のツモまでに和了する役。",
+      "aliases": [
+        "リーチ一発"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いっぱつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "リーチ一発",
+        "立直一発",
+        "立直で一発",
+        "一発でツモ",
+        "一発でロン",
+        "一発ツモ",
+        "一発消し"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "門前清自摸和",
+      "explanation": "牌を鳴いて手を開かず、自分で引いた牌で和了する役。",
+      "aliases": [
+        "門前清自模和",
+        "門前ツモ",
+        "メンゼンツモ",
+        "面前ツモ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めんぜんちんつもほー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "断么九",
+      "explanation": "一・九と字牌を使わず、二から八の数牌で作る役。",
+      "aliases": [
+        "タンヤオ",
+        "断ヤオ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんやお",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平和",
+      "explanation": "符が付かない形を条件に、四組の順子で作る門前役。",
+      "aliases": [
+        "ピンフ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴんふ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "ピンフ",
+        "平和の役",
+        "平和の手",
+        "平和とタンヤオ",
+        "平和で和了"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "一盃口",
+      "explanation": "同じ種類と数字の順子を二組作る門前の役。",
+      "aliases": [
+        "イーペーコー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いーぺーこー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "役牌",
+      "explanation": "三元牌や自風・場風の刻子などで成立する役。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やくはい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "海底摸月",
+      "explanation": "局で最後にツモる牌で、そのまま和了する役。",
+      "aliases": [
+        "海底撈月",
+        "ハイテイ",
+        "海底ツモ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいていもーゆえ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "河底撈魚",
+      "explanation": "局で最後に捨てられた牌をロンして和了する役。",
+      "aliases": [
+        "ホウテイ",
+        "河底ロン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうていらおゆい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "嶺上開花",
+      "explanation": "カンの直後に補充した嶺上牌で和了する役。",
+      "aliases": [
+        "リンシャンカイホウ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りんしゃんかいほう",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "槍槓",
+      "explanation": "他家がポンに加えてカンしようとした牌で和了する役。",
+      "aliases": [
+        "チャンカン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃんかん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対々和",
+      "explanation": "四組すべてを刻子か槓子でそろえて作る役。",
+      "aliases": [
+        "トイトイ",
+        "トイトイホー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "といとい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三暗刻",
+      "explanation": "鳴かずにそろえた刻子や槓子を三組作る役。",
+      "aliases": [
+        "サンアンコー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんあんこー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三色同順",
+      "explanation": "万・筒・索の三種類で同じ数字の順子を作る役。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんしょくどうじゅん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一気通貫",
+      "explanation": "一種類の数牌で一二三・四五六・七八九を作る役。",
+      "aliases": [
+        "イッツー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いっきつうかん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "イッツー",
+        "麻雀の一気通貫",
+        "一気通貫の役",
+        "一気通貫で和了",
+        "一気通貫の形"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "混全帯么九",
+      "explanation": "全ての面子と雀頭に、一・九か字牌を含む役。",
+      "aliases": [
+        "チャンタ",
+        "混全帯幺九"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほんちゃんたいやおちゅう",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "七対子",
+      "explanation": "互いに異なる七種類の牌を、同じ牌二枚ずつで作る役。",
+      "aliases": [
+        "チートイツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちーといつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "混一色",
+      "explanation": "一種類の数牌と字牌だけで手をそろえる役。",
+      "aliases": [
+        "ホンイツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほんいつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "清一色",
+      "explanation": "字牌を使わず、一種類の数牌だけでそろえる役。",
+      "aliases": [
+        "チンイツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちんいつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "国士無双",
+      "explanation": "一・九と字牌の全十三種を集め、一種を対子にする役満。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくしむそう",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "四暗刻",
+      "explanation": "鳴かずにそろえた刻子や槓子を四組作る役満。",
+      "aliases": [
+        "スーアンコー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すーあんこー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大三元",
+      "explanation": "白・發・中の三種類を、各々刻子か槓子にする役満。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいさんげん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "字一色",
+      "explanation": "風牌と三元牌だけを使って手をそろえる役満。",
+      "aliases": [
+        "ツーイーソー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つーいーそー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緑一色",
+      "explanation": "索子の二・三・四・六・八と發だけで作る役満。",
+      "aliases": [
+        "リューイーソー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゅーいーそー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "清老頭",
+      "explanation": "数牌の一と九だけを使って手をそろえる役満。",
+      "aliases": [
+        "チンロートー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちんろーとー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "九蓮宝燈",
+      "explanation": "同種の数牌で一一一二三四五六七八九九九に一枚を足す役満。",
+      "aliases": [
+        "九蓮宝灯",
+        "チューレンポートー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅーれんぽーとー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天和",
+      "explanation": "親が最初に配られた時点で手をそろえている役満。",
+      "aliases": [
+        "テンホウ",
+        "テンホー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんほー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地和",
+      "explanation": "子が最初のツモで、鳴きを挟まずに和了する役満。",
+      "aliases": [
+        "チーホウ",
+        "チーホー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちーほー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大四喜",
+      "explanation": "東・南・西・北のすべてを刻子か槓子にする役満。",
+      "aliases": [
+        "ダイスーシー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいすーしー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小四喜",
+      "explanation": "風牌の三種類を刻子か槓子にし、残る一種を雀頭にする役満。",
+      "aliases": [
+        "ショウスーシー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうすーしー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "萬子",
+      "explanation": "漢数字と「萬」が書かれた、一から九までの数牌。",
+      "aliases": [
+        "マンズ",
+        "万子",
+        "ワンズ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まんず",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "筒子",
+      "explanation": "丸い模様の数で数字を表す、一から九までの数牌。",
+      "aliases": [
+        "ピンズ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴんず",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "索子",
+      "explanation": "竹を模した柄などで数字を表す、一から九までの数牌。",
+      "aliases": [
+        "ソーズ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうず",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "風牌",
+      "explanation": "東・南・西・北の四種類の字牌の総称。",
+      "aliases": [
+        "フォンパイ",
+        "かぜはい",
+        "トン・ナン・シャ・ペー",
+        "トン・ナン・シャー・ペー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉんぱい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三元牌",
+      "explanation": "白・發・中の三種類の字牌をまとめた呼び名。",
+      "aliases": [
+        "ハク・ハツ・チュン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんげんぱい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "数牌",
+      "explanation": "一から九までの数字を持つ、萬子・筒子・索子の牌。",
+      "aliases": [
+        "シューパイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅーぱい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "字牌",
+      "explanation": "東・南・西・北と白・發・中の七種類の牌。",
+      "aliases": [
+        "ツーパイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じはい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "么九牌",
+      "explanation": "萬子・筒子・索子の一・九と、七種類の字牌。",
+      "aliases": [
+        "ヤオチューハイ",
+        "幺九牌"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やおちゅーはい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドラ",
+      "explanation": "和了した手に含まれる枚数に応じて、翻を増やす牌。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どら",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "contextPhrases": [
+        "ドラを引",
+        "ドラが乗",
+        "ドラが鳴",
+        "ドラ表示牌",
+        "ドラ牌",
+        "麻雀のドラ",
+        "ドラが三枚",
+        "ドラ三"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "赤ドラ",
+      "explanation": "赤色で印刷され、その牌自体がドラになる特別な牌。",
+      "aliases": [
+        "赤牌"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あかどら",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "裏ドラ",
+      "explanation": "立直した人が和了したとき、表示牌の下で決まるドラ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うらどら",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カンドラ",
+      "explanation": "カンをすると新たに公開される表示牌で決まるドラ。",
+      "aliases": [
+        "槓ドラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんどら",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ]
+    },
+    {
+      "term": "面子",
+      "explanation": "順子・刻子・槓子のような、牌のひとまとまり。",
+      "aliases": [
+        "メンツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めんつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "四面子",
+        "面子と雀頭",
+        "麻雀の面子",
+        "二面子",
+        "三面子",
+        "メンツと雀頭"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "順子",
+      "explanation": "同じ種類の数牌で、連続する三つの数字を組み合わせた形。",
+      "aliases": [
+        "シュンツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅんつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "刻子",
+      "explanation": "同じ牌を三枚そろえて作る、麻雀の組み合わせ。",
+      "aliases": [
+        "コーツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "槓子",
+      "explanation": "同じ牌四枚をカンして作った、麻雀の組み合わせ。",
+      "aliases": [
+        "カンツ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雀頭",
+      "explanation": "手の形を作るとき、頭の役割を担う同じ牌二枚。",
+      "aliases": [
+        "アタマ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゃんとう",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "雀頭",
+        "アタマ待ち",
+        "麻雀のアタマ",
+        "アタマがない",
+        "アタマができ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "搭子",
+      "explanation": "あと一枚で順子になる、同じ種類の数牌二枚。",
+      "aliases": [
+        "ターツ",
+        "塔子"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たーつ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "両面待ち",
+      "explanation": "連続する二枚の数牌の、どちらかの外側で和了する形。",
+      "aliases": [
+        "リャンメン待ち",
+        "両面",
+        "リャンメン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゃんめんまち",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "両面待ち",
+        "リャンメン待ち",
+        "リャンメン",
+        "麻雀の両面",
+        "両面で待つ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "嵌張待ち",
+      "explanation": "数字が一つ離れた二枚の間の数牌で和了する形。",
+      "aliases": [
+        "カンチャン待ち",
+        "嵌張",
+        "カンチャン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんちゃんまち",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "辺張待ち",
+      "explanation": "一・二に対して三、八・九に対して七で和了する形。",
+      "aliases": [
+        "ペンチャン待ち",
+        "辺張",
+        "ペンチャン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぺんちゃんまち",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単騎待ち",
+      "explanation": "雀頭がまだなく、同じ牌をもう一枚待っている形。",
+      "aliases": [
+        "タンキ待ち",
+        "単騎"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんきまち",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "単騎待ち",
+        "タンキ待ち",
+        "単騎で待",
+        "麻雀の単騎",
+        "四暗刻単騎"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "双碰待ち",
+      "explanation": "二組の対子のどちらかを刻子にして和了する形。",
+      "aliases": [
+        "シャンポン待ち",
+        "シャボ待ち",
+        "双頭待ち",
+        "シャンポン",
+        "シャボ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃんぽんまち",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/regulations/"
+        ]
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チー",
+      "explanation": "左隣の人が捨てた数牌をもらい、順子を作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちー",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "チーをする",
+        "チーした",
+        "チーされた",
+        "チーして鳴",
+        "チーとポン",
+        "チー・ポン",
+        "チーして聴牌",
+        "麻雀のチー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ポン",
+      "explanation": "ほかの人が捨てた牌をもらって、同じ牌を三枚そろえること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "ポンをする",
+        "ポンした",
+        "ポンされた",
+        "ポンして鳴",
+        "ポンとチー",
+        "チーとポン",
+        "チー・ポン",
+        "麻雀のポン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "カン",
+      "explanation": "同じ牌四枚を一組にして、補充の牌を引くこと。",
+      "aliases": [
+        "槓"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "カンするとドラ",
+        "カンした牌",
+        "麻雀のカン",
+        "カンを宣言",
+        "槓を宣言",
+        "暗槓",
+        "大明槓",
+        "加槓",
+        "ポンやカン",
+        "雀卓でカン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ロン",
+      "explanation": "ほかの人が捨てた牌で手をそろえ、和了すること。",
+      "aliases": [
+        "栄和"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "excludedSuffixes": [
+        "T"
+      ]
+    },
+    {
+      "term": "ツモ",
+      "explanation": "牌山から牌を引くこと。引いた牌での和了も指す。",
+      "aliases": [
+        "自摸"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つも",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "excludedPrefixes": [
+        "門前",
+        "面前",
+        "海底",
+        "河底",
+        "一発"
+      ],
+      "excludedSuffixes": [
+        "切り"
+      ]
+    },
+    {
+      "term": "鳴き",
+      "explanation": "チーやポンなどで、牌の組み合わせを場に出すこと。",
+      "aliases": [
+        "副露",
+        "フーロ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "なき",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "副露",
+        "フーロ",
+        "鳴き麻雀",
+        "麻雀の鳴き",
+        "鳴きで手を開",
+        "鳴きの回数",
+        "鳴きを入れ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "門前",
+      "explanation": "チーやポンなどで手を開いていない状態。",
+      "aliases": [
+        "メンゼン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めんぜん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "麻雀の門前",
+        "門前で聴牌",
+        "門前でテンパイ",
+        "門前でリーチ",
+        "門前の役",
+        "メンゼンで待",
+        "門前を維持",
+        "メンゼン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "聴牌",
+      "explanation": "条件を満たせば、あと一枚で和了できる状態。",
+      "aliases": [
+        "テンパイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんぱい",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ノーテン",
+      "explanation": "和了まであと一枚の状態に届いていないこと。",
+      "aliases": [
+        "不聴"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のーてん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ]
+    },
+    {
+      "term": "一向聴",
+      "explanation": "あと一回の有効な手の変化で聴牌に進める状態。",
+      "aliases": [
+        "イーシャンテン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いーしゃんてん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二向聴",
+      "explanation": "あと二回の有効な手の変化で聴牌に進める状態。",
+      "aliases": [
+        "リャンシャンテン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゃんしゃんてん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "振聴",
+      "explanation": "自分の捨て牌などが理由で、ロンができない状態。",
+      "aliases": [
+        "フリテン",
+        "振天"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふりてん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "錯和",
+      "explanation": "誤った和了などに適用される、対局の反則・罰則。",
+      "aliases": [
+        "チョンボ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょんぼ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "錯和",
+        "麻雀のチョンボ",
+        "チョンボで罰符",
+        "誤ロンでチョンボ",
+        "対局でチョンボ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "流局",
+      "explanation": "誰も和了しないまま、その局が終了すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうきょく",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "流し満貫",
+      "explanation": "一・九・字牌だけを捨て、鳴かれず流局すると得る満貫。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ながしまんがん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "親",
+      "explanation": "その局の東家。和了したときの配点が子と異なる。",
+      "aliases": [
+        "麻雀の親"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おや",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "麻雀の親",
+        "親番",
+        "親の連荘",
+        "親の満貫",
+        "親が流局",
+        "親への放銃",
+        "親のリーチ",
+        "親のオーラス",
+        "親がツモ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "子",
+      "explanation": "その局の東家を除いた三人。親とは配点が異なる。",
+      "aliases": [
+        "麻雀の子"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "麻雀の子",
+        "子の満貫",
+        "子のハネ満",
+        "打点は子",
+        "親と子の点数",
+        "子のツモ和了",
+        "子のロン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "連荘",
+      "explanation": "和了などの条件を満たした親が、次の局も親を続けること。",
+      "aliases": [
+        "レンチャン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れんちゃん",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "連荘",
+        "親のレンチャン",
+        "麻雀のレンチャン",
+        "親がレンチャン",
+        "レンチャンで本場"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "積み棒",
+      "explanation": "本場の数を示すために、親の前に置く点棒。",
+      "aliases": [
+        "積棒"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つみぼう",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本場",
+      "explanation": "親の連荘などで局に加わり、追加点を数える単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほんば",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "一本場",
+        "二本場",
+        "三本場",
+        "四本場",
+        "五本場",
+        "六本場",
+        "七本場",
+        "八本場",
+        "九本場",
+        "本場の点数",
+        "本場が増",
+        "本場を積",
+        "麻雀の本場",
+        "1本場",
+        "2本場",
+        "3本場",
+        "4本場",
+        "5本場",
+        "6本場",
+        "7本場",
+        "8本場",
+        "9本場"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "東場",
+      "explanation": "対局のうち、全員の場風が東となる局のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とんば",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "南場",
+      "explanation": "対局のうち、全員の場風が南となる局のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "なんば",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オーラス",
+      "explanation": "半荘などで、最終局に当たる局を指す呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おーらす",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ]
+    },
+    {
+      "term": "点棒",
+      "explanation": "得点のやり取りや立直の供託などに使う棒。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんぼう",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "飛ぶ",
+      "explanation": "持ち点が規定値を下回り、対局が終わること。",
+      "aliases": [
+        "飛び",
+        "ハコ",
+        "ハコテン",
+        "箱テン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とぶ",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "麻雀で飛ぶ",
+        "雀卓で飛ぶ",
+        "対局で飛ん",
+        "点棒が尽きて飛ぶ",
+        "ハコテン",
+        "箱テン",
+        "点棒がなくなってハコ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "焼き鳥",
+      "explanation": "対局中に一度も和了しない状態を指す呼び名。",
+      "aliases": [
+        "焼鳥",
+        "ヤキトリ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やきとり",
+        "sources": [
+          "https://m-league.jp/about/",
+          "https://npm2001.com/about/rule/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "麻雀の焼き鳥",
+        "麻雀で焼き鳥",
+        "焼き鳥マーク",
+        "焼き鳥ルール",
+        "ヤキトリマーク",
+        "ヤキトリルール",
+        "対局で焼き鳥"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ベタオリ",
+      "explanation": "自分の和了を狙わず、放銃を避ける方針で打つこと。",
+      "aliases": [
+        "ベタ降り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べたおり",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "筋",
+      "explanation": "両面待ちの関係から、捨て牌と数牌の危険度を考える目安。",
+      "aliases": [
+        "スジ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すじ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "両面の筋",
+        "スジを頼り",
+        "スジを読む",
+        "筋読み",
+        "スジ読み",
+        "筋の牌",
+        "麻雀の筋",
+        "リーチの筋",
+        "捨て牌の筋"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "壁",
+      "explanation": "特定の数牌が多く見え、成立しにくい待ちがあると読む目安。",
+      "aliases": [
+        "カベ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かべ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "牌の壁",
+        "麻雀の壁",
+        "数牌の壁",
+        "壁を頼りに降り",
+        "壁を読む麻雀",
+        "四枚壁",
+        "カベで待ちを絞"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "安全牌",
+      "explanation": "ある相手にロンされないか、されにくいと考える牌。",
+      "aliases": [
+        "安牌",
+        "アンパイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんぜんぱい",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "危険牌",
+      "explanation": "捨てると、相手にロンされる可能性が高いと見る牌。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きけんぱい",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "追っかけリーチ",
+      "explanation": "すでに立直している相手に続き、自分も立直すること。",
+      "aliases": [
+        "追いかけリーチ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おっかけりーち",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ダマテン",
+      "explanation": "門前で聴牌していても、立直を宣言しない状態。",
+      "aliases": [
+        "黙聴",
+        "ダマ聴"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だまてん",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "喰いタン",
+      "explanation": "チーやポンなどで手を開いて成立させる断么九。",
+      "aliases": [
+        "食いタン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くいたん",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喰い下がり",
+      "explanation": "チーやポンなどで手を開くと、対象役の翻が下がること。",
+      "aliases": [
+        "食い下がり"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くいさがり",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "山読み",
+      "explanation": "場に出た牌などから、必要な牌が山に残るか推測すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "やまよみ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "壁読み",
+      "explanation": "見えている同じ数牌の枚数から、待ちの形を推測すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かべよみ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "牌効率",
+      "explanation": "聴牌に近づく牌の種類や枚数を考えて打つ指標。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいこうりつ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "回し打ち",
+      "explanation": "相手への放銃を避けつつ、自分の和了も残す打ち方。",
+      "aliases": [
+        "回し打ちする"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まわしうち",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "差し込み",
+      "explanation": "順位条件などを考え、意図して特定の相手へ放銃すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さしこみ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "麻雀の差し込み",
+        "差し込みで放銃",
+        "点数調整の差し込み",
+        "差し込み狙いで打",
+        "ラス回避の差し込み"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "トップ目",
+      "explanation": "対局の途中で、持ち点の順位が一位の人や状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とっぷめ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラス目",
+      "explanation": "対局の途中で、持ち点の順位が最下位の人や状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らすめ",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ウマ",
+      "explanation": "対局を終えた順位に応じて加算または減算する点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うま",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "麻雀のウマ",
+        "ウマとオカ",
+        "ウマオカ",
+        "順位ウマ",
+        "ウマの点数",
+        "ウマの配分"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "オカ",
+      "explanation": "持ち点と精算時の基準点との差から生じる首位への加点。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おか",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "contextPhrases": [
+        "麻雀のオカ",
+        "ウマとオカ",
+        "ウマオカ",
+        "オカの計算",
+        "オカを足"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "理牌",
+      "explanation": "手牌を種類や数字で並べ、見やすく整理すること。",
+      "aliases": [
+        "リーパイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りーぱい",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手出し",
+      "explanation": "今引いた牌を残し、すでに持っていた牌を捨てること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てだし",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "手出し牌",
+        "手出しとツモ切り",
+        "手出しで捨て",
+        "麻雀の手出し"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ツモ切り",
+      "explanation": "今引いた牌を、手牌と入れ替えずそのまま捨てること。",
+      "aliases": [
+        "自摸切り"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つもぎり",
+        "sources": [
+          "https://npm2001.com/about/regulations/",
+          "https://www.ma-jan.or.jp/activity/game_rule.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,1370 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-014-tabletop",
+  "entries": [
+    {
+      "term": "ワーカープレイスメント",
+      "explanation": "駒を空いている場所に置き、その場所の行動を選ぶ仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わーかーぷれいすめんと",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "デッキ構築",
+      "explanation": "ゲーム中にカードを増減させ、自分の山札を育てる仕組み。",
+      "aliases": [
+        "デッキビルディング"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でっきこうちく",
+        "sources": [
+          "https://www.hobbyjapan.co.jp/dominion/",
+          "https://boardgamegeek.com/browse/boardgamemechanic"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カードドラフト",
+      "explanation": "共通の候補から札などを順に選ぶ仕組み。残りを回す型もある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かーどどらふと",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "contextPhrases": [
+        "カードドラフト",
+        "カードのドラフト",
+        "カードをドラフト",
+        "ボドゲのドラフト",
+        "ボードゲームのドラフト",
+        "ドラフト形式で札",
+        "ドラフトでカード"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "エリアマジョリティ",
+      "explanation": "各区域で駒や影響力の多いプレイヤーが有利になる仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えりあまじょりてぃ",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "陣取り",
+      "explanation": "盤上の場所や地域を自分のものにして競う遊び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんとり",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セットコレクション",
+      "explanation": "同じ種類や指定の組の品を集めると得点する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せっとこれくしょん",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ハンドマネジメント",
+      "explanation": "手札を使う順番や手元に残す札をやりくりする仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんどまねじめんと",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "競り",
+      "explanation": "品物や権利を得るため、支払える額などを競う仕組み。",
+      "aliases": [
+        "オークション"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せり",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エンジンビルディング",
+      "explanation": "能力を組み合わせ、少ない手数で資源などを増やす仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんじんびるでぃんぐ",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "リソースマネジメント",
+      "explanation": "お金や材料など、限られた資源の使い方を考える要素。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りそーすまねじめんと",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "トリックテイキング",
+      "explanation": "出された札を比べて、その回の勝者を決めるゲーム形式。",
+      "aliases": [
+        "トリテ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とりっくていきんぐ",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ロール＆ライト",
+      "explanation": "ダイスを振った結果を使って、用紙などに記入する形式。",
+      "aliases": [
+        "ロールアンドライト",
+        "ロール・アンド・ライト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろーるあんどらいと",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "チキンレース",
+      "explanation": "損失のリスクを抱えながら、続けるか降りるかを競う形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちきんれーす",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "タイル配置",
+      "explanation": "タイルを並べ、地形や模様を作りながら進める仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいるはいち",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レガシーシステム",
+      "explanation": "プレイの結果が記録され、次回以降の内容を変える仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れがしーしすてむ",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "非対称対戦",
+      "explanation": "参加者によって役割や能力、勝利条件などが異なる対戦。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひたいしょうたいせん",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "協力型",
+      "explanation": "参加者が共通の目標を達成するために協力する遊び方。",
+      "aliases": [
+        "協力型ボードゲーム",
+        "コープ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうりょくがた",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "協力型ボードゲーム",
+        "協力型ゲーム",
+        "協力型のボドゲ",
+        "協力型のボードゲーム",
+        "コープのボドゲ",
+        "コープゲーム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "正体隠匿",
+      "explanation": "伏せられた役割などを、発言や行動から探るゲーム形式。",
+      "aliases": [
+        "ソーシャルディダクション",
+        "正体隠匿ゲーム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうたいんとく",
+        "sources": [
+          "https://boardgamegeek.com/browse/boardgamemechanic",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミープル",
+      "explanation": "ボードゲームで使う、人の形をした駒の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みーぷる",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイス",
+      "explanation": "振って乱数を得る道具。面の数は用途によって異なる。",
+      "aliases": [
+        "サイコロ",
+        "さいころ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいす",
+        "sources": [
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "D6",
+      "explanation": "六つの出目を持つサイコロを指すゲームでの表記。",
+      "aliases": [
+        "六面ダイス",
+        "6面ダイス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーしっくす",
+        "sources": [
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "D20",
+      "explanation": "二十面のサイコロを示すゲームでの表記。",
+      "aliases": [
+        "二十面ダイス",
+        "20面ダイス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃーとぅえんてぃー",
+        "sources": [
+          "https://www.dndbeyond.com/sources/dnd/br-2024/playing-the-game"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "木製コマ",
+      "explanation": "木で作られた、盤面の人物や物の位置などを表す駒。",
+      "aliases": [
+        "木製駒"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もくせいこま",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トークン",
+      "explanation": "資源や状態などを示す、小さなコマや印のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とーくん",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ゲームのトークン",
+        "得点トークン",
+        "資源トークン",
+        "コイントークン",
+        "トークンを盤",
+        "トークンを配置",
+        "ボドゲのトークン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "キューブ",
+      "explanation": "資源の数や盤上の位置などを示す立方体のコマ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きゅーぶ",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "資源キューブ",
+        "ゲームのキューブ",
+        "ボード上のキューブ",
+        "キューブを置",
+        "キューブを盤"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "プレイヤーボード",
+      "explanation": "各プレイヤーが自分の資源や進行を管理するための盤。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれいやーぼーど",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メインボード",
+      "explanation": "全員で共有し、ゲームの主な進行に用いる盤面。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいんぼーど",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ルール要約カード",
+      "explanation": "手番の流れや得点などを短くまとめた参照用の札。",
+      "aliases": [
+        "プレイヤーエイド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るーるようやくかーど",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "ルール要約カード",
+        "ルールサマリー",
+        "サマリーカード",
+        "プレイヤーエイド",
+        "ボドゲのサマリー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "カードスリーブ",
+      "explanation": "カードを汚れや傷から守るため、外側を覆う袋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かーどすりーぶ",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイスタワー",
+      "explanation": "上から入れたサイコロを内部で転がす小さな塔。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいすたわー",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ダイストレイ",
+      "explanation": "サイコロが外に飛び出さないよう、受け止める器。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいすとれい",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "砂時計",
+      "explanation": "砂が落ち切るまでの一定の時間を測る道具。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すなどけい",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スタートプレイヤーマーカー",
+      "explanation": "そのラウンドなどで最初に行動する人を示す目印。",
+      "aliases": [
+        "親マーカー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたーとぷれいやーまーかー",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "セットアップ",
+      "explanation": "遊ぶ前に、盤や札、駒などを初期位置に準備すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せっとあっぷ",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "contextPhrases": [
+        "ボードのセットアップ",
+        "ボドゲのセットアップ",
+        "対戦のセットアップ",
+        "ゲームのセットアップ",
+        "セットアップで駒"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "手番",
+      "explanation": "順番が回って、自分が行動できる時間や機会。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てばん",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラウンド",
+      "explanation": "全員の手番が一巡するなど、進行を区切る一単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らうんど",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "スタートプレイヤー",
+      "explanation": "ゲームやラウンドの初めに、最初の手番を行う人。",
+      "aliases": [
+        "スタプラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すたーとぷれいやー",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ダウンタイム",
+      "explanation": "自分が操作や選択をせず、次の手番などを待つ時間。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だうんたいむ",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "contextPhrases": [
+        "手番のダウンタイム",
+        "ボドゲのダウンタイム",
+        "ボードゲームのダウンタイム",
+        "手番の待ち時間",
+        "ダウンタイムが長いボドゲ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アクションポイント",
+      "explanation": "移動や獲得など、行動を行うたびに使うポイント。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あくしょんぽいんと",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "contextPhrases": [
+        "アクションポイント",
+        "ボドゲのAP",
+        "手番のAP",
+        "AP制",
+        "ボードゲームのAP"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "勝利点",
+      "explanation": "ゲーム終了時などに、勝者を決めるために数える点。",
+      "aliases": [
+        "VP"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうりてん",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "勝利点",
+        "獲得VP",
+        "VPを獲得",
+        "ゲームのVP",
+        "VPを集め"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "サドンデス",
+      "explanation": "同点などの場合に、次に条件を満たした側が勝つ形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さどんです",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "タイブレーク",
+      "explanation": "同点になったとき、条件や追加の勝負で順位を決めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいぶれーく",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "バースト",
+      "explanation": "決められた上限を超え、その分の成果を失うなどの処理。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばーすと",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "contextPhrases": [
+        "バースト系ゲーム",
+        "バースト系のゲーム",
+        "ゲームでバースト",
+        "ボドゲのバースト",
+        "次の札でバースト",
+        "引きすぎてバースト"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ドラフトピック",
+      "explanation": "回ってきた候補から、使う札や資源などを一つ選ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どらふとぴっく",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ゲームエンド",
+      "explanation": "規定の終了条件に達してゲームを終えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げーむえんど",
+        "sources": [
+          "https://hobbyjapan.games/",
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "重ゲー",
+      "explanation": "判断が多いなどで、遊びごたえが重いとされるゲーム。",
+      "aliases": [
+        "重いボドゲ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おもげー",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中ゲー",
+      "explanation": "ルール量や遊ぶ時間などが中程度とされるゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうげー",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "軽ゲー",
+      "explanation": "ルールを覚えやすく、比較的短く遊べるゲームの俗称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かるげー",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ユーロゲーム",
+      "explanation": "間接的な競争や資源のやりくりを重視する作品の系統。",
+      "aliases": [
+        "ドイツゲーム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーろげーむ",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "アメリトラッシュ",
+      "explanation": "物語の題材や直接対決などを好むゲームの俗な分類。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あめりとらっしゅ",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "インスト",
+      "explanation": "ボードゲームの遊び方やルールを参加者に説明すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんすと",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "contextPhrases": [
+        "ボドゲのインスト",
+        "ボドゲをインスト",
+        "ルールをインスト",
+        "ボードゲームのインスト",
+        "ルールのインスト"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "長考",
+      "explanation": "自分の手や判断を決めるまで、長く考えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうこう",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キングメイキング",
+      "explanation": "勝てない人の選択が、ほかの誰を勝者にするか決めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんぐめいきんぐ",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "アルファプレイヤー",
+      "explanation": "協力ゲームで、ほかの人の判断まで主導する参加者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あるふぁぷれいやー",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "奉行問題",
+      "explanation": "協力ゲームで、一人の指示に判断が偏ってしまう問題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶぎょうもんだい",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲームマーケット",
+      "explanation": "ボードゲームなどのアナログゲームを扱う国内の催し。",
+      "aliases": [
+        "ゲムマ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げーむまーけっと",
+        "sources": [
+          "https://gamemarket.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "ボドゲカフェ",
+      "explanation": "ボードゲームを借りて、その場で遊べる飲食店。",
+      "aliases": [
+        "ボードゲームカフェ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼどげかふぇ",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "ソロプレイ",
+      "explanation": "他の参加者を交えず、一人でゲームを遊ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そろぷれい",
+        "sources": [
+          "https://gamemarket.jp/",
+          "https://hobbyjapan.games/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "キックスターター限定",
+      "explanation": "キックスターターの企画を通じて提供される限定版や特典。",
+      "aliases": [
+        "Kickstarter限定"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きっくすたーたーげんてい",
+        "sources": [
+          "https://www.kickstarter.com/help/handbook"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 5867)
-        XCTAssertEqual(catalog.terms.count, 6049)
+        XCTAssertEqual(words.count, 6026)
+        XCTAssertEqual(catalog.terms.count, 6208)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -27,6 +27,28 @@ final class BundledVocabularyTests: XCTestCase {
         XCTAssertTrue(catalog.candidates(in: "電車に乗った。人気があるね。").contains { $0.id == "電車" })
         XCTAssertFalse(catalog.candidates(in: "スーパーヒーロー").contains { $0.id == "スーパー" })
         XCTAssertTrue(catalog.candidates(in: "スーパーに寄ろう").contains { $0.id == "スーパー" })
+    }
+
+    func testMahjongNamesMatchTheirCommonSpokenForms() {
+        let catalog = GlossaryCatalog()
+        let captions = "ピンフでリーチをかけて、テンパイ。シャボ待ちでヒヤヒヤしたけど、門前ツモ。"
+        let terms = Set(catalog.candidates(in: captions).map(\.id))
+        XCTAssertTrue(terms.isSuperset(of: ["平和", "立直", "聴牌", "双碰待ち", "門前清自摸和"]))
+        XCTAssertFalse(terms.contains("ツモ"))
+        XCTAssertTrue(catalog.candidates(in: "最後にツモ！").contains { $0.id == "ツモ" })
+    }
+
+    func testTableGameMeaningsDoNotMatchEverydayHomonyms() {
+        let catalog = GlossaryCatalog()
+        let everyday = "平和を願って親と焼き鳥を食べた。鳥の鳴き声を聞いた。アプリをインストした。実験室のドラフトを使う。"
+        let everydayTerms = Set(catalog.candidates(in: everyday).map(\.id))
+        XCTAssertTrue(everydayTerms.isDisjoint(with: ["平和", "親", "焼き鳥", "鳴き", "インスト", "カードドラフト"]))
+        XCTAssertTrue(everydayTerms.contains("ドラフト"))
+
+        let tableTalk = "親番で焼き鳥ルールを確認した。ボドゲのインストが終わって、ボドゲのドラフトを始める。"
+        let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
+        XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
+        XCTAssertFalse(tableTerms.contains("ドラフト"))
     }
 
     func testGameAndFilmMeaningsRequireTheirOwnContext() {
