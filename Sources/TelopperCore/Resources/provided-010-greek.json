@@ -1,0 +1,1023 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-010-greek",
+  "entries": [
+    {
+      "term": "ゼウス",
+      "explanation": "ギリシャ神話で、雷をつかさどる神々の王。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜうす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポセイドン",
+      "explanation": "海や地震をつかさどる、三叉の矛を持つ神。",
+      "aliases": [
+        "ポセイドーン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽせいどん",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハーデス",
+      "explanation": "ギリシャ神話で死者が行く冥界を治める神。",
+      "aliases": [
+        "ハデス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はーです",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アテナ",
+      "explanation": "ギリシャ神話の知恵と戦いの女神。都市アテネを守る。",
+      "aliases": [
+        "アテーナー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あてな",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アポロン",
+      "explanation": "弓や音楽、予言をつかさどるギリシャ神話の神。",
+      "aliases": [
+        "アポローン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あぽろん",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アルテミス",
+      "explanation": "狩りや野山をつかさどる、アポロンの双子の姉妹。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あるてみす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アレス",
+      "explanation": "争いや戦いの激しさを体現するギリシャ神話の神。",
+      "aliases": [
+        "アレース"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あれす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アフロディーテ",
+      "explanation": "愛と美をつかさどるギリシャ神話の女神。",
+      "aliases": [
+        "アプロディーテ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あふろでぃーて",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘパイストス",
+      "explanation": "火と鍛冶をつかさどり、神々の道具を作る神。",
+      "aliases": [
+        "ヘファイストス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へぱいすとす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘルメス",
+      "explanation": "神々の使者を務め、旅や商いを守るギリシャ神話の神。",
+      "aliases": [
+        "ヘルメース"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へるめす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘラ",
+      "explanation": "ゼウスの妻で、結婚や家庭を守るギリシャ神話の女神。",
+      "aliases": [
+        "ヘーラー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へら",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "女神ヘラ",
+        "ゼウスの妻ヘラ",
+        "ギリシャ神話のヘラ",
+        "ヘラ神",
+        "ヘーラー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "デメテル",
+      "explanation": "大地の実りと穀物をつかさどる女神。ペルセポネの母。",
+      "aliases": [
+        "デーメーテール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でめてる",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ディオニュソス",
+      "explanation": "ブドウ酒や演劇などに関わるギリシャ神話の神。",
+      "aliases": [
+        "ディオニソス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でぃおにゅそす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クロノス",
+      "explanation": "ウラノスを退け、ゼウスの父となるティタン神族の王。",
+      "aliases": [
+        "クロノース"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろのす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ウラノス",
+      "explanation": "ギリシャ神話で天空を表す原初の神。ガイアと神々をもうける。",
+      "aliases": [
+        "ウーラノス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うらのす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガイア",
+      "explanation": "ギリシャ神話で大地を表し、多くの神々を生んだ原初の女神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がいあ",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タルタロス",
+      "explanation": "ギリシャ神話で、冥界のさらに奥にある深い奈落。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たるたろす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エロス",
+      "explanation": "ギリシャ神話で愛や恋心をつかさどる神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えろす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "愛の神エロス",
+        "エロス神",
+        "エロスとプシュケ",
+        "ギリシャ神話のエロス"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ネメシス",
+      "explanation": "思い上がりや行き過ぎに報いを与えるギリシャ神話の女神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねめしす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/greek-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ハルモニア",
+      "explanation": "ギリシャ神話の調和の女神。テーバイの王カドモスの妻。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はるもにあ",
+        "sources": [
+          "https://www.theoi.com/Ouranios/Harmonia.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ペルセポネ",
+      "explanation": "デメテルの娘で、ハーデスとともに冥界を治める女神。",
+      "aliases": [
+        "ペルセポネー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺるせぽね",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オルフェウス",
+      "explanation": "竪琴の名手で、亡き妻を連れ戻そうと冥界へ下った英雄。",
+      "aliases": [
+        "オルペウス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おるふぇうす",
+        "sources": [
+          "https://www.britannica.com/topic/Orpheus-Greek-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘラクレス",
+      "explanation": "並外れた怪力を持ち、十二の難業を成し遂げた英雄。",
+      "aliases": [
+        "ヘーラクレース",
+        "ヘルクレス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へらくれす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/heracles.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ペルセウス",
+      "explanation": "メドゥーサを倒し、アンドロメダを救った英雄。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺるせうす",
+        "sources": [
+          "https://www.theoi.com/Heros/Perseus.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アキレウス",
+      "explanation": "トロイア戦争のギリシャ軍で活躍した叙事詩の英雄。",
+      "aliases": [
+        "アキレス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あきれうす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/homeric-iliad-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オデュッセウス",
+      "explanation": "トロイア戦争を終え、故郷へ戻る長い旅に出た英雄。",
+      "aliases": [
+        "オデッセウス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おでゅっせうす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/homeric-odyssey-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イカロス",
+      "explanation": "ろうで留めた翼で飛び、太陽へ近づきすぎた神話の人物。",
+      "aliases": [
+        "イーカロス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いかろす",
+        "sources": [
+          "https://www.britannica.com/topic/Icarus-Greek-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プロメテウス",
+      "explanation": "ギリシャ神話で天から火を取り、人間に与えたとされる神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろめてうす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "パンドラ",
+      "explanation": "神々から作られ、災いの詰まった壺を開けた神話の女性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱんどら",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-works-and-days-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メドゥーサ",
+      "explanation": "髪が蛇で、目を合わせた者を石にするとされる怪物。",
+      "aliases": [
+        "メデューサ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めどぅーさ",
+        "sources": [
+          "https://www.theoi.com/Heros/Perseus.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミノタウロス",
+      "explanation": "クレタ島の迷宮に閉じ込められた、牛の頭を持つ怪物。",
+      "aliases": [
+        "ミノタウルス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みのたうろす",
+        "sources": [
+          "https://www.theoi.com/Ther/Minotauros.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヒュドラ",
+      "explanation": "ギリシャ神話でヘラクレスが退治した多頭の水蛇。",
+      "aliases": [
+        "ヒドラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひゅどら",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/heracles.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ケルベロス",
+      "explanation": "冥界の入り口を守る、複数の頭を持つ神話の犬。",
+      "aliases": [
+        "ケルベルス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けるべろす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スフィンクス",
+      "explanation": "人の頭と獅子の体を持つ怪物。ギリシャ神話では旅人に謎を出す。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すふぃんくす",
+        "sources": [
+          "https://www.britannica.com/topic/sphinx"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ペガサス",
+      "explanation": "ギリシャ神話で、メドゥーサから生まれた翼のある馬。",
+      "aliases": [
+        "ペガソス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺがさす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グリフォン",
+      "explanation": "ワシの頭と翼、ライオンの体を持つとされる幻獣。",
+      "aliases": [
+        "グリフィン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐりふぉん",
+        "sources": [
+          "https://www.britannica.com/topic/griffin-mythological-creature"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フェニックス",
+      "explanation": "死を迎えた後、再び生まれると伝えられる不死鳥。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇにっくす",
+        "sources": [
+          "https://www.britannica.com/topic/phoenix-mythological-bird"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "タイタン",
+      "explanation": "ギリシャ神話でゼウスらに先立つ古い神々の一族。",
+      "aliases": [
+        "ティターン",
+        "ティタン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいたん",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "タイタン神族",
+        "タイタンの神々",
+        "ギリシャ神話のタイタン",
+        "ティターン",
+        "ティタン"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "サイクロプス",
+      "explanation": "ギリシャ神話に登場する、額に一つ目を持つ巨人。",
+      "aliases": [
+        "キュクロプス",
+        "サイクロープス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいくろぷす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-theogony-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘカトンケイル",
+      "explanation": "百本の腕を持ち、ゼウスの勝利を助けた三人の巨人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へかとんけいる",
+        "sources": [
+          "https://www.theoi.com/Titan/Hekatonkheires.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オリュンポス",
+      "explanation": "ゼウスをはじめとする神々が住むとされる山。",
+      "aliases": [
+        "オリンポス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりゅんぽす",
+        "sources": [
+          "https://www.britannica.com/place/Mount-Olympus-mountain-Greece"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ステュクス",
+      "explanation": "ギリシャ神話で冥界を流れ、神々の誓いに用いられる川。",
+      "aliases": [
+        "スティクス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すてゅくす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "レテ",
+      "explanation": "ギリシャ神話で、水を飲むと過去を忘れる冥界の川。",
+      "aliases": [
+        "レーテー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れて",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "レテの川",
+        "レテ川",
+        "冥界のレテ",
+        "レーテー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アケロン",
+      "explanation": "ギリシャ神話で、冥界への道筋に流れる川の一つ。",
+      "aliases": [
+        "アケローン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あけろん",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "コキュートス",
+      "explanation": "ギリシャ神話で冥界を流れる、嘆きと結びつく川。",
+      "aliases": [
+        "コーキュートス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こきゅーとす",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/underworld-gods.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エリュシオン",
+      "explanation": "ギリシャ神話で、英雄らが死後に暮らす楽園。",
+      "aliases": [
+        "エーリュシオン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えりゅしおん",
+        "sources": [
+          "https://www.theoi.com/Kosmos/Elysion.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プレアデス",
+      "explanation": "ギリシャ神話の七姉妹にちなむ名。すばるとも呼ばれる星団。",
+      "aliases": [
+        "プレイアデス",
+        "プレアデス星団"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷれあです",
+        "sources": [
+          "https://www.nao.ac.jp/astro/sky/2025/03-topics02.html",
+          "https://www.theoi.com/greek-mythology/star-myths.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アトランティス",
+      "explanation": "プラトンが記した、海に沈んだとされる伝説の島。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あとらんてぃす",
+        "sources": [
+          "https://www.britannica.com/topic/Atlantis-legendary-island"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

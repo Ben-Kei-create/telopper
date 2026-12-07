@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-010-deities",
+  "entries": [
+    {
+      "term": "ラー",
+      "explanation": "古代エジプトの太陽神。昼は舟で空を渡るとされた。",
+      "aliases": [
+        "ラー神",
+        "レー神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らー",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "太陽神ラー",
+        "ラー神",
+        "レー神",
+        "エジプト神話のラー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アヌビス",
+      "explanation": "ジャッカルの頭で描かれ、死者を守る古代エジプトの神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あぬびす",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オシリス",
+      "explanation": "古代エジプトの冥界の王。死後の再生に関わる神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おしりす",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イシス",
+      "explanation": "オシリスの妻で、ホルスの母となる古代エジプトの女神。",
+      "aliases": [
+        "イーシス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いしす",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "セト",
+      "explanation": "古代エジプトの嵐や砂漠に関わる神。オシリスと対立する。",
+      "aliases": [
+        "セト神",
+        "セト大神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せと",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "セト神",
+        "セト大神",
+        "エジプト神話のセト",
+        "ホルスとセト"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ホルス",
+      "explanation": "古代エジプトの隼にちなむ神。王権の守護と結びつく。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほるす",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トト",
+      "explanation": "古代エジプトの文字や知恵をつかさどる神。",
+      "aliases": [
+        "トート神",
+        "トト神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とと",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "トト神",
+        "トート神",
+        "知恵の神トト",
+        "エジプト神話のトト"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "バステト",
+      "explanation": "古代エジプトの女神。後世には猫の姿で表される。",
+      "aliases": [
+        "バスト神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばすてと",
+        "sources": [
+          "https://australian.museum/learn/cultures/international-collection/ancient-egyptian/religion-and-gods-in-ancient-egypt/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ギルガメッシュ",
+      "explanation": "古代メソポタミアの叙事詩で、不死を求めて旅する王。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎるがめっしゅ",
+        "sources": [
+          "https://www.metmuseum.org/essays/gilgamesh"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エンキドゥ",
+      "explanation": "ギルガメッシュの友となり、共に冒険する叙事詩の人物。",
+      "aliases": [
+        "エンキドウ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんきどぅ",
+        "sources": [
+          "https://www.metmuseum.org/essays/gilgamesh"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "イシュタル",
+      "explanation": "古代メソポタミアの愛と戦いの女神。",
+      "aliases": [
+        "イシュタール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いしゅたる",
+        "sources": [
+          "https://www.metmuseum.org/essays/mesopotamian-deities"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "マルドゥク",
+      "explanation": "バビロンの守護神。創世叙事詩ではティアマトを倒す。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まるどぅく",
+        "sources": [
+          "https://www.metmuseum.org/essays/epic-of-creation-mesopotamia"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ティアマト",
+      "explanation": "バビロニアの創世叙事詩に登場する原初の海の女神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぃあまと",
+        "sources": [
+          "https://www.metmuseum.org/essays/epic-of-creation-mesopotamia"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シヴァ",
+      "explanation": "ヒンドゥー教の主要な神。破壊や再生と結びつく。",
+      "aliases": [
+        "シヴァ神",
+        "シバ神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゔぁ",
+        "sources": [
+          "https://www.britannica.com/topic/Shiva"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴィシュヌ",
+      "explanation": "ヒンドゥー教で、世界の秩序を保つとされる神。",
+      "aliases": [
+        "ビシュヌ",
+        "ヴィシュヌ神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぃしゅぬ",
+        "sources": [
+          "https://www.britannica.com/topic/Vishnu"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブラフマー",
+      "explanation": "ヒンドゥー教で、世界の創造をつかさどる神。",
+      "aliases": [
+        "ブラフマ神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶらふまー",
+        "sources": [
+          "https://www.britannica.com/topic/Brahma-Hindu-god"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "インドラ",
+      "explanation": "古代インドで雷雨や戦いをつかさどる神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんどら",
+        "sources": [
+          "https://www.britannica.com/topic/Indra"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アグニ",
+      "explanation": "古代インドの火の神。祭儀の供物を神々に届けるとされる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あぐに",
+        "sources": [
+          "https://www.britannica.com/topic/Agni"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガルーダ",
+      "explanation": "インドの神話などに登場する神鳥。ヴィシュヌを乗せる。",
+      "aliases": [
+        "ガルダ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がるーだ",
+        "sources": [
+          "https://www.britannica.com/topic/Garuda"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ナーガ",
+      "explanation": "インドの宗教や神話に登場する、蛇に結びつく存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なーが",
+        "sources": [
+          "https://www.britannica.com/topic/naga-Hindu-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アフラ・マズダー",
+      "explanation": "ゾロアスター教で、知恵ある主とされる最高神。",
+      "aliases": [
+        "アフラマズダー",
+        "アフラ・マズダ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あふらまずだー",
+        "sources": [
+          "https://www.iranicaonline.org/articles/ahura-mazda/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アンラ・マンユ",
+      "explanation": "ゾロアスター教で、破壊や悪に結びつく霊的存在。",
+      "aliases": [
+        "アンラマンユ",
+        "アーリマン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんらまんゆ",
+        "sources": [
+          "https://www.iranicaonline.org/articles/ahriman/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バアル",
+      "explanation": "古代西アジアで「主」を意味し、嵐の神などを指した名。",
+      "aliases": [
+        "バール神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばある",
+        "sources": [
+          "https://www.britannica.com/topic/Baal-ancient-deity"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ベリアル",
+      "explanation": "聖書や後世の伝承で、邪悪さや悪の勢力と結びつく名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べりある",
+        "sources": [
+          "https://www.britannica.com/topic/Belial"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ルシファー",
+      "explanation": "明けの明星を意味し、後世には堕天使の名とされた。",
+      "aliases": [
+        "ルキフェル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "るしふぁー",
+        "sources": [
+          "https://www.britannica.com/topic/Lucifer-classical-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ベルゼブブ",
+      "explanation": "聖書で悪霊のかしらとされる名。悪魔の名としても伝わる。",
+      "aliases": [
+        "ベルゼブル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べるぜぶぶ",
+        "sources": [
+          "https://www.britannica.com/topic/Beelzebub"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アザゼル",
+      "explanation": "旧約聖書の贖いの儀礼や、後世の天使伝承に現れる名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あざぜる",
+        "sources": [
+          "https://www.britannica.com/topic/Azazel"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "レヴィアタン",
+      "explanation": "旧約聖書などに登場する、巨大な海の怪物。",
+      "aliases": [
+        "リヴァイアサン",
+        "レビヤタン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れゔぃあたん",
+        "sources": [
+          "https://www.britannica.com/topic/Leviathan-Middle-Eastern-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ベヒモス",
+      "explanation": "旧約聖書の『ヨブ記』で語られる、強大な陸の獣。",
+      "aliases": [
+        "ベヘモット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べひもす",
+        "sources": [
+          "https://bible.usccb.org/bible/job/40"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

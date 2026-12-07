@@ -1,0 +1,421 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-010-astronomy",
+  "entries": [
+    {
+      "term": "シリウス",
+      "explanation": "おおいぬ座のα星。夜空で最も明るく見える恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しりうす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ベテルギウス",
+      "explanation": "オリオン座のα星。赤く見える冬の大三角の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べてるぎうす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "リゲル",
+      "explanation": "オリオン座のβ星で、青白く輝く一等星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りげる",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "プロキオン",
+      "explanation": "こいぬ座で明るく見え、冬の大三角を作る恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろきおん",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アルデバラン",
+      "explanation": "おうし座のα星。牛の目にあたる赤みのある恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あるでばらん",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "カノープス",
+      "explanation": "りゅうこつ座のα星。日本では南の低空に見える。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かのーぷす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ベガ",
+      "explanation": "こと座のα星。七夕の織姫星として知られる。",
+      "aliases": [
+        "織姫星"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べが",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "contextPhrases": [
+        "織姫星",
+        "こと座のベガ",
+        "ベガとアルタイル",
+        "夏の大三角のベガ",
+        "ベガが見える",
+        "七夕のベガ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "アルタイル",
+      "explanation": "わし座のα星。七夕で彦星にあたる恒星。",
+      "aliases": [
+        "彦星",
+        "牽牛星"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あるたいる",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "デネブ",
+      "explanation": "はくちょう座のα星。夏の大三角の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でねぶ",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "スピカ",
+      "explanation": "おとめ座のα星。麦の穂の名を持つ青白い恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すぴか",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アンタレス",
+      "explanation": "さそり座のα星。さそりの心臓にあたる赤い恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんたれす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ポルックス",
+      "explanation": "ふたご座のβ星。カストルの近くに輝く恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽるっくす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "カストル",
+      "explanation": "ふたご座のα星。複数の恒星が組をなす。",
+      "aliases": [
+        "カストール"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かすとる",
+        "sources": [
+          "https://heasarc.gsfc.nasa.gov/docs/objects/stars/castor.html",
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アークトゥルス",
+      "explanation": "うしかい座のα星で、春の夜空に輝く恒星。",
+      "aliases": [
+        "アークツルス",
+        "アルクトゥルス"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーくとぅるす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "レグルス",
+      "explanation": "しし座のα星。ししの胸元にあたる恒星。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れぐるす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ポラリス",
+      "explanation": "こぐま座のα星で、現在の北極星にあたる恒星。",
+      "aliases": [
+        "北極星"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽらりす",
+        "sources": [
+          "https://eco.mtk.nao.ac.jp/koyomi/faq/stars.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アンドロメダ",
+      "explanation": "神話でペルセウスが救った王女。星座の名にもなった。",
+      "aliases": [
+        "アンドロメダ座"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんどろめだ",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/star-myths.html",
+          "https://www.nao.ac.jp/new-info/constellation.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedSuffixes": [
+        "銀河",
+        "大銀河"
+      ]
+    },
+    {
+      "term": "オリオン",
+      "explanation": "ギリシャ神話の狩人。冬に目立つ星座の名でもある。",
+      "aliases": [
+        "オーリーオーン",
+        "オリオン座"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりおん",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/star-myths.html",
+          "https://www.nao.ac.jp/new-info/constellation.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カシオペヤ",
+      "explanation": "神話に登場する王妃で、Ｗ字に見える星座の名。",
+      "aliases": [
+        "カシオペア",
+        "カシオペヤ座",
+        "カシオペア座"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かしおぺや",
+        "sources": [
+          "https://www.theoi.com/greek-mythology/star-myths.html",
+          "https://www.nao.ac.jp/new-info/constellation.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

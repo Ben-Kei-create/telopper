@@ -5,7 +5,7 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 3193)
+        XCTAssertEqual(words.count, 3365)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -77,6 +77,17 @@ final class BundledVocabularyTests: XCTestCase {
 
         let ordinary = "工業の歴史について聞く。オラクルのデータベースで調べる。病変が転移した話を読む。"
         XCTAssertTrue(Set(catalog.candidates(in: ordinary).map(\.id)).isDisjoint(with: ["業", "オラクル", "転移"]))
+    }
+
+    func testMythologyAndLiteratureMatchesLeaveEverydayHomonymsAlone() {
+        let catalog = GlossaryCatalog()
+        let everyday = "ヘラで砂糖を100グラム混ぜる。この歌は神曲。土星の衛星タイタンを調べる。"
+        XCTAssertTrue(Set(catalog.candidates(in: everyday).map(\.id)).isDisjoint(with: ["ヘラ", "グラム", "神曲", "タイタン"]))
+
+        let traditions = "女神ヘラ。雷神トールと魔剣グラム。ダンテの『神曲』を読む。ソロモンの七十二柱。"
+        let ids = Set(catalog.candidates(in: traditions).map(\.id))
+        XCTAssertTrue(ids.isSuperset(of: ["ヘラ", "トール", "グラム", "神曲", "72柱"]))
+        XCTAssertEqual(catalog.candidates(in: "彦星を観測した。").first { $0.id == "アルタイル" }?.category, .nature)
     }
 
     func testSensitiveVocabularyCanBeLookedUpWithoutBecomingAChallengePrompt() throws {

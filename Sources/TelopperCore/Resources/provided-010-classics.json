@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-010-classics",
+  "entries": [
+    {
+      "term": "ムー",
+      "explanation": "太平洋に存在し、海に沈んだと唱えられた伝説の大陸。",
+      "aliases": [
+        "ムー大陸"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むー",
+        "sources": [
+          "https://www.nationalgeographic.com/culture/article/130509-brazilian-atlantis-lost-continents-geography-world"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ムー大陸",
+        "大陸のムー",
+        "伝説の大陸ムー"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "レムリア",
+      "explanation": "動物の分布を説明する仮説に由来する伝説の大陸。",
+      "aliases": [
+        "レムリア大陸"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れむりあ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%82%8C%E3%82%80%E3%82%8A%E3%81%82-1439613"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エル・ドラード",
+      "explanation": "南米にあると考えられ、探検家らが探し求めた黄金郷。",
+      "aliases": [
+        "エルドラード",
+        "エルドラド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えるどらーど",
+        "sources": [
+          "https://www.lacma.org/guides/portableuniverse/06"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シャングリラ",
+      "explanation": "小説『失われた地平線』に登場する山奥の理想郷。",
+      "aliases": [
+        "シャングリ・ラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゃんぐりら",
+        "sources": [
+          "https://clements.umich.edu/publication/the-art-of-resistance/revisiting-lost-horizon/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "バベルの塔",
+      "explanation": "旧約聖書に出る塔。言葉が分かれた由来として語られる。",
+      "aliases": [
+        "バベル塔"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばべるのとう",
+        "sources": [
+          "https://www.biblegateway.com/passage/?search=Genesis+11&version=KJV"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アレクサンドリア",
+      "explanation": "アレクサンドロスが築いたエジプトの地中海の港町。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あれくさんどりあ",
+        "sources": [
+          "https://www.britannica.com/place/Alexandria-Egypt"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アルカディア",
+      "explanation": "ギリシャの地方名で、のどかな牧歌的理想郷の比喩。",
+      "aliases": [
+        "アルカディア地方"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あるかでぃあ",
+        "sources": [
+          "https://www.britannica.com/place/Arcadia-region-Greece"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "ソロモン",
+      "explanation": "旧約聖書で、知恵と裁きで知られる古代イスラエルの王。",
+      "aliases": [
+        "ソロモン王"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そろもん",
+        "sources": [
+          "https://www.britannica.com/biography/Solomon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "excludedSuffixes": [
+        "諸島",
+        "群島",
+        "海"
+      ]
+    },
+    {
+      "term": "72柱",
+      "explanation": "『ゴエティア』に列挙される七十二の悪魔の総称。",
+      "aliases": [
+        "七十二柱",
+        "ソロモンの72柱"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ななじゅうにはしら",
+        "sources": [
+          "https://libguides.bodleian.ox.ac.uk/lmh/demonology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ソロモンの72柱",
+        "ソロモンの七十二柱",
+        "72柱の悪魔",
+        "七十二柱の悪魔",
+        "ゴエティアの72柱"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パンドラの箱",
+      "explanation": "開ければ災いを招くものの比喩。神話の原典では壺。",
+      "aliases": [
+        "パンドラの壺"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱんどらのはこ",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/hesiod-works-and-days-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トロイの木馬",
+      "explanation": "ギリシャ軍を隠した、トロイア攻略の伝承に出る木馬。",
+      "aliases": [
+        "トロイアの木馬"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とろいのもくば",
+        "sources": [
+          "https://www.britannica.com/topic/Trojan-horse"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ダモクレスの剣",
+      "explanation": "権力や幸運の陰に、常に危険が潜むことのたとえ。",
+      "aliases": [
+        "ダモクレスのつるぎ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だもくれすのつるぎ",
+        "sources": [
+          "https://www.britannica.com/topic/Damocles"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゴルディアスの結び目",
+      "explanation": "難しい問題を大胆な発想で解決する逸話に出る結び目。",
+      "aliases": [
+        "ゴルディオンの結び目"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごるでぃあすのむすびめ",
+        "sources": [
+          "https://www.britannica.com/topic/Gordian-knot"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イカロスの翼",
+      "explanation": "太陽に近づきすぎたイカロスの、ろうで留めた羽の翼。",
+      "aliases": [
+        "イーカロスの翼"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いかろすのつばさ",
+        "sources": [
+          "https://www.britannica.com/topic/Icarus-Greek-mythology"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アキレス腱",
+      "explanation": "ふくらはぎの筋肉とかかとをつなぐ腱。弱点の比喩にも。",
+      "aliases": [
+        "アキレスけん"
+      ],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あきれすけん",
+        "sources": [
+          "https://www.britannica.com/science/Achilles-tendon"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シジフォスの岩",
+      "explanation": "押し上げても落ちる、シジフォスが運ぶ岩。徒労の比喩。",
+      "aliases": [
+        "シーシュポスの岩",
+        "シシュフォスの岩"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しじふぉすのいわ",
+        "sources": [
+          "https://www.britannica.com/topic/Sisyphus"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロクルステスのベッド",
+      "explanation": "物事を無理に一つの基準に合わせることのたとえ。",
+      "aliases": [
+        "プロクルステスの寝台"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろくるすてすのべっど",
+        "sources": [
+          "https://www.britannica.com/topic/Procrustes"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ]
+    },
+    {
+      "term": "イリアス",
+      "explanation": "トロイア戦争でのアキレウスを描く古代ギリシャの叙事詩。",
+      "aliases": [
+        "イーリアス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いりあす",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/homeric-iliad-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オデュッセイア",
+      "explanation": "オデュッセウスの帰郷を描く古代ギリシャの叙事詩。",
+      "aliases": [
+        "オデッセイア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おでゅっせいあ",
+        "sources": [
+          "https://chs.harvard.edu/primary-source/homeric-odyssey-sb/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "神曲",
+      "explanation": "ダンテが地獄・煉獄・天国を旅する詩の作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんきょく",
+        "sources": [
+          "https://www.britannica.com/topic/The-Divine-Comedy"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ダンテの神曲",
+        "ダンテの『神曲』",
+        "ダンテ作の神曲",
+        "神曲の地獄篇",
+        "ダンテ神曲"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "失楽園",
+      "explanation": "アダムとイブの楽園追放を描いたミルトンの叙事詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しつらくえん",
+        "sources": [
+          "https://www.britannica.com/topic/Paradise-Lost-epic-poem-by-Milton"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "ミルトンの失楽園",
+        "ミルトンの『失楽園』",
+        "ミルトン作の失楽園",
+        "叙事詩の失楽園"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "変身物語",
+      "explanation": "神々や人々の変身をつづる、オウィディウスの物語詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんしんものがたり",
+        "sources": [
+          "https://sites.duke.edu/danteslibrary/ovid-metamorphoses/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "オウィディウスの変身物語",
+        "オウィディウスの『変身物語』",
+        "オウィディウス作の変身物語",
+        "ローマ詩の変身物語"
+      ],
+      "requiresContext": true,
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ギルガメッシュ叙事詩",
+      "explanation": "ギルガメッシュの友情と旅を描くメソポタミアの叙事詩。",
+      "aliases": [
+        "ギルガメシュ叙事詩"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎるがめっしゅじょじし",
+        "sources": [
+          "https://www.metmuseum.org/essays/gilgamesh"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ニーベルンゲンの歌",
+      "explanation": "ジークフリートとクリームヒルトらを描く中世ドイツの叙事詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にーべるんげんのうた",
+        "sources": [
+          "https://www.britannica.com/topic/Nibelungenlied"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ローランの歌",
+      "explanation": "シャルルマーニュに仕えたローランを描く中世フランスの詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろーらんのうた",
+        "sources": [
+          "https://www.britannica.com/topic/La-Chanson-de-Roland"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マハーバーラタ",
+      "explanation": "王家の対立と戦いを軸にした古代インドの長大な叙事詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まはーばーらた",
+        "sources": [
+          "https://www.britannica.com/topic/Mahabharata"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラーマーヤナ",
+      "explanation": "王子ラーマと妃シーターの物語を描く古代インドの叙事詩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らーまーやな",
+        "sources": [
+          "https://www.britannica.com/topic/Ramayana-Indian-epic"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "千夜一夜物語",
+      "explanation": "シェヘラザードの語りを枠にした、中東などの説話集。",
+      "aliases": [
+        "アラビアンナイト",
+        "アラビアン・ナイト",
+        "千一夜物語"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんやいちやものがたり",
+        "sources": [
+          "https://www.britannica.com/topic/The-Thousand-and-One-Nights"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シェヘラザード",
+      "explanation": "『千夜一夜物語』で、王に夜ごと物語を語る女性。",
+      "aliases": [
+        "シャハラザード",
+        "シャハラザーデ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しぇへらざーど",
+        "sources": [
+          "https://www.britannica.com/topic/The-Thousand-and-One-Nights"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

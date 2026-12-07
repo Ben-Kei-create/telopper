@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-010-norse",
+  "entries": [
+    {
+      "term": "オーディン",
+      "explanation": "知恵や詩、戦いをつかさどる北欧神話の神々の長。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おーでぃん",
+        "sources": [
+          "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トール",
+      "explanation": "雷をつかさどり、槌ミョルニルを振るう北欧神話の神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とーる",
+        "sources": [
+          "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "雷神トール",
+        "トールの槌",
+        "北欧神話のトール",
+        "トールとロキ"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ロキ",
+      "explanation": "姿を変えたり策略をめぐらせたりする北欧神話の人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろき",
+        "sources": [
+          "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フレイ",
+      "explanation": "豊穣や平和に関わる北欧神話の神。フレイヤの兄。",
+      "aliases": [
+        "フレイ神"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふれい",
+        "sources": [
+          "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フレイヤ",
+      "explanation": "愛や豊穣などをつかさどる北欧神話の女神。",
+      "aliases": [
+        "フレイア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふれいや",
+        "sources": [
+          "https://historiska.se/en/explore-history/history-hub/the-mythological-world-of-the-vikings/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バルドル",
+      "explanation": "ロキの策略によって命を落とす北欧神話の神。",
+      "aliases": [
+        "バルドゥル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばるどる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘイムダル",
+      "explanation": "虹の橋ビフレストの近くで神々の国を見張る神。",
+      "aliases": [
+        "ヘイムダッル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいむだる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ティール",
+      "explanation": "フェンリルを封じる際に片手を失った北欧神話の神。",
+      "aliases": [
+        "テュール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てぃーる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘル",
+      "explanation": "北欧神話で冥界を治めるロキの娘。その国の名でもある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "冥界の女神ヘル",
+        "女神ヘル",
+        "北欧神話のヘル",
+        "ヘルの冥界"
+      ],
+      "requiresContext": true,
+      "excludedSuffixes": [
+        "メス"
+      ]
+    },
+    {
+      "term": "フェンリル",
+      "explanation": "北欧神話に登場する巨大な狼。ロキの子の一人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇんりる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヨルムンガンド",
+      "explanation": "海に住み、人間の世界をぐるりと囲む巨大な蛇。",
+      "aliases": [
+        "ヨルムンガンドル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よるむんがんど",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "スレイプニル",
+      "explanation": "オーディンを乗せる、八本の脚を持つ神話の馬。",
+      "aliases": [
+        "スレイプニール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すれいぷにる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴァルキリー",
+      "explanation": "北欧神話で戦場の死者を選び、ヴァルハラへ迎える女性。",
+      "aliases": [
+        "ワルキューレ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぁるきりー",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ユグドラシル",
+      "explanation": "神々や人間などの世界を結ぶ北欧神話の大樹。",
+      "aliases": [
+        "ユッグドラシル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆぐどらしる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アースガルズ",
+      "explanation": "オーディンらアース神族が暮らす北欧神話の国。",
+      "aliases": [
+        "アスガルド",
+        "アースガルド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーすがるず",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミドガルズ",
+      "explanation": "北欧神話で人間が暮らす、世界の中ほどの領域。",
+      "aliases": [
+        "ミッドガルド",
+        "ミドガルド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みどがるず",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ニヴルヘイム",
+      "explanation": "北欧神話に登場する、寒さや霧に包まれた世界。",
+      "aliases": [
+        "ニヴルハイム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にゔるへいむ",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ムスペルヘイム",
+      "explanation": "北欧神話に登場する、炎に包まれた原初の世界。",
+      "aliases": [
+        "ムスペルハイム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むすぺるへいむ",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヴァルハラ",
+      "explanation": "戦場で倒れた者がオーディンのもとに集う広間。",
+      "aliases": [
+        "バルハラ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぁるはら",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラグナロク",
+      "explanation": "北欧神話で、神々の戦いと古い世界の終わりを語る出来事。",
+      "aliases": [
+        "ラグナログ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らぐなろく",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ミョルニル",
+      "explanation": "雷神トールが持つ槌。投げると手元に戻るとされる。",
+      "aliases": [
+        "ミョルニール",
+        "ミヨルニル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みょるにる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グングニル",
+      "explanation": "北欧神話でオーディンが持つ、こびとが作った槍。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐんぐにる",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "レーヴァテイン",
+      "explanation": "北欧の古い詩に出る、雄鶏を倒せるとされる武器。",
+      "aliases": [
+        "レーヴァティン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れーゔぁていん",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Svipdagsmol"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グラム",
+      "explanation": "北欧の伝承で、シグルズが竜ファーヴニルを倒した剣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐらむ",
+        "sources": [
+          "https://morrisarchive.lib.uiowa.edu/exhibits/show/translations/old-icelandic/storyofvolsungs/text-of-the-volsunga-saga"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "魔剣グラム",
+        "剣グラム",
+        "グラムの剣",
+        "シグルズのグラム",
+        "名剣グラム"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ダインスレイヴ",
+      "explanation": "北欧の伝承で、ホグニ王が持つ呪いを帯びた剣。",
+      "aliases": [
+        "ダーインスレイヴ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいんすれいゔ",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アンドヴァラナウト",
+      "explanation": "持ち主に災いをもたらす、こびとアンドヴァリの指輪。",
+      "aliases": [
+        "アンドヴァリの指輪"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あんどゔぁらなうと",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l",
+          "https://morrisarchive.lib.uiowa.edu/exhibits/show/translations/old-icelandic/storyofvolsungs/text-of-the-volsunga-saga"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ブリシンガメン",
+      "explanation": "北欧神話で女神フレイヤが身に着けたという首飾り。",
+      "aliases": [
+        "ブリーシンガメン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶりしんがめん",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Sk%C3%A1ldskaparm%C3%A1l"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ビフレスト",
+      "explanation": "北欧神話で人間の世界と神々の領域を結ぶ虹の橋。",
+      "aliases": [
+        "ビフロスト"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びふれすと",
+        "sources": [
+          "https://en.wikisource.org/wiki/The_Prose_Edda_(1916_translation_by_Arthur_Gilchrist_Brodeur)/Gylfaginning"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}

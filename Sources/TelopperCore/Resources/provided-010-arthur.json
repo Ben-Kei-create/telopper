@@ -1,0 +1,408 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-010-arthur",
+  "entries": [
+    {
+      "term": "アーサー",
+      "explanation": "ブリテンを治め、円卓の騎士を率いたとされる伝説の王。",
+      "aliases": [
+        "アーサー王"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーさー",
+        "sources": [
+          "https://d.lib.rochester.edu/camelot/text/collins-king-arthur-and-his-round-table.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "contextPhrases": [
+        "アーサー王",
+        "アーサーの円卓",
+        "アーサー伝説",
+        "アーサーと円卓"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "マーリン",
+      "explanation": "アーサー王の誕生や即位を助ける伝説の魔術師。",
+      "aliases": [
+        "マーリン魔術師"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まーりん",
+        "sources": [
+          "https://www.britannica.com/topic/Merlin-legendary-magician"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ランスロット",
+      "explanation": "円卓の騎士の一人で、王妃グィネヴィアを愛した人物。",
+      "aliases": [
+        "ラーンスロット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らんすろっと",
+        "sources": [
+          "https://www.britannica.com/topic/Lancelot"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガウェイン",
+      "explanation": "アーサー王のおいで、緑の騎士と対決する円卓の騎士。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がうぇいん",
+        "sources": [
+          "https://www.britannica.com/topic/Sir-Gawayne-and-the-Grene-Knight"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トリスタン",
+      "explanation": "イゾルデとの悲恋で知られ、円卓の騎士にも加えられる人物。",
+      "aliases": [
+        "トリストラム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりすたん",
+        "sources": [
+          "https://www.britannica.com/topic/Tristan-and-Isolde"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パーシヴァル",
+      "explanation": "聖杯の探索で知られ、漁夫王に出会う円卓の騎士。",
+      "aliases": [
+        "パーシバル",
+        "パルジファル",
+        "ペルスヴァル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱーしゔぁる",
+        "sources": [
+          "https://d.lib.rochester.edu/camelot-project/theme/perceval.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ガラハッド",
+      "explanation": "ランスロットの息子で、聖杯を見いだした円卓の騎士。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がらはっど",
+        "sources": [
+          "https://www.britannica.com/topic/Galahad"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モルドレッド",
+      "explanation": "アーサー王に背き、最後の戦いで王と争う人物。",
+      "aliases": [
+        "モードレッド"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もるどれっど",
+        "sources": [
+          "https://www.britannica.com/topic/Mordred"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モルガン・ル・フェイ",
+      "explanation": "アーサー王の異父姉ともされる伝説の魔術師。",
+      "aliases": [
+        "モルガンルフェイ",
+        "モーガン・ル・フェイ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もるがんるふぇい",
+        "sources": [
+          "https://www.britannica.com/topic/Morgan-le-Fay"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "グィネヴィア",
+      "explanation": "アーサー王の妃で、ランスロットとの恋が語られる人物。",
+      "aliases": [
+        "グイネヴィア",
+        "グウィネヴィア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぐぃねゔぃあ",
+        "sources": [
+          "https://www.britannica.com/topic/Guinevere"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エクスカリバー",
+      "explanation": "アーサー王が使った伝説の剣。湖の乙女が授ける話もある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えくすかりばー",
+        "sources": [
+          "https://faculty.arts.ubc.ca/sechard/344swrd.htm"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カリバーン",
+      "explanation": "古いアーサー王伝説に出る王の剣。後のエクスカリバー。",
+      "aliases": [
+        "カリブルヌス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かりばーん",
+        "sources": [
+          "https://faculty.arts.ubc.ca/sechard/344swrd.htm"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ロンギヌス",
+      "explanation": "キリストの受難に結びつく伝承上の兵士。聖槍の呼称にも。",
+      "aliases": [
+        "ロンギヌスの槍"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろんぎぬす",
+        "sources": [
+          "https://www.britannica.com/topic/Holy-Lance"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アヴァロン",
+      "explanation": "アーサー王が深手を負った後に運ばれたという島。",
+      "aliases": [
+        "アバロン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あゔぁろん",
+        "sources": [
+          "https://www.britannica.com/topic/Avalon-legendary-island"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "キャメロット",
+      "explanation": "アーサー王の宮廷が置かれたとされる伝説の場所。",
+      "aliases": [
+        "カメロット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃめろっと",
+        "sources": [
+          "https://d.lib.rochester.edu/camelot/theme/camelot.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "円卓の騎士",
+      "explanation": "アーサー王の円卓に集まり、冒険に出る伝説の騎士たち。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんたくのきし",
+        "sources": [
+          "https://d.lib.rochester.edu/camelot/text/collins-king-arthur-and-his-round-table.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聖杯",
+      "explanation": "キリストに結びつく聖なる器。騎士たちが探し求めた。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいはい",
+        "sources": [
+          "https://www.britannica.com/topic/Grail"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デュランダル",
+      "explanation": "フランスの叙事詩で英雄ローランが持つ剣。",
+      "aliases": [
+        "デュランダール"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でゅらんだる",
+        "sources": [
+          "https://www.britannica.com/topic/La-Chanson-de-Roland"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ジョワユーズ",
+      "explanation": "シャルルマーニュの剣と伝わる名。戴冠式の剣にも使われた。",
+      "aliases": [
+        "ジョワイユーズ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょわゆーず",
+        "sources": [
+          "https://petitlouvre.louvre.fr/docs/Transcription%20-%20Joyeuse.pdf"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    }
+  ]
+}
