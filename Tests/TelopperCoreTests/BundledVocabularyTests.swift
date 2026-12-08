@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 6796)
-        XCTAssertEqual(catalog.terms.count, 6978)
+        XCTAssertEqual(words.count, 6939)
+        XCTAssertEqual(catalog.terms.count, 7121)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -49,6 +49,29 @@ final class BundledVocabularyTests: XCTestCase {
         let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
         XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
         XCTAssertFalse(tableTerms.contains("ドラフト"))
+    }
+
+    func testAdvancedTermsRequireRelevantContext() {
+        let catalog = GlossaryCatalog()
+        let fieldTerms: Set<String> = ["社会資本", "投影", "心理的昇華", "縁起", "クラ"]
+        let everyday = "道路は社会資本だ。写真を投影する。ドライアイスが昇華する。縁起がいい。クラを吹く。"
+        let everydayTerms = Set(catalog.candidates(in: everyday).map(\.id))
+        XCTAssertTrue(everydayTerms.isDisjoint(with: fieldTerms))
+        XCTAssertTrue(everydayTerms.contains("昇華"))
+
+        let specialist = "社会関係資本を調べ、心理学の投影と昇華を学ぶ。仏教の縁起とクラ交換も出てきた。"
+        let specialistTerms = Set(catalog.candidates(in: specialist).map(\.id))
+        XCTAssertTrue(specialistTerms.isSuperset(of: fieldTerms))
+        XCTAssertFalse(specialistTerms.contains("昇華"))
+    }
+
+    func testAdvancedConceptAliasesShareCanonicalEntries() throws {
+        let catalog = GlossaryCatalog()
+        let caption = "相互主観性と間主観性を学ぶ。コミュニタリアリズムと、我思う故に我ありも出てきた。"
+        let terms = catalog.candidates(in: caption)
+        let intersubjectivity = try XCTUnwrap(terms.first { $0.id == "間主観性" })
+        XCTAssertEqual(catalog.occurrenceCount(of: intersubjectivity, in: caption), 2)
+        XCTAssertTrue(Set(terms.map(\.id)).isSuperset(of: ["共同体主義", "我思う、ゆえに我あり"]))
     }
 
     func testFoundationalTermsMatchTheirMeaningInConversation() {

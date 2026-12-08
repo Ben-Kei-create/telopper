@@ -1,0 +1,3283 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-019-concepts",
+  "entries": [
+    {
+      "term": "ポストモダン",
+      "explanation": "近代の普遍的な価値や、単一の進歩の物語を問い直す潮流。",
+      "aliases": [
+        "ポスト・モダン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすともだん",
+        "sources": [
+          "https://plato.stanford.edu/entries/postmodernism/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "脱構築",
+      "explanation": "文章などが前提とする対立を読み直し、その揺らぎを示す方法。",
+      "aliases": [
+        "デコンストラクション"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だつこうちく",
+        "sources": [
+          "https://plato.stanford.edu/entries/derrida/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハイパーリアリティ",
+      "explanation": "映像や記号が現実との区別を失い、現実以上に作用する状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいぱーりありてぃ",
+        "sources": [
+          "https://plato.stanford.edu/entries/baudrillard/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "パノプティコン",
+      "explanation": "中央から周囲の居室を見渡せる、ベンサムの監獄構想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱのぷてぃこん",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "オリエンタリズム",
+      "explanation": "欧米による東洋の描き方と支配の関係を、サイードが論じた語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おりえんたりずむ",
+        "sources": [
+          "https://www.britannica.com/biography/Edward-Said"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "サバルタン",
+      "explanation": "支配の構造の中で、自らの声を届かせにくい人々を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さばるたん",
+        "sources": [
+          "https://english.columbia.edu/content/gayatri-chakravorty-spivak"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アイデンティティ・ポリティクス",
+      "explanation": "集団の社会的な経験や属性をもとに、権利などを求める政治。",
+      "aliases": [
+        "アイデンティティポリティクス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいでんてぃてぃぽりてぃくす",
+        "sources": [
+          "https://plato.stanford.edu/entries/identity-politics/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "他者性",
+      "explanation": "他者が自分とは異なり、自分の見方には収まりきらない性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たしゃせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/levinas/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "間主観性",
+      "explanation": "複数の人が、互いの経験を通じて意味や理解を共有すること。",
+      "aliases": [
+        "相互主観性"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんしゅかんせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/phenomenology/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ディスコース",
+      "explanation": "社会の中で、物事の捉え方を形づくる語りや表現のまとまり。",
+      "aliases": [
+        "言説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でぃすこーす",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "言説構造",
+      "explanation": "ある時代や社会で、何をどう語れるかを形づくる仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんせつこうぞう",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "身体性",
+      "explanation": "人の知覚や思考が、身体の働きや経験に結びつくあり方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんたいせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/embodied-cognition/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハビトゥス",
+      "explanation": "育った環境や経験を通じ、身についた判断や行動の傾向。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はびとぅす",
+        "sources": [
+          "https://www.britannica.com/biography/Pierre-Bourdieu",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "文化資本",
+      "explanation": "知識や技能など、社会の中で有利に働く文化的な資源。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかしほん",
+        "sources": [
+          "https://www.britannica.com/biography/Pierre-Bourdieu",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会資本",
+      "explanation": "人と人とのつながりや信頼が、協力などに役立つ社会的資源。",
+      "aliases": [
+        "社会関係資本"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいしほん",
+        "sources": [
+          "https://www.britannica.com/biography/Pierre-Bourdieu",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "社会関係資本",
+        "人のつながりとしての社会資本",
+        "社会学の社会資本",
+        "信頼が生む社会資本",
+        "人間関係の社会資本"
+      ]
+    },
+    {
+      "term": "分析哲学",
+      "explanation": "言語や概念の明確な分析、議論の構造を重視する哲学の潮流。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんせきてつがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/analysis/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "言語哲学",
+      "explanation": "言葉が意味を持つ仕組みや、言葉と世界の関係を考える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんごてつがく",
+        "sources": [
+          "https://www.britannica.com/topic/philosophy-of-language"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パラダイムシフト",
+      "explanation": "科学などで、研究の基本となる見方や枠組みが変わること。",
+      "aliases": [
+        "パラダイム・シフト"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱらだいむしふと",
+        "sources": [
+          "https://plato.stanford.edu/entries/thomas-kuhn/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "反証可能性",
+      "explanation": "観察や実験によって、仮説の誤りが示される余地があること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんしょうかのうせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/popper/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "観察の理論負荷性",
+      "explanation": "観察で何を見いだすかが、事前の知識や理論に左右されること。",
+      "aliases": [
+        "観察の理論構成性"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんさつのりろんふかせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/science-theory-observation/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "言語行為論",
+      "explanation": "発言によって、約束や依頼などの行為が行われるとする理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんごこういろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/speech-acts/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遂行文",
+      "explanation": "述べること自体で、約束や宣言などを行う文。",
+      "aliases": [
+        "遂行的発話"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すいこうぶん",
+        "sources": [
+          "https://plato.stanford.edu/entries/speech-acts/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意味の検証理論",
+      "explanation": "経験で確かめられる条件と、文の意味を結びつける考え方。",
+      "aliases": [
+        "検証主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いみのけんしょうりろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/logical-empiricism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "哲学的ゾンビ",
+      "explanation": "人と同じように振る舞うが、主観的経験はない仮想の存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てつがくてきぞんび",
+        "sources": [
+          "https://plato.stanford.edu/entries/zombies/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クオリア",
+      "explanation": "赤の見え方など、経験のうち本人が感じる質感。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くおりあ",
+        "sources": [
+          "https://plato.stanford.edu/entries/qualia/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "トロッコ問題",
+      "explanation": "暴走車の進路を変え、犠牲を減らすべきかを問う思考実験。",
+      "aliases": [
+        "トロリー問題"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とろっこもんだい",
+        "sources": [
+          "https://plato.stanford.edu/entries/doing-allowing/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "決定論",
+      "explanation": "過去の状態と自然法則によって、後の出来事が定まる立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けっていろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/determinism-causal/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非決定論",
+      "explanation": "過去の状態と法則だけで、後の出来事は一つに定まらない立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひけっていろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/determinism-causal/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無意識",
+      "explanation": "本人に意識されにくく、考えや行動に影響する心の働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むいしき",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自我",
+      "explanation": "精神分析で、欲求と現実の間を調整するとされる心の働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じが",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "超自我",
+      "explanation": "精神分析で、身につけた道徳や理想を担うとされる心の働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうじが",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イド",
+      "explanation": "精神分析で、本能的な欲求を担うとされる心の働き。",
+      "aliases": [
+        "エス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いど",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "フロイトのイド",
+        "精神分析のイド",
+        "自我とイド",
+        "イドと自我",
+        "イドと超自我",
+        "イドの欲求",
+        "精神分析のエス",
+        "自我とエス"
+      ]
+    },
+    {
+      "term": "防衛機制",
+      "explanation": "不安や葛藤などを和らげるために働く、無意識の心の仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうえいきせい",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "抑圧",
+      "explanation": "精神分析で、受け入れがたい欲求などを意識から遠ざける働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よくあつ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "精神分析の抑圧",
+        "防衛機制の抑圧",
+        "欲求を抑圧",
+        "記憶を抑圧",
+        "無意識に抑圧"
+      ]
+    },
+    {
+      "term": "投影",
+      "explanation": "心理学で、自分の気持ちなどを他者のものと捉える心の働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうえい",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "心理学の投影",
+        "精神分析の投影",
+        "防衛機制の投影",
+        "心理的投影",
+        "自分の感情を投影"
+      ]
+    },
+    {
+      "term": "心理的昇華",
+      "explanation": "精神分析で、衝動を社会で受け入れられやすい活動に向ける働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりてきしょうか",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/entries/freud/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "心理的昇華",
+        "心理学の昇華",
+        "精神分析の昇華",
+        "防衛機制としての昇華",
+        "昇華という防衛機制",
+        "防衛機制の昇華",
+        "心理学の投影と昇華"
+      ]
+    },
+    {
+      "term": "認知バイアス",
+      "explanation": "情報を受け取り判断する際に生じる、一定方向への偏り。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちばいあす",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "利用可能性ヒューリスティック",
+      "explanation": "思い出しやすい例を頼りに、物事が起こる頻度などを見積もる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りようかのうせいひゅーりすてぃっく",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代表性ヒューリスティック",
+      "explanation": "典型的な特徴に似ているかを頼りに、分類や確率を判断する。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいひょうせいひゅーりすてぃっく",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理的リアクタンス",
+      "explanation": "自由な選択を制限されたと感じ、取り戻そうとする反応。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりてきりあくたんす",
+        "sources": [
+          "https://dictionary.apa.org/psychological-reactance"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "愛着理論",
+      "explanation": "乳幼児が養育者との間に作る情緒的な結びつきを説明する理論。",
+      "aliases": [
+        "アタッチメント理論"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あいちゃくりろん",
+        "sources": [
+          "https://dictionary.apa.org/attachment-theory",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マインドフルネス",
+      "explanation": "そのときの経験に、すぐ判断を下さず注意を向けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まいんどふるねす",
+        "sources": [
+          "https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "レジリエンス",
+      "explanation": "困難に直面した人や集団が、適応し立て直す力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れじりえんす",
+        "sources": [
+          "https://www.apa.org/topics/resilience",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "基本的人権",
+      "explanation": "人が人であることを根拠に持つ、自由や平等などの基本的権利。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きほんてきじんけん",
+        "sources": [
+          "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "法の支配",
+      "explanation": "公権力も法の下に置かれ、法によって制約を受ける原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうのしはい",
+        "sources": [
+          "https://plato.stanford.edu/entries/rule-of-law/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "市民社会",
+      "explanation": "行政や企業の外で、市民が結社や活動を行う社会の領域。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しみんしゃかい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "公共性",
+      "explanation": "社会の共通の利益や、広く人々に開かれたあり方に関わる性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうきょうせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/habermas/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パブリック・スフィア",
+      "explanation": "人々が社会の共通の問題について意見を交わす場。",
+      "aliases": [
+        "公共圏",
+        "パブリックスフィア"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱぶりっくすふぃあ",
+        "sources": [
+          "https://plato.stanford.edu/entries/habermas/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "承認論",
+      "explanation": "人が他者を認め認められることと、社会の公正を考える理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうにんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/recognition/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無知のヴェール",
+      "explanation": "自分の地位などを知らずに、社会のルールを選ぶという仮定。",
+      "aliases": [
+        "無知のベール"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むちのゔぇーる",
+        "sources": [
+          "https://plato.stanford.edu/entries/rawls/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正義の二原理",
+      "explanation": "平等な基本的自由と、不平等を認める条件を定めた原理。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいぎのにげんり",
+        "sources": [
+          "https://plato.stanford.edu/entries/rawls/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ケーパビリティアプローチ",
+      "explanation": "人が実際に何をでき、どんな生活を選べるかを重視する立場。",
+      "aliases": [
+        "ケーパビリティ・アプローチ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けーぱびりてぃあぷろーち",
+        "sources": [
+          "https://plato.stanford.edu/entries/capability-approach/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "共同体主義",
+      "explanation": "人の価値観や生き方を形づくる共同体の役割を重視する思想。",
+      "aliases": [
+        "コミュニタリアリズム"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうどうたいしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/communitarianism/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "グローバリズム",
+      "explanation": "経済や社会などを、国境を越えた世界規模で考える立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐろーばりずむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ケアの倫理",
+      "explanation": "人と人との関係や、相手への配慮を重視する倫理の考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けあのりんり",
+        "sources": [
+          "https://plato.stanford.edu/entries/feminism-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "責任倫理",
+      "explanation": "ウェーバーが論じた、行為の予見できる結果に責任を負う倫理。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せきにんりんり",
+        "sources": [
+          "https://plato.stanford.edu/entries/weber/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "環境倫理学",
+      "explanation": "自然や生き物に対し、人が負う責任などを考える倫理学。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんきょうりんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/ethics-environmental/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "利他主義",
+      "explanation": "他者の利益や幸福を、自らの行動の理由として重視する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りたしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/altruism/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "利己主義",
+      "explanation": "自分自身の利益を、行動の理由として中心に置く考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りこしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/egoism/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行為功利主義",
+      "explanation": "個々の行為が生む幸福をもとに、その正しさを判断する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こういこうりしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/consequentialism/",
+          "https://plato.stanford.edu/entries/consequentialism-rule/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "規則功利主義",
+      "explanation": "広く守られたとき幸福を増やす規則を、行為の基準とする。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きそくこうりしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/consequentialism/",
+          "https://plato.stanford.edu/entries/consequentialism-rule/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "諸法無我",
+      "explanation": "あらゆるものに固定して独立した自己はないという仏教の教え。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょほうむが",
+        "sources": [
+          "https://plato.stanford.edu/entries/buddha/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "縁起",
+      "explanation": "あらゆる物事が、さまざまな原因や条件によって生じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/buddha/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "仏教の縁起",
+        "縁起の教え",
+        "縁起説",
+        "縁起と空",
+        "十二縁起",
+        "縁起を説く"
+      ]
+    },
+    {
+      "term": "仁",
+      "explanation": "儒教で、人への思いやりや人を大切にすることを表す徳。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じん",
+        "sources": [
+          "https://plato.stanford.edu/entries/confucius/",
+          "https://plato.stanford.edu/entries/mencius/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "儒教の仁",
+        "孔子の仁",
+        "仁と義",
+        "仁義礼智",
+        "仁義礼智信",
+        "仁の徳"
+      ]
+    },
+    {
+      "term": "義",
+      "explanation": "儒教で、道理にかなう正しい行いをしようとする徳。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/confucius/",
+          "https://plato.stanford.edu/entries/mencius/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "儒教の義",
+        "孟子の義",
+        "仁と義",
+        "仁義礼智",
+        "仁義礼智信",
+        "義の徳"
+      ]
+    },
+    {
+      "term": "礼",
+      "explanation": "儒教で、人との関係を整える作法や儀礼を尊ぶ徳。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れい",
+        "sources": [
+          "https://plato.stanford.edu/entries/confucius/",
+          "https://plato.stanford.edu/entries/mencius/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "儒教の礼",
+        "孔子の礼",
+        "礼を重んじる儒教",
+        "仁義礼智",
+        "仁義礼智信",
+        "礼の徳"
+      ]
+    },
+    {
+      "term": "智",
+      "explanation": "儒教で、何が正しいかを理解して判断する知恵や徳。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ち",
+        "sources": [
+          "https://plato.stanford.edu/entries/confucius/",
+          "https://plato.stanford.edu/entries/mencius/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "儒教の智",
+        "孟子の智",
+        "仁義礼智",
+        "仁義礼智信",
+        "智の徳"
+      ]
+    },
+    {
+      "term": "陰陽五行",
+      "explanation": "自然や社会の変化を、陰陽と木火土金水で捉える思想。",
+      "aliases": [
+        "陰陽五行説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんようごぎょう",
+        "sources": [
+          "https://www.britannica.com/topic/yinyang",
+          "https://www.britannica.com/topic/wuxing"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無為自然",
+      "explanation": "人為的に無理をせず、自然なあり方に従うという道家の思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むいしぜん",
+        "sources": [
+          "https://plato.stanford.edu/entries/laozi/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中道",
+      "explanation": "仏教で、相反する極端な立場を離れた実践やものの見方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうどう",
+        "sources": [
+          "https://plato.stanford.edu/entries/buddha/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "仏教の中道",
+        "釈迦の中道",
+        "中道の教え",
+        "仏陀の中道",
+        "八正道と中道"
+      ]
+    },
+    {
+      "term": "アパテイア",
+      "explanation": "ストア派で、判断を乱す情念に振り回されない心の状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あぱていあ",
+        "sources": [
+          "https://plato.stanford.edu/entries/stoicism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アタラクシア",
+      "explanation": "古代ギリシャの思想で、不安や動揺に乱されない心の平静。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あたらくしあ",
+        "sources": [
+          "https://plato.stanford.edu/entries/epicurus/",
+          "https://plato.stanford.edu/entries/skepticism-ancient/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "洞窟の比喩",
+      "explanation": "プラトンが、影しか見ない人の話で認識の変化を示した比喩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうくつのひゆ",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "助産術",
+      "explanation": "ソクラテスが、問いを通じ相手自身の考えを引き出す方法。",
+      "aliases": [
+        "産婆術"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じょさんじゅつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "ソクラテスの助産術",
+        "哲学の助産術",
+        "対話の助産術",
+        "ソクラテスの産婆術",
+        "哲学の産婆術"
+      ]
+    },
+    {
+      "term": "アナムネーシス",
+      "explanation": "プラトン哲学で、学ぶことは魂が以前の知を思い出すこと。",
+      "aliases": [
+        "想起説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あなむねーしす",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "プラトンのアナムネーシス",
+        "哲学のアナムネーシス",
+        "想起説",
+        "アナムネーシスとイデア"
+      ]
+    },
+    {
+      "term": "我思う、ゆえに我あり",
+      "explanation": "疑う自分の存在だけは確かだとした、デカルトの言葉。",
+      "aliases": [
+        "我思うゆえに我あり",
+        "我思う、故に我あり",
+        "我思う故に我あり",
+        "われ思うゆえにわれあり",
+        "コギト・エルゴ・スム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "われおもうゆえにわれあり",
+        "sources": [
+          "https://plato.stanford.edu/entries/descartes-epistemology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "物自体",
+      "explanation": "カント哲学で、人に現れる姿から独立したもののあり方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ものじたい",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+          "https://plato.stanford.edu/entries/analytic-synthetic/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アプリオリ",
+      "explanation": "知識や判断の根拠が、個々の経験に依存しないこと。",
+      "aliases": [
+        "ア・プリオリ",
+        "先験的"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あぷりおり",
+        "sources": [
+          "https://plato.stanford.edu/entries/apriori/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ポステリオリ",
+      "explanation": "知識や判断の根拠が、観察などの経験に依存すること。",
+      "aliases": [
+        "アポステリオリ",
+        "ア・ポステリオリ",
+        "後験的"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすてりおり",
+        "sources": [
+          "https://plato.stanford.edu/entries/apriori/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "総合判断",
+      "explanation": "主語の概念に含まれていない情報を、述語で加える判断。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうごうはんだん",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+          "https://plato.stanford.edu/entries/analytic-synthetic/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "分析判断",
+      "explanation": "主語の概念に含まれている内容を、述語で明らかにする判断。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんせきはんだん",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant-transcendental-idealism/",
+          "https://plato.stanford.edu/entries/analytic-synthetic/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定言命題",
+      "explanation": "主語と述語の示す種類が、どの範囲で重なるかを述べる命題。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていげんめいだい",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-logic/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "止揚",
+      "explanation": "もとの要素を保ちつつ、その限界を越えて新しい段階へ進む。",
+      "aliases": [
+        "アウフヘーベン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しよう",
+        "sources": [
+          "https://plato.stanford.edu/entries/hegel/",
+          "https://plato.stanford.edu/entries/hegel-dialectics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "弁証法",
+      "explanation": "対立や矛盾に着目し、考えを進める哲学上の方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "べんしょうほう",
+        "sources": [
+          "https://plato.stanford.edu/entries/hegel/",
+          "https://plato.stanford.edu/entries/hegel-dialectics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "絶対精神",
+      "explanation": "ヘーゲル哲学で、芸術や宗教、哲学を通じて自己を知る精神。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜったいせいしん",
+        "sources": [
+          "https://plato.stanford.edu/entries/hegel/",
+          "https://plato.stanford.edu/entries/hegel-dialectics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意志と表象としての世界",
+      "explanation": "世界を心に現れる表象と、その背後の意志から論じた著作。",
+      "aliases": [
+        "意志と表象"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いしとひょうしょうとしてのせかい",
+        "sources": [
+          "https://plato.stanford.edu/entries/schopenhauer/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "超人",
+      "explanation": "ニーチェが、既存の価値を乗り越え新たな価値を生む人とした像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうじん",
+        "sources": [
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "ニーチェの超人",
+        "ニーチェが描く超人",
+        "超人思想",
+        "超人と末人",
+        "超人と永劫回帰"
+      ]
+    },
+    {
+      "term": "永劫回帰",
+      "explanation": "あらゆる出来事が同じように繰り返すと考えるニーチェの思想。",
+      "aliases": [
+        "永遠回帰"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいごうかいき",
+        "sources": [
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "力への意志",
+      "explanation": "ニーチェが、力を広げたり発揮したりする働きとした概念。",
+      "aliases": [
+        "権力への意志"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちからへのいし",
+        "sources": [
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チューリングテスト",
+      "explanation": "対話を通じ、機械と人の応答を見分けられるかを試す方法。",
+      "aliases": [
+        "チューリング・テスト"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅーりんぐてすと",
+        "sources": [
+          "https://plato.stanford.edu/entries/turing-test/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "中国人の部屋",
+      "explanation": "記号を規則どおりに扱うだけで理解できるかを問う思考実験。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうごくじんのへや",
+        "sources": [
+          "https://plato.stanford.edu/entries/chinese-room/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アフォーダンス",
+      "explanation": "環境の性質が、人や動物に対して可能にする行動の種類。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あふぉーだんす",
+        "sources": [
+          "https://plato.stanford.edu/entries/embodied-cognition/",
+          "https://dictionary.apa.org/affordance"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "フレーム問題",
+      "explanation": "行動の前後で、何が変わり何が変わらないかを表す問題。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーむもんだい",
+        "sources": [
+          "https://plato.stanford.edu/entries/frame-problem/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "記号接地問題",
+      "explanation": "記号が、ほかの記号を越えて現実の意味と結びつく仕組みの問い。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きごうせっちもんだい",
+        "sources": [
+          "https://arxiv.org/abs/cs/9906002"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "拡張された心",
+      "explanation": "道具や環境も、人の認知の働きの一部になり得るという考え。",
+      "aliases": [
+        "拡張する心"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かくちょうされたこころ",
+        "sources": [
+          "https://consc.net/papers/extended.html",
+          "https://plato.stanford.edu/entries/embodied-cognition/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コネクショニズム",
+      "explanation": "多数の単純な要素のつながりで、認知の働きを説明する考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こねくしょにずむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/connectionism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "脳・マシン・インタフェース",
+      "explanation": "脳の信号と外部の機器との間で情報をやり取りする技術。",
+      "aliases": [
+        "ブレイン・マシン・インターフェース",
+        "脳マシンインターフェース",
+        "脳・マシン・インターフェース",
+        "ブレインマシンインターフェース"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のうましんいんたふぇーす",
+        "sources": [
+          "https://www.nature.com/articles/s41586-023-06377-x"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トランスヒューマニズム",
+      "explanation": "技術を使い、人の身体や認知の限界を広げようとする思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とらんすひゅーまにずむ",
+        "sources": [
+          "https://www.britannica.com/topic/transhumanism"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ]
+    },
+    {
+      "term": "意識のハードプロブレム",
+      "explanation": "脳の物理的な働きから、なぜ主観的経験が生まれるかの問い。",
+      "aliases": [
+        "意識のハード・プロブレム"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いしきのはーどぷろぶれむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "随伴現象説",
+      "explanation": "心の経験は身体から生じ、身体には作用しないとする立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ずいはんげんしょうせつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/epiphenomenalism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "機能主義",
+      "explanation": "心の状態を、その原因や結果との関係で捉える立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きのうしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/functionalism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "心の哲学の機能主義",
+        "心の機能主義",
+        "心の機能を問う機能主義",
+        "機能主義と心",
+        "心の状態を機能主義"
+      ]
+    },
+    {
+      "term": "予測符号化",
+      "explanation": "予測と感覚のずれを使い、知覚を更新するという脳のモデル。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よそくふごうか",
+        "sources": [
+          "https://www.nature.com/articles/nn0199_79"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由エネルギー原理",
+      "explanation": "生物の知覚と行動を、変分自由エネルギーの低減で説明する。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゆうえねるぎーげんり",
+        "sources": [
+          "https://www.nature.com/articles/nrn2787"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "古典的条件づけ",
+      "explanation": "ある刺激を別の刺激と結びつけ、反応が生じるようになる学習。",
+      "aliases": [
+        "古典的条件付け"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こてんてきじょうけんづけ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オペラント条件づけ",
+      "explanation": "行動の後に起こることによって、その行動の頻度が変わる学習。",
+      "aliases": [
+        "オペラント条件付け"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おぺらんとじょうけんづけ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "観察学習",
+      "explanation": "他者の行動と結果を見て、自分の行動の仕方を学ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんさつがくしゅう",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モデリング",
+      "explanation": "学習者が、手本となる他者の行動を見て自分の行動を学ぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もでりんぐ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "心理学のモデリング",
+        "観察学習のモデリング",
+        "学習のモデリング",
+        "行動のモデリング",
+        "模倣学習のモデリング"
+      ]
+    },
+    {
+      "term": "学習性無力感",
+      "explanation": "状況を変えられない経験が続き、後も行動を起こしにくい状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくしゅうせいむりょくかん",
+        "sources": [
+          "https://dictionary.apa.org/learned-helplessness",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知再構成法",
+      "explanation": "考えの癖や根拠を見直し、別の捉え方を探す心理療法の技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちさいこうせいほう",
+        "sources": [
+          "https://jact.jp/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エクスポージャー",
+      "explanation": "不安を感じる状況に計画的に向き合う心理療法の方法。",
+      "aliases": [
+        "曝露療法",
+        "暴露療法",
+        "エクスポージャー療法"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えくすぽーじゃー",
+        "sources": [
+          "https://jact.jp/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "エクスポージャー療法",
+        "曝露療法",
+        "暴露療法",
+        "心理療法のエクスポージャー",
+        "不安へのエクスポージャー"
+      ]
+    },
+    {
+      "term": "インナーチャイルド",
+      "explanation": "幼い頃の経験や感情が心に残る様子を、子どもにたとえた語。",
+      "aliases": [
+        "インナー・チャイルド"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんなーちゃいるど",
+        "sources": [
+          "https://dictionary.apa.org/inner-child",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ]
+    },
+    {
+      "term": "心理的モラトリアム",
+      "explanation": "青年が社会で役割を決める前に、生き方などを試す猶予。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりてきもらとりあむ",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発達課題",
+      "explanation": "成長のそれぞれの時期に、取り組むとされる生活上の課題。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はったつかだい",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピアジェの認知発達理論",
+      "explanation": "子どもの考え方が、いくつかの段階を経て変わるという理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴあじぇのにんちはったつりろん",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理的視野狭窄",
+      "explanation": "強い負担などで、別の考えや選択肢が見えにくくなる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりてきしやきょうさく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ウェストファリア体制",
+      "explanation": "ウェストファリア条約を画期とする、主権国家中心の国際秩序。",
+      "aliases": [
+        "ウエストファリア体制"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うぇすとふぁりあたいせい",
+        "sources": [
+          "https://www.britannica.com/event/Peace-of-Westphalia",
+          "https://plato.stanford.edu/entries/sovereignty/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "主権",
+      "explanation": "国の統治を最終的に決める権限や、他国からの独立性。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅけん",
+        "sources": [
+          "https://plato.stanford.edu/entries/sovereignty/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヘゲモニー",
+      "explanation": "ある国や集団が、他者に対して政治や文化の主導権を持つこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "へげもにー",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "地政学",
+      "explanation": "地理的な条件と、国家の政治や国際関係のつながりを考える。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちせいがく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ソフトパワー",
+      "explanation": "文化や価値観の魅力などを通じ、他者を引きつける力。",
+      "aliases": [
+        "ソフト・パワー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そふとぱわー",
+        "sources": [
+          "https://www.jstor.org/stable/1148580",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ハードパワー",
+      "explanation": "軍事力や経済力を背景に、相手の行動に影響を与える力。",
+      "aliases": [
+        "ハード・パワー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はーどぱわー",
+        "sources": [
+          "https://www.jstor.org/stable/1148580",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "多角主義",
+      "explanation": "複数の国が、共通する規則や枠組みを通じて協力する立場。",
+      "aliases": [
+        "多国間主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たかくしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単独主義",
+      "explanation": "国際問題で、他国と連携するより自国の判断を優先する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんどくしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "安全保障のジレンマ",
+      "explanation": "一国の防衛強化が他国の不安を招き、緊張が高まる構図。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんぜんほしょうのじれんま",
+        "sources": [
+          "https://plato.stanford.edu/entries/realism-intl-relations/",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "国際公法",
+      "explanation": "国家や国際機関の権利や義務などを定める国際的な法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくさいこうほう",
+        "sources": [
+          "https://www.britannica.com/topic/international-law"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "官僚制",
+      "explanation": "役割や規則、指揮系統に基づいて仕事を行う組織の形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんりょうせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "市民的不服従",
+      "explanation": "法や政策の変更を訴え、良心から公然と法に従わない行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しみんてきふふくじゅう",
+        "sources": [
+          "https://plato.stanford.edu/entries/civil-disobedience/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行政国家",
+      "explanation": "社会への関与が増え、行政機関の役割が大きくなった国家。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょうせいこっか",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文化相対主義",
+      "explanation": "文化の習慣や価値観を、その社会の文脈に沿って理解する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかそうたいしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エスノセントリズム",
+      "explanation": "自分の文化の基準で、他の文化を判断しようとする傾向。",
+      "aliases": [
+        "自文化中心主義"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすのせんとりずむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フィールドワーク",
+      "explanation": "研究対象の暮らす地域などへ行き、見聞きして調べる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぃーるどわーく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "参与観察",
+      "explanation": "研究者が人々の活動に加わりながら、その行動を観察する方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんよかんさつ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エスノグラフィー",
+      "explanation": "ある社会や集団の生活を詳しく調べた調査や記述。",
+      "aliases": [
+        "民族誌"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすのぐらふぃー",
+        "sources": [
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "贈与論",
+      "explanation": "贈り物が人々の関係をつくる仕組みを論じたモースの著作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうよろん",
+        "sources": [
+          "https://www.britannica.com/biography/Marcel-Mauss",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "互酬性",
+      "explanation": "贈り物や助けを受けた相手に、何かを返す関係の性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごしゅうせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポトラッチ",
+      "explanation": "北米北西海岸の先住諸民族が、贈り物などを通じ行う儀礼。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽとらっち",
+        "sources": [
+          "https://www.britannica.com/topic/potlatch"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クラ",
+      "explanation": "ニューギニア東部の島々で、貝の装身具が巡る交換の慣行。",
+      "aliases": [
+        "クラ交換",
+        "クラの交換"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くら",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/55822",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "クラ交換",
+        "クラの交換",
+        "クラの環",
+        "人類学のクラ",
+        "トロブリアンドのクラ",
+        "クラの贈与"
+      ]
+    },
+    {
+      "term": "聖と俗",
+      "explanation": "神聖とされる領域と日常の領域を区別する、宗教を捉える概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいとぞく",
+        "sources": [
+          "https://www.britannica.com/biography/Mircea-Eliade",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タブー",
+      "explanation": "ある社会で、避けるべき行為などとされる禁止。",
+      "aliases": [
+        "禁忌"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たぶー",
+        "sources": [
+          "https://www.britannica.com/topic/taboo",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トーテミズム",
+      "explanation": "集団と動植物などの特定の象徴を結びつける習俗や信仰。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とーてみずむ",
+        "sources": [
+          "https://www.britannica.com/topic/totemism-religion"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "シャーマニズム",
+      "explanation": "霊と交わるとされる人が中心となる、信仰や儀礼の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃーまにずむ",
+        "sources": [
+          "https://www.britannica.com/topic/shamanism"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "通過儀礼",
+      "explanation": "成人や結婚など、生活の段階が変わる節目に行う儀礼。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つうかぎれい",
+        "sources": [
+          "https://www.britannica.com/topic/rite-of-passage",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "構造人類学",
+      "explanation": "神話や親族関係の背後にある構造を読み解く人類学の立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうぞうじんるいがく",
+        "sources": [
+          "https://www.britannica.com/biography/Claude-Levi-Strauss",
+          "https://openstax.org/details/books/introduction-anthropology"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

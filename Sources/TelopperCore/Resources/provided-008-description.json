@@ -4731,7 +4731,18 @@
       "conversationTags": [
         "curiosity"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "心理的",
+        "心理学の",
+        "精神分析の",
+        "防衛機制としての",
+        "防衛機制の",
+        "心理学の投影と"
+      ],
+      "excludedSuffixes": [
+        "という防衛機制"
+      ]
     },
     {
       "term": "変貌",
