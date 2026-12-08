@@ -1,0 +1,1037 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-020-childcare-household",
+  "entries": [
+    {
+      "term": "離乳食",
+      "explanation": "乳児が母乳やミルク中心から、食事へ移る時期に食べるもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りにゅうしょく",
+        "sources": [
+          "https://www.cfa.go.jp/policies/boshihoken/junyuu"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゴックン期",
+      "explanation": "離乳食を始め、なめらかな食べ物を飲み込む練習をする時期。",
+      "aliases": [
+        "ごっくん期"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごっくんき",
+        "sources": [
+          "https://www.cfa.go.jp/policies/boshihoken/junyuu"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "10倍がゆ",
+      "explanation": "米におよそ十倍量の水を加えて煮る、離乳初期のおかゆ。",
+      "aliases": [
+        "十倍がゆ",
+        "10倍粥",
+        "十倍粥"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうばいがゆ",
+        "sources": [
+          "https://www.cfa.go.jp/policies/boshihoken/junyuu"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "たんぱく質",
+      "explanation": "アミノ酸がつながってでき、体の組織などを作る栄養素。",
+      "aliases": [
+        "タンパク質",
+        "蛋白質"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんぱくしつ",
+        "sources": [
+          "https://www.cfa.go.jp/policies/boshihoken/junyuu",
+          "https://medlineplus.gov/genetics/understanding/howgeneswork/protein/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "授乳",
+      "explanation": "赤ちゃんに母乳や育児用ミルクを与えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅにゅう",
+        "sources": [
+          "https://www.cfa.go.jp/policies/boshihoken/junyuu"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "慣らし保育",
+      "explanation": "入園後に短い保育時間から始めて、園での生活に慣らすこと。",
+      "aliases": [
+        "慣れ保育",
+        "ならし保育"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ならしほいく",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "保活",
+      "explanation": "保育所などを探し、見学や入園の申し込みを行う活動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほかつ",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "登園",
+      "explanation": "子どもが、保育所や幼稚園などへ通って行くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうえん",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "午睡",
+      "explanation": "昼間に眠ること。保育所などでのお昼寝も指す。",
+      "aliases": [
+        "お昼寝"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごすい",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "育児休業",
+      "explanation": "子どもを育てるために、労働者が仕事を休める制度。",
+      "aliases": [
+        "育休"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いくじきゅうぎょう",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000130583.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "育休中",
+        "育児休業中",
+        "育休明け",
+        "育休期間",
+        "育休取得"
+      ]
+    },
+    {
+      "term": "育児休業給付金",
+      "explanation": "育児休業を取った人に、条件に応じて雇用保険から出る給付。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いくじきゅうぎょうきゅうふきん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158500.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "出生時育児休業給付金",
+      "explanation": "産後パパ育休を取った人に、条件に応じて雇用保険から出る給付。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅっしょうじいくじきゅうぎょうきゅうふきん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158500.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ケアマネジャー",
+      "explanation": "利用者のケアプランを作り、介護サービスを調整する専門職。",
+      "aliases": [
+        "ケアマネージャー",
+        "介護支援専門員",
+        "ケアマネ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けあまねじゃー",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/gaiyo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ]
+    },
+    {
+      "term": "介護保険",
+      "explanation": "介護が必要な人がサービスを受けられるよう支える保険制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいごほけん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/gaiyo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産後パパ育休",
+      "explanation": "産後の早い時期に、子を育てるため仕事を休める制度。",
+      "aliases": [
+        "出生時育児休業"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんごぱぱいくきゅう",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000130583.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "出生後休業支援給付金",
+      "explanation": "子の出生直後に育休を取った人へ、条件により上乗せする給付。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅっしょうごきゅうぎょうしえんきゅうふきん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158500.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "育児時短就業給付金",
+      "explanation": "育児で勤務時間を短くした人に、条件に応じ支給される給付。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いくじじたんしゅうぎょうきゅうふきん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000158500.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パパ・ママ育休プラス",
+      "explanation": "両親が育休を取る場合に、子の年齢の上限を延ばす特例。",
+      "aliases": [
+        "パパママ育休プラス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱぱままいくきゅうぷらす",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000130583.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認可保育所",
+      "explanation": "国の基準などを満たし、自治体の認可を受けた保育施設。",
+      "aliases": [
+        "認可保育園"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんかほいくしょ",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認定こども園",
+      "explanation": "幼児教育と保育を一緒に行い、地域の子育ても支援する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんていこどもえん",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小規模保育園",
+      "explanation": "主に〇〜二歳の子を、少人数で預かる地域型の保育施設。",
+      "aliases": [
+        "小規模保育施設"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうきぼほいくえん",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一時預かり",
+      "explanation": "家庭での保育が一時的に難しいとき、子を預かる支援。",
+      "aliases": [
+        "一時保育"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちじあずかり",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "病児保育",
+      "explanation": "病気や回復期で集団保育が難しい子を一時的に預かること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びょうじほいく",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベビーシッター",
+      "explanation": "家庭などを訪ね、保護者に代わって子どもの世話をする人。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べびーしったー",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ]
+    },
+    {
+      "term": "登園拒否",
+      "explanation": "子どもが園に行くことを嫌がり、登園をしぶること。",
+      "aliases": [
+        "登園しぶり"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうえんきょひ",
+        "sources": [
+          "https://www.cfa.go.jp/policies/hoiku/"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "部屋干し",
+      "explanation": "洗濯した衣類やタオルなどを、部屋の中に干すこと。",
+      "aliases": [
+        "室内干し"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へやぼし",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "衣類乾燥除湿機",
+      "explanation": "空気中の湿気を減らし、室内で衣類を乾かしやすくする機器。",
+      "aliases": [
+        "衣類乾燥除湿器"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いるいかんそうじょしつき",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生乾き臭",
+      "explanation": "洗濯物が十分に乾ききる前などに生じる、独特のにおい。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なまがわきしゅう",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レジ締め",
+      "explanation": "営業の終わりなどに、売上記録とレジの現金を照合すること。",
+      "aliases": [
+        "レジ締め作業"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れじめ",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現金在高",
+      "explanation": "ある時点でレジや金庫などに実際に入っている現金の額。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんきんざいだか",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "過不足金",
+      "explanation": "売上記録などと比べ、レジの現金に生じた過剰分や不足分。",
+      "aliases": [
+        "現金過不足"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かぶそくきん",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レジミス",
+      "explanation": "レジ操作や会計での入力、釣り銭の受け渡しなどの誤り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れじみす",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ]
+    },
+    {
+      "term": "POSレジ",
+      "explanation": "会計と同時に、売れた商品の情報などを記録するレジ。",
+      "aliases": [
+        "ポスレジ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすれじ",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ]
+    },
+    {
+      "term": "アーチ干し",
+      "explanation": "長い衣類を両端に、短い衣類を中央に並べて干す方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あーちぼし",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピンチハンガー",
+      "explanation": "靴下などを挟んで干せる、洗濯ばさみが付いたハンガー。",
+      "aliases": [
+        "洗濯ピンチハンガー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴんちはんがー",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "脱水",
+      "explanation": "洗濯物の水分を、洗濯機の回転などで取り除く工程。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だっすい",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "洗濯機の脱水",
+        "洗濯の脱水",
+        "洗濯物を脱水",
+        "すすぎと脱水",
+        "洗濯機で脱水",
+        "脱水ボタン",
+        "脱水モード",
+        "洗濯で脱水"
+      ]
+    },
+    {
+      "term": "浸け置き洗い",
+      "explanation": "衣類などをしばらく洗浄液に浸してから洗う方法。",
+      "aliases": [
+        "つけ置き洗い",
+        "つけおき洗い"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つけおきあらい",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "洗濯槽カビ",
+      "explanation": "洗濯槽の表面や裏側に発生して、汚れなどの原因となるカビ。",
+      "aliases": [
+        "洗濯槽のカビ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんたくそうかび",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "酸素系漂白剤",
+      "explanation": "酸素系の成分で、衣類などの色の汚れを目立たなくする製品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんそけいひょうはくざい",
+        "sources": [
+          "https://www.kao.co.jp/lifei/",
+          "https://lidea.today/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自動釣銭機",
+      "explanation": "入れた現金を数え、会計額との差額を自動で払い出す機械。",
+      "aliases": [
+        "自動釣り銭機"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じどうつりせんき",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セルフレジ",
+      "explanation": "客が商品の読み取りや支払いを自分で行うレジ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せるふれじ",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ]
+    },
+    {
+      "term": "預り金",
+      "explanation": "会計で、代金として客からいったん受け取った金額。",
+      "aliases": [
+        "預かり金"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あずかりきん",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "レジの預り金",
+        "レジの預かり金",
+        "会計の預り金",
+        "会計時の預り金",
+        "会計で預かった金額",
+        "レシートの預り金"
+      ]
+    },
+    {
+      "term": "釣銭準備金",
+      "explanation": "営業に備え、釣り銭用にあらかじめレジへ入れておく現金。",
+      "aliases": [
+        "釣り銭準備金"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つりせんじゅんびきん",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "両替",
+      "explanation": "紙幣や硬貨、通貨を、別の種類に換えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りょうがえ",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "照合作業",
+      "explanation": "レジの記録と現金など、二つの内容を突き合わせる作業。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうごうさぎょう",
+        "sources": [
+          "https://www.toshibatec.co.jp/product/pos-store/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 6939)
-        XCTAssertEqual(catalog.terms.count, 7121)
+        XCTAssertEqual(words.count, 7110)
+        XCTAssertEqual(catalog.terms.count, 7292)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -49,6 +49,24 @@ final class BundledVocabularyTests: XCTestCase {
         let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
         XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
         XCTAssertFalse(tableTerms.contains("ドラフト"))
+    }
+
+    func testEverydayProcedureTermsMatchCommonSpellings() {
+        let catalog = GlossaryCatalog()
+        let caption = "新ニーサのつみたて投資枠と源泉徴収票を確認する。育休中にケアマネージャーと話し、処方せんを持参した。"
+        let terms = Set(catalog.candidates(in: caption).map(\.id))
+        XCTAssertTrue(terms.isSuperset(of: ["新NISA", "つみたて投資枠", "源泉徴収票", "育児休業", "ケアマネジャー", "処方箋"]))
+        XCTAssertFalse(terms.contains("源泉徴収"))
+    }
+
+    func testLaundryAndMusicWordsDistinguishCommonHomonyms() {
+        let catalog = GlossaryCatalog()
+        let fieldTerms: Set<String> = ["脱水", "サビ", "ブリッジ", "ベース", "キーボード", "セブンスコード"]
+        let otherUses = "暑さで脱水になった。鉄のサビと歯のブリッジ、化粧のベースとパソコンのキーボードを調べた。"
+        XCTAssertTrue(Set(catalog.candidates(in: otherUses).map(\.id)).isDisjoint(with: fieldTerms))
+
+        let fieldUses = "洗濯機の脱水が終わった。曲のサビとブリッジを聴き、7thコードでベースを弾いた。キーボードで演奏した。"
+        XCTAssertTrue(Set(catalog.candidates(in: fieldUses).map(\.id)).isSuperset(of: fieldTerms))
     }
 
     func testAdvancedTermsRequireRelevantContext() {

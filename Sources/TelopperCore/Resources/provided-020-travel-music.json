@@ -1,0 +1,1376 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-020-travel-music",
+  "entries": [
+    {
+      "term": "札幌",
+      "explanation": "北海道の道庁所在地で、大通公園などがある都市。",
+      "aliases": [
+        "札幌市"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっぽろ",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大通公園",
+      "explanation": "札幌の中心部を東西に伸びる、細長い都市公園。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおどおりこうえん",
+        "sources": [
+          "https://www.sapporo.travel/spot/facility/odori_park/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "すすきの",
+      "explanation": "札幌中心部にあり、飲食店などが集まる繁華街。",
+      "aliases": [
+        "ススキノ",
+        "薄野"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すすきの",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "札幌のすすきの",
+        "すすきの駅",
+        "すすきのの繁華街",
+        "すすきので飲",
+        "すすきので食",
+        "すすきのに泊",
+        "すすきのに行",
+        "すすきのへ行",
+        "すすきの行こう",
+        "ススキノ駅",
+        "薄野の繁華街"
+      ]
+    },
+    {
+      "term": "定山渓温泉",
+      "explanation": "札幌市南区の渓谷沿いにある温泉地。",
+      "aliases": [
+        "定山渓"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうざんけいおんせん",
+        "sources": [
+          "https://jozankei.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豊平峡温泉",
+      "explanation": "札幌市南区の定山渓近くにある、豊平峡の温泉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうへいきょうおんせん",
+        "sources": [
+          "https://hoheikyo.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二条市場",
+      "explanation": "札幌の中心部にある、魚介類などを扱う市場。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にじょういちば",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "札幌市時計台",
+      "explanation": "札幌農学校の演武場を前身とする、札幌の歴史的建物。",
+      "aliases": [
+        "札幌時計台",
+        "旧札幌農学校演武場"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっぽろしとけいだい",
+        "sources": [
+          "https://sapporoshi-tokeidai.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鎌倉",
+      "explanation": "神奈川県南部の都市。幕府が置かれ、寺社などが数多い。",
+      "aliases": [
+        "鎌倉市"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かまくら",
+        "sources": [
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大船駅",
+      "explanation": "鎌倉市と横浜市の境にまたがる、複数路線の乗換駅。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおふなえき",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "北鎌倉駅",
+      "explanation": "鎌倉市にあるJR横須賀線の駅。円覚寺などに近い。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きたかまくらえき",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鎌倉駅",
+      "explanation": "JR横須賀線と江ノ電が乗り入れる、鎌倉の中心駅。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かまくらえき",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.enoden.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "江ノ電",
+      "explanation": "神奈川県の藤沢と鎌倉を結ぶ鉄道を運行する会社の通称。",
+      "aliases": [
+        "江ノ島電鉄"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えのでん",
+        "sources": [
+          "https://www.enoden.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "七里ヶ浜",
+      "explanation": "鎌倉市の海岸。相模湾に面し、江の島を望める。",
+      "aliases": [
+        "七里ガ浜",
+        "七里が浜"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しちりがはま",
+        "sources": [
+          "https://www.enoden.co.jp/",
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パークアンドライド",
+      "explanation": "車を駐車場に置いて、鉄道やバスなどに乗り換える方式。",
+      "aliases": [
+        "パーク＆ライド"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぱーくあんどらいど",
+        "sources": [
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ]
+    },
+    {
+      "term": "草津温泉",
+      "explanation": "群馬県草津町にある、湯畑などの源泉で知られる温泉地。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くさつおんせん",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湯畑",
+      "explanation": "草津温泉の中心にある、湯を冷まし湯の花を採る源泉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆばたけ",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湯もみ",
+      "explanation": "熱い温泉を板でかき混ぜ、湯の温度を下げる草津の風習。",
+      "aliases": [
+        "湯揉み"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆもみ",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/netsunoyu/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedSuffixes": [
+        "型付け"
+      ]
+    },
+    {
+      "term": "熱乃湯",
+      "explanation": "草津温泉の湯畑そばで、湯もみの実演などを行う施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねつのゆ",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/netsunoyu/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "西の河原公園",
+      "explanation": "草津温泉の西側で、湯や蒸気が湧く一帯を整備した公園。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいのかわらこうえん",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "御座之湯",
+      "explanation": "草津温泉の湯畑近くにある、木造の共同浴場施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ござのゆ",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道の駅",
+      "explanation": "地域の情報や物産を扱う、国に登録された道路沿いの休憩施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みちのえき",
+        "sources": [
+          "https://www.mlit.go.jp/road/Michi-no-Eki/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "藻岩山",
+      "explanation": "札幌の市街地を見渡せる展望台がある、札幌市の山。",
+      "aliases": [
+        "札幌もいわ山"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もいわやま",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "さっぽろテレビ塔",
+      "explanation": "札幌の大通公園東端に建つ、展望台付きの塔。",
+      "aliases": [
+        "札幌テレビ塔"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっぽろてれびとう",
+        "sources": [
+          "https://www.tv-tower.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "赤れんが庁舎",
+      "explanation": "札幌中心部にある、れんが造りの北海道庁旧本庁舎。",
+      "aliases": [
+        "北海道庁旧本庁舎",
+        "赤レンガ庁舎"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あかれんがちょうしゃ",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "さっぽろ羊ヶ丘展望台",
+      "explanation": "札幌市豊平区にあり、羊の放牧地やクラーク像で知られる施設。",
+      "aliases": [
+        "羊ヶ丘展望台"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっぽろひつじがおかてんぼうだい",
+        "sources": [
+          "https://www.hitsujigaoka.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モエレ沼公園",
+      "explanation": "イサム・ノグチが基本設計を手がけた、札幌市の公園。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もえれぬまこうえん",
+        "sources": [
+          "https://moerenumapark.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大倉山ジャンプ競技場",
+      "explanation": "札幌市の大倉山にある、冬季五輪でも使われたジャンプ台。",
+      "aliases": [
+        "大倉山ジャンプ台"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おおくらやまじゃんぷきょうぎじょう",
+        "sources": [
+          "https://okurayama-jump.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中島公園",
+      "explanation": "札幌中心部の南にあり、池や文化施設などを備える公園。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なかじまこうえん",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狸小路商店街",
+      "explanation": "札幌中心部にあり、長いアーケードでつながる商店街。",
+      "aliases": [
+        "狸小路"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たぬきこうじしょうてんがい",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長野原草津口駅",
+      "explanation": "草津温泉へのバスが発着する、群馬県のJR吾妻線の駅。",
+      "aliases": [
+        "長野原草津口"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ながのはらくさつぐちえき",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "志賀草津道路",
+      "explanation": "志賀高原と草津を山あいで結ぶ、国道二九二号の一部。",
+      "aliases": [
+        "志賀草津高原ルート"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しがくさつどうろ",
+        "sources": [
+          "https://www.ktr.mlit.go.jp/takasaki/",
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "源泉かけ流し",
+      "explanation": "浴槽に源泉を注ぎ続け、あふれた湯を循環させない方式。",
+      "aliases": [
+        "源泉掛け流し"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんせんかけながし",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/",
+          "https://www.mlit.go.jp/road/Michi-no-Eki/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "草津白根山",
+      "explanation": "群馬県北西部にある、湯釜などの火口を持つ活火山。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くさつしらねさん",
+        "sources": [
+          "https://www.data.jma.go.jp/vois/data/tokyo/305_Kusatsu-Shiranesan/305_index.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "足湯",
+      "explanation": "浴槽などに足を入れ、足元だけを温める入浴施設や方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あしゆ",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/",
+          "https://www.mlit.go.jp/road/Michi-no-Eki/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サビ",
+      "explanation": "歌の中で、印象的な旋律や歌詞が目立つ盛り上がりの部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さび",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "曲のサビ",
+        "歌のサビ",
+        "サビを歌",
+        "サビのメロディー",
+        "サビに入る曲",
+        "サビを聴",
+        "サビから始まる曲",
+        "サビの歌詞"
+      ]
+    },
+    {
+      "term": "ヴァース",
+      "explanation": "歌の中で、サビと組み合わされ、節ごとに歌詞が変わる部分。",
+      "aliases": [
+        "バース"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゔぁーす",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ヴァース",
+        "曲のバース",
+        "ラップのバース",
+        "バースを歌",
+        "バースとサビ",
+        "バースからサビ"
+      ]
+    },
+    {
+      "term": "コーラス",
+      "explanation": "曲で繰り返す節や、主旋律に重ねて歌う声などを指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーらす",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "大サビ",
+      "explanation": "曲の終盤などで、特に盛り上げて聴かせるサビ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おおさび",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "落ちサビ",
+      "explanation": "伴奏の音を減らすなどして、静かに聴かせるサビ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おちさび",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コード進行",
+      "explanation": "和音が曲の中で、どんな順番で変わるかを表した並び。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーどしんこう",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小室進行",
+      "explanation": "Ⅵｍ→Ⅳ→Ⅴ→Ⅰを代表例とする、ポップスのコード進行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こむろしんこう",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html",
+          "https://ja.wikipedia.org/wiki/%E5%B0%8F%E5%AE%A4%E9%80%B2%E8%A1%8C"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テンションコード",
+      "explanation": "基本の和音に、九度などの音を加えて響きを広げた和音。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんしょんこーど",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "Aメロ",
+      "explanation": "日本の曲で、サビに向けた最初の歌の部分を指す呼び方。",
+      "aliases": [
+        "エーメロ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーめろ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "Bメロ",
+      "explanation": "日本の曲で、Aメロとサビの間に置かれることが多い部分。",
+      "aliases": [
+        "ビーメロ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーめろ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "Cメロ",
+      "explanation": "AメロやBメロと異なる旋律で、曲の展開に変化を付ける部分。",
+      "aliases": [
+        "シーメロ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しーめろ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "頭サビ",
+      "explanation": "前奏などの前に、冒頭からサビを聴かせる構成。",
+      "aliases": [
+        "あたまサビ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あたまさび",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラスサビ",
+      "explanation": "曲の終盤にあり、最後に歌われるサビを指す語。",
+      "aliases": [
+        "ラストサビ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らすさび",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "リフレイン",
+      "explanation": "歌や詩で、同じ言葉や旋律を繰り返す表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りふれいん",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ブリッジ",
+      "explanation": "曲の中で次の節などへつなぎ、変化を付ける部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶりっじ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "曲のブリッジ",
+        "ブリッジの後にサビ",
+        "サビへつなぐブリッジ",
+        "ブリッジで転調",
+        "ブリッジのメロディー",
+        "サビとブリッジ"
+      ]
+    },
+    {
+      "term": "カノン進行",
+      "explanation": "パッヘルベルのカノンで知られる、八つの和音からなる進行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かのんしんこう",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "王道進行",
+      "explanation": "日本のポップスでよく聞く、Ⅳ→Ⅴ→Ⅲｍ→Ⅵｍの進行。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おうどうしんこう",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html",
+          "https://en.wikipedia.org/wiki/Royal_road_progression"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セブンスコード",
+      "explanation": "基本の三和音に、根音から七度の音を加えた和音。",
+      "aliases": [
+        "7th",
+        "7thコード",
+        "七の和音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せぶんすこーど",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/seventh-chords/",
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "セブンスコード",
+        "7thコード",
+        "七の和音",
+        "ギターの7th",
+        "コードに7th",
+        "七度を足す和音"
+      ]
+    },
+    {
+      "term": "カバー曲",
+      "explanation": "既存の曲を、別の演奏者や歌手が自分の演奏で表した曲。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かばーきょく",
+        "sources": [
+          "https://www.yamaha.com/ja/musical_instrument_guide/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サポートメンバー",
+      "explanation": "公演や録音に参加し、バンドの演奏などを助ける人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さぽーとめんばー",
+        "sources": [
+          "https://www.yamaha.com/ja/musical_instrument_guide/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ボーカル",
+      "explanation": "楽曲の歌声や、バンドなどで歌唱を担当する人。",
+      "aliases": [
+        "ヴォーカル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼーかる",
+        "sources": [
+          "https://www.yamaha.com/ja/musical_instrument_guide/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ベース",
+      "explanation": "バンドなどで低音を担当する弦楽器や、低音の演奏部分。",
+      "aliases": [
+        "ベースギター"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べーす",
+        "sources": [
+          "https://www.yamaha.com/ja/musical_instrument_guide/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ベースギター",
+        "ベースの弦",
+        "ベースを弾",
+        "ベースの音",
+        "ベース担当",
+        "ベースで演奏",
+        "楽器のベース",
+        "バンドのベース"
+      ]
+    },
+    {
+      "term": "ドラム",
+      "explanation": "膜を張った打楽器。バンドでは打楽器の組やその演奏も指す。",
+      "aliases": [
+        "ドラムセット"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どらむ",
+        "sources": [
+          "https://www.yamaha.com/ja/musical_instrument_guide/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "excludedSuffixes": [
+        "式",
+        "缶"
+      ]
+    },
+    {
+      "term": "キーボード",
+      "explanation": "鍵盤のある電子楽器の総称。演奏する人の担当名でもある。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きーぼーど",
+        "sources": [
+          "https://www.yamaha.com/ja/musical_instrument_guide/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "キーボードで演奏",
+        "キーボードを弾",
+        "キーボード担当",
+        "楽器のキーボード",
+        "バンドのキーボード",
+        "キーボードの演奏"
+      ]
+    }
+  ]
+}
