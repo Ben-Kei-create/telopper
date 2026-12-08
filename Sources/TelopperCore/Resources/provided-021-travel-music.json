@@ -1,0 +1,964 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-021-travel-music",
+  "entries": [
+    {
+      "term": "ラーメン横丁",
+      "explanation": "札幌のすすきので、ラーメン店が軒を連ねる通り。",
+      "aliases": [
+        "さっぽろラーメン横丁"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らーめんよこちょう",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "札幌のラーメン横丁",
+        "すすきののラーメン横丁",
+        "さっぽろラーメン横丁",
+        "元祖さっぽろラーメン横丁"
+      ]
+    },
+    {
+      "term": "定山渓温泉郷",
+      "explanation": "定山渓温泉と周辺の温泉を含む、札幌市南区の温泉地域。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうざんけいおんせんきょう",
+        "sources": [
+          "https://jozankei.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "国営滝野すずらん丘陵公園",
+      "explanation": "札幌市南区にある、花畑や滝などを備えた国営公園。",
+      "aliases": [
+        "滝野すずらん丘陵公園"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくえいたきのすずらんきゅうりょうこうえん",
+        "sources": [
+          "https://www.takinopark.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "西の河原露天風呂",
+      "explanation": "草津温泉の西の河原公園にある、屋外の温泉浴場。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいのかわらろてんぶろ",
+        "sources": [
+          "https://onsen-kusatsu.com/sainokawara/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "日本三名泉",
+      "explanation": "古くから名湯として挙げられる、草津・有馬・下呂の温泉。",
+      "aliases": [
+        "三名泉"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にほんさんめいせん",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "特急「草津・四万」",
+      "explanation": "上野と長野原草津口などを結ぶ、JR東日本の特急列車。",
+      "aliases": [
+        "特急草津・四万",
+        "特急草津四万",
+        "草津・四万号"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とっきゅうくさつしま",
+        "sources": [
+          "https://www.jreast.co.jp/railway/",
+          "https://www.kusatsu-onsen.ne.jp/access/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白い恋人パーク",
+      "explanation": "札幌市西区にある、菓子作りや製造の見学などを楽しむ施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しろいこいびとぱーく",
+        "sources": [
+          "https://www.shiroikoibitopark.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サッポロビール博物館",
+      "explanation": "札幌市東区にある、ビール造りの歴史などを紹介する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっぽろびーるはくぶつかん",
+        "sources": [
+          "https://www.sapporobeer.jp/brewery/s_museum/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "幌見峠ラベンダー園",
+      "explanation": "札幌市の幌見峠にある、市街地を見渡せるラベンダー畑。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほろみとうげらべんだーえん",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "北海道神宮",
+      "explanation": "札幌市中央区の円山にあり、開拓の神々などをまつる神社。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほっかいどうじんぐう",
+        "sources": [
+          "https://www.sapporo.travel/spot/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "札幌市円山動物園",
+      "explanation": "札幌市中央区の円山公園にある、市立の動物園。",
+      "aliases": [
+        "円山動物園"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さっぽろしまるやまどうぶつえん",
+        "sources": [
+          "https://www.city.sapporo.jp/zoo/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "長谷寺",
+      "explanation": "鎌倉市長谷にある、観音像や境内の花で知られる寺院。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はせでら",
+        "sources": [
+          "https://www.hasedera.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "鎌倉の長谷寺",
+        "鎌倉長谷寺",
+        "鎌倉で長谷寺",
+        "鎌倉市の長谷寺"
+      ]
+    },
+    {
+      "term": "高徳院",
+      "explanation": "鎌倉市長谷にある、屋外に安置された大仏で知られる寺院。",
+      "aliases": [
+        "鎌倉大仏の高徳院"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうとくいん",
+        "sources": [
+          "https://www.kotoku-in.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鎌倉大仏",
+      "explanation": "鎌倉市の高徳院にある、鎌倉時代の大きな阿弥陀如来像。",
+      "aliases": [
+        "鎌倉の大仏"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かまくらだいぶつ",
+        "sources": [
+          "https://www.kotoku-in.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "explanation": "源頼朝が現在の場所へ移した、鎌倉の中心部にある神社。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つるがおかはちまんぐう",
+        "sources": [
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小町通り",
+      "explanation": "鎌倉駅の東口近くから北へ延びる、飲食店などが並ぶ通り。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こまちどおり",
+        "sources": [
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "極楽寺駅",
+      "explanation": "鎌倉市にある江ノ電の駅。近くに極楽寺などがある。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごくらくじえき",
+        "sources": [
+          "https://www.enoden.co.jp/",
+          "https://www.trip-kamakura.com/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "共同浴場",
+      "explanation": "地域の人などが共同で利用する、温泉地などの入浴施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうどうよくじょう",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道の駅草津運動茶屋公園",
+      "explanation": "草津温泉の入口付近にある、国道沿いの休憩施設。",
+      "aliases": [
+        "道の駅 草津運動茶屋公園",
+        "草津運動茶屋公園"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みちのえきくさつうんどうちゃやこうえん",
+        "sources": [
+          "https://www.mlit.go.jp/road/Michi-no-Eki/",
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "渋峠",
+      "explanation": "群馬県と長野県の境にあり、国道二九二号が通る峠。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しぶとうげ",
+        "sources": [
+          "https://www.ktr.mlit.go.jp/takasaki/",
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "草津温泉バスターミナル",
+      "explanation": "草津温泉街にある、路線バスや高速バスの発着拠点。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くさつおんせんばすたーみなる",
+        "sources": [
+          "https://www.kusatsu-onsen.ne.jp/portal/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イントロ",
+      "explanation": "曲などの冒頭で、本編の歌や演奏へつなぐ部分。",
+      "aliases": [
+        "イントロダクション"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんとろ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "アウトロ",
+      "explanation": "歌や主な旋律の後に続く、曲を締めくくる演奏部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あうとろ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "間奏",
+      "explanation": "歌や主な旋律の合間に置かれる、楽器などの演奏部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんそう",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転調",
+      "explanation": "一つの曲の途中で、音の基準となる調を別の調に変えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんちょう",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ルート音",
+      "explanation": "和音の名前や構成の基準になっている、和音の根本の音。",
+      "aliases": [
+        "根音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るーとおん",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トニック",
+      "explanation": "調の中心となる音や、その音を根音とする安定した和音。",
+      "aliases": [
+        "主和音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とにっく",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "トニックコード",
+        "和音のトニック",
+        "トニック和音",
+        "主和音",
+        "トニックに戻",
+        "ドミナントからトニック",
+        "トニックとドミナント"
+      ]
+    },
+    {
+      "term": "ドミナント",
+      "explanation": "調の第五音や、それを根音とし主和音へ進みやすい和音。",
+      "aliases": [
+        "属和音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どみなんと",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ドミナントコード",
+        "和音のドミナント",
+        "属和音",
+        "ドミナントからトニック",
+        "トニックとドミナント"
+      ],
+      "excludedPrefixes": [
+        "サブ"
+      ],
+      "excludedSuffixes": [
+        "モーション"
+      ]
+    },
+    {
+      "term": "サブドミナント",
+      "explanation": "調の第四音や、その音を根音とする和音の呼び名。",
+      "aliases": [
+        "下属和音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さぶどみなんと",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ツーファイブ進行",
+      "explanation": "第二音の和音から第五音の和音へ進むコード進行。",
+      "aliases": [
+        "ツー・ファイブ進行",
+        "2-5進行"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つーふぁいぶしんこう",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "4コード進行",
+      "explanation": "四つの和音を順に使い、繰り返すことの多いコード進行。",
+      "aliases": [
+        "四コード進行"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "よんこーどしんこう",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対バン",
+      "explanation": "複数のバンドなどが、同じライブで順に演奏すること。",
+      "aliases": [
+        "タイバン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいばん",
+        "sources": [
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "セットリスト",
+      "explanation": "ライブなどで演奏する曲を、曲順どおりに並べた一覧。",
+      "aliases": [
+        "セトリ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せっとりすと",
+        "sources": [
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "メロディ",
+      "explanation": "高さや長さの異なる音が続いてできる、曲のまとまり。",
+      "aliases": [
+        "メロディー",
+        "旋律"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めろでぃ",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "ハーモニー",
+      "explanation": "複数の音を重ねたときに生まれる響きや、その組み合わせ。",
+      "aliases": [
+        "和声"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はーもにー",
+        "sources": [
+          "https://viva.pressbooks.pub/openmusictheory/chapter/verse-chorus-form/",
+          "https://www.rittor-music.co.jp/"
+        ]
+      },
+      "conversationTags": [
+        "ideas",
+        "expertise"
+      ]
+    },
+    {
+      "term": "メジャーコード",
+      "explanation": "根音に長三度と完全五度の音を重ねる、基本の和音。",
+      "aliases": [
+        "長三和音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めじゃーこーど",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "マイナーコード",
+      "explanation": "根音に短三度と完全五度の音を重ねる、基本の和音。",
+      "aliases": [
+        "短三和音"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まいなーこーど",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "サスペンデッドコード",
+      "explanation": "和音の三度の音を、二度や四度などの音に替えた和音。",
+      "aliases": [
+        "サスペンデッド",
+        "susコード"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さすぺんでっどこーど",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "サスペンデッドコード",
+        "susコード",
+        "サスペンデッド和音",
+        "和音のサスペンデッド"
+      ]
+    },
+    {
+      "term": "sus4",
+      "explanation": "三和音の三度の音を、完全四度の音に替えた和音。",
+      "aliases": [
+        "サスフォー",
+        "sus4コード"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さすふぉー",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "代理コード",
+      "explanation": "曲中で似た役割を果たす、元の和音と置き換えられる和音。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいりこーど",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドミナントモーション",
+      "explanation": "第五音を根音とする和音から、主和音へ進む動き。",
+      "aliases": [
+        "ドミナント・モーション"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どみなんともーしょん",
+        "sources": [
+          "https://jp.yamaha.com/services/music-pal/study/chord/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    }
+  ]
+}

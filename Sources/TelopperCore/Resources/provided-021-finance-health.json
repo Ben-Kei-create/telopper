@@ -1,0 +1,1005 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-021-finance-health",
+  "entries": [
+    {
+      "term": "所得金額調整控除",
+      "explanation": "扶養状況や年金所得などの条件に応じ、給与所得を減らす控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょとくきんがくちょうせいこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1411.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配偶者特別控除",
+      "explanation": "配偶者の所得などが一定の範囲にある場合に受ける所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はいぐうしゃとくべつこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1195.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ひとり親控除",
+      "explanation": "子を育てるひとり親が、条件を満たす場合に受ける所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひとりおやこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1171.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寡婦控除",
+      "explanation": "離婚や死別などを経た女性が、条件に応じて受ける所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かふこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1170.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "勤労学生控除",
+      "explanation": "働いて所得がある学生などが、条件に応じて受ける所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きんろうがくせいこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1175.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "住民票コード",
+      "explanation": "住民基本台帳で、個人を識別するために付ける十一桁の番号。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうみんひょうこーど",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "住基ネット",
+      "explanation": "住民票の情報の一部を連携し、全国で本人確認に使う仕組み。",
+      "aliases": [
+        "住民基本台帳ネットワークシステム"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうきねっと",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転入届",
+      "explanation": "別の市区町村から引っ越してきたことを届ける書類や手続き。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんにゅうとどけ",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "世帯変更届",
+      "explanation": "世帯主の変更や世帯の分離・合併などを届ける書類や手続き。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せたいへんこうとどけ",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "除票",
+      "explanation": "転出や死亡などで、現行の住民基本台帳から除かれた住民票。",
+      "aliases": [
+        "住民票の除票"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょひょう",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイナンバーカード",
+      "explanation": "本人確認や電子手続きに使える、顔写真付きの公的カード。",
+      "aliases": [
+        "個人番号カード",
+        "マイナカード"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいなんばーかーど",
+        "sources": [
+          "https://www.digital.go.jp/policies/mynumber/pros-and-safety"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "簿価残高方式",
+      "explanation": "新NISAの非課税保有限度額を、取得額で管理する方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼかざんだかほうしき",
+        "sources": [
+          "https://www.fsa.go.jp/policy/nisa2/know/index.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "調書方式",
+      "explanation": "金融機関が提出する年末残高調書に基づく住宅ローン控除方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうしょほうしき",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/shinkoku/jutaku/index.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "住宅ローン控除の調書方式",
+        "住宅ローンの調書方式",
+        "年末残高調書の調書方式",
+        "住宅借入金等特別控除の調書方式"
+      ]
+    },
+    {
+      "term": "証明書方式",
+      "explanation": "年末残高証明書などを使って住宅ローン控除を受ける方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうめいしょほうしき",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/shinkoku/jutaku/index.htm",
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1210.htm"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "住宅ローン控除の証明書方式",
+        "住宅ローンの証明書方式",
+        "年末残高証明書による証明書方式"
+      ]
+    },
+    {
+      "term": "特定親族特別控除",
+      "explanation": "一定の所得がある十九〜二十二歳の親族に関する所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とくていしんぞくとくべつこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1177.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転出届",
+      "explanation": "他の市区町村などへ引っ越すことを届ける書類や手続き。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんしゅつとどけ",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "転居届",
+      "explanation": "同じ市区町村の中で住所が変わったことを届ける手続き。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんきょとどけ",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "住民票の写し",
+      "explanation": "住民票の記載内容を、市区町村が証明して発行する書類。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうみんひょうのうつし",
+        "sources": [
+          "https://www.city.sapporo.jp/s021/20343.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閲覧請求",
+      "explanation": "住民基本台帳などの記載事項を、見せてもらうよう求めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えつらんせいきゅう",
+        "sources": [
+          "https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "住民基本台帳の閲覧請求",
+        "住民票の閲覧請求",
+        "住民情報の閲覧請求"
+      ]
+    },
+    {
+      "term": "国民年金控除証明書",
+      "explanation": "社会保険料控除に使う、国民年金保険料の納付を証明する書類。",
+      "aliases": [
+        "社会保険料（国民年金保険料）控除証明書"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくみんねんきんこうじょしょうめいしょ",
+        "sources": [
+          "https://www.nenkin.go.jp/service/kokunen/hokenryo/koujo/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "損益通算",
+      "explanation": "税額の計算で、対象となる利益と損失を差し引きすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そんえきつうさん",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2250.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "繰越控除",
+      "explanation": "当年の損失を、条件に応じて翌年以降の所得などから引くこと。",
+      "aliases": [
+        "繰り越し控除"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くりこしこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1474.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "特定口座（源泉徴収あり）",
+      "explanation": "証券会社などが、対象取引で生じる税を差し引く特定口座。",
+      "aliases": [
+        "源泉徴収ありの特定口座",
+        "特定口座源泉徴収あり"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とくていこうざげんせんちょうしゅうあり",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1476.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "課税口座",
+      "explanation": "株式などの売却益や配当などが、課税対象となる投資口座。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かぜいこうざ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1476.htm",
+          "https://www.fsa.go.jp/policy/nisa2/know/index.html"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "経過年数",
+      "explanation": "設置や使用開始など、ある時点から実際に過ぎた年数。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいかねんすう",
+        "sources": [
+          "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "耐用年数",
+      "explanation": "設備などが使える期間の目安や、税務などで定める年数。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいようねんすう",
+        "sources": [
+          "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "原状回復ガイドライン",
+      "explanation": "賃貸住宅を退去するときの、修繕費用の負担の目安を示す指針。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんじょうかいふくがいどらいん",
+        "sources": [
+          "https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_tk3_000020.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "介護医療保険料控除",
+      "explanation": "所定の介護や医療の保険料を支払った人が受ける所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいごいりょうほけんりょうこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1140.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "個人年金保険料控除",
+      "explanation": "条件を満たす個人年金の保険料を支払った人が受ける所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こじんねんきんほけんりょうこうじょ",
+        "sources": [
+          "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1140.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スイッチOTC",
+      "explanation": "医療用だった成分を転用し、処方箋なしで買えるようにした薬。",
+      "aliases": [
+        "スイッチOTC医薬品"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すいっちおーてぃーしー",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "母子健康手帳",
+      "explanation": "妊娠中や出産後の健康、子の成長や健診などを記録する手帳。",
+      "aliases": [
+        "母子手帳"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼしけんこうてちょう",
+        "sources": [
+          "https://www.cfa.go.jp/policies/boshihoken/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "特定健診",
+      "explanation": "内臓脂肪などに着目し、生活習慣病を予防するための健診。",
+      "aliases": [
+        "特定健康診査"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とくていけんしん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000161103.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "処方番号",
+      "explanation": "処方箋などに記載される、薬の処方のまとまりを示す番号。",
+      "aliases": [
+        "RP番号"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょほうばんごう",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "居宅療養管理指導",
+      "explanation": "医師や薬剤師などが、自宅で療養する人に助言する介護サービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょたくりょうようかんりしどう",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/hukushi_kaigo/kaigo_koureisha/gaiyo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "残薬確認",
+      "explanation": "処方した薬が手元にどれだけ残っているかを確かめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ざんやくかくにん",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "服用注意事項",
+      "explanation": "薬を使うときに気をつける点をまとめた説明。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくようちゅういじこう",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "医療情報・システム基盤整備体制充実加算",
+      "explanation": "オンライン資格確認などを評価した、旧診療報酬の加算。",
+      "aliases": [
+        "医療情報システム基盤整備体制充実加算"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いりょうじょうほうしすてむきばんせいびたいせいじゅうじつかさん",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000188411_00037.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "在宅医療",
+      "explanation": "医師などが訪問し、自宅などで療養する人に提供する医療。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざいたくいりょう",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000061944.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一般名処方",
+      "explanation": "処方箋に、有効成分の一般名を使って薬を指定する方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いっぱんめいしょほう",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "重複投与",
+      "explanation": "同じ成分や、作用が似た薬が重なって使われること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうふくとうよ",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "投薬期間",
+      "explanation": "薬を使うよう定められた、開始から終了までの期間。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうやくきかん",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "要指導医薬品",
+      "explanation": "購入時に薬剤師の説明や指導が必要とされる医薬品。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようしどういやくひん",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "用法・用量",
+      "explanation": "薬を使う時期や方法、使う量などを示す決まり。",
+      "aliases": [
+        "用法用量"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ようほうようりょう",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "添付文書",
+      "explanation": "医薬品などの使い方や注意点をまとめた、正式な情報文書。",
+      "aliases": [
+        "電子添文"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんぷぶんしょ",
+        "sources": [
+          "https://www.pmda.go.jp/PmdaSearch/iyakuSearch/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "薬の添付文書",
+        "医薬品の添付文書",
+        "電子添文",
+        "処方薬の添付文書"
+      ]
+    },
+    {
+      "term": "オンライン服薬指導",
+      "explanation": "薬剤師が映像・音声の通話などを使い、薬について説明すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんらいんふくやくしどう",
+        "sources": [
+          "https://www.nichiyaku.or.jp/",
+          "https://www.pmda.go.jp/safety/consultation-for-patients/on-drugs/qa/0001.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

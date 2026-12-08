@@ -773,7 +773,8 @@
       "term": "扶養控除等申告書",
       "explanation": "扶養親族などを届け出て、給与の税額計算などに使う書類。",
       "aliases": [
-        "扶養控除等（異動）申告書"
+        "扶養控除等（異動）申告書",
+        "異動申告書"
       ],
       "metadata": {
         "category": "specialist",
@@ -791,7 +792,12 @@
         "analysis",
         "planning"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "法人の",
+        "法人税の",
+        "会社住所の"
+      ]
     },
     {
       "term": "住宅ローン年末残高証明書",

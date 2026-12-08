@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 7110)
-        XCTAssertEqual(catalog.terms.count, 7292)
+        XCTAssertEqual(words.count, 7228)
+        XCTAssertEqual(catalog.terms.count, 7410)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -67,6 +67,24 @@ final class BundledVocabularyTests: XCTestCase {
 
         let fieldUses = "洗濯機の脱水が終わった。曲のサビとブリッジを聴き、7thコードでベースを弾いた。キーボードで演奏した。"
         XCTAssertTrue(Set(catalog.candidates(in: fieldUses).map(\.id)).isSuperset(of: fieldTerms))
+    }
+
+    func testNewEverydayAliasesReachCanonicalEntries() {
+        let catalog = GlossaryCatalog()
+        let caption = "年末調整の異動申告書を確認し、レジの現金差異を調べた。ファミサポに頼み、入所不承諾通知書を受け取った。"
+        let ids = Set(catalog.candidates(in: caption).map(\.id))
+        XCTAssertTrue(ids.isSuperset(of: ["扶養控除等申告書", "過不足金", "ファミリーサポート", "入所保留通知書"]), "\(ids)")
+    }
+
+    func testTravelAndHarmonyMeaningsMatchTheirContexts() {
+        let catalog = GlossaryCatalog()
+        let caption = "鎌倉の長谷寺と鎌倉大仏を見た。ドミナントからトニックへ進む。サスフォーを弾いた。住宅ローン控除の調書方式を使った。"
+        let ids = Set(catalog.candidates(in: caption).map(\.id))
+        XCTAssertTrue(ids.isSuperset(of: ["長谷寺", "鎌倉大仏", "ドミナント", "トニック", "sus4", "調書方式"]), "\(ids)")
+
+        let unrelated = "奈良の長谷寺に行く。トニックをジンに注ぐ。法人の異動申告書を提出した。クエン酸回路を学ぶ。"
+        let unrelatedIDs = Set(catalog.candidates(in: unrelated).map(\.id))
+        XCTAssertTrue(unrelatedIDs.isDisjoint(with: ["長谷寺", "トニック", "扶養控除等申告書", "クエン酸"]), "\(unrelatedIDs)")
     }
 
     func testAdvancedTermsRequireRelevantContext() {

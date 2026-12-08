@@ -683,7 +683,8 @@
       "term": "過不足金",
       "explanation": "売上記録などと比べ、レジの現金に生じた過剰分や不足分。",
       "aliases": [
-        "現金過不足"
+        "現金過不足",
+        "現金差異"
       ],
       "metadata": {
         "category": "lifestyle",
