@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "count": 7138,
+  "count": 7165,
   "terms": [
     {
       "term": "サウナ",
@@ -31334,7 +31334,9 @@
     },
     {
       "term": "同調現象",
-      "aliases": []
+      "aliases": [
+        "同調"
+      ]
     },
     {
       "term": "自己検閲",
@@ -31388,6 +31390,114 @@
     },
     {
       "term": "信念",
+      "aliases": []
+    },
+    {
+      "term": "哲学",
+      "aliases": []
+    },
+    {
+      "term": "政治",
+      "aliases": []
+    },
+    {
+      "term": "心理学",
+      "aliases": []
+    },
+    {
+      "term": "実在",
+      "aliases": []
+    },
+    {
+      "term": "理性",
+      "aliases": []
+    },
+    {
+      "term": "善",
+      "aliases": []
+    },
+    {
+      "term": "悪",
+      "aliases": []
+    },
+    {
+      "term": "正義",
+      "aliases": []
+    },
+    {
+      "term": "民主主義",
+      "aliases": []
+    },
+    {
+      "term": "人間",
+      "aliases": []
+    },
+    {
+      "term": "生命",
+      "aliases": []
+    },
+    {
+      "term": "本質",
+      "aliases": []
+    },
+    {
+      "term": "実存",
+      "aliases": []
+    },
+    {
+      "term": "実存主義",
+      "aliases": []
+    },
+    {
+      "term": "功利主義",
+      "aliases": []
+    },
+    {
+      "term": "自由意志",
+      "aliases": []
+    },
+    {
+      "term": "懐疑主義",
+      "aliases": []
+    },
+    {
+      "term": "経験論",
+      "aliases": []
+    },
+    {
+      "term": "合理論",
+      "aliases": []
+    },
+    {
+      "term": "現象学",
+      "aliases": []
+    },
+    {
+      "term": "構造主義",
+      "aliases": []
+    },
+    {
+      "term": "ポピュリズム",
+      "aliases": []
+    },
+    {
+      "term": "意識",
+      "aliases": []
+    },
+    {
+      "term": "応用哲学",
+      "aliases": []
+    },
+    {
+      "term": "臓器移植",
+      "aliases": []
+    },
+    {
+      "term": "人間の尊厳",
+      "aliases": []
+    },
+    {
+      "term": "医療倫理",
       "aliases": []
     }
   ]

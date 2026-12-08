@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 6769)
-        XCTAssertEqual(catalog.terms.count, 6951)
+        XCTAssertEqual(words.count, 6796)
+        XCTAssertEqual(catalog.terms.count, 6978)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -49,6 +49,19 @@ final class BundledVocabularyTests: XCTestCase {
         let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
         XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
         XCTAssertFalse(tableTerms.contains("ドラフト"))
+    }
+
+    func testFoundationalTermsMatchTheirMeaningInConversation() {
+        let catalog = GlossaryCatalog()
+        let discussion = "哲学で善と悪を考える。集団に同調する理由や、人間の尊厳も学ぶ。"
+        let discussionTerms = Set(catalog.candidates(in: discussion).map(\.id))
+        XCTAssertTrue(discussionTerms.isSuperset(of: ["哲学", "善", "悪", "同調現象", "人間の尊厳"]))
+        XCTAssertFalse(discussionTerms.contains("人間"))
+
+        let otherUses = "今日は体調が悪い。ラジオの周波数を同調させる。事故防止を意識した。"
+        let otherTerms = Set(catalog.candidates(in: otherUses).map(\.id))
+        XCTAssertTrue(otherTerms.isDisjoint(with: ["悪", "同調現象", "意識"]))
+        XCTAssertTrue(catalog.candidates(in: "同調現象を調べる。").contains { $0.id == "同調現象" })
     }
 
     func testPhilosophyAndPsychologyTermsUseContext() {

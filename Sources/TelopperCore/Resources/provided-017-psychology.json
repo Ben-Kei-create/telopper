@@ -1713,7 +1713,9 @@
     {
       "term": "同調現象",
       "explanation": "周囲の意見や行動に合わせ、自分の判断や行動が変わること。",
-      "aliases": [],
+      "aliases": [
+        "同調"
+      ],
       "metadata": {
         "category": "specialist",
         "tags": [
@@ -1723,14 +1725,32 @@
         "reading": "どうちょうげんしょう",
         "sources": [
           "https://openstax.org/details/books/psychology-2e",
-          "https://dictionary.apa.org/"
+          "https://dictionary.apa.org/",
+          "https://dictionary.apa.org/conformity"
         ]
       },
       "conversationTags": [
         "analysis",
         "curiosity"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "社会的同調"
+      ],
+      "excludedPrefixes": [
+        "周波数を",
+        "周波数の",
+        "ラジオを",
+        "ラジオの",
+        "回路の",
+        "無線の",
+        "電波の",
+        "位相の"
+      ],
+      "excludedSuffixes": [
+        "周波数",
+        "回路"
+      ]
     },
     {
       "term": "自己検閲",

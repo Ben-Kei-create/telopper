@@ -1,0 +1,602 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-018-foundations",
+  "entries": [
+    {
+      "term": "哲学",
+      "explanation": "世界や知識、どう生きるかを根本から考える学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てつがく",
+        "sources": [
+          "https://www.britannica.com/topic/philosophy"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治",
+      "explanation": "意見や利害の異なる人々が、社会の決まりを決める営み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいじ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理学",
+      "explanation": "人や動物の心の働きと行動を、科学的に調べる学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実在",
+      "explanation": "実際に存在することや、実際にあるものを指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じつざい",
+        "sources": [
+          "https://plato.stanford.edu/entries/realism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "理性",
+      "explanation": "根拠を確かめ、筋道を立てて考えたり判断したりする力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りせい",
+        "sources": [
+          "https://www.britannica.com/topic/reason"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "善",
+      "explanation": "倫理学で、よいとされる行為やあり方、その価値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜん",
+        "sources": [
+          "https://plato.stanford.edu/entries/value-intrinsic-extrinsic/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "善と悪",
+        "善悪の判断",
+        "善の概念",
+        "善の基準",
+        "倫理における善",
+        "何が善か",
+        "善とは"
+      ]
+    },
+    {
+      "term": "悪",
+      "explanation": "倫理学で、害をもたらすなど道徳的に悪いとされること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あく",
+        "sources": [
+          "https://plato.stanford.edu/entries/concept-evil/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "善と悪",
+        "善悪の判断",
+        "悪の概念",
+        "倫理における悪",
+        "悪の問題",
+        "何が悪か",
+        "悪とは"
+      ]
+    },
+    {
+      "term": "正義",
+      "explanation": "人をどう公平に扱い、権利や負担をどう分けるかの原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/justice/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "民主主義",
+      "explanation": "人々が選挙などを通じて、政治の決定に関わる考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みんしゅしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/democracy/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人間",
+      "explanation": "生き物としてのヒトや、社会の中で生きる人を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんげん",
+        "sources": [
+          "https://plato.stanford.edu/entries/human-nature/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedSuffixes": [
+        "の尊厳"
+      ]
+    },
+    {
+      "term": "生命",
+      "explanation": "生きていることや、生き物を成り立たせる働きを指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいめい",
+        "sources": [
+          "https://plato.stanford.edu/entries/life/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本質",
+      "explanation": "あるものが、そのものとして成り立つのに欠かせない性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんしつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/essential-accidental/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実存",
+      "explanation": "哲学で、個人が一人の人間として現に生きているあり方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じつぞん",
+        "sources": [
+          "https://plato.stanford.edu/entries/existentialism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実存主義",
+      "explanation": "人が自らの選択を通じて、どのように生きるかを問う思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じつぞんしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/existentialism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "功利主義",
+      "explanation": "行為や制度を、それがもたらす幸福の総量で評価する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうりしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/utilitarianism-history/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由意志",
+      "explanation": "人が自らの意思に基づいて、行動を選べるとされる力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゆういし",
+        "sources": [
+          "https://plato.stanford.edu/entries/freewill/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "懐疑主義",
+      "explanation": "物事を確かに知り得るかを疑い、根拠を問い直す立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かいぎしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/skepticism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "経験論",
+      "explanation": "感覚や観察を通じた経験を、知識の根拠として重視する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいけんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/rationalism-empiricism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合理論",
+      "explanation": "理性や推論を、確かな知識を得る手段として重視する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごうりろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/rationalism-empiricism/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現象学",
+      "explanation": "経験の中に物事がどう現れるかを記述する哲学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんしょうがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/phenomenology/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "構造主義",
+      "explanation": "言語や文化の背後にある、要素どうしの関係を重視する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうぞうしゅぎ",
+        "sources": [
+          "https://www.britannica.com/science/structuralism-linguistics"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポピュリズム",
+      "explanation": "民衆とエリートの対立を軸に、民衆の意思を掲げる政治思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽぴゅりずむ",
+        "sources": [
+          "https://www.britannica.com/topic/populism"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "意識",
+      "explanation": "感覚や考えが自分に経験されている状態や働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いしき",
+        "sources": [
+          "https://plato.stanford.edu/entries/consciousness/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "意識の働き",
+        "意識と無意識",
+        "意識の研究",
+        "意識が戻",
+        "意識を失",
+        "意識の問題",
+        "意識とは"
+      ]
+    },
+    {
+      "term": "応用哲学",
+      "explanation": "哲学の考え方を使い、社会や生活の具体的な問題を考える。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おうようてつがく",
+        "sources": [
+          "https://www.appliedphil.org/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "臓器移植",
+      "explanation": "病気などで働かない臓器を、提供された臓器で補う医療。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうきいしょく",
+        "sources": [
+          "https://www.jotnw.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人間の尊厳",
+      "explanation": "一人ひとりが、人間として無条件に尊重されるべき価値。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんげんのそんげん",
+        "sources": [
+          "https://plato.stanford.edu/entries/dignity/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "医療倫理",
+      "explanation": "患者の権利や安全など、医療で守るべき考え方や原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いりょうりんり",
+        "sources": [
+          "https://www.wma.net/policies-post/wma-international-code-of-medical-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
