@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 6456)
-        XCTAssertEqual(catalog.terms.count, 6638)
+        XCTAssertEqual(words.count, 6769)
+        XCTAssertEqual(catalog.terms.count, 6951)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -49,6 +49,25 @@ final class BundledVocabularyTests: XCTestCase {
         let tableTerms = Set(catalog.candidates(in: tableTalk).map(\.id))
         XCTAssertTrue(tableTerms.isSuperset(of: ["親", "焼き鳥", "インスト", "カードドラフト"]))
         XCTAssertFalse(tableTerms.contains("ドラフト"))
+    }
+
+    func testPhilosophyAndPsychologyTermsUseContext() {
+        let catalog = GlossaryCatalog()
+        let specialized: Set<String> = ["生成", "存在", "制度", "ミラーリング", "表象"]
+        let everyday = "画像を生成した。近くに存在する。会社の制度を使い、スマホをミラーリングした。"
+        XCTAssertTrue(Set(catalog.candidates(in: everyday).map(\.id)).isDisjoint(with: specialized))
+
+        let fieldSpecific = "存在と生成を考える。政治制度を学び、心理学のミラーリングと心的表象を調べる。"
+        XCTAssertTrue(Set(catalog.candidates(in: fieldSpecific).map(\.id)).isSuperset(of: specialized))
+    }
+
+    func testEthicsNamesShareCanonicalEntries() throws {
+        let catalog = GlossaryCatalog()
+        let caption = "バイオエシックスと生命倫理学を学ぶ。虚無主義とクリティカル・シンキングも調べる。"
+        let terms = catalog.candidates(in: caption)
+        let bioethics = try XCTUnwrap(terms.first { $0.id == "生命倫理" })
+        XCTAssertEqual(catalog.occurrenceCount(of: bioethics, in: caption), 2)
+        XCTAssertTrue(Set(terms.map(\.id)).isSuperset(of: ["ニヒリズム", "クリティカルシンキング"]))
     }
 
     func testClassicalPerformanceAndTravelMatchOnlyInTheirContexts() {

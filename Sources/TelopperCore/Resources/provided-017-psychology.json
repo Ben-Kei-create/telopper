@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-017-psychology",
+  "entries": [
+    {
+      "term": "基礎心理学",
+      "explanation": "人や動物の心や行動を支える、基本的な仕組みを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きそしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異常心理学",
+      "explanation": "心の不調や生活に困難を生じる行動などを研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いじょうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学習心理学",
+      "explanation": "経験によって行動や知識がどう変わるかを研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくしゅうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行動主義心理学",
+      "explanation": "観察できる行動を中心にして、心や学習を理解する立場。",
+      "aliases": [
+        "行動主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうしゅぎしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実験心理学",
+      "explanation": "条件を整えた実験を行い、心や行動の仕組みを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じっけんしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会心理学",
+      "explanation": "他者や集団、社会的な状況が心や行動に与える影響を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神経心理学",
+      "explanation": "脳や神経の働きと、認知や行動との関係を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんけいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人格心理学",
+      "explanation": "ものの考え方や行動に見られる個人差などを調べる分野。",
+      "aliases": [
+        "パーソナリティ心理学"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんかくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "深層心理学",
+      "explanation": "無意識の働きに注目して、心や行動を説明する諸理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんそうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プシュケー",
+      "explanation": "古代ギリシャ語で魂や心を指し、心理学の語源にもなる語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷしゅけー",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "臨床心理学",
+      "explanation": "心理的な困難の理解や、評価と支援を研究・実践する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りんしょうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "教育心理学",
+      "explanation": "学ぶ人の心や行動と、指導や教育のあり方を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょういくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産業心理学",
+      "explanation": "働く場面での人の行動や、職務に関わる心理を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんぎょうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産業保健心理学",
+      "explanation": "仕事や職場の環境と、働く人の心身の健康を考える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんぎょうほけんしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "犯罪心理学",
+      "explanation": "犯罪に関わる行動や、個人と周囲の要因を研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんざいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "災害心理学",
+      "explanation": "災害時やその後の心や行動、支援のあり方を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいがいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "家族心理学",
+      "explanation": "家族の関係や変化が、個人の心や行動に及ぼす影響を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かぞくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "交通心理学",
+      "explanation": "運転や移動における人の判断や行動を調べる心理学。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうつうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "環境心理学",
+      "explanation": "建物や自然などの環境と、人の行動や気分の関係を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんきょうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "経済心理学",
+      "explanation": "消費や貯蓄など、経済的な行動の心理を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいざいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サイバー心理学",
+      "explanation": "ネットやデジタル機器の利用と、心や行動の関係を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいばーしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知科学",
+      "explanation": "知覚や記憶、言語などを複数の分野から研究する学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちかがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "数理心理学",
+      "explanation": "心や行動に見られる関係を、数式やモデルで表す分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すうりしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生理心理学",
+      "explanation": "心や行動と、脳や体に起こる生理的な反応を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいりしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "知覚心理学",
+      "explanation": "感覚から得た情報を、物や音として捉える仕組みを調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちかくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道徳心理学",
+      "explanation": "何が正しいかという判断や、それに関わる感情を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうとくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知心理学",
+      "explanation": "記憶や注意など、人が情報を取り入れ使う仕組みを調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発達心理学",
+      "explanation": "生涯を通じ、心や行動がどのように変わるかを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はったつしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "比較心理学",
+      "explanation": "異なる動物などの行動を比べ、共通点や違いを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひかくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文化心理学",
+      "explanation": "文化や暮らし方と、心や行動が互いに関わる仕組みを調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音楽心理学",
+      "explanation": "音楽を聴くことや演奏することと、心の働きを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんがくしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音響心理学",
+      "explanation": "音の物理的な特徴と、人が感じる音との関係を調べる。",
+      "aliases": [
+        "心理音響学"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんきょうしんりがく",
+        "sources": [
+          "https://acousticalsociety.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学校心理学",
+      "explanation": "学校での学習や生活の課題を捉え、支援を考える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がっこうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カウンセリング心理学",
+      "explanation": "相談を通じ、悩みへの対処や人の成長を支える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かうんせりんぐしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "健康心理学",
+      "explanation": "心や行動、社会的な要因と健康の関係を研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けんこうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "芸術心理学",
+      "explanation": "芸術を作ることや鑑賞することと、心の働きを調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げいじゅつしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "軍事心理学",
+      "explanation": "軍の組織や職務をめぐる、人の行動や心理を調べる分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぐんじしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治心理学",
+      "explanation": "政治的な判断や態度、参加の背景にある心理を研究する。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コミュニティ心理学",
+      "explanation": "地域や組織などの環境と、人の心や生活との関係を考える。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こみゅにてぃしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "産業・組織心理学",
+      "explanation": "職場の人や集団の行動を、組織との関係から研究する分野。",
+      "aliases": [
+        "産業組織心理学"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんぎょうそしきしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "色彩心理学",
+      "explanation": "色の見え方や色から受ける印象、感情との関係を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しきさいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "法心理学",
+      "explanation": "証言や判断など、法に関わる場面での心理を研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "恋愛心理学",
+      "explanation": "恋愛での好意や関係の変化を、心や行動から研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れんあいしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/",
+          "https://psych.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理検査",
+      "explanation": "一定の手順で、認知や性格などの心理的な特徴を調べる検査。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりけんさ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "性格検査",
+      "explanation": "質問への回答などから、性格の特徴や傾向を調べる検査。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいかくけんさ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "知能検査",
+      "explanation": "言葉や推論などの課題を通し、認知能力を調べる検査。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちのうけんさ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発達検査",
+      "explanation": "運動や言葉など、発達の特徴や段階を把握する検査。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はったつけんさ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心理療法",
+      "explanation": "心理的な困難を和らげるため、対話などを用いる支援。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんりりょうほう",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "超心理学",
+      "explanation": "テレパシーなど、科学的証拠が確立していない現象を調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "類型論",
+      "explanation": "性格や行動の違いを、いくつかの代表的な型で捉える理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "るいけいろん",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表象",
+      "explanation": "認知科学で、対象や経験を心の中で表す情報やその形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうしょう",
+        "sources": [
+          "https://plato.stanford.edu/entries/mental-representation/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "心的表象",
+        "心の表象",
+        "頭の中の表象",
+        "認知の表象",
+        "認知科学の表象"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "事例研究",
+      "explanation": "ある個人や出来事などを詳しく調べ、特徴を明らかにする。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じれいけんきゅう",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内容分析",
+      "explanation": "文章や発言を基準に従って分類し、傾向を調べる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ないようぶんせき",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲシュタルト心理学",
+      "explanation": "知覚で、全体のまとまりがどう形づくられるかを重視する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げしゅたるとしんりがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精神分析学",
+      "explanation": "無意識の働きや心の葛藤から、行動などを理解する理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいしんぶんせきがく",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知行動療法",
+      "explanation": "考え方や行動に気づき、その変化を通じて困難を和らげる療法。",
+      "aliases": [
+        "CBT"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちこうどうりょうほう",
+        "sources": [
+          "https://jact.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現存在分析",
+      "explanation": "人の生き方や世界との関わりから困難を理解する心理療法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんそんざいぶんせき",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "家族療法",
+      "explanation": "家族内の関わり方に注目し、困難への対処を支援する療法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かぞくりょうほう",
+        "sources": [
+          "https://dictionary.apa.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行動分析",
+      "explanation": "行動の前後で起こる出来事と、行動の関係を分析する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうぶんせき",
+        "sources": [
+          "https://www.abainternational.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "応用行動分析",
+      "explanation": "行動分析を教育や福祉など、生活上の課題に応用する分野。",
+      "aliases": [
+        "ABA"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おうようこうどうぶんせき",
+        "sources": [
+          "https://www.abainternational.org/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知療法",
+      "explanation": "考え方の傾向を見直し、心理的な苦痛を和らげる療法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちりょうほう",
+        "sources": [
+          "https://jact.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "論理療法",
+      "explanation": "苦痛を強める信念を見直し、考えや行動を変えていく療法。",
+      "aliases": [
+        "論理情動行動療法",
+        "REBT"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろんりりょうほう",
+        "sources": [
+          "https://jact.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ハロー効果",
+      "explanation": "目立つ一つの特徴が、その人や物の全体の評価に影響する。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はろーこうか",
+        "sources": [
+          "https://dictionary.apa.org/halo-effect"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミラーリング",
+      "explanation": "対人場面で、相手の姿勢や身振りなどと似た動きをすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みらーりんぐ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "心理学のミラーリング",
+        "対人のミラーリング",
+        "相手をミラーリング",
+        "姿勢のミラーリング",
+        "仕草のミラーリング"
+      ]
+    },
+    {
+      "term": "ポジティブ・ダブルバインド",
+      "explanation": "どちらの選択も前向きな結果と結びつける対話上の二択。",
+      "aliases": [
+        "ポジティブダブルバインド"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽじてぃぶだぶるばいんど",
+        "sources": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC3873593/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ドア・イン・ザ・フェイス",
+      "explanation": "大きな依頼を断ったあと、小さな依頼を受け入れやすくなる現象。",
+      "aliases": [
+        "ドアインザフェイス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どあいんざふぇいす",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ラベリング",
+      "explanation": "人や行動に特定の呼び名を付け、決まった見方を当てること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らべりんぐ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "心理学のラベリング",
+        "人へのラベリング",
+        "人物へのラベリング",
+        "ラベリング理論",
+        "性格へのラベリング",
+        "行動へのラベリング"
+      ]
+    },
+    {
+      "term": "ツァイガルニク効果",
+      "explanation": "中断した課題が、終えた課題より記憶に残るとする効果。",
+      "aliases": [
+        "ザイガルニック効果"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "つぁいがるにくこうか",
+        "sources": [
+          "https://dictionary.apa.org/zeigarnik-effect"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "作業興奮",
+      "explanation": "作業を進めるうちに、集中や意欲が高まるとされること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さぎょうこうふん",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会的影響",
+      "explanation": "他者や集団が、個人の考え方や行動に与える作用。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいてきえいきょう",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会的手抜き",
+      "explanation": "集団で作業すると、一人当たりの努力が減ることがある現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいてきてぬき",
+        "sources": [
+          "https://dictionary.apa.org/social-loafing",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "傍観者効果",
+      "explanation": "周囲に人が多いと、困っている人を助ける行動が減る現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうかんしゃこうか",
+        "sources": [
+          "https://dictionary.apa.org/bystander-effect",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認知的不協和",
+      "explanation": "自分の考えと行動などが食い違うときに生じる不快感。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんちてきふきょうわ",
+        "sources": [
+          "https://dictionary.apa.org/cognitive-dissonance",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会的ジレンマ",
+      "explanation": "個人に有利な選択を皆がすると、全体の利益が減る状況。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいてきじれんま",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "同調現象",
+      "explanation": "周囲の意見や行動に合わせ、自分の判断や行動が変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうちょうげんしょう",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自己検閲",
+      "explanation": "周囲への配慮や不利益の懸念から、自分の発言を控えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じこけんえつ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "全会一致の幻想",
+      "explanation": "反対意見が表に出ないため、全員が賛成だと思い込むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんかいいっちのげんそう",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リスキーシフト",
+      "explanation": "集団の判断が、個人の判断より危険を選ぶ側へ傾く現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りすきーしふと",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バーナム効果",
+      "explanation": "多くの人に当てはまる説明を、自分だけに当てはまると感じる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばーなむこうか",
+        "sources": [
+          "https://dictionary.apa.org/barnum-effect"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ピグマリオン効果",
+      "explanation": "他者からの期待が、本人の成績向上につながるという現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぴぐまりおんこうか",
+        "sources": [
+          "https://dictionary.apa.org/pygmalion-effect"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プラシーボ効果",
+      "explanation": "治療への期待や状況などが、症状の感じ方に及ぼす効果。",
+      "aliases": [
+        "プラセボ効果"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらしーぼこうか",
+        "sources": [
+          "https://dictionary.apa.org/placebo-effect",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アノミー",
+      "explanation": "社会の規範が弱まり、行動の基準が定まりにくい状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あのみー",
+        "sources": [
+          "https://dictionary.apa.org/anomie",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "メリトクラシー",
+      "explanation": "能力や達成度を基準に、人の地位や報酬を配分する考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めりとくらしー",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クィア理論",
+      "explanation": "性やジェンダーをめぐる既存の分類や規範を問い直す理論。",
+      "aliases": [
+        "クイア理論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くぃありろん",
+        "sources": [
+          "https://www.britannica.com/topic/queer-theory",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "カルチュラル・スタディーズ",
+      "explanation": "日常の文化を、社会の権力関係などと結びつけて考える分野。",
+      "aliases": [
+        "カルチュラルスタディーズ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かるちゅらるすたでぃーず",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "事実",
+      "explanation": "実際に起きたことや、現実に成り立っていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じじつ",
+        "sources": [
+          "https://openstax.org/details/books/psychology-2e",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "事実と意見",
+        "事実と価値",
+        "事実と信念",
+        "事実を検証"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "信念",
+      "explanation": "あることを確かだと思い、判断の軸にする考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんねん",
+        "sources": [
+          "https://plato.stanford.edu/entries/epistemology/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

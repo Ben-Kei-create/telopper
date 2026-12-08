@@ -1,0 +1,2165 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-017-philosophy",
+  "entries": [
+    {
+      "term": "自然哲学",
+      "explanation": "自然や宇宙の仕組みを、その根本の原理から考える営み。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぜんてつがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生成",
+      "explanation": "哲学で、ものが生まれて変化していく過程を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "存在と生成",
+        "生成と消滅",
+        "哲学の生成",
+        "生成の哲学",
+        "生成と変化"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "存在",
+      "explanation": "ものがあることや、あるとはどういうことかを指す概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そんざい",
+        "sources": [
+          "https://plato.stanford.edu/entries/metaphysics/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "存在と生成",
+        "存在の意味",
+        "存在の根拠",
+        "存在の哲学",
+        "存在を問う",
+        "存在そのもの",
+        "存在と本質"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "唯物論",
+      "explanation": "物質を根本に置き、心などもそこから説明する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆいぶつろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "唯心論",
+      "explanation": "精神や心を、世界を成り立たせる根本と考える立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆいしんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/idealism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "観念論",
+      "explanation": "観念や意識を、認識や世界の説明の中心に置く立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんねんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/idealism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ソフィスト",
+      "explanation": "古代ギリシャで、弁論や政治に要る知識などを教えた人々。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そふぃすと",
+        "sources": [
+          "https://plato.stanford.edu/entries/sophists/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "徳",
+      "explanation": "哲学で、善い行いを支える人柄や身についた性質。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とく",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "アリストテレスの徳",
+        "徳の倫理",
+        "徳を育む",
+        "徳と幸福",
+        "古代哲学の徳"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レトリケー",
+      "explanation": "古代ギリシャで、言葉を使い人を説得するための技法。",
+      "aliases": [
+        "レートリケー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れとりけー",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-rhetoric/",
+          "https://plato.stanford.edu/entries/sophists/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ノモス",
+      "explanation": "古代ギリシャの思想で、法や慣習などを指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のもす",
+        "sources": [
+          "https://plato.stanford.edu/entries/sophists/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フュシス",
+      "explanation": "古代ギリシャの思想で、自然やものの本性を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふゅしす",
+        "sources": [
+          "https://plato.stanford.edu/entries/sophists/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "自然法",
+      "explanation": "実際に定められた法を越えて成り立つとされる正義の原理。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しぜんほう",
+        "sources": [
+          "https://plato.stanford.edu/entries/natural-law-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イデア",
+      "explanation": "プラトン哲学で、個々のものの根拠とされる普遍的な形。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いであ",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "現実界",
+      "explanation": "ラカンの理論で、言葉やイメージでは捉えきれない領域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんじつかい",
+        "sources": [
+          "https://plato.stanford.edu/entries/lacan/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イデア界",
+      "explanation": "プラトン哲学で、不変のイデアが属するとされる領域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いであかい",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二元論",
+      "explanation": "互いに還元できない二つの原理などから物事を説明する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にげんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/metaphysics/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現象界",
+      "explanation": "ものが人の感覚や認識を通じ、経験として現れる世界。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんしょうかい",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant-transcendental-idealism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "善のイデア",
+      "explanation": "プラトンが、知ることやもののあり方を支えるとした善。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんのいであ",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エロース",
+      "explanation": "古代ギリシャ哲学で、美や善などへ向かう愛と欲求。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えろーす",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato-friendship/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "プラトンのエロース",
+        "哲学のエロース",
+        "エロースとイデア",
+        "エロースの概念",
+        "美へのエロース"
+      ]
+    },
+    {
+      "term": "観想",
+      "explanation": "真理やものの原理を深く考え、知ること自体を求める営み。",
+      "aliases": [
+        "テオーリア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんそう",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形而上学",
+      "explanation": "あることや世界の根本構造を問う哲学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいじじょうがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/metaphysics/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "第一哲学",
+      "explanation": "アリストテレスが存在の原理を扱う学を指した呼び方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいいちてつがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ウーシア",
+      "explanation": "古代ギリシャ哲学で、ものの実体や本質を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "うーしあ",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エイドス",
+      "explanation": "古代ギリシャ哲学で、姿や種類、ものの形を示す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えいどす",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "形相",
+      "explanation": "アリストテレス哲学で、ものをそのものたらしめる形や本性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいそう",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "質料",
+      "explanation": "アリストテレス哲学で、形相を受けてものを成す素材。",
+      "aliases": [
+        "ヒュレー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しつりょう",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "可能態",
+      "explanation": "アリストテレス哲学で、ある状態に変わりうるあり方。",
+      "aliases": [
+        "デュナミス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かのうたい",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現実態",
+      "explanation": "アリストテレス哲学で、可能性が実現しているあり方。",
+      "aliases": [
+        "エネルゲイア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんじつたい",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エピステーメー",
+      "explanation": "古代ギリシャ哲学で、根拠を備えた知識などを指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えぴすてーめー",
+        "sources": [
+          "https://plato.stanford.edu/entries/episteme-techne/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "テクネー",
+      "explanation": "古代ギリシャ哲学で、物を作る技やその知識を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てくねー",
+        "sources": [
+          "https://plato.stanford.edu/entries/episteme-techne/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヌース",
+      "explanation": "古代ギリシャ哲学で、真理を知る知性などを指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぬーす",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "エートス",
+      "explanation": "古代ギリシャ語で、習慣や人柄などを指す言葉。",
+      "aliases": [
+        "エトス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えーとす",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/",
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "友愛",
+      "explanation": "古代ギリシャ哲学で、友人や家族などの間にある親愛。",
+      "aliases": [
+        "フィリア"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうあい",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "全般的正義",
+      "explanation": "アリストテレスが、他者との関係で徳を行うこととした正義。",
+      "aliases": [
+        "一般的正義"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんぱんてきせいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "部分的正義",
+      "explanation": "アリストテレスが、分配や取引の公平に関わるとした正義。",
+      "aliases": [
+        "特殊的正義"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶぶんてきせいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "分配的正義",
+      "explanation": "利益や負担を、どのように公平に配分するかに関わる正義。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんぱいてきせいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/justice-distributive/",
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "矯正的正義",
+      "explanation": "損害などで崩れた当事者の公平を、埋め合わせて戻す正義。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうせいてきせいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "哲学史",
+      "explanation": "哲学上の問いや思想が時代とともに変わる流れを学ぶ分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てつがくし",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "存在論",
+      "explanation": "何が存在し、あるとは何を意味するかを扱う哲学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そんざいろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/metaphysics/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "論理学",
+      "explanation": "推論が正しく成り立つ条件や、論証の構造を扱う学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ろんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/logic-classical/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "伝統的論理学",
+      "explanation": "三段論法など、アリストテレス以来の推論を扱う論理学。",
+      "aliases": [
+        "伝統論理学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんとうてきろんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-logic/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現代論理学",
+      "explanation": "推論の妥当性を記号や形式体系などで調べる論理学。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんだいろんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/logic-classical/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "数理論理学",
+      "explanation": "推論や証明の体系を、数学の方法で研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すうりろんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/logic-classical/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "第一原理",
+      "explanation": "推論や理論を組み立てる出発点となる、根本的な原理。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいいちげんり",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "第一性質",
+      "explanation": "ロックが、形や運動など物体自体にあるとした性質。",
+      "aliases": [
+        "第一次性質"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいいちせいしつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/locke/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大論理学",
+      "explanation": "存在・本質・概念を論じた、ヘーゲルの著作の通称。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいろんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/hegel/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タハーファト論争",
+      "explanation": "ガザーリーの哲学批判と、それに対する反論を巡る論争。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たはーふぁとろんそう",
+        "sources": [
+          "https://plato.stanford.edu/entries/al-ghazali/",
+          "https://doi.org/10.32350/jitc.111.15"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "単独者",
+      "explanation": "キルケゴールの哲学で、自らの生き方を引き受ける個人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たんどくしゃ",
+        "sources": [
+          "https://plato.stanford.edu/entries/kierkegaard/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "地図と土地の関係",
+      "explanation": "地図と土地の例で、表現とそれが指す現実の違いを示す考え。",
+      "aliases": [
+        "地図-土地関係",
+        "地図と領土"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちずととちのかんけい",
+        "sources": [
+          "https://www.generalsemantics.org/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "超越概念",
+      "explanation": "中世哲学で、個別の範疇を越えて存在一般に及ぶ概念。",
+      "aliases": [
+        "超越範疇"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうえつがいねん",
+        "sources": [
+          "https://plato.stanford.edu/entries/transcendentals-medieval/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "哲学者の矛盾",
+      "explanation": "イスラームの哲学者の主張を批判したガザーリーの著作。",
+      "aliases": [
+        "哲学者たちの矛盾"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てつがくしゃのむじゅん",
+        "sources": [
+          "https://plato.stanford.edu/entries/al-ghazali/",
+          "https://doi.org/10.32350/jitc.111.15"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "投企",
+      "explanation": "実存哲学で、人が自らの可能性へと身を向けるあり方。",
+      "aliases": [
+        "プロジェ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とうき",
+        "sources": [
+          "https://plato.stanford.edu/entries/existentialism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道具的理性",
+      "explanation": "与えられた目的を達成する手段の選択に働く理性。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうぐてきりせい",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ノエシス",
+      "explanation": "フッサールの現象学で、知覚や判断など意識の働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のえしす",
+        "sources": [
+          "https://plato.stanford.edu/entries/phenomenology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "ノエマ",
+      "explanation": "フッサールの現象学で、意識に現れる対象の意味。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のえま",
+        "sources": [
+          "https://plato.stanford.edu/entries/phenomenology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "パスカルの賭け",
+      "explanation": "神の存在を決められない状況で、信じる選択を考える議論。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱすかるのかけ",
+        "sources": [
+          "https://plato.stanford.edu/entries/pascal-wager/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "反省",
+      "explanation": "哲学で、意識や思考が自らの働きを振り返ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんせい",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "哲学の反省",
+        "意識の反省",
+        "自らの思考を反省",
+        "反省と自己意識",
+        "哲学的反省"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万物流転",
+      "explanation": "すべてのものが絶えず移り変わるという哲学の見方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばんぶつるてん",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "表象文化論",
+      "explanation": "文化が言葉や映像などを通して表される仕組みを考える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうしょうぶんかろん",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フランス・スピリチュアリスム",
+      "explanation": "意識や内面の経験を重視するフランス哲学の潮流。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふらんすすぴりちゅありすむ",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "文化科学",
+      "explanation": "歴史や社会の事象を、文化的な意味や価値から研究する学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかかがく",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文化主義",
+      "explanation": "社会や人のあり方を、文化の意味や働きから捉える立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "方法的懐疑",
+      "explanation": "確かな知識を得るため、疑えることを一度疑う方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうほうてきかいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/descartes-epistemology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボン・サンス",
+      "explanation": "デカルトが真偽を見分ける力を指して使った語。",
+      "aliases": [
+        "良識"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぼんさんす",
+        "sources": [
+          "https://plato.stanford.edu/entries/descartes-epistemology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ボン・サンス",
+        "ボンサンス",
+        "デカルトの良識",
+        "良識と理性"
+      ]
+    },
+    {
+      "term": "末人",
+      "explanation": "ニーチェが描いた、安楽を求めて大きな志を失った人間像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "まつじん",
+        "sources": [
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "民族精神",
+      "explanation": "民族の歴史や文化に共通の精神が表れるとする考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みんぞくせいしん",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ランガージュ",
+      "explanation": "ソシュールの用語で、言語を使う人間の活動全体。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "らんがーじゅ",
+        "sources": [
+          "https://plato.stanford.edu/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "連合主義",
+      "explanation": "心の働きを、経験した観念どうしの結びつきで説明する立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れんごうしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/associationist-thought/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "美学",
+      "explanation": "美や芸術、作品の受け止め方などを考える哲学分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/aesthetic-concept/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認識論",
+      "explanation": "私たちは何を知ることができるかを考える哲学分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんしきろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/epistemology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "倫理学",
+      "explanation": "何が善い行為で、どう生きるべきかを考える学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りんりがく",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治哲学",
+      "explanation": "国家や権力の正当性、自由や正義を考える哲学の分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじてつがく",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心の哲学",
+      "explanation": "意識や思考の性質、心と身体の関係などを問う分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こころのてつがく",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宗教の哲学",
+      "explanation": "宗教的な信念や実践、神などについて哲学的に考える分野。",
+      "aliases": [
+        "宗教哲学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうきょうのてつがく",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メタ哲学",
+      "explanation": "哲学の目的や方法など、哲学そのものを問い直す分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めたてつがく",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "家族的類似性",
+      "explanation": "全員に共通の特徴がなくても、部分的な類似でつながる関係。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かぞくてきるいじせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/wittgenstein/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "修正主義",
+      "explanation": "受け継がれてきた理論や通説を見直そうとする立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうせいしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "概念分析",
+      "explanation": "概念がどんな条件で使われ、何を意味するかを調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がいねんぶんせき",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "言語的治療",
+      "explanation": "哲学で、言葉の使い方を見直し概念の混乱をほぐす方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんごてきちりょう",
+        "sources": [
+          "https://plato.stanford.edu/entries/wittgenstein/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "思想",
+      "explanation": "人や社会、世界などについて筋道をもって考える内容。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しそう",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メレオロジー",
+      "explanation": "部分と全体がどのような関係にあるかを扱う理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めれおろじー",
+        "sources": [
+          "https://plato.stanford.edu/entries/mereology/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "因果性",
+      "explanation": "ある出来事や状態が、別の出来事を生む原因となる関係。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんがせい",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由主義",
+      "explanation": "個人の自由や権利を重視する思想と政治の立場。",
+      "aliases": [
+        "リベラリズム"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゆうしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/liberalism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "保守主義",
+      "explanation": "受け継がれてきた制度や慣習を重視する政治思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほしゅしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/conservatism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会主義",
+      "explanation": "生産の資源を社会で管理し、平等を重視する思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/socialism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アナキズム",
+      "explanation": "国家などの強制的な権力に代わる自由な協力を求める思想。",
+      "aliases": [
+        "無政府主義"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あなきずむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/anarchism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "徳倫理学",
+      "explanation": "何をするかに加え、どんな人柄や徳を育むかを問う倫理学。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とくりんりがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/ethics-virtue/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "義務論",
+      "explanation": "行為の正しさを、従うべき義務や原則から考える倫理の立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎむろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/ethics-deontological/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "汎神論",
+      "explanation": "神と世界全体を同一のものと見る思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんしんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/pantheism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心身二元論",
+      "explanation": "心と身体を、異なる種類の存在や性質と見る立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんしんにげんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/dualism/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リバタリアニズム",
+      "explanation": "個人の自由や権利を重んじ、強制の範囲を抑える政治思想。",
+      "aliases": [
+        "自由至上主義"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りばたりあにずむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/libertarianism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "社会契約論",
+      "explanation": "人々の合意をもとに、国家や政治の正当性を説明する理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいけいやくろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/contractarianism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三段論法",
+      "explanation": "二つの前提をもとに、一つの結論を導く推論の形。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんだんろんぽう",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-logic/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "演繹法",
+      "explanation": "前提が正しければ結論も正しくなる形で推論する方法。",
+      "aliases": [
+        "演繹"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えんえきほう",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帰納法",
+      "explanation": "個々の観察や事例から、一般的な傾向や規則を導く方法。",
+      "aliases": [
+        "帰納"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きのうほう",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実在論",
+      "explanation": "ある対象が、認識や言葉から独立して存在するとみる立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じつざいろん",
+        "sources": [
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "存在論的二元論",
+      "explanation": "現実は互いに還元できない二種類の存在から成るとする立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そんざいろんてきにげんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/dualism/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "存在論的一元論",
+      "explanation": "現実の根本に一種類の存在、または一つの全体を置く立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そんざいろんてきいちげんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/metaphysics/",
+          "https://plato.stanford.edu/entries/monism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

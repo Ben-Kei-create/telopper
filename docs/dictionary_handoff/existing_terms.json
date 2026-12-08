@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-07",
-  "count": 6825,
+  "count": 7138,
   "terms": [
     {
       "term": "サウナ",
@@ -10306,7 +10306,8 @@
     {
       "term": "クリティカルシンキング",
       "aliases": [
-        "批判的思考"
+        "批判的思考",
+        "クリティカル・シンキング"
       ]
     },
     {
@@ -30012,6 +30013,1382 @@
       "aliases": [
         "語強勢"
       ]
+    },
+    {
+      "term": "自然哲学",
+      "aliases": []
+    },
+    {
+      "term": "生成",
+      "aliases": []
+    },
+    {
+      "term": "存在",
+      "aliases": []
+    },
+    {
+      "term": "唯物論",
+      "aliases": []
+    },
+    {
+      "term": "唯心論",
+      "aliases": []
+    },
+    {
+      "term": "観念論",
+      "aliases": []
+    },
+    {
+      "term": "ソフィスト",
+      "aliases": []
+    },
+    {
+      "term": "徳",
+      "aliases": []
+    },
+    {
+      "term": "レトリケー",
+      "aliases": [
+        "レートリケー"
+      ]
+    },
+    {
+      "term": "ノモス",
+      "aliases": []
+    },
+    {
+      "term": "フュシス",
+      "aliases": []
+    },
+    {
+      "term": "自然法",
+      "aliases": []
+    },
+    {
+      "term": "イデア",
+      "aliases": []
+    },
+    {
+      "term": "現実界",
+      "aliases": []
+    },
+    {
+      "term": "イデア界",
+      "aliases": []
+    },
+    {
+      "term": "二元論",
+      "aliases": []
+    },
+    {
+      "term": "現象界",
+      "aliases": []
+    },
+    {
+      "term": "善のイデア",
+      "aliases": []
+    },
+    {
+      "term": "エロース",
+      "aliases": []
+    },
+    {
+      "term": "観想",
+      "aliases": [
+        "テオーリア"
+      ]
+    },
+    {
+      "term": "形而上学",
+      "aliases": []
+    },
+    {
+      "term": "第一哲学",
+      "aliases": []
+    },
+    {
+      "term": "ウーシア",
+      "aliases": []
+    },
+    {
+      "term": "エイドス",
+      "aliases": []
+    },
+    {
+      "term": "形相",
+      "aliases": []
+    },
+    {
+      "term": "質料",
+      "aliases": [
+        "ヒュレー"
+      ]
+    },
+    {
+      "term": "可能態",
+      "aliases": [
+        "デュナミス"
+      ]
+    },
+    {
+      "term": "現実態",
+      "aliases": [
+        "エネルゲイア"
+      ]
+    },
+    {
+      "term": "エピステーメー",
+      "aliases": []
+    },
+    {
+      "term": "テクネー",
+      "aliases": []
+    },
+    {
+      "term": "ヌース",
+      "aliases": []
+    },
+    {
+      "term": "エートス",
+      "aliases": [
+        "エトス"
+      ]
+    },
+    {
+      "term": "友愛",
+      "aliases": [
+        "フィリア"
+      ]
+    },
+    {
+      "term": "全般的正義",
+      "aliases": [
+        "一般的正義"
+      ]
+    },
+    {
+      "term": "部分的正義",
+      "aliases": [
+        "特殊的正義"
+      ]
+    },
+    {
+      "term": "分配的正義",
+      "aliases": []
+    },
+    {
+      "term": "矯正的正義",
+      "aliases": []
+    },
+    {
+      "term": "哲学史",
+      "aliases": []
+    },
+    {
+      "term": "存在論",
+      "aliases": []
+    },
+    {
+      "term": "論理学",
+      "aliases": []
+    },
+    {
+      "term": "伝統的論理学",
+      "aliases": [
+        "伝統論理学"
+      ]
+    },
+    {
+      "term": "現代論理学",
+      "aliases": []
+    },
+    {
+      "term": "数理論理学",
+      "aliases": []
+    },
+    {
+      "term": "第一原理",
+      "aliases": []
+    },
+    {
+      "term": "第一性質",
+      "aliases": [
+        "第一次性質"
+      ]
+    },
+    {
+      "term": "大論理学",
+      "aliases": []
+    },
+    {
+      "term": "タハーファト論争",
+      "aliases": []
+    },
+    {
+      "term": "単独者",
+      "aliases": []
+    },
+    {
+      "term": "地図と土地の関係",
+      "aliases": [
+        "地図-土地関係",
+        "地図と領土"
+      ]
+    },
+    {
+      "term": "超越概念",
+      "aliases": [
+        "超越範疇"
+      ]
+    },
+    {
+      "term": "哲学者の矛盾",
+      "aliases": [
+        "哲学者たちの矛盾"
+      ]
+    },
+    {
+      "term": "投企",
+      "aliases": [
+        "プロジェ"
+      ]
+    },
+    {
+      "term": "道具的理性",
+      "aliases": []
+    },
+    {
+      "term": "ノエシス",
+      "aliases": []
+    },
+    {
+      "term": "ノエマ",
+      "aliases": []
+    },
+    {
+      "term": "パスカルの賭け",
+      "aliases": []
+    },
+    {
+      "term": "反省",
+      "aliases": []
+    },
+    {
+      "term": "万物流転",
+      "aliases": []
+    },
+    {
+      "term": "表象文化論",
+      "aliases": []
+    },
+    {
+      "term": "フランス・スピリチュアリスム",
+      "aliases": []
+    },
+    {
+      "term": "文化科学",
+      "aliases": []
+    },
+    {
+      "term": "文化主義",
+      "aliases": []
+    },
+    {
+      "term": "方法的懐疑",
+      "aliases": []
+    },
+    {
+      "term": "ボン・サンス",
+      "aliases": [
+        "良識"
+      ]
+    },
+    {
+      "term": "末人",
+      "aliases": []
+    },
+    {
+      "term": "民族精神",
+      "aliases": []
+    },
+    {
+      "term": "ランガージュ",
+      "aliases": []
+    },
+    {
+      "term": "連合主義",
+      "aliases": []
+    },
+    {
+      "term": "美学",
+      "aliases": []
+    },
+    {
+      "term": "認識論",
+      "aliases": []
+    },
+    {
+      "term": "倫理学",
+      "aliases": []
+    },
+    {
+      "term": "政治哲学",
+      "aliases": []
+    },
+    {
+      "term": "心の哲学",
+      "aliases": []
+    },
+    {
+      "term": "宗教の哲学",
+      "aliases": [
+        "宗教哲学"
+      ]
+    },
+    {
+      "term": "メタ哲学",
+      "aliases": []
+    },
+    {
+      "term": "家族的類似性",
+      "aliases": []
+    },
+    {
+      "term": "修正主義",
+      "aliases": []
+    },
+    {
+      "term": "概念分析",
+      "aliases": []
+    },
+    {
+      "term": "言語的治療",
+      "aliases": []
+    },
+    {
+      "term": "思想",
+      "aliases": []
+    },
+    {
+      "term": "メレオロジー",
+      "aliases": []
+    },
+    {
+      "term": "因果性",
+      "aliases": []
+    },
+    {
+      "term": "自由主義",
+      "aliases": [
+        "リベラリズム"
+      ]
+    },
+    {
+      "term": "保守主義",
+      "aliases": []
+    },
+    {
+      "term": "社会主義",
+      "aliases": []
+    },
+    {
+      "term": "アナキズム",
+      "aliases": [
+        "無政府主義"
+      ]
+    },
+    {
+      "term": "徳倫理学",
+      "aliases": []
+    },
+    {
+      "term": "義務論",
+      "aliases": []
+    },
+    {
+      "term": "汎神論",
+      "aliases": []
+    },
+    {
+      "term": "心身二元論",
+      "aliases": []
+    },
+    {
+      "term": "リバタリアニズム",
+      "aliases": [
+        "自由至上主義"
+      ]
+    },
+    {
+      "term": "社会契約論",
+      "aliases": []
+    },
+    {
+      "term": "三段論法",
+      "aliases": []
+    },
+    {
+      "term": "演繹法",
+      "aliases": [
+        "演繹"
+      ]
+    },
+    {
+      "term": "帰納法",
+      "aliases": [
+        "帰納"
+      ]
+    },
+    {
+      "term": "実在論",
+      "aliases": []
+    },
+    {
+      "term": "存在論的二元論",
+      "aliases": []
+    },
+    {
+      "term": "存在論的一元論",
+      "aliases": []
+    },
+    {
+      "term": "政治学",
+      "aliases": []
+    },
+    {
+      "term": "行動論主義",
+      "aliases": [
+        "行動主義政治学"
+      ]
+    },
+    {
+      "term": "シカゴ学派",
+      "aliases": []
+    },
+    {
+      "term": "政治過程論",
+      "aliases": []
+    },
+    {
+      "term": "合理的選択理論",
+      "aliases": []
+    },
+    {
+      "term": "実証政治理論",
+      "aliases": []
+    },
+    {
+      "term": "公共選択論",
+      "aliases": []
+    },
+    {
+      "term": "社会選択理論",
+      "aliases": []
+    },
+    {
+      "term": "計量政治学",
+      "aliases": []
+    },
+    {
+      "term": "新制度論",
+      "aliases": []
+    },
+    {
+      "term": "比較政治学",
+      "aliases": []
+    },
+    {
+      "term": "君主政",
+      "aliases": []
+    },
+    {
+      "term": "僭主政",
+      "aliases": []
+    },
+    {
+      "term": "貴族政",
+      "aliases": []
+    },
+    {
+      "term": "寡頭政",
+      "aliases": []
+    },
+    {
+      "term": "共和政",
+      "aliases": [
+        "共和制"
+      ]
+    },
+    {
+      "term": "元首政",
+      "aliases": [
+        "プリンキパトゥス"
+      ]
+    },
+    {
+      "term": "専制君主制",
+      "aliases": []
+    },
+    {
+      "term": "立憲君主制",
+      "aliases": []
+    },
+    {
+      "term": "象徴天皇制",
+      "aliases": []
+    },
+    {
+      "term": "半大統領制",
+      "aliases": []
+    },
+    {
+      "term": "議院内閣制",
+      "aliases": []
+    },
+    {
+      "term": "政党内閣",
+      "aliases": []
+    },
+    {
+      "term": "大統領制",
+      "aliases": []
+    },
+    {
+      "term": "首相公選制",
+      "aliases": []
+    },
+    {
+      "term": "民主主義体制",
+      "aliases": []
+    },
+    {
+      "term": "権威主義体制",
+      "aliases": []
+    },
+    {
+      "term": "全体主義体制",
+      "aliases": []
+    },
+    {
+      "term": "ポスト全体主義体制",
+      "aliases": []
+    },
+    {
+      "term": "スルタン主義体制",
+      "aliases": []
+    },
+    {
+      "term": "体制変動",
+      "aliases": []
+    },
+    {
+      "term": "民主化",
+      "aliases": []
+    },
+    {
+      "term": "拒否権",
+      "aliases": []
+    },
+    {
+      "term": "法治国家",
+      "aliases": []
+    },
+    {
+      "term": "徳治主義",
+      "aliases": [
+        "徳治"
+      ]
+    },
+    {
+      "term": "政権交代",
+      "aliases": []
+    },
+    {
+      "term": "政治史",
+      "aliases": []
+    },
+    {
+      "term": "正統性",
+      "aliases": [
+        "政治的正当性"
+      ]
+    },
+    {
+      "term": "制度",
+      "aliases": []
+    },
+    {
+      "term": "政治的リーダーシップ",
+      "aliases": []
+    },
+    {
+      "term": "国家",
+      "aliases": []
+    },
+    {
+      "term": "国民",
+      "aliases": []
+    },
+    {
+      "term": "政体",
+      "aliases": []
+    },
+    {
+      "term": "政治システム",
+      "aliases": []
+    },
+    {
+      "term": "政治体制",
+      "aliases": []
+    },
+    {
+      "term": "行動科学",
+      "aliases": []
+    },
+    {
+      "term": "一般システム理論",
+      "aliases": []
+    },
+    {
+      "term": "合理的行動",
+      "aliases": []
+    },
+    {
+      "term": "プリンシパル＝エージェント理論",
+      "aliases": [
+        "プリンシパル・エージェント理論",
+        "依頼人代理人理論"
+      ]
+    },
+    {
+      "term": "ゲーム理論",
+      "aliases": []
+    },
+    {
+      "term": "フォーマル理論",
+      "aliases": []
+    },
+    {
+      "term": "数理分析",
+      "aliases": []
+    },
+    {
+      "term": "多数決型民主主義",
+      "aliases": []
+    },
+    {
+      "term": "多極共存型民主主義",
+      "aliases": [
+        "多極共存型民主政"
+      ]
+    },
+    {
+      "term": "合意形成型民主主義",
+      "aliases": [
+        "コンセンサス型民主主義"
+      ]
+    },
+    {
+      "term": "エリティズム",
+      "aliases": [
+        "エリート主義"
+      ]
+    },
+    {
+      "term": "コーポラティズム",
+      "aliases": []
+    },
+    {
+      "term": "プルーラリズム",
+      "aliases": [
+        "多元主義"
+      ]
+    },
+    {
+      "term": "ポリアーキー",
+      "aliases": []
+    },
+    {
+      "term": "政党システム",
+      "aliases": [
+        "政党制"
+      ]
+    },
+    {
+      "term": "圧力団体",
+      "aliases": []
+    },
+    {
+      "term": "シンクタンク",
+      "aliases": []
+    },
+    {
+      "term": "アジェンダ・セッティング",
+      "aliases": [
+        "アジェンダセッティング",
+        "議題設定"
+      ]
+    },
+    {
+      "term": "国民国家",
+      "aliases": []
+    },
+    {
+      "term": "福祉国家論",
+      "aliases": []
+    },
+    {
+      "term": "権力分立",
+      "aliases": []
+    },
+    {
+      "term": "パワーポリティクス",
+      "aliases": [
+        "権力政治"
+      ]
+    },
+    {
+      "term": "勢力均衡",
+      "aliases": [
+        "バランス・オブ・パワー"
+      ]
+    },
+    {
+      "term": "脅威均衡",
+      "aliases": []
+    },
+    {
+      "term": "安全保障",
+      "aliases": []
+    },
+    {
+      "term": "相互依存",
+      "aliases": []
+    },
+    {
+      "term": "規範",
+      "aliases": []
+    },
+    {
+      "term": "イデオロギー",
+      "aliases": []
+    },
+    {
+      "term": "自由",
+      "aliases": []
+    },
+    {
+      "term": "平等",
+      "aliases": []
+    },
+    {
+      "term": "消極的自由",
+      "aliases": []
+    },
+    {
+      "term": "積極的自由",
+      "aliases": []
+    },
+    {
+      "term": "社会契約",
+      "aliases": []
+    },
+    {
+      "term": "立憲主義",
+      "aliases": []
+    },
+    {
+      "term": "名辞",
+      "aliases": []
+    },
+    {
+      "term": "定義",
+      "aliases": []
+    },
+    {
+      "term": "模造",
+      "aliases": []
+    },
+    {
+      "term": "知識",
+      "aliases": []
+    },
+    {
+      "term": "大衆迎合主義",
+      "aliases": []
+    },
+    {
+      "term": "人民",
+      "aliases": []
+    },
+    {
+      "term": "生命倫理",
+      "aliases": [
+        "バイオエシックス",
+        "生命倫理学"
+      ]
+    },
+    {
+      "term": "生権力",
+      "aliases": []
+    },
+    {
+      "term": "脳死",
+      "aliases": []
+    },
+    {
+      "term": "出生前診断",
+      "aliases": []
+    },
+    {
+      "term": "応用倫理学",
+      "aliases": []
+    },
+    {
+      "term": "インフォームド・コンセント",
+      "aliases": [
+        "インフォームドコンセント"
+      ]
+    },
+    {
+      "term": "自己決定権",
+      "aliases": []
+    },
+    {
+      "term": "遺伝子",
+      "aliases": []
+    },
+    {
+      "term": "遺伝子治療",
+      "aliases": []
+    },
+    {
+      "term": "人工妊娠中絶",
+      "aliases": []
+    },
+    {
+      "term": "代替医療",
+      "aliases": []
+    },
+    {
+      "term": "動物の権利",
+      "aliases": []
+    },
+    {
+      "term": "人工授精",
+      "aliases": []
+    },
+    {
+      "term": "人工生命",
+      "aliases": []
+    },
+    {
+      "term": "人工子宮",
+      "aliases": []
+    },
+    {
+      "term": "代理出産",
+      "aliases": []
+    },
+    {
+      "term": "安楽死",
+      "aliases": []
+    },
+    {
+      "term": "臓器提供",
+      "aliases": []
+    },
+    {
+      "term": "人体冷凍保存",
+      "aliases": [
+        "クライオニクス"
+      ]
+    },
+    {
+      "term": "優生学",
+      "aliases": []
+    },
+    {
+      "term": "クオリティ・オブ・ライフ",
+      "aliases": [
+        "生活の質",
+        "QOL"
+      ]
+    },
+    {
+      "term": "遺伝子工学",
+      "aliases": []
+    },
+    {
+      "term": "デザイナー・ベビー",
+      "aliases": [
+        "デザイナーベビー"
+      ]
+    },
+    {
+      "term": "パターナリズム",
+      "aliases": []
+    },
+    {
+      "term": "エポケー",
+      "aliases": [
+        "判断停止"
+      ]
+    },
+    {
+      "term": "ストレス",
+      "aliases": []
+    },
+    {
+      "term": "ストレッサー",
+      "aliases": []
+    },
+    {
+      "term": "ストレス反応",
+      "aliases": []
+    },
+    {
+      "term": "ストレスコーピング",
+      "aliases": [
+        "コーピング"
+      ]
+    },
+    {
+      "term": "問題焦点型コーピング",
+      "aliases": []
+    },
+    {
+      "term": "ニヒリズム",
+      "aliases": [
+        "虚無主義"
+      ]
+    },
+    {
+      "term": "行動経済学",
+      "aliases": []
+    },
+    {
+      "term": "双曲割引",
+      "aliases": []
+    },
+    {
+      "term": "フレーミング効果",
+      "aliases": []
+    },
+    {
+      "term": "非合理性バイアス",
+      "aliases": []
+    },
+    {
+      "term": "限定合理性",
+      "aliases": []
+    },
+    {
+      "term": "サンクコスト効果",
+      "aliases": [
+        "埋没費用効果"
+      ]
+    },
+    {
+      "term": "プロスペクト理論",
+      "aliases": []
+    },
+    {
+      "term": "損失回避性",
+      "aliases": [
+        "損失回避"
+      ]
+    },
+    {
+      "term": "アンカリング効果",
+      "aliases": []
+    },
+    {
+      "term": "バンドワゴン効果",
+      "aliases": []
+    },
+    {
+      "term": "行動ファイナンス",
+      "aliases": []
+    },
+    {
+      "term": "アノマリー",
+      "aliases": []
+    },
+    {
+      "term": "基礎心理学",
+      "aliases": []
+    },
+    {
+      "term": "異常心理学",
+      "aliases": []
+    },
+    {
+      "term": "学習心理学",
+      "aliases": []
+    },
+    {
+      "term": "行動主義心理学",
+      "aliases": [
+        "行動主義"
+      ]
+    },
+    {
+      "term": "実験心理学",
+      "aliases": []
+    },
+    {
+      "term": "社会心理学",
+      "aliases": []
+    },
+    {
+      "term": "神経心理学",
+      "aliases": []
+    },
+    {
+      "term": "人格心理学",
+      "aliases": [
+        "パーソナリティ心理学"
+      ]
+    },
+    {
+      "term": "深層心理学",
+      "aliases": []
+    },
+    {
+      "term": "プシュケー",
+      "aliases": []
+    },
+    {
+      "term": "臨床心理学",
+      "aliases": []
+    },
+    {
+      "term": "教育心理学",
+      "aliases": []
+    },
+    {
+      "term": "産業心理学",
+      "aliases": []
+    },
+    {
+      "term": "産業保健心理学",
+      "aliases": []
+    },
+    {
+      "term": "犯罪心理学",
+      "aliases": []
+    },
+    {
+      "term": "災害心理学",
+      "aliases": []
+    },
+    {
+      "term": "家族心理学",
+      "aliases": []
+    },
+    {
+      "term": "交通心理学",
+      "aliases": []
+    },
+    {
+      "term": "環境心理学",
+      "aliases": []
+    },
+    {
+      "term": "経済心理学",
+      "aliases": []
+    },
+    {
+      "term": "サイバー心理学",
+      "aliases": []
+    },
+    {
+      "term": "認知科学",
+      "aliases": []
+    },
+    {
+      "term": "数理心理学",
+      "aliases": []
+    },
+    {
+      "term": "生理心理学",
+      "aliases": []
+    },
+    {
+      "term": "知覚心理学",
+      "aliases": []
+    },
+    {
+      "term": "道徳心理学",
+      "aliases": []
+    },
+    {
+      "term": "認知心理学",
+      "aliases": []
+    },
+    {
+      "term": "発達心理学",
+      "aliases": []
+    },
+    {
+      "term": "比較心理学",
+      "aliases": []
+    },
+    {
+      "term": "文化心理学",
+      "aliases": []
+    },
+    {
+      "term": "音楽心理学",
+      "aliases": []
+    },
+    {
+      "term": "音響心理学",
+      "aliases": [
+        "心理音響学"
+      ]
+    },
+    {
+      "term": "学校心理学",
+      "aliases": []
+    },
+    {
+      "term": "カウンセリング心理学",
+      "aliases": []
+    },
+    {
+      "term": "健康心理学",
+      "aliases": []
+    },
+    {
+      "term": "芸術心理学",
+      "aliases": []
+    },
+    {
+      "term": "軍事心理学",
+      "aliases": []
+    },
+    {
+      "term": "政治心理学",
+      "aliases": []
+    },
+    {
+      "term": "コミュニティ心理学",
+      "aliases": []
+    },
+    {
+      "term": "産業・組織心理学",
+      "aliases": [
+        "産業組織心理学"
+      ]
+    },
+    {
+      "term": "色彩心理学",
+      "aliases": []
+    },
+    {
+      "term": "法心理学",
+      "aliases": []
+    },
+    {
+      "term": "恋愛心理学",
+      "aliases": []
+    },
+    {
+      "term": "心理検査",
+      "aliases": []
+    },
+    {
+      "term": "性格検査",
+      "aliases": []
+    },
+    {
+      "term": "知能検査",
+      "aliases": []
+    },
+    {
+      "term": "発達検査",
+      "aliases": []
+    },
+    {
+      "term": "心理療法",
+      "aliases": []
+    },
+    {
+      "term": "超心理学",
+      "aliases": []
+    },
+    {
+      "term": "類型論",
+      "aliases": []
+    },
+    {
+      "term": "表象",
+      "aliases": []
+    },
+    {
+      "term": "事例研究",
+      "aliases": []
+    },
+    {
+      "term": "内容分析",
+      "aliases": []
+    },
+    {
+      "term": "ゲシュタルト心理学",
+      "aliases": []
+    },
+    {
+      "term": "精神分析学",
+      "aliases": []
+    },
+    {
+      "term": "認知行動療法",
+      "aliases": [
+        "CBT"
+      ]
+    },
+    {
+      "term": "現存在分析",
+      "aliases": []
+    },
+    {
+      "term": "家族療法",
+      "aliases": []
+    },
+    {
+      "term": "行動分析",
+      "aliases": []
+    },
+    {
+      "term": "応用行動分析",
+      "aliases": [
+        "ABA"
+      ]
+    },
+    {
+      "term": "認知療法",
+      "aliases": []
+    },
+    {
+      "term": "論理療法",
+      "aliases": [
+        "論理情動行動療法",
+        "REBT"
+      ]
+    },
+    {
+      "term": "ハロー効果",
+      "aliases": []
+    },
+    {
+      "term": "ミラーリング",
+      "aliases": []
+    },
+    {
+      "term": "ポジティブ・ダブルバインド",
+      "aliases": [
+        "ポジティブダブルバインド"
+      ]
+    },
+    {
+      "term": "ドア・イン・ザ・フェイス",
+      "aliases": [
+        "ドアインザフェイス"
+      ]
+    },
+    {
+      "term": "ラベリング",
+      "aliases": []
+    },
+    {
+      "term": "ツァイガルニク効果",
+      "aliases": [
+        "ザイガルニック効果"
+      ]
+    },
+    {
+      "term": "作業興奮",
+      "aliases": []
+    },
+    {
+      "term": "社会的影響",
+      "aliases": []
+    },
+    {
+      "term": "社会的手抜き",
+      "aliases": []
+    },
+    {
+      "term": "傍観者効果",
+      "aliases": []
+    },
+    {
+      "term": "認知的不協和",
+      "aliases": []
+    },
+    {
+      "term": "社会的ジレンマ",
+      "aliases": []
+    },
+    {
+      "term": "同調現象",
+      "aliases": []
+    },
+    {
+      "term": "自己検閲",
+      "aliases": []
+    },
+    {
+      "term": "全会一致の幻想",
+      "aliases": []
+    },
+    {
+      "term": "リスキーシフト",
+      "aliases": []
+    },
+    {
+      "term": "バーナム効果",
+      "aliases": []
+    },
+    {
+      "term": "ピグマリオン効果",
+      "aliases": []
+    },
+    {
+      "term": "プラシーボ効果",
+      "aliases": [
+        "プラセボ効果"
+      ]
+    },
+    {
+      "term": "アノミー",
+      "aliases": []
+    },
+    {
+      "term": "メリトクラシー",
+      "aliases": []
+    },
+    {
+      "term": "クィア理論",
+      "aliases": [
+        "クイア理論"
+      ]
+    },
+    {
+      "term": "カルチュラル・スタディーズ",
+      "aliases": [
+        "カルチュラルスタディーズ"
+      ]
+    },
+    {
+      "term": "事実",
+      "aliases": []
+    },
+    {
+      "term": "信念",
+      "aliases": []
     }
   ]
 }

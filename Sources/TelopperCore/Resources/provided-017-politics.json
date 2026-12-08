@@ -1,0 +1,1870 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-017-politics",
+  "entries": [
+    {
+      "term": "政治学",
+      "explanation": "政治の制度や権力、政策が決まる過程などを研究する学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじがく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行動論主義",
+      "explanation": "観察できる政治行動をもとに、実証的に政治を調べる立場。",
+      "aliases": [
+        "行動主義政治学"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうろんしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://political-science.uchicago.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シカゴ学派",
+      "explanation": "政治学で、調査と実証による研究を進めたシカゴの学派。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しかごがくは",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://political-science.uchicago.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "政治学のシカゴ学派",
+        "政治研究のシカゴ学派",
+        "政治学でシカゴ学派",
+        "政治行動のシカゴ学派"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治過程論",
+      "explanation": "政策や決定が、さまざまな主体の活動から生まれる過程を学ぶ。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじかていろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合理的選択理論",
+      "explanation": "人が自分の目標に適う選択をすると考え、行動を説明する理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごうりてきせんたくりろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/entries/game-theory/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実証政治理論",
+      "explanation": "観察できる事実などをもとに、政治の仕組みを説明する理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じっしょうせいじりろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/entries/game-theory/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "公共選択論",
+      "explanation": "経済学の考え方を使い、有権者や政治家の行動を分析する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうきょうせんたくろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会選択理論",
+      "explanation": "個人ごとの選好を、集団の選択へまとめる方法を扱う理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいせんたくりろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/social-choice/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "計量政治学",
+      "explanation": "政治の出来事や人々の行動を、統計などで分析する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいりょうせいじがく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://political-science.uchicago.edu/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "新制度論",
+      "explanation": "制度や慣行が、政治に関わる人の行動に与える影響を捉える。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんせいどろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "比較政治学",
+      "explanation": "地域や国を比べ、政治の制度や動きの共通点と違いを調べる。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひかくせいじがく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "君主政",
+      "explanation": "国王などの君主が、国の統治や元首の地位を担う政体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くんしゅせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "僭主政",
+      "explanation": "古代ギリシャで、伝統的な手順の外で権力を得た者の統治。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんしゅせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "貴族政",
+      "explanation": "貴族など限られた特権層が、統治に当たる政体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きぞくせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寡頭政",
+      "explanation": "少数の有力者が、政治の権力を握って統治する政体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かとうせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "共和政",
+      "explanation": "世襲の君主を置かず、公共の制度を通じて統治する政体。",
+      "aliases": [
+        "共和制"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょうわせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "元首政",
+      "explanation": "共和政の制度を残しつつ、皇帝が権力を握ったローマの体制。",
+      "aliases": [
+        "プリンキパトゥス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんしゅせい",
+        "sources": [
+          "https://openstax.org/details/books/world-history-volume-1",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "専制君主制",
+      "explanation": "君主に権力が集中し、法や議会の制約が弱い統治体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せんせいくんしゅせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "立憲君主制",
+      "explanation": "君主を元首とし、その権限を憲法などで定める政体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りっけんくんしゅせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "象徴天皇制",
+      "explanation": "日本国憲法が、天皇を日本国と国民統合の象徴とする制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうちょうてんのうせい",
+        "sources": [
+          "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "半大統領制",
+      "explanation": "選挙で選ばれる大統領と、議会に責任を負う内閣がある制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんだいとうりょうせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "議院内閣制",
+      "explanation": "議会の信任を受け、内閣が行政を担う仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎいんないかくせい",
+        "sources": [
+          "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政党内閣",
+      "explanation": "議会で支持を得る政党を中心に、構成される内閣。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいとうないかく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大統領制",
+      "explanation": "議会と別に選ばれる大統領が、行政の責任を負う制度。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいとうりょうせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "首相公選制",
+      "explanation": "国民の直接投票で、首相を選ぶ仕組みやその構想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅしょうこうせんせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "民主主義体制",
+      "explanation": "選挙などを通じ、市民が政治の決定や担い手の選択に関わる体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みんしゅしゅぎたいせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "権威主義体制",
+      "explanation": "少数の指導者らに権力が集まり、政治参加が制限される体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けんいしゅぎたいせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "全体主義体制",
+      "explanation": "一つの指導体制が、社会や人々の生活まで広く統制する体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんたいしゅぎたいせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポスト全体主義体制",
+      "explanation": "全体主義の制度を残しつつ、思想や社会の統制が緩んだ体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすとぜんたいしゅぎたいせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スルタン主義体制",
+      "explanation": "法や制度より支配者個人の意向が、統治を左右する体制。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "するたんしゅぎたいせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体制変動",
+      "explanation": "政治を成り立たせている制度や権力関係が大きく変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいせいへんどう",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "民主化",
+      "explanation": "選挙の競争や市民参加など、民主的な仕組みが広がる過程。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "みんしゅか",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "拒否権",
+      "explanation": "ある決定の成立や効力を止めるための権限。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょひけん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "法治国家",
+      "explanation": "国家の権限の行使を、法律に基づかせる仕組みを持つ国。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほうちこっか",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "徳治主義",
+      "explanation": "統治者の徳や模範をもとに、人々を治めようとする思想。",
+      "aliases": [
+        "徳治"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とくちしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政権交代",
+      "explanation": "政府を担う政党や政治勢力が、別の勢力に入れ替わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいけんこうたい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治史",
+      "explanation": "統治や政治運動、社会の権力関係の変化をたどる歴史。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじし",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正統性",
+      "explanation": "統治や権力の行使が、正当なものとして受け入れられる性質。",
+      "aliases": [
+        "政治的正当性"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいとうせい",
+        "sources": [
+          "https://plato.stanford.edu/entries/legitimacy/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "制度",
+      "explanation": "社会の行動や役割を、継続的に形づくる規則や仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいど",
+        "sources": [
+          "https://plato.stanford.edu/entries/social-institutions/",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "政治制度",
+        "政治の制度",
+        "制度と規範",
+        "制度の比較",
+        "制度が行動を形づく",
+        "制度と組織"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治的リーダーシップ",
+      "explanation": "政治の目標を示し、支持をまとめて判断を導く働き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじてきりーだーしっぷ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "国家",
+      "explanation": "一定の領域と人々を治める、公的な統治の仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こっか",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "国民",
+      "explanation": "ある国の構成員として、国籍や政治上の位置を持つ人々。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくみん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政体",
+      "explanation": "誰がどのような仕組みで統治するかを示す、政治の形。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいたい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治システム",
+      "explanation": "要求や支持を受けて決定を行い、社会に結果を返す仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじしすてむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "政治体制",
+      "explanation": "社会の実際の権力関係や、統治を支える制度のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいじたいせい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行動科学",
+      "explanation": "人や集団の行動を、観察や実験などを通して研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうかがく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一般システム理論",
+      "explanation": "要素の結びつきや全体の性質を、分野を越えて考える理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いっぱんしすてむりろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合理的行動",
+      "explanation": "目的や選択肢を考え、得られる結果に沿って行動すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごうりてきこうどう",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プリンシパル＝エージェント理論",
+      "explanation": "仕事を任せる側と任される側の、利害や情報の差を扱う理論。",
+      "aliases": [
+        "プリンシパル・エージェント理論",
+        "依頼人代理人理論"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷりんしぱるえーじぇんとりろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゲーム理論",
+      "explanation": "複数の人の選択が互いに結果を左右する状況を扱う理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げーむりろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/entries/game-theory/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フォーマル理論",
+      "explanation": "仮定を記号や数式で表し、そこから導ける結論を調べる理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉーまるりろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/entries/game-theory/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "数理分析",
+      "explanation": "数式やモデルを使い、対象の性質や関係を調べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すうりぶんせき",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "多数決型民主主義",
+      "explanation": "選挙や議会の多数派に、決定の権限を集める民主主義の型。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たすうけつがたみんしゅしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "多極共存型民主主義",
+      "explanation": "複数の社会集団の代表が、権力の分担で共存を図る型。",
+      "aliases": [
+        "多極共存型民主政"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たきょくきょうぞんがたみんしゅしゅぎ",
+        "sources": [
+          "https://www.britannica.com/topic/consociationalism",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合意形成型民主主義",
+      "explanation": "少数派の参加も重視し、幅広い合意で進める民主主義の型。",
+      "aliases": [
+        "コンセンサス型民主主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ごういけいせいがたみんしゅしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エリティズム",
+      "explanation": "少数の有力者が、政治の決定を左右すると見る考え方。",
+      "aliases": [
+        "エリート主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えりてぃずむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ]
+    },
+    {
+      "term": "コーポラティズム",
+      "explanation": "政府と労使などの代表組織が、政策調整に関わる仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こーぽらてぃずむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ]
+    },
+    {
+      "term": "プルーラリズム",
+      "explanation": "多くの集団や価値観が共存し、権力を分かち持つと見る立場。",
+      "aliases": [
+        "多元主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷるーらりずむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ]
+    },
+    {
+      "term": "ポリアーキー",
+      "explanation": "ダールが、政治参加と自由な競争が広い体制に用いた語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぽりあーきー",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ]
+    },
+    {
+      "term": "政党システム",
+      "explanation": "政党の数や力の差、競争や連立の仕方などのまとまり。",
+      "aliases": [
+        "政党制"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいとうしすてむ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "圧力団体",
+      "explanation": "特定の利害や主張を通すため、政策決定に働きかける団体。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あつりょくだんたい",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シンクタンク",
+      "explanation": "社会や経済などを調査し、政策の提案も行う研究機関。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しんくたんく",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ]
+    },
+    {
+      "term": "アジェンダ・セッティング",
+      "explanation": "報道や政治などで、どの問題を主要な議題にするか決める作用。",
+      "aliases": [
+        "アジェンダセッティング",
+        "議題設定"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あじぇんだせってぃんぐ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ]
+    },
+    {
+      "term": "国民国家",
+      "explanation": "国民としてのまとまりを土台にし、領域を統治する国家。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こくみんこっか",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "福祉国家論",
+      "explanation": "生活や雇用を支える国の責任と、その制度を考える理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくしこっかろん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "権力分立",
+      "explanation": "権力の集中を防ぐため、国家の権限を分けて互いに抑える原則。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けんりょくぶんりつ",
+        "sources": [
+          "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm",
+          "https://openstax.org/details/books/introduction-political-science"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パワーポリティクス",
+      "explanation": "国家間の利害の争いを、力の関係から捉える考え方。",
+      "aliases": [
+        "権力政治"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱわーぽりてぃくす",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "勢力均衡",
+      "explanation": "一国の支配を防ぐよう、複数の国の力が釣り合う状態。",
+      "aliases": [
+        "バランス・オブ・パワー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいりょくきんこう",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "脅威均衡",
+      "explanation": "国家が力の大きさと脅威の感じ方に応じて対抗するという理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きょういきんこう",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "安全保障",
+      "explanation": "国家や人々の安全を、さまざまな危険から守る取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんぜんほしょう",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "相互依存",
+      "explanation": "貿易などを通じ、国や社会の選択が互いに影響する関係。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうごいぞん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "規範",
+      "explanation": "社会や集団で、行動の基準とされる決まりや考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きはん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イデオロギー",
+      "explanation": "社会の見方や、あるべきあり方をまとめた考え方の体系。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いでおろぎー",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "自由",
+      "explanation": "行動や生き方を、自分で選び取れることを指す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゆう",
+        "sources": [
+          "https://plato.stanford.edu/entries/liberty-positive-negative/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "自由と平等",
+        "自由と権利",
+        "自由の概念",
+        "政治哲学の自由",
+        "自由の意味"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平等",
+      "explanation": "人々が同等の権利や配慮を受けるべきだという考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びょうどう",
+        "sources": [
+          "https://plato.stanford.edu/entries/equality/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "平等の原則",
+        "自由と平等",
+        "法の下の平等",
+        "平等な権利",
+        "平等と公正"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "消極的自由",
+      "explanation": "他者の干渉を受けずに、行動や選択ができる自由。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょうきょくてきじゆう",
+        "sources": [
+          "https://plato.stanford.edu/entries/liberty-positive-negative/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "積極的自由",
+      "explanation": "自分の生き方を、自らの意思や力で決めていく自由。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せっきょくてきじゆう",
+        "sources": [
+          "https://plato.stanford.edu/entries/liberty-positive-negative/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社会契約",
+      "explanation": "社会や国家の成り立ちを説明するために想定する、人々の合意。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃかいけいやく",
+        "sources": [
+          "https://plato.stanford.edu/entries/contractarianism/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "立憲主義",
+      "explanation": "政治の権力を憲法で制限し、人々の権利を守る考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りっけんしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/constitutionalism/",
+          "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/shiryo/dl-constitution.htm"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名辞",
+      "explanation": "論理学で、命題の主語や述語となる語や語のまとまり。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいじ",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-logic/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "定義",
+      "explanation": "言葉や概念の、ここで用いる意味や範囲をはっきり示すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ていぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "模造",
+      "explanation": "ある品物の外見や形などを、元の品に似せて作ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もぞう",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "知識",
+      "explanation": "何かを知っていることや、経験や学習で得られた内容。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちしき",
+        "sources": [
+          "https://plato.stanford.edu/entries/epistemology/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "大衆迎合主義",
+      "explanation": "大衆の人気を得ようと、その支持に迎合する政治姿勢を指す語。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいしゅうげいごうしゅぎ",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人民",
+      "explanation": "政治の共同体を構成する人々を、まとめて指す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんみん",
+        "sources": [
+          "https://openstax.org/details/books/introduction-political-science",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

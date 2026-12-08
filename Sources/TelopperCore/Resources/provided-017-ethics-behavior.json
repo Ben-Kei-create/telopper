@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-017-ethics-behavior",
+  "entries": [
+    {
+      "term": "生命倫理",
+      "explanation": "生命や医療、技術をめぐる価値や判断のあり方を考える領域。",
+      "aliases": [
+        "バイオエシックス",
+        "生命倫理学"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいめいりんり",
+        "sources": [
+          "https://www.unesco.org/en/ethics-science-technology/bioethics",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生権力",
+      "explanation": "フーコーが論じた、人々の身体や生命を管理する権力。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいけんりょく",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "脳死",
+      "explanation": "脳幹を含む脳全体の働きが、回復できない形で失われた状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "のうし",
+        "sources": [
+          "https://www.jotnw.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "出生前診断",
+      "explanation": "妊娠中に胎児の状態や病気の有無などを調べる医療。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅっせいぜんしんだん",
+        "sources": [
+          "https://jams-prenatal.jp/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "応用倫理学",
+      "explanation": "医療や環境など、具体的な問題に倫理学を適用する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おうようりんりがく",
+        "sources": [
+          "https://www.unesco.org/en/ethics-science-technology/bioethics",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インフォームド・コンセント",
+      "explanation": "説明を受けて理解し、自らの意思で同意すること。",
+      "aliases": [
+        "インフォームドコンセント"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いんふぉーむどこんせんと",
+        "sources": [
+          "https://plato.stanford.edu/entries/informed-consent/",
+          "https://www.unesco.org/en/ethics-science-technology/bioethics"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "自己決定権",
+      "explanation": "医療や生き方など、自分に関わることを自分で決める権利。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じこけっていけん",
+        "sources": [
+          "https://plato.stanford.edu/entries/informed-consent/",
+          "https://www.unesco.org/en/ethics-science-technology/bioethics"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遺伝子",
+      "explanation": "遺伝情報を担い、体の働きや特徴に関わる単位。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いでんし",
+        "sources": [
+          "https://medlineplus.gov/genetics/understanding/basics/gene/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遺伝子治療",
+      "explanation": "遺伝子に働きかけることで、病気の治療を図る医療。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いでんしちりょう",
+        "sources": [
+          "https://medlineplus.gov/genetics/understanding/therapy/genetherapy/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人工妊娠中絶",
+      "explanation": "人工的な手段によって、妊娠を途中で終わらせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんこうにんしんちゅうぜつ",
+        "sources": [
+          "https://www.who.int/health-topics/abortion"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代替医療",
+      "explanation": "一般に標準的な医療の代わりに用いられる健康上の実践。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいたいいりょう",
+        "sources": [
+          "https://www.nccih.nih.gov/health/complementary-alternative-or-integrative-health-whats-in-a-name"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "動物の権利",
+      "explanation": "動物にも、利益や生き方を尊重される権利があるとの考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どうぶつのけんり",
+        "sources": [
+          "https://plato.stanford.edu/entries/moral-animal/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人工授精",
+      "explanation": "体内での受精を目指し、医療的に精子を届ける方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんこうじゅせい",
+        "sources": [
+          "https://www.asrm.org/",
+          "https://www.unesco.org/en/ethics-science-technology/bioethics"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人工生命",
+      "explanation": "生命に似た性質を、計算モデルなどで作り研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんこうせいめい",
+        "sources": [
+          "https://www.unesco.org/en/ethics-science-technology/bioethics",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人工子宮",
+      "explanation": "子宮内の環境に似た条件で発育を支える装置の構想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんこうしきゅう",
+        "sources": [
+          "https://www.unesco.org/en/ethics-science-technology/bioethics",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代理出産",
+      "explanation": "依頼を受けた人が、依頼した人のために妊娠・出産すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいりしゅっさん",
+        "sources": [
+          "https://www.asrm.org/",
+          "https://www.unesco.org/en/ethics-science-technology/bioethics"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "安楽死",
+      "explanation": "耐えがたい苦痛を和らげる目的で、死を意図的に早める行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんらくし",
+        "sources": [
+          "https://plato.stanford.edu/entries/euthanasia-voluntary/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "臓器提供",
+      "explanation": "病気などで移植を必要とする人のため、臓器を提供すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぞうきていきょう",
+        "sources": [
+          "https://www.jotnw.or.jp/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人体冷凍保存",
+      "explanation": "将来の蘇生を期待し、死後の身体を低温で保つ構想。",
+      "aliases": [
+        "クライオニクス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じんたいれいとうほぞん",
+        "sources": [
+          "https://www.unesco.org/en/ethics-science-technology/bioethics",
+          "https://plato.stanford.edu/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "優生学",
+      "explanation": "遺伝を理由に人を選別し、集団の改良を図った思想。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうせいがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/eugenics/",
+          "https://www.genome.gov/genetics-glossary/Eugenics"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "クオリティ・オブ・ライフ",
+      "explanation": "健康や暮らし、人との関係などを含む生活の質。",
+      "aliases": [
+        "生活の質",
+        "QOL"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "くおりてぃおぶらいふ",
+        "sources": [
+          "https://www.who.int/tools/whoqol"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "遺伝子工学",
+      "explanation": "遺伝子を扱い、その構造や働きを調べたり変えたりする技術。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いでんしこうがく",
+        "sources": [
+          "https://www.genome.gov/genetics-glossary/Genetic-Engineering"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "デザイナー・ベビー",
+      "explanation": "親などが望む遺伝的特徴を選んだ子を指す倫理上の用語。",
+      "aliases": [
+        "デザイナーベビー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でざいなーべびー",
+        "sources": [
+          "https://www.unesco.org/en/ethics-science-technology/bioethics",
+          "https://plato.stanford.edu/entries/enhancement/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "パターナリズム",
+      "explanation": "本人の利益を理由に、他者が本人の選択に介入する考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱたーなりずむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/paternalism/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "エポケー",
+      "explanation": "哲学で、ものごとが真であるかの判断をいったん保留すること。",
+      "aliases": [
+        "判断停止"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えぽけー",
+        "sources": [
+          "https://plato.stanford.edu/entries/phenomenology/"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "empathy"
+      ]
+    },
+    {
+      "term": "ストレス",
+      "explanation": "外からの負担を受けたときに起こる心身の変化や緊張。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すとれす",
+        "sources": [
+          "https://kokoro.mhlw.go.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "excludedPrefixes": [
+        "文",
+        "語",
+        "強調"
+      ],
+      "excludedSuffixes": [
+        "反応"
+      ]
+    },
+    {
+      "term": "ストレッサー",
+      "explanation": "心身に負担や変化を引き起こすストレスの要因。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すとれっさー",
+        "sources": [
+          "https://kokoro.mhlw.go.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ]
+    },
+    {
+      "term": "ストレス反応",
+      "explanation": "ストレスの要因を受け、心身や行動に現れる変化。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すとれすはんのう",
+        "sources": [
+          "https://kokoro.mhlw.go.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ストレスコーピング",
+      "explanation": "ストレスの要因や心身の反応に対処する工夫。",
+      "aliases": [
+        "コーピング"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "すとれすこーぴんぐ",
+        "sources": [
+          "https://kokoro.mhlw.go.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ]
+    },
+    {
+      "term": "問題焦点型コーピング",
+      "explanation": "問題の原因や状況に働きかけ、負担を減らす対処法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もんだいしょうてんがたこーぴんぐ",
+        "sources": [
+          "https://kokoro.mhlw.go.jp/",
+          "https://openstax.org/details/books/psychology-2e"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ニヒリズム",
+      "explanation": "価値や意味など、当然とされるものの根拠を否定する立場。",
+      "aliases": [
+        "虚無主義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にひりずむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/nietzsche/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "empathy"
+      ]
+    },
+    {
+      "term": "行動経済学",
+      "explanation": "人の心理や行動の傾向を取り入れ、経済の選択を研究する分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうけいざいがく",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "双曲割引",
+      "explanation": "同じ待ち時間でも、目先の報酬ほど強く割り引くモデル。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうきょくわりびき",
+        "sources": [
+          "https://dictionary.apa.org/hyperbolic-discounting",
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フレーミング効果",
+      "explanation": "同じ内容でも、言い方や示し方で選択が変わる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれーみんぐこうか",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非合理性バイアス",
+      "explanation": "判断が合理的な基準から一定の方向にずれる傾向の総称。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひごうりせいばいあす",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "限定合理性",
+      "explanation": "時間や情報に限りがある中で、可能な範囲で判断する考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんていごうりせい",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/1978/press-release/",
+          "https://plato.stanford.edu/entries/bounded-rationality/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サンクコスト効果",
+      "explanation": "すでに費やしたお金や時間が惜しく、やめにくくなる傾向。",
+      "aliases": [
+        "埋没費用効果"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さんくこすとこうか",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プロスペクト理論",
+      "explanation": "基準からの損得と確率の感じ方で、不確かな選択を説明する。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろすぺくとりろん",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "損失回避性",
+      "explanation": "同じ大きさの利益よりも、損失を重く受け止める傾向。",
+      "aliases": [
+        "損失回避"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そんしつかいひせい",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2002/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アンカリング効果",
+      "explanation": "先に示された数値や情報が、その後の判断の基準になる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんかりんぐこうか",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バンドワゴン効果",
+      "explanation": "多くの人が選んでいると知り、同じ選択に傾く現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばんどわごんこうか",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "行動ファイナンス",
+      "explanation": "投資判断や市場の動きを、人の心理や行動から考える分野。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうどうふぁいなんす",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アノマリー",
+      "explanation": "金融市場で、標準的な理論では説明しにくい規則性。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あのまりー",
+        "sources": [
+          "https://www.nobelprize.org/prizes/economic-sciences/2017/summary/",
+          "https://dictionary.apa.org/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "市場のアノマリー",
+        "金融のアノマリー",
+        "株式のアノマリー",
+        "金融市場のアノマリー",
+        "投資のアノマリー"
+      ]
+    }
+  ]
+}
