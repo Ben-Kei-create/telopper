@@ -1,0 +1,855 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-022-philosophers",
+  "entries": [
+    {
+      "term": "ジャン＝ジャック・ルソー",
+      "explanation": "政治の正当性や自由、子どもの教育を論じた十八世紀の思想家。",
+      "aliases": [
+        "ルソー",
+        "ジャン・ジャック・ルソー",
+        "ジャンジャックルソー"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "じゃんじゃっくるそー",
+        "sources": [
+          "https://plato.stanford.edu/entries/rousseau/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ジャン＝ジャック・ルソー",
+        "ジャン・ジャック・ルソー",
+        "ジャンジャックルソー",
+        "思想家ルソー",
+        "哲学者ルソー",
+        "ルソーの社会契約論",
+        "ルソーの『社会契約論』",
+        "ルソーのエミール",
+        "ルソーの一般意志"
+      ]
+    },
+    {
+      "term": "ジョン・ロールズ",
+      "explanation": "公正な社会の原理を考えた、二十世紀アメリカの政治哲学者。",
+      "aliases": [
+        "ロールズ",
+        "ジョンロールズ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょんろーるず",
+        "sources": [
+          "https://plato.stanford.edu/entries/rawls/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヘラクレイトス",
+      "explanation": "変化や対立するもののつながりを考えた、古代ギリシャの哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "へらくれいとす",
+        "sources": [
+          "https://plato.stanford.edu/entries/heraclitus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プロタゴラス",
+      "explanation": "「人間は万物の尺度」と伝わる、古代ギリシャのソフィスト。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "ぷろたごらす",
+        "sources": [
+          "https://plato.stanford.edu/entries/protagoras/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "トマス・アクィナス",
+      "explanation": "キリスト教神学と哲学を結びつけた、中世ヨーロッパの思想家。",
+      "aliases": [
+        "アクィナス",
+        "トマス・アクイナス",
+        "トマスアクィナス",
+        "トマスアクイナス"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "とますあくぃなす",
+        "sources": [
+          "https://plato.stanford.edu/entries/aquinas/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "『国家』",
+      "explanation": "プラトンが対話を通じて、正義と理想の国家を論じた著作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "こっか",
+        "sources": [
+          "https://classics.mit.edu/Plato/republic.html",
+          "https://plato.stanford.edu/entries/plato-ethics-politics/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『国家』",
+        "プラトンの国家",
+        "プラトンの「国家」",
+        "プラトン著の国家",
+        "対話篇の国家",
+        "対話篇「国家」"
+      ]
+    },
+    {
+      "term": "『形而上学』",
+      "explanation": "アリストテレスが、存在やものごとの第一原因を論じた著作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "けいじじょうがく",
+        "sources": [
+          "https://classics.mit.edu/Aristotle/metaphysics.html",
+          "https://plato.stanford.edu/entries/aristotle-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『形而上学』",
+        "アリストテレスの形而上学",
+        "アリストテレスの「形而上学」",
+        "アリストテレス著の形而上学"
+      ]
+    },
+    {
+      "term": "『ソクラテスの弁明』",
+      "explanation": "ソクラテスの裁判での弁明を題材にした、プラトンの著作。",
+      "aliases": [
+        "ソクラテスの弁明"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "そくらてすのべんめい",
+        "sources": [
+          "https://classics.mit.edu/Plato/apology.html",
+          "https://plato.stanford.edu/entries/socrates/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『嘔吐』",
+      "explanation": "日記形式で、存在そのものへの違和感を描いたサルトルの小説。",
+      "aliases": [
+        "嘔吐"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おうと",
+        "sources": [
+          "https://www.britannica.com/topic/Nausea-novel-by-Sartre",
+          "https://plato.stanford.edu/entries/sartre/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『嘔吐』",
+        "サルトルの嘔吐",
+        "サルトルの「嘔吐」",
+        "小説の嘔吐",
+        "小説「嘔吐」"
+      ]
+    },
+    {
+      "term": "『判断力批判』",
+      "explanation": "カントが、美や崇高の判断と自然の目的性を論じた著作。",
+      "aliases": [
+        "判断力批判"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "はんだんりょくひはん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/48433",
+          "https://plato.stanford.edu/entries/kant-aesthetics/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『社会契約論』",
+      "explanation": "ルソーが、人々の合意と一般意志に基づく統治を論じた著作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "しゃかいけいやくろん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/46333",
+          "https://plato.stanford.edu/entries/rousseau/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『社会契約論』",
+        "ルソーの社会契約論",
+        "ルソーの「社会契約論」",
+        "ルソー著の社会契約論"
+      ]
+    },
+    {
+      "term": "『正義論』",
+      "explanation": "ロールズが、公正な社会の制度を支える正義の原理を論じた著作。",
+      "aliases": [
+        "正義論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいぎろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/rawls/",
+          "https://www.hup.harvard.edu/books/9780674000780"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『正義論』",
+        "ロールズの正義論",
+        "ロールズの「正義論」",
+        "ロールズ著の正義論"
+      ]
+    },
+    {
+      "term": "『道徳および立法の原則序説』",
+      "explanation": "ベンサムが、功利の原理を道徳や法律に結びつけて論じた著作。",
+      "aliases": [
+        "道徳および立法の原則序説",
+        "道徳と立法の諸原理序説",
+        "道徳および立法の諸原理序説",
+        "道徳ならびに立法の諸原理序説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "どうとくおよびりっぽうのげんそくじょせつ",
+        "sources": [
+          "https://www.econlib.org/library/Bentham/bnthPML.html",
+          "https://plato.stanford.edu/entries/bentham/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヘラクレイトスの断片",
+      "explanation": "後世の著作の引用などに残る、ヘラクレイトスの言葉の集成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "へらくれいとすのだんぺん",
+        "sources": [
+          "https://plato.stanford.edu/entries/heraclitus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "ヘラクレイトスの断片",
+        "ヘラクレイトスの『断片』",
+        "ヘラクレイトスの「断片」",
+        "ヘラクレイトス断片集",
+        "ヘラクレイトスの断片集"
+      ]
+    },
+    {
+      "term": "『対議論』",
+      "explanation": "対立する議論を扱ったとされる、プロタゴラスの著作。",
+      "aliases": [
+        "対議論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "たいぎろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/protagoras/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『神学大全』",
+      "explanation": "トマス・アクィナスが、キリスト教神学を体系的に論じた著作。",
+      "aliases": [
+        "神学大全"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "しんがくたいぜん",
+        "sources": [
+          "https://www.newadvent.org/summa/",
+          "https://plato.stanford.edu/entries/aquinas/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『監獄の誕生』",
+      "explanation": "フーコーが、近代の監獄と人を規律化する仕組みを論じた著作。",
+      "aliases": [
+        "監獄の誕生"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんごくのたんじょう",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『ニコマコス倫理学』",
+      "explanation": "アリストテレスが、人間の幸福や徳、友愛を論じた著作。",
+      "aliases": [
+        "ニコマコス倫理学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "にこまこすりんりがく",
+        "sources": [
+          "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『詩学』",
+      "explanation": "アリストテレスが、悲劇などの物語の構成や働きを論じた著作。",
+      "aliases": [
+        "詩学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "しがく",
+        "sources": [
+          "https://classics.mit.edu/Aristotle/poetics.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『詩学』",
+        "アリストテレスの詩学",
+        "アリストテレスの「詩学」",
+        "アリストテレス著の詩学"
+      ]
+    },
+    {
+      "term": "『饗宴』",
+      "explanation": "酒宴での対話を通して愛を考える、プラトンの著作。",
+      "aliases": [
+        "饗宴"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "きょうえん",
+        "sources": [
+          "https://classics.mit.edu/Plato/symposium.html",
+          "https://plato.stanford.edu/entries/plato-friendship/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『饗宴』",
+        "プラトンの饗宴",
+        "プラトンの「饗宴」",
+        "プラトン著の饗宴"
+      ]
+    },
+    {
+      "term": "イデア論",
+      "explanation": "プラトンが、美などの根拠に普遍的なイデアを置く考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いであろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/plato-metaphysics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "形相と質料",
+      "explanation": "ものの形や本性と、それを受けてものを成す素材の組み合わせ。",
+      "aliases": [
+        "形相質料論"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けいそうとしつりょう",
+        "sources": [
+          "https://plato.stanford.edu/entries/form-matter/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "エイドスとヒュレー",
+        "形相（エイドス）と質料（ヒュレー）"
+      ]
+    },
+    {
+      "term": "無知の知",
+      "explanation": "自分が知らないことを自覚し、思い込みを吟味する態度。",
+      "aliases": [
+        "無知の自覚"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "むちのち",
+        "sources": [
+          "https://plato.stanford.edu/entries/socrates/",
+          "https://classics.mit.edu/Plato/apology.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実存は本質に先立つ",
+      "explanation": "人はまず存在し、その生き方を自らの選択で形づくるという考え。",
+      "aliases": [
+        "実存が本質に先立つ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じつぞんはほんしつにさきだつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/sartre/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "美的判断",
+      "explanation": "対象を見聞きして、美しさなどの美的な価値を見いだす判断。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びてきはんだん",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant-aesthetics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "趣味判断",
+      "explanation": "カントが論じた、対象を美しいと感じ、同意を求める判断。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅみはんだん",
+        "sources": [
+          "https://plato.stanford.edu/entries/kant-aesthetics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "公正としての正義",
+      "explanation": "公正な条件で選ばれる原理から、社会制度の正義を考える立場。",
+      "aliases": [
+        "公正さとしての正義"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうせいとしてのせいぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/rawls/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "ロールズの考える公正な社会",
+        "ロールズの公正な社会"
+      ]
+    },
+    {
+      "term": "最大多数の最大幸福",
+      "explanation": "社会全体の幸福をできるだけ大きくする、功利主義の標語。",
+      "aliases": [
+        "最大多数の最大の幸福"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいだいたすうのさいだいこうふく",
+        "sources": [
+          "https://plato.stanford.edu/entries/bentham/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万物の尺度",
+      "explanation": "人を物事の判断の基準とする、プロタゴラスの言葉。",
+      "aliases": [
+        "人間は万物の尺度である"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ばんぶつのしゃくど",
+        "sources": [
+          "https://plato.stanford.edu/entries/protagoras/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "相対主義",
+      "explanation": "真理や価値などを、立場や文化に応じて成り立つと考える立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "そうたいしゅぎ",
+        "sources": [
+          "https://plato.stanford.edu/entries/relativism/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正戦論",
+      "explanation": "戦争を始めることや、行われる行為の正当性を問う倫理理論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいせんろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/war/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "監視社会",
+      "explanation": "人の行動が継続的に記録・観察され、管理されやすい社会。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんししゃかい",
+        "sources": [
+          "https://plato.stanford.edu/entries/foucault/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "最高善",
+      "explanation": "ある思想で、他の善や目的より上位に置かれる究極の善。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "さいこうぜん",
+        "sources": [
+          "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ユーダイモニア",
+      "explanation": "古代ギリシャの倫理学でいう、よく生きることや充実した生。",
+      "aliases": [
+        "エウダイモニア",
+        "エウダイモニアー"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーだいもにあ",
+        "sources": [
+          "https://classics.mit.edu/Aristotle/nicomachaen.html",
+          "https://plato.stanford.edu/entries/aristotle-ethics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    }
+  ]
+}

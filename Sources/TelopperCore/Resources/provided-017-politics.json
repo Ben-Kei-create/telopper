@@ -896,7 +896,15 @@
         "analysis",
         "planning"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "『",
+        "プラトンの",
+        "プラトンの「",
+        "プラトン著の",
+        "対話篇の",
+        "対話篇「"
+      ]
     },
     {
       "term": "国民",

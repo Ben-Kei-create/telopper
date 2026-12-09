@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 7228)
-        XCTAssertEqual(catalog.terms.count, 7410)
+        XCTAssertEqual(words.count, 7262)
+        XCTAssertEqual(catalog.terms.count, 7444)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -85,6 +85,28 @@ final class BundledVocabularyTests: XCTestCase {
         let unrelated = "奈良の長谷寺に行く。トニックをジンに注ぐ。法人の異動申告書を提出した。クエン酸回路を学ぶ。"
         let unrelatedIDs = Set(catalog.candidates(in: unrelated).map(\.id))
         XCTAssertTrue(unrelatedIDs.isDisjoint(with: ["長谷寺", "トニック", "扶養控除等申告書", "クエン酸"]), "\(unrelatedIDs)")
+    }
+
+    func testPhilosophyBookTitlesStayDistinctFromGeneralMeanings() {
+        let catalog = GlossaryCatalog()
+        let books: Set<String> = ["『国家』", "『形而上学』", "『社会契約論』", "『嘔吐』", "『饗宴』"]
+        let concepts: Set<String> = ["国家", "形而上学", "社会契約論"]
+        let reading = "プラトンの『国家』、アリストテレスの形而上学、ルソーの社会契約論を読んだ。サルトルの嘔吐とプラトンの饗宴も読んだ。"
+        let readingIDs = Set(catalog.candidates(in: reading).map(\.id))
+        XCTAssertTrue(readingIDs.isSuperset(of: books), "\(readingIDs)")
+        XCTAssertTrue(readingIDs.isDisjoint(with: concepts), "\(readingIDs)")
+
+        let otherUses = "国家の仕組みと形而上学を学ぶ。社会契約説を比べる。嘔吐で通院した。アンリ・ルソーの絵を見た。"
+        let otherIDs = Set(catalog.candidates(in: otherUses).map(\.id))
+        XCTAssertTrue(otherIDs.isSuperset(of: concepts), "\(otherIDs)")
+        XCTAssertTrue(otherIDs.isDisjoint(with: books.union(["ジャン＝ジャック・ルソー"])), "\(otherIDs)")
+    }
+
+    func testPhilosophersAndConceptsAcceptSpokenVariants() {
+        let catalog = GlossaryCatalog()
+        let caption = "ジャンポールサルトル、ミシェルフーコー、ジェレミーベンサム。パンタ・レイ、エウダイモニア、エイドスとヒュレー。"
+        let ids = Set(catalog.candidates(in: caption).map(\.id))
+        XCTAssertTrue(ids.isSuperset(of: ["サルトル", "フーコー", "ベンサム", "万物流転", "ユーダイモニア", "形相と質料"]), "\(ids)")
     }
 
     func testAdvancedTermsRequireRelevantContext() {

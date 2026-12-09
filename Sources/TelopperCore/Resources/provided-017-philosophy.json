@@ -434,7 +434,10 @@
         "哲学のエロース",
         "エロースとイデア",
         "エロースの概念",
-        "美へのエロース"
+        "美へのエロース",
+        "饗宴のエロース",
+        "『饗宴』のエロース",
+        "プラトンのイデアへの愛"
       ]
     },
     {
@@ -480,7 +483,13 @@
         "expertise",
         "curiosity"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "『",
+        "アリストテレスの",
+        "アリストテレスの「",
+        "アリストテレス著の"
+      ]
     },
     {
       "term": "第一哲学",
@@ -1278,7 +1287,10 @@
     {
       "term": "万物流転",
       "explanation": "すべてのものが絶えず移り変わるという哲学の見方。",
-      "aliases": [],
+      "aliases": [
+        "パンタ・レイ",
+        "パンタレイ"
+      ],
       "metadata": {
         "category": "culture",
         "tags": [
@@ -1288,7 +1300,8 @@
         "reading": "ばんぶつるてん",
         "sources": [
           "https://plato.stanford.edu/",
-          "https://www.edrdg.org/jmdict/j_jmdict.html"
+          "https://www.edrdg.org/jmdict/j_jmdict.html",
+          "https://plato.stanford.edu/entries/heraclitus/"
         ]
       },
       "conversationTags": [
@@ -2011,7 +2024,9 @@
     {
       "term": "社会契約論",
       "explanation": "人々の合意をもとに、国家や政治の正当性を説明する理論。",
-      "aliases": [],
+      "aliases": [
+        "社会契約説"
+      ],
       "metadata": {
         "category": "culture",
         "tags": [
@@ -2027,7 +2042,13 @@
         "expertise",
         "analysis"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "『",
+        "ルソーの",
+        "ルソーの「",
+        "ルソー著の"
+      ]
     },
     {
       "term": "三段論法",
