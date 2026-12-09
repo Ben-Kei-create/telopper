@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-023-philosophers",
+  "entries": [
+    {
+      "term": "エトムント・フッサール",
+      "explanation": "意識にものごとがどう現れるかを問う現象学を築いた哲学者。",
+      "aliases": [
+        "フッサール",
+        "エドモンド・フッサール",
+        "エドムント・フッサール",
+        "エトムントフッサール"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えとむんとふっさーる",
+        "sources": [
+          "https://plato.stanford.edu/entries/husserl/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プロティノス",
+      "explanation": "万物が一者から生じると説いた、古代の新プラトン主義の哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "ぷろてぃのす",
+        "sources": [
+          "https://plato.stanford.edu/entries/plotinus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カール・ポパー",
+      "explanation": "科学理論の反証可能性や、批判を許す社会を論じた哲学者。",
+      "aliases": [
+        "ポパー",
+        "カールポパー"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かーるぽぱー",
+        "sources": [
+          "https://plato.stanford.edu/entries/popper/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アラン",
+      "explanation": "幸福や判断を日常から考えた、フランスの哲学者の筆名。",
+      "aliases": [
+        "エミール＝オーギュスト・シャルティエ",
+        "エミール・シャルティエ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あらん",
+        "sources": [
+          "https://www.britannica.com/biography/Alain"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "アランの幸福論",
+        "アランの『幸福論』",
+        "アランの「幸福論」",
+        "思想家アラン",
+        "哲学者のアラン",
+        "哲学者アラン",
+        "エミール＝オーギュスト・シャルティエ",
+        "エミール・シャルティエ"
+      ]
+    },
+    {
+      "term": "國分功一郎",
+      "explanation": "退屈や中動態などを手がかりに、人の行為を考察する哲学者。",
+      "aliases": [
+        "国分功一郎"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こくぶんこういちろう",
+        "sources": [
+          "https://www.shinchosha.co.jp/book/103541/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内田樹",
+      "explanation": "フランス現代思想や教育などについて執筆する思想家。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うちだたつる",
+        "sources": [
+          "https://books.bunshun.jp/ud/book/num/9784166602513"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "千葉雅也",
+      "explanation": "フランス現代思想を研究し、小説なども執筆する哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちばまさや",
+        "sources": [
+          "https://www.hanmoto.com/bd/isbn/9784065274859"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三木那由他",
+      "explanation": "会話で意味や意図がどう伝わるかを考察する哲学者。",
+      "aliases": [],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みきなゆた",
+        "sources": [
+          "https://www.kobunsha.com/shelf/book/isbn/9784334046224"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トマス・ホッブズ",
+      "explanation": "人々の安全を確保するための国家と主権を論じた思想家。",
+      "aliases": [
+        "ホッブズ",
+        "トマスホッブズ",
+        "トーマス・ホッブズ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "とますほっぶず",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/3207",
+          "https://plato.stanford.edu/entries/hobbes-moral/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "カール・マルクス",
+      "explanation": "資本主義の仕組みを分析した、十九世紀のドイツの思想家。",
+      "aliases": [
+        "マルクス",
+        "カールマルクス"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "かーるまるくす",
+        "sources": [
+          "https://plato.stanford.edu/entries/marx/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ウィリアム・オブ・オッカム",
+      "explanation": "論理学や神学を論じた、中世イングランドの哲学者。",
+      "aliases": [
+        "オッカム",
+        "オッカムのウィリアム",
+        "ウィリアムオブオッカム"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "うぃりあむおぶおっかむ",
+        "sources": [
+          "https://plato.stanford.edu/entries/ockham/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "モーリス・メルロ＝ポンティ",
+      "explanation": "身体を通して世界を知覚する経験を論じたフランスの哲学者。",
+      "aliases": [
+        "メルロ＝ポンティ",
+        "メルロ・ポンティ",
+        "メルロポンティ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もーりすめるろぽんてぃ",
+        "sources": [
+          "https://plato.stanford.edu/entries/merleau-ponty/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ジル・ドゥルーズ",
+      "explanation": "差異や生成を論じ、ガタリと著作を共にしたフランスの哲学者。",
+      "aliases": [
+        "ドゥルーズ",
+        "ジルドゥルーズ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じるどぅるーず",
+        "sources": [
+          "https://plato.stanford.edu/entries/deleuze/",
+          "https://www.upress.umn.edu/9780816614028/a-thousand-plateaus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "フェリックス・ガタリ",
+      "explanation": "ドゥルーズと共著を執筆した、フランスの思想家・精神分析家。",
+      "aliases": [
+        "ガタリ",
+        "フェリックスガタリ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぇりっくすがたり",
+        "sources": [
+          "https://plato.stanford.edu/entries/deleuze/",
+          "https://www.upress.umn.edu/9780816614028/a-thousand-plateaus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "アルベール・カミュ",
+      "explanation": "人間が直面する不条理や反抗を、小説や評論で描いた作家。",
+      "aliases": [
+        "カミュ",
+        "アルベールカミュ"
+      ],
+      "metadata": {
+        "category": "people",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あるべーるかみゅ",
+        "sources": [
+          "https://plato.stanford.edu/entries/camus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "『純粋理性批判』",
+      "explanation": "人間は何をどこまで知りうるか、カントが吟味した著作。",
+      "aliases": [
+        "純粋理性批判"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "じゅんすいりせいひはん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/4280",
+          "https://plato.stanford.edu/entries/kant/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『方法序説』",
+      "explanation": "確かな知識に至る方法とその出発点を論じたデカルトの著作。",
+      "aliases": [
+        "方法序説"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "ほうほうじょせつ",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/59",
+          "https://plato.stanford.edu/entries/descartes/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『論理学研究』",
+      "explanation": "論理や意味を分析し、現象学の出発点となったフッサールの著作。",
+      "aliases": [
+        "論理学研究"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろんりがくけんきゅう",
+        "sources": [
+          "https://plato.stanford.edu/entries/husserl/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『論理学研究』",
+        "フッサールの論理学研究",
+        "フッサールの「論理学研究」"
+      ]
+    },
+    {
+      "term": "『エンネアデス』",
+      "explanation": "弟子ポルフュリオスが、プロティノスの論考を編んだ著作集。",
+      "aliases": [
+        "エンネアデス",
+        "エンネアデス集"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "えんねあです",
+        "sources": [
+          "https://plato.stanford.edu/entries/plotinus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "『ティマイオス』",
+      "explanation": "宇宙や人間の成り立ちを語る、プラトンの対話篇。",
+      "aliases": [
+        "ティマイオス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "てぃまいおす",
+        "sources": [
+          "https://classics.mit.edu/Plato/timaeus.html",
+          "https://plato.stanford.edu/entries/plato-timaeus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "『オルガノン』",
+      "explanation": "三段論法などを扱う、アリストテレスの論理学著作の総称。",
+      "aliases": [
+        "オルガノン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "おるがのん",
+        "sources": [
+          "https://plato.stanford.edu/entries/aristotle-logic/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "『開かれた社会とその敵』",
+      "explanation": "全体主義につながる思想を批判し、開かれた社会を論じた著作。",
+      "aliases": [
+        "開かれた社会とその敵"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひらかれたしゃかいとそのてき",
+        "sources": [
+          "https://plato.stanford.edu/entries/popper/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『幸福論』",
+      "explanation": "日々の気分や行動から幸福を考えた、アランの短い随想の集成。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうふくろん",
+        "sources": [
+          "https://www.britannica.com/biography/Alain"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "アランの幸福論",
+        "アランの『幸福論』",
+        "アランの「幸福論」",
+        "アラン著の幸福論",
+        "アラン著『幸福論』"
+      ]
+    },
+    {
+      "term": "『暇と退屈の倫理学』",
+      "explanation": "暇と退屈を手がかりに、生き方を考察する國分功一郎の著作。",
+      "aliases": [
+        "暇と退屈の倫理学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひまとたいくつのりんりがく",
+        "sources": [
+          "https://www.shinchosha.co.jp/book/103541/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『寝ながら学べる構造主義』",
+      "explanation": "構造主義の考え方や代表的な思想家を紹介する内田樹の著作。",
+      "aliases": [
+        "寝ながら学べる構造主義"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねながらまなべるこうぞうしゅぎ",
+        "sources": [
+          "https://books.bunshun.jp/ud/book/num/9784166602513"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『現代思想入門』",
+      "explanation": "脱構築などを通じて現代思想の考え方を解説する千葉雅也の著作。",
+      "aliases": [
+        "現代思想入門"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんだいしそうにゅうもん",
+        "sources": [
+          "https://www.hanmoto.com/bd/isbn/9784065274859"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『現代思想入門』",
+        "千葉雅也の現代思想入門",
+        "千葉雅也の「現代思想入門」",
+        "千葉雅也の本の現代思想入門"
+      ]
+    },
+    {
+      "term": "『会話を哲学する』",
+      "explanation": "意味を伝え、相手に影響する会話を問う三木那由他の著作。",
+      "aliases": [
+        "会話を哲学する",
+        "会話を哲学する コミュニケーションとマニピュレーション"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいわをてつがくする",
+        "sources": [
+          "https://www.kobunsha.com/shelf/book/isbn/9784334046224"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『パイドロス』",
+      "explanation": "愛や魂、よい語り方をテーマにしたプラトンの対話篇。",
+      "aliases": [
+        "パイドロス"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "ancient",
+        "reading": "ぱいどろす",
+        "sources": [
+          "https://classics.mit.edu/Plato/phaedrus.html",
+          "https://plato.stanford.edu/entries/plato-friendship/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "『リヴァイアサン』",
+      "explanation": "戦いを避ける契約から国家と主権の成立を論じたホッブズの著作。",
+      "aliases": [
+        "ホッブズのリヴァイアサン"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "りゔぁいあさん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/3207",
+          "https://plato.stanford.edu/entries/hobbes-moral/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "『リヴァイアサン』",
+        "ホッブズのリヴァイアサン",
+        "ホッブズの「リヴァイアサン」",
+        "ホッブズ著のリヴァイアサン",
+        "『リヴァイアタン』",
+        "ホッブズのリヴァイアタン",
+        "『レヴィアタン』",
+        "ホッブズのレヴィアタン"
+      ]
+    },
+    {
+      "term": "『統治二論』",
+      "explanation": "王権神授説を批判し、同意を基にした統治を論じるロックの著作。",
+      "aliases": [
+        "統治二論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "とうちにろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/locke-political/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『市民政府論』",
+      "explanation": "『統治二論』の後編で、人々の同意と統治を論じる著作。",
+      "aliases": [
+        "市民政府論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "しみんせいふろん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/7370",
+          "https://plato.stanford.edu/entries/locke-political/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『エチカ』",
+      "explanation": "神や自然、人の感情と自由を幾何学の形式で論じた著作。",
+      "aliases": [
+        "エチカ"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "えちか",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/3800",
+          "https://plato.stanford.edu/entries/spinoza/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "『エチカ』",
+        "スピノザのエチカ",
+        "スピノザの「エチカ」",
+        "スピノザ著のエチカ"
+      ]
+    },
+    {
+      "term": "『精神現象学』",
+      "explanation": "意識が経験を重ね、知のあり方を変えていく過程を論じた著作。",
+      "aliases": [
+        "精神現象学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "せいしんげんしょうがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/hegel/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『ツァラトゥストラはこう言った』",
+      "explanation": "架空の語り手を通じ、超人や永劫回帰を描いたニーチェの著作。",
+      "aliases": [
+        "ツァラトゥストラはこう言った",
+        "ツァラトゥストラかく語りき",
+        "ツァラトゥストラはかく語りき"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つぁらとぅすとらはこういった",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/1998",
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『存在と時間』",
+      "explanation": "人間のあり方を手がかりに、存在の意味を問うハイデガーの著作。",
+      "aliases": [
+        "存在と時間"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そんざいとじかん",
+        "sources": [
+          "https://plato.stanford.edu/entries/heidegger/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『存在と時間』",
+        "ハイデガーの存在と時間",
+        "ハイデガーの「存在と時間」",
+        "ハイデガー著の存在と時間"
+      ]
+    },
+    {
+      "term": "『論理哲学論考』",
+      "explanation": "言語と世界の関係や、言葉で語りうる限界を論じた著作。",
+      "aliases": [
+        "論理哲学論考"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろんりてつがくろんこう",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/5740",
+          "https://plato.stanford.edu/entries/wittgenstein/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『資本論』",
+      "explanation": "商品の交換や労働を通じ、資本主義の仕組みを分析した著作。",
+      "aliases": [
+        "資本論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "しほんろん",
+        "sources": [
+          "https://www.marxists.org/archive/marx/works/1867-c1/",
+          "https://plato.stanford.edu/entries/marx/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『自由論』",
+      "explanation": "個人の自由を社会がどこまで制限できるかを問うミルの著作。",
+      "aliases": [
+        "自由論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "じゆうろん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/34901",
+          "https://plato.stanford.edu/entries/mill-moral-political/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "『自由論』",
+        "ミルの自由論",
+        "ミルの「自由論」",
+        "ミル著の自由論"
+      ]
+    },
+    {
+      "term": "『論理学大全』",
+      "explanation": "用語や命題、推論を体系立てて論じたオッカムの著作。",
+      "aliases": [
+        "論理学大全"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "medieval",
+        "reading": "ろんりがくたいぜん",
+        "sources": [
+          "https://plato.stanford.edu/entries/ockham/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『モナドロジー』",
+      "explanation": "世界を成す単子とその調和を解説したライプニッツの著作。",
+      "aliases": [
+        "モナドロジー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "もなどろじー",
+        "sources": [
+          "https://plato.stanford.edu/entries/leibniz/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ]
+    },
+    {
+      "term": "『人性論』",
+      "explanation": "知性や感情、道徳を、経験を手がかりに分析したヒュームの著作。",
+      "aliases": [
+        "人性論",
+        "人間本性論"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "earlyModern",
+        "reading": "じんせいろん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/4705",
+          "https://plato.stanford.edu/entries/hume/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『知覚の現象学』",
+      "explanation": "身体を通じて世界がどう経験されるかを考察した現象学の著作。",
+      "aliases": [
+        "知覚の現象学"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちかくのげんしょうがく",
+        "sources": [
+          "https://plato.stanford.edu/entries/merleau-ponty/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『千のプラトー』",
+      "explanation": "ドゥルーズとガタリが、リゾームなどを論じた共著。",
+      "aliases": [
+        "千のプラトー"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんのぷらとー",
+        "sources": [
+          "https://www.upress.umn.edu/9780816614028/a-thousand-plateaus/",
+          "https://plato.stanford.edu/entries/deleuze/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "『シジフォスの神話』",
+      "explanation": "シジフォスを引き合いに、不条理の中でどう生きるかを問う評論。",
+      "aliases": [
+        "シジフォスの神話",
+        "シーシュポスの神話"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しじふぉすのしんわ",
+        "sources": [
+          "https://plato.stanford.edu/entries/camus/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "ideas"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一者",
+      "explanation": "プロティノスの哲学で、万物の源となる究極の原理。",
+      "aliases": [
+        "ト・ヘン",
+        "トヘン"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "いっしゃ",
+        "sources": [
+          "https://plato.stanford.edu/entries/plotinus/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "プロティノスの一者",
+        "一者からの流出",
+        "一者から流出",
+        "一者と知性",
+        "ト・ヘン",
+        "トヘン"
+      ]
+    },
+    {
+      "term": "流出説",
+      "explanation": "万物の源である一者から、知性や魂などが生じるとする考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "りゅうしゅつせつ",
+        "sources": [
+          "https://plato.stanford.edu/entries/plotinus/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "一者からの流出説",
+        "プロティノスの流出説",
+        "新プラトン主義の流出説"
+      ]
+    },
+    {
+      "term": "デミウルゴス",
+      "explanation": "プラトンの対話篇で、宇宙に秩序を与える造り手。",
+      "aliases": [
+        "デーミウールゴス"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "でみうるごす",
+        "sources": [
+          "https://classics.mit.edu/Plato/timaeus.html",
+          "https://plato.stanford.edu/entries/plato-timaeus/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "幸福論",
+      "explanation": "幸福とは何か、どうすればよく生きられるかを考える議論。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうふくろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/well-being/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "アランの",
+        "アランの「",
+        "アランの『",
+        "アラン著の",
+        "アラン著『"
+      ]
+    },
+    {
+      "term": "暇と退屈",
+      "explanation": "自由になる時間と、それを持て余す感覚の区別を考える題材。",
+      "aliases": [
+        "暇と退屈の病理"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひまとたいくつ",
+        "sources": [
+          "https://www.shinchosha.co.jp/book/103541/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedSuffixes": [
+        "の倫理学"
+      ]
+    },
+    {
+      "term": "コミュニケーションとマニピュレーション",
+      "explanation": "意味を伝え合うことと、会話で相手を誘導することの区別。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こみゅにけーしょんとまにぴゅれーしょん",
+        "sources": [
+          "https://www.kobunsha.com/shelf/book/isbn/9784334046224"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "魂の三分説",
+      "explanation": "プラトンが魂を理性・気概・欲望に分けて考えた学説。",
+      "aliases": [
+        "魂の三部分説"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "ancient",
+        "reading": "たましいのさんぶんせつ",
+        "sources": [
+          "https://classics.mit.edu/Plato/phaedrus.html",
+          "https://plato.stanford.edu/entries/plato-ethics-politics/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自由の刑",
+      "explanation": "生き方を自分で選び、その責任も負う自由から逃れられないこと。",
+      "aliases": [
+        "自由という刑"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じゆうのけい",
+        "sources": [
+          "https://plato.stanford.edu/entries/sartre/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万人の万人に対する闘争",
+      "explanation": "共通の権力がなく、誰もが誰に対しても争いうる自然状態。",
+      "aliases": [
+        "万人の万人に対する戦い",
+        "万人の万人に対する戦争"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "ばんにんのばんにんにたいするとうそう",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/3207",
+          "https://plato.stanford.edu/entries/hobbes-moral/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "タブラ・ラサ",
+      "explanation": "心を白紙にたとえ、経験を通じて知識を得るとする考え。",
+      "aliases": [
+        "タブララサ",
+        "白紙状態"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "たぶららさ",
+        "sources": [
+          "https://plato.stanford.edu/entries/locke/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "タブラ・ラサ",
+        "タブララサ",
+        "ロックの白紙状態",
+        "心は白紙状態",
+        "心の白紙状態"
+      ]
+    },
+    {
+      "term": "神即自然",
+      "explanation": "神と自然を、同じ一つの実体として捉えるスピノザの思想。",
+      "aliases": [
+        "神あるいは自然"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "かみそくしぜん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/3800",
+          "https://plato.stanford.edu/entries/spinoza/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神は死んだ",
+      "explanation": "キリスト教の神が価値の土台でなくなったことを表す言葉。",
+      "aliases": [
+        "神が死んだ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かみはしんだ",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/1998",
+          "https://plato.stanford.edu/entries/nietzsche/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "現存在",
+      "explanation": "ハイデガーが、自らの存在が問題となる人間のあり方を指す語。",
+      "aliases": [
+        "ダーザイン"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんそんざい",
+        "sources": [
+          "https://plato.stanford.edu/entries/heidegger/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語りえぬものについては、沈黙しなければならない",
+      "explanation": "言葉で語りうる範囲の限界を示す『論理哲学論考』の結語。",
+      "aliases": [
+        "語りえぬものについては沈黙しなければならない",
+        "語り得ぬものについては、沈黙しなければならない",
+        "語り得ぬものについては沈黙しなければならない",
+        "語りえないことについては沈黙しなければならない"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かたりえぬものについてはちんもくしなければならない",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/5740",
+          "https://plato.stanford.edu/entries/wittgenstein/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "史的唯物論",
+      "explanation": "生産や生活の物質的な条件を手がかりに歴史を捉える考え。",
+      "aliases": [
+        "唯物史観"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "してきゆいぶつろん",
+        "sources": [
+          "https://plato.stanford.edu/entries/marx/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "他者危害の原則",
+      "explanation": "他者への危害を防ぐために個人の自由を制限できるとする原則。",
+      "aliases": [
+        "危害原則",
+        "他者危害原則"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "たしゃきがいのげんそく",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/34901",
+          "https://plato.stanford.edu/entries/mill-moral-political/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オッカムの剃刀",
+      "explanation": "同じことを説明できるなら、余分な仮定を増やさないという考え。",
+      "aliases": [
+        "オッカムのカミソリ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おっかむのかみそり",
+        "sources": [
+          "https://plato.stanford.edu/entries/simplicity/",
+          "https://plato.stanford.edu/entries/ockham/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "モナド",
+      "explanation": "ライプニッツが、世界を成す分割できない実体と考えたもの。",
+      "aliases": [
+        "単子"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "もなど",
+        "sources": [
+          "https://plato.stanford.edu/entries/leibniz/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ライプニッツのモナド",
+        "哲学のモナド",
+        "モナドと予定調和",
+        "モナド論",
+        "ライプニッツの単子",
+        "単子の哲学",
+        "単子論"
+      ]
+    },
+    {
+      "term": "予定調和",
+      "explanation": "単子どうしが影響し合わず、あらかじめ調和するとする考え。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "earlyModern",
+        "reading": "よていちょうわ",
+        "sources": [
+          "https://plato.stanford.edu/entries/leibniz/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "ライプニッツの予定調和",
+        "モナドの予定調和",
+        "モナドと予定調和",
+        "単子の予定調和",
+        "哲学の予定調和",
+        "予定調和説"
+      ]
+    },
+    {
+      "term": "帰納の問題",
+      "explanation": "過去の経験を、未観察の出来事の根拠にできるかという問題。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きのうのもんだい",
+        "sources": [
+          "https://plato.stanford.edu/entries/induction-problem/",
+          "https://plato.stanford.edu/entries/hume/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ヒュームの因果論",
+      "explanation": "原因と結果の必然的な結びつきは直接見えない、とする見方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ひゅーむのいんがろん",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/4705",
+          "https://plato.stanford.edu/entries/hume/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "ヒュームの因果性の疑義",
+        "ヒュームの因果性への疑問"
+      ]
+    },
+    {
+      "term": "生きられた身体",
+      "explanation": "身体を通じて、自ら世界を感じたり働きかけたりする経験。",
+      "aliases": [
+        "生きられたからだ"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "いきられたしんたい",
+        "sources": [
+          "https://plato.stanford.edu/entries/merleau-ponty/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リゾーム",
+      "explanation": "中心のないつながりや広がりを、地下茎にたとえた考え方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りぞーむ",
+        "sources": [
+          "https://www.upress.umn.edu/9780816614028/a-thousand-plateaus/",
+          "https://plato.stanford.edu/entries/deleuze/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ]
+    },
+    {
+      "term": "不条理（カミュ）",
+      "explanation": "意味を求める人間と、答えを返さない世界のぶつかり合い。",
+      "aliases": [
+        "荒謬"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふじょうり",
+        "sources": [
+          "https://plato.stanford.edu/entries/camus/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "カミュの不条理",
+        "カミュの荒謬",
+        "シジフォスの不条理",
+        "シーシュポスの不条理",
+        "不条理の哲学"
+      ]
+    }
+  ]
+}

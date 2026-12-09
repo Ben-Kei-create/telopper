@@ -595,6 +595,12 @@
       },
       "conversationTags": [
         "curiosity"
+      ],
+      "excludedPrefixes": [
+        "『",
+        "ホッブズの",
+        "ホッブズ著の",
+        "ホッブズの「"
       ]
     },
     {

@@ -533,7 +533,8 @@
       "term": "エポケー",
       "explanation": "哲学で、ものごとが真であるかの判断をいったん保留すること。",
       "aliases": [
-        "判断停止"
+        "判断停止",
+        "判断中止"
       ],
       "metadata": {
         "category": "specialist",
@@ -543,12 +544,16 @@
         "era": "unspecified",
         "reading": "えぽけー",
         "sources": [
-          "https://plato.stanford.edu/entries/phenomenology/"
+          "https://plato.stanford.edu/entries/phenomenology/",
+          "https://plato.stanford.edu/entries/husserl/"
         ]
       },
       "conversationTags": [
         "analysis",
         "empathy"
+      ],
+      "contextPhrases": [
+        "判断を括弧に入れる"
       ]
     },
     {

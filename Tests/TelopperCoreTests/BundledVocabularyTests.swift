@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 7262)
-        XCTAssertEqual(catalog.terms.count, 7444)
+        XCTAssertEqual(words.count, 7330)
+        XCTAssertEqual(catalog.terms.count, 7512)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -107,6 +107,33 @@ final class BundledVocabularyTests: XCTestCase {
         let caption = "ジャンポールサルトル、ミシェルフーコー、ジェレミーベンサム。パンタ・レイ、エウダイモニア、エイドスとヒュレー。"
         let ids = Set(catalog.candidates(in: caption).map(\.id))
         XCTAssertTrue(ids.isSuperset(of: ["サルトル", "フーコー", "ベンサム", "万物流転", "ユーダイモニア", "形相と質料"]), "\(ids)")
+    }
+
+    func testHobbesAndAlainTitlesUseTheirAuthorContext() {
+        let catalog = GlossaryCatalog()
+        let titles: Set<String> = ["『リヴァイアサン』", "『幸福論』"]
+        let otherMeanings: Set<String> = ["レヴィアタン", "幸福論"]
+        let titleIDs = Set(catalog.candidates(in: "ホッブズのリヴァイアサンとアランの幸福論を読んだ。").map(\.id))
+        XCTAssertTrue(titleIDs.isSuperset(of: titles), "\(titleIDs)")
+        XCTAssertTrue(titleIDs.isDisjoint(with: otherMeanings), "\(titleIDs)")
+
+        let otherIDs = Set(catalog.candidates(in: "神話のリヴァイアサンを調べた。幸福論について話す。").map(\.id))
+        XCTAssertTrue(otherIDs.isSuperset(of: otherMeanings), "\(otherIDs)")
+        XCTAssertTrue(otherIDs.isDisjoint(with: titles), "\(otherIDs)")
+    }
+
+    func testPhilosophyPhrasesAcceptAliasesWithoutMatchingOtherSenses() {
+        let catalog = GlossaryCatalog()
+        let ids: Set<String> = ["エトムント・フッサール", "エポケー", "一者", "流出説", "モナド", "タブラ・ラサ", "不条理（カミュ）"]
+        let phrases = "エドモンド・フッサールの判断中止。一者からの流出説。ライプニッツの単子、ロックの白紙状態、カミュの不条理。"
+        let phraseIDs = Set(catalog.candidates(in: phrases).map(\.id))
+        XCTAssertTrue(phraseIDs.isSuperset(of: ids), "\(phraseIDs)")
+        XCTAssertFalse(phraseIDs.contains("不条理"), "\(phraseIDs)")
+
+        let otherUses = "モナドを使って関数を組む。資料の流出説がある。計画は白紙状態だ。不条理な対応だ。"
+        let otherIDs = Set(catalog.candidates(in: otherUses).map(\.id))
+        XCTAssertTrue(otherIDs.isDisjoint(with: ids), "\(otherIDs)")
+        XCTAssertTrue(otherIDs.contains("不条理"), "\(otherIDs)")
     }
 
     func testAdvancedTermsRequireRelevantContext() {

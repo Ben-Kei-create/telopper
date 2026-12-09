@@ -3779,7 +3779,15 @@
       "conversationTags": [
         "curiosity"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "カミュの",
+        "シジフォスの",
+        "シーシュポスの"
+      ],
+      "excludedSuffixes": [
+        "の哲学"
+      ]
     },
     {
       "term": "奇妙",
