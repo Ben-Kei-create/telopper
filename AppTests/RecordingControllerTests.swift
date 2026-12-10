@@ -89,6 +89,7 @@ final class RecordingControllerTests: XCTestCase {
         var writes: [RecordingSession] = []
         controller.start(style: .variety, persistDraft: { drafts.append($0) }) { writes.append($0); return true }
         await waitForStart(controller)
+        XCTAssertEqual(speech.startContexts, [[]])
         speech.onUpdate?("タイパがいい", false)
         let stops = speech.stopCount
         NotificationCenter.default.post(name: UIApplication.didEnterBackgroundNotification, object: nil)
@@ -101,6 +102,7 @@ final class RecordingControllerTests: XCTestCase {
         controller.tick()
         XCTAssertEqual(speech.startCount, 1)
         XCTAssertEqual(speech.restartCount, 1)
+        XCTAssertEqual(speech.restartContexts, [[]])
         XCTAssertEqual(speech.stopCount, stops)
         speech.onUpdate?("サウナの話", false)
         uptime += 3
@@ -293,14 +295,20 @@ final class RecordingControllerTests: XCTestCase {
         controller.start(style: .variety, challengeEnabled: true) { _ in true }
         await waitForStart(controller)
         let passed = try XCTUnwrap(controller.challenge?.current)
+        XCTAssertEqual(speech.startContexts.last, controller.challenge?.targets.map(\.term))
         controller.passChallengeWord()
         XCTAssertNotEqual(controller.challenge?.current?.id, passed.id)
         XCTAssertEqual(controller.challenge?.completed.count, 0)
         XCTAssertEqual(controller.state, .recording)
-        for _ in 0..<3 {
+        XCTAssertEqual(speech.restartCount, 0)
+
+        speech.onUpdate?("", true)
+        XCTAssertEqual(speech.restartContexts.last, controller.challenge?.targets.map(\.term))
+        XCTAssertFalse(speech.restartContexts.last?.contains(passed.term) ?? true)
+        for completed in 1...3 {
             let target = try XCTUnwrap(controller.challenge?.current)
             speech.onUpdate?(target.term, true)
-            for _ in 0..<5 { await Task.yield() }
+            XCTAssertEqual(speech.restartContexts.last, controller.challenge?.targets.dropFirst(completed).map(\.term))
         }
         XCTAssertTrue(controller.challenge?.isBetweenRounds == true)
         XCTAssertNil(controller.challenge?.current)
@@ -334,6 +342,7 @@ final class RecordingControllerTests: XCTestCase {
         }
         XCTAssertEqual(controller.challenge?.completed.count, 15)
         XCTAssertNil(controller.challenge?.current)
+        XCTAssertEqual(speech.restartContexts.last, [])
         speech.onUpdate?("サウナ", true)
         controller.stop()
         XCTAssertEqual(controller.session?.telops.count, 15)
@@ -351,8 +360,10 @@ private final class SpeechStub: SpeechTranscribing {
     var failAtStart = false
     var suspendPermissions = false
     var permissionContinuation: CheckedContinuation<Void, Never>?
-    var startCount = 0
-    var restartCount = 0
+    private(set) var startContexts: [[String]] = []
+    private(set) var restartContexts: [[String]] = []
+    var startCount: Int { startContexts.count }
+    var restartCount: Int { restartContexts.count }
     var stopCount = 0
 
     func requestPermissions() async throws {
@@ -362,12 +373,14 @@ private final class SpeechStub: SpeechTranscribing {
         if failAtPermission { throw SpeechTranscriber.Failure.speechPermission }
     }
 
-    func start() throws {
+    func start(contextualStrings: [String]) throws {
         if failAtStart { throw SpeechTranscriber.Failure.microphoneUnavailable }
-        startCount += 1
+        startContexts.append(contextualStrings)
     }
 
     func stop() { stopCount += 1 }
 
-    func restartRecognition() throws { restartCount += 1 }
+    func restartRecognition(contextualStrings: [String]) throws {
+        restartContexts.append(contextualStrings)
+    }
 }

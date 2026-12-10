@@ -35,6 +35,12 @@ final class RecordingController: ObservableObject {
         scheduler.events.count
     }
 
+    private var challengeRecognitionHints: [String] {
+        guard let challenge else { return [] }
+        // Include upcoming prompts so moving to the next word does not interrupt the live request.
+        return challenge.targets.dropFirst(challenge.completed.count).map(\.term)
+    }
+
     private let speech: any SpeechTranscribing
     private let uptime: () -> TimeInterval
     private var persist: ((RecordingSession) -> Bool)?
@@ -132,7 +138,7 @@ final class RecordingController: ObservableObject {
                     self.stop()
                     return
                 }
-                try self.speech.start()
+                try self.speech.start(contextualStrings: self.challengeRecognitionHints)
                 self.beginClock()
                 self.state = .recording
                 self.checkpoint()
@@ -326,7 +332,7 @@ final class RecordingController: ObservableObject {
 
     private func restartRecognition() {
         do {
-            try speech.restartRecognition()
+            try speech.restartRecognition(contextualStrings: challengeRecognitionHints)
         } catch {
             fail(error.localizedDescription)
         }

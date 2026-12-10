@@ -9,8 +9,8 @@ protocol SpeechTranscribing: AnyObject {
     var onFailure: ((String) -> Void)? { get set }
     var hapticsEnabled: Bool { get set }
     func requestPermissions() async throws
-    func start() throws
-    func restartRecognition() throws
+    func start(contextualStrings: [String]) throws
+    func restartRecognition(contextualStrings: [String]) throws
     func stop()
 }
 
@@ -79,7 +79,7 @@ final class SpeechTranscriber: SpeechTranscribing {
         guard microphoneAllowed else { throw Failure.microphonePermission }
     }
 
-    func start() throws {
+    func start(contextualStrings: [String]) throws {
         stop()
         guard SFSpeechRecognizer.authorizationStatus() == .authorized else {
             throw Failure.speechPermission
@@ -104,7 +104,7 @@ final class SpeechTranscriber: SpeechTranscribing {
             let input = audioEngine.inputNode
             let format = input.outputFormat(forBus: 0)
             guard format.sampleRate > 0, format.channelCount > 0 else { throw Failure.microphoneUnavailable }
-            try restartRecognition()
+            try restartRecognition(contextualStrings: contextualStrings)
             input.installTap(onBus: 0, bufferSize: 1_024, format: format) { @Sendable [inputRequest] buffer, _ in
                 inputRequest.append(buffer)
             }
@@ -118,7 +118,7 @@ final class SpeechTranscriber: SpeechTranscribing {
     }
 
     /// Keep the input engine and audio session active between recognition tasks, including in background.
-    func restartRecognition() throws {
+    func restartRecognition(contextualStrings: [String]) throws {
         guard let recognizer, recognizer.isAvailable else { throw Failure.recognizerUnavailable }
         endRecognition()
 
@@ -126,6 +126,7 @@ final class SpeechTranscriber: SpeechTranscribing {
         bufferRequest.shouldReportPartialResults = true
         bufferRequest.requiresOnDeviceRecognition = true
         bufferRequest.taskHint = .dictation
+        bufferRequest.contextualStrings = contextualStrings
         inputRequest.replace(with: bufferRequest)
         let currentGeneration = generation
         recognitionTask = recognizer.recognitionTask(with: bufferRequest) { @Sendable [weak self] result, error in
