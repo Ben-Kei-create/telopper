@@ -356,6 +356,7 @@ private final class SpeechStub: SpeechTranscribing {
     var onUpdate: ((String, Bool) -> Void)?
     var onFailure: ((String) -> Void)?
     var hapticsEnabled = false
+    var waveformLevels: [Float] = []
     var failAtPermission = false
     var failAtStart = false
     var suspendPermissions = false

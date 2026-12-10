@@ -26,6 +26,9 @@ struct StudioView: View {
     @State private var showingOptions = false
     @State private var showingBrightness = false
     @State private var toast: TVToast?
+    @State private var captionLines = 3
+    @GestureState private var draggedCaptionLines = 0
+    @ScaledMetric(relativeTo: .title2) private var captionDragStep: CGFloat = 36
 
     private var saved: Bool { controller.saved }
 
@@ -123,7 +126,8 @@ struct StudioView: View {
 
     private var liveStudio: some View {
         GeometryReader { geometry in
-            if geometry.size.height < 560 || dynamicTypeSize.isAccessibilitySize {
+            let compactHeight: CGFloat = controller.challenge == nil ? 600 : 680
+            if geometry.size.height < compactHeight || dynamicTypeSize > .large {
                 // Short screens and accessibility text share one scrolling surface,
                 // so captions and the end control remain reachable.
                 ScrollView {
@@ -153,22 +157,23 @@ struct StudioView: View {
 
     private var recordingHeader: some View {
         VStack(alignment: .leading, spacing: 6) {
-            HStack(alignment: .center, spacing: 12) {
-                VStack(alignment: .leading, spacing: 0) {
-                    Text("テロッパー")
-                        .font(TVTheme.displayFont(20, relativeTo: .headline))
-                        .lineLimit(1).minimumScaleFactor(0.5)
+            Image("HomeWordmark")
+                .resizable().scaledToFit()
+                .frame(maxWidth: 182, maxHeight: 48)
+                .padding(.horizontal, 48)
+                .frame(maxWidth: .infinity, minHeight: 48)
+                .accessibilityLabel("テロッパー")
+                .accessibilityAddTraits(.isHeader)
+                .overlay(alignment: .trailing) {
+                    Button { showingOptions = true } label: {
+                        Image(systemName: "gearshape.fill")
+                            .font(.system(size: 20, weight: .bold))
+                            .frame(width: 48, height: 48)
+                            .tvGlass(in: Circle(), interactive: true)
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityLabel("収録オプションを開く")
                 }
-                Spacer(minLength: 0)
-                Button { showingOptions = true } label: {
-                    Image(systemName: "gearshape.fill")
-                        .font(.system(size: 20, weight: .bold))
-                        .frame(width: 48, height: 48)
-                        .tvGlass(in: Circle(), interactive: true)
-                }
-                .buttonStyle(.plain)
-                .accessibilityLabel("収録オプションを開く")
-            }
             ViewThatFits(in: .horizontal) {
                 HStack(spacing: 10) {
                     recordingBadge.fixedSize()
@@ -216,13 +221,10 @@ struct StudioView: View {
     private var telopContent: some View {
         VStack(alignment: .leading, spacing: 18) {
             if controller.activeTelops.isEmpty {
-                if controller.challenge != nil {
-                    Text("使ったお題の解説がここに出ます。")
-                        .font(TVTheme.font(13)).foregroundStyle(TVTheme.secondary)
-                        .padding(.vertical, 12)
-                } else {
-                    waitingForSpeech
+                VoiceWaveform(isLive: !isDemo && controller.state == .recording && scenePhase == .active) {
+                    controller.waveformLevels
                 }
+                .padding(.vertical, 20)
             } else {
                 ForEach(Array(controller.activeTelops.enumerated()), id: \.element.id) { index, event in
                     Group {
@@ -283,28 +285,36 @@ struct StudioView: View {
         .accessibilityElement(children: .contain)
     }
 
-    private var waitingForSpeech: some View {
-        VStack(spacing: 16) {
-            Image(systemName: controller.state == .preparing ? "mic.fill" : "waveform")
-                .font(.system(size: 36, weight: .bold))
-                .frame(width: 82, height: 82)
-                .background(TVTheme.lime, in: Circle())
-                .overlay(Circle().stroke(TVTheme.ink, lineWidth: 3))
-            Text(controller.state == .preparing ? "マイクの準備をしています" : "いつもの会話を、どうぞ。")
-                .font(TVTheme.displayFont(20, relativeTo: .title3))
-                .fixedSize(horizontal: false, vertical: true)
-            Text(isDemo ? "サンプルのことばを、テロップで解説。" : "聞こえたことばを、字幕とテロップに。")
-                .font(TVTheme.font(13))
-                .foregroundStyle(TVTheme.secondary)
-                .fixedSize(horizontal: false, vertical: true)
-        }
-        .multilineTextAlignment(.center)
-        .frame(maxWidth: .infinity)
-        .padding(.horizontal, 16)
-        .padding(.vertical, 30)
-        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 22))
-        .overlay(RoundedRectangle(cornerRadius: 22).stroke(TVTheme.ink, lineWidth: 3))
-        .accessibilityElement(children: .combine)
+    private var visibleCaptionLines: Int {
+        min(6, max(2, captionLines + draggedCaptionLines))
+    }
+
+    private var captionDragHandle: some View {
+        Capsule()
+            .fill(.white.opacity(0.65))
+            .frame(width: 38, height: 5)
+            .frame(width: 88, height: 44)
+            .contentShape(Rectangle())
+            .highPriorityGesture(
+                DragGesture(minimumDistance: 6, coordinateSpace: .global)
+                    .updating($draggedCaptionLines) { value, change, _ in
+                        change = Int((-value.translation.height / captionDragStep).rounded())
+                    }
+                    .onEnded { value in
+                        let change = Int((-value.translation.height / captionDragStep).rounded())
+                        captionLines = min(6, max(2, captionLines + change))
+                    }
+            )
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel("字幕の高さ")
+            .accessibilityValue("\(visibleCaptionLines)行")
+            .accessibilityAdjustableAction { direction in
+                switch direction {
+                case .increment: captionLines = min(6, captionLines + 1)
+                case .decrement: captionLines = max(2, captionLines - 1)
+                @unknown default: break
+                }
+            }
     }
 
     private func recordingFooter(showEndControl: Bool = true) -> some View {
@@ -321,21 +331,22 @@ struct StudioView: View {
                 .frame(minHeight: 44)
                 .disabled(controller.state != .recording)
             }
-            VStack(alignment: .leading, spacing: 9) {
-                HStack {
-                    Text(isDemo ? "サンプル字幕" : "ただいまの字幕")
-                        .font(TVTheme.font(10, relativeTo: .caption2).weight(.bold))
-                    Spacer()
-                    Button { showingBrightness.toggle() } label: {
-                        Image(systemName: "sun.max.fill").frame(width: 44, height: 44)
+            VStack(alignment: .leading, spacing: 0) {
+                captionDragHandle
+                    .frame(maxWidth: .infinity)
+                    .overlay(alignment: .trailing) {
+                        Button { showingBrightness.toggle() } label: {
+                            Image(systemName: "sun.max.fill").frame(width: 44, height: 44)
+                        }
+                        .buttonStyle(.plain)
+                        .accessibilityLabel(showingBrightness ? "明るさのつまみを閉じる" : "明るさのつまみを表示")
                     }
-                    .buttonStyle(.plain)
-                    .accessibilityLabel(showingBrightness ? "明るさのつまみを閉じる" : "明るさのつまみを表示")
-                }
-                LiveCaptionText(caption: controller.liveCaption, highlightedTerms: controller.activeTelops.map(\.term))
+                LiveCaptionText(caption: controller.liveCaption, lineCount: visibleCaptionLines,
+                                highlightedTerms: controller.activeTelops.map(\.term))
             }
             .foregroundStyle(.white)
-            .padding(18)
+            .padding(.horizontal, 18)
+            .padding(.bottom, 16)
             .background(TVTheme.ink, in: RoundedRectangle(cornerRadius: 18))
 
             if showEndControl { recordingEndControls }
@@ -349,26 +360,17 @@ struct StudioView: View {
     }
 
     private var recordingEndControls: some View {
-        VStack(spacing: 8) {
-            Button { controller.stop() } label: {
-                Label(isDemo ? "デモを終了" : "収録を終了", systemImage: "stop.fill")
-                    .font(TVTheme.font(19, relativeTo: .headline).weight(.black))
-                    .frame(maxWidth: .infinity, minHeight: 56)
-                    .foregroundStyle(.white)
-                    .background(TVTheme.pink, in: RoundedRectangle(cornerRadius: 16))
-                    .overlay(RoundedRectangle(cornerRadius: 16).stroke(TVTheme.ink, lineWidth: 3))
-                    .background(RoundedRectangle(cornerRadius: 16).fill(TVTheme.ink).offset(x: 3, y: 4))
-                    .padding(.bottom, 4)
-            }
-            .buttonStyle(.plain)
-
-            Text(isDemo ? "マイク不要のサンプルです。履歴には残りません。" : "収録中 · 10分で自動終了")
-                .font(TVTheme.font(10, relativeTo: .caption2))
-                .foregroundStyle(TVTheme.secondary)
-                .frame(maxWidth: .infinity)
-                .multilineTextAlignment(.center)
-                .fixedSize(horizontal: false, vertical: true)
+        Button { controller.stop() } label: {
+            Label(isDemo ? "デモを終了" : "収録を終了", systemImage: "stop.fill")
+                .font(TVTheme.font(19, relativeTo: .headline).weight(.black))
+                .frame(maxWidth: .infinity, minHeight: 56)
+                .foregroundStyle(.white)
+                .background(TVTheme.pink, in: RoundedRectangle(cornerRadius: 16))
+                .overlay(RoundedRectangle(cornerRadius: 16).stroke(TVTheme.ink, lineWidth: 3))
+                .background(RoundedRectangle(cornerRadius: 16).fill(TVTheme.ink).offset(x: 3, y: 4))
+                .padding(.bottom, 4)
         }
+        .buttonStyle(.plain)
     }
 
     private func compactTelop(_ event: TelopEvent) -> some View {
@@ -560,22 +562,49 @@ struct StudioView: View {
     }
 }
 
+private struct VoiceWaveform: View {
+    let isLive: Bool
+    let readLevels: () -> [Float]
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: reduceMotion ? 0.15 : 1.0 / 24, paused: !isLive)) { _ in
+            let levels = readLevels()
+            Canvas { context, size in
+                let spacing = size.width / CGFloat(max(1, levels.count))
+                let barWidth = min(5, spacing * 0.56)
+                for (index, level) in levels.enumerated() {
+                    let height = max(barWidth, CGFloat(level) * size.height)
+                    let rect = CGRect(x: (CGFloat(index) + 0.5) * spacing - barWidth / 2,
+                                      y: (size.height - height) / 2, width: barWidth, height: height)
+                    let color = level > 0.04 ? TVTheme.pink : TVTheme.ink.opacity(0.22)
+                    context.fill(Path(roundedRect: rect, cornerRadius: barWidth / 2), with: .color(color))
+                }
+            }
+        }
+        .frame(maxWidth: 420)
+        .frame(height: 90)
+        .frame(maxWidth: .infinity)
+        .accessibilityHidden(true)
+    }
+}
+
 private struct LiveCaptionText: View {
     let caption: String
+    let lineCount: Int
     var highlightedTerms: [String] = []
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @State private var revealedCaption = ""
 
     var body: some View {
         let visible = reduceMotion ? caption : revealedCaption
-        Text(markedCaption(caption.isEmpty ? "声を待っています…" : String(visible.suffix(100))))
+        Text(markedCaption(visible.isEmpty ? " " : visible))
             .font(TVTheme.displayFont(26, relativeTo: .title2))
-            .lineLimit(dynamicTypeSize.isAccessibilitySize ? nil : 2)
+            .lineLimit(lineCount, reservesSpace: true)
             .truncationMode(.head)
             .fixedSize(horizontal: false, vertical: true)
-            .frame(maxWidth: .infinity, minHeight: 74, alignment: .leading)
-            .accessibilityLabel(caption.isEmpty ? "声を待っています" : caption)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityLabel(caption.isEmpty ? "字幕はまだありません" : caption)
             .task(id: reduceMotion ? nil : caption) {
                 await reveal(caption, immediately: reduceMotion)
             }
@@ -586,7 +615,6 @@ private struct LiveCaptionText: View {
         for term in highlightedTerms {
             if let range = result.range(of: term) {
                 result[range].foregroundColor = TVTheme.lime
-                result[range].underlineStyle = .single
             }
         }
         return result

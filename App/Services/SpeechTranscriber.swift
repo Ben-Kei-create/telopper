@@ -8,6 +8,7 @@ protocol SpeechTranscribing: AnyObject {
     var onUpdate: ((String, Bool) -> Void)? { get set }
     var onFailure: ((String) -> Void)? { get set }
     var hapticsEnabled: Bool { get set }
+    var waveformLevels: [Float] { get }
     func requestPermissions() async throws
     func start(contextualStrings: [String]) throws
     func restartRecognition(contextualStrings: [String]) throws
@@ -54,6 +55,8 @@ final class SpeechTranscriber: SpeechTranscribing {
     private var recognizer: SFSpeechRecognizer?
     private var hasInputTap = false
     private var generation = UUID()
+
+    var waveformLevels: [Float] { inputRequest.waveformLevels }
 
     deinit {
         // The view also stops explicitly on dismissal; release capture if its owner disappears.
@@ -157,6 +160,7 @@ final class SpeechTranscriber: SpeechTranscribing {
             hasInputTap = false
         }
         endRecognition()
+        inputRequest.clearWaveform()
         recognizer = nil
         engine = nil
         try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
@@ -167,9 +171,38 @@ final class SpeechTranscriber: SpeechTranscribing {
 private final class SpeechInputRequest: @unchecked Sendable {
     private let lock = NSLock()
     private var request: SFSpeechAudioBufferRecognitionRequest?
+    private var waveform = Array(repeating: Float.zero, count: 32)
+
+    var waveformLevels: [Float] { lock.withLock { waveform } }
 
     func append(_ buffer: AVAudioPCMBuffer) {
-        lock.withLock { request?.append(buffer) }
+        let level = waveformLevel(of: buffer)
+        lock.withLock {
+            guard let request else { return }
+            request.append(buffer)
+            waveform.removeFirst()
+            waveform.append(level)
+        }
+    }
+
+    func clearWaveform() {
+        lock.withLock { waveform = Array(repeating: 0, count: waveform.count) }
+    }
+
+    private func waveformLevel(of buffer: AVAudioPCMBuffer) -> Float {
+        let frames = Int(buffer.frameLength)
+        guard frames > 0, let samples = buffer.floatChannelData?[0] else { return 0 }
+        // Average the energy of the input, retaining only one display level per buffer.
+        let sampleStep = 4
+        let channelStride = buffer.stride
+        var energy: Float = 0
+        for frame in stride(from: 0, to: frames, by: sampleStep) {
+            let sample = samples[frame * channelStride]
+            energy += sample * sample
+        }
+        let meanSquare = energy / Float((frames - 1) / sampleStep + 1)
+        let decibels = 10 * log10(max(meanSquare, 0.000001))
+        return min(1, max(0, (decibels + 54) / 42))
     }
 
     func replace(with next: SFSpeechAudioBufferRecognitionRequest?) {

@@ -8,7 +8,7 @@ enum RecordingState: Equatable {
     case idle, preparing, recording, finished, failed
 }
 
-/// Owns one consented session. Only text and telop events leave this controller.
+/// Owns one consented session. The live meter is separate from the saved transcript.
 @MainActor
 final class RecordingController: ObservableObject {
     @Published private(set) var state: RecordingState = .idle
@@ -34,6 +34,8 @@ final class RecordingController: ObservableObject {
     var telopCount: Int {
         scheduler.events.count
     }
+
+    var waveformLevels: [Float] { speech.waveformLevels }
 
     private var challengeRecognitionHints: [String] {
         guard let challenge else { return [] }
