@@ -212,7 +212,9 @@
     {
       "term": "ジム",
       "explanation": "運動やトレーニングをするための設備がある施設。",
-      "aliases": [],
+      "aliases": [
+        "スポーツジム"
+      ],
       "metadata": {
         "category": "culture",
         "tags": [
@@ -222,7 +224,8 @@
         "reading": "じむ",
         "sources": [
           "https://bond-lab.github.io/wnja/",
-          "https://github.com/bond-lab/wnja/releases/tag/v2.1"
+          "https://github.com/bond-lab/wnja/releases/tag/v2.1",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
         ],
         "dictionarySource": "日本語WordNet 2.1を参照し、テロッパーで短文を編集"
       },

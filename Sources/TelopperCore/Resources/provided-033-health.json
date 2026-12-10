@@ -1,0 +1,796 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-033-health",
+  "entries": [
+    {
+      "term": "筋肉痛",
+      "explanation": "運動などで筋肉に負荷がかかった後、筋肉に出る痛み。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんにくつう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%AD%8B%E8%82%89%E7%97%9B-481643"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "冷え性",
+      "explanation": "手足などが冷えやすく、冷たさが気になりやすい体質。",
+      "aliases": [
+        "冷え症"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひえしょう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%86%B7%E3%81%88%E6%80%A7-608425"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "寝違え",
+      "explanation": "眠りから覚めたときなどに、首が痛んで動かしにくい状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねちがえ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AF%9D%E9%81%95%E3%81%88-595096"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "こむら返り",
+      "explanation": "ふくらはぎの筋肉が自分の意思に反して縮み、痛むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こむらがえり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "しゃっくり",
+      "explanation": "横隔膜が急に収縮し、息を吸うときに短い音が出ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゃっくり",
+        "sources": [
+          "https://medlineplus.gov/hiccups.html",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ぎっくり腰",
+      "explanation": "腰に突然強い痛みが出る、急性腰痛の一般的な呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎっくりごし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "五十肩",
+      "explanation": "中年以降によくみられる、肩が痛み動かしにくくなる症状。",
+      "aliases": [
+        "四十肩"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごじゅうかた",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%94%E5%8D%81%E8%82%A9-64763"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "立ちくらみ",
+      "explanation": "立ち上がった直後などに、ふらつきや目の前の暗さを感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たちくらみ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%AB%8B%E3%81%A1%E3%81%8F%E3%82%89%E3%81%BF-1361662"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "貧乏ゆすり",
+      "explanation": "座っているときなどに、脚を無意識に小刻みに揺らすしぐさ。",
+      "aliases": [
+        "貧乏揺すり"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びんぼうゆすり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "夏バテ",
+      "explanation": "夏の暑さが続いて、だるさや食欲の低下などが出ること。",
+      "aliases": [
+        "夏ばて"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なつばて",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "熱中症",
+      "explanation": "暑い環境で体温調節が間に合わず、体に不調が起きること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねっちゅうしょう",
+        "sources": [
+          "https://www.wbgt.env.go.jp/heatillness.php",
+          "https://kotobank.jp/word/%E7%86%B1%E4%B8%AD%E7%97%87-177119"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "花粉症",
+      "explanation": "花粉へのアレルギーで、鼻や目などに症状が出る病気。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かふんしょう",
+        "sources": [
+          "https://kotobank.jp/word/%E8%8A%B1%E7%B2%89%E7%97%87-46359"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ものもらい",
+      "explanation": "まぶたの腺などに細菌が入り、腫れや痛みが出る病気。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ものもらい",
+        "sources": [
+          "https://kotobank.jp/word/%E3%82%82%E3%81%AE%E3%82%82%E3%82%89%E3%81%84-142677"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "しもやけ",
+      "explanation": "寒さの影響で、指先などの皮膚が赤く腫れたりかゆくなる症状。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しもやけ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%97%E3%82%82%E3%82%84%E3%81%91-75421"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ささくれ",
+      "explanation": "爪の脇の皮が細く裂けて、先がめくれ上がったもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ささくれ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%95%E3%81%95%E3%81%8F%E3%82%8C-510153"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "指のささくれ",
+        "指にささくれ",
+        "爪のささくれ",
+        "爪の横にささくれ",
+        "ささくれが痛",
+        "ささくれを切"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "たんこぶ",
+      "explanation": "頭などを打った後、皮膚の下がこぶ状に腫れたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんこぶ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%9F%E3%82%93%E3%81%93%E3%81%B6-1363850"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "鼻づまり",
+      "explanation": "鼻の中の空気の通り道が狭まり、鼻で息をしづらい状態。",
+      "aliases": [
+        "鼻詰まり"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はなづまり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "自律神経",
+      "explanation": "意識しなくても、心拍や消化など体の働きを調節する神経。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "じりつしんけい",
+        "sources": [
+          "https://kotobank.jp/word/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C-535829"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体内時計",
+      "explanation": "眠気や体温などに、およそ一日周期のリズムを作る仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たいないどけい",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BD%93%E5%86%85%E6%99%82%E8%A8%88-172974"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "基礎代謝",
+      "explanation": "安静にしているとき、体が生命維持のために消費するエネルギー。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "きそたいしゃ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9F%BA%E7%A4%8E%E4%BB%A3%E8%AC%9D-50761"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平熱",
+      "explanation": "その人が健康なときに保っている、ふだんの体温。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいねつ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B9%B3%E7%86%B1-624223"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "微熱",
+      "explanation": "その人のふだんの体温より、少し高くなった状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びねつ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%AE%E7%86%B1-611986"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "人間ドック",
+      "explanation": "複数の検査を組み合わせ、健康状態を詳しく調べる健診。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にんげんどっく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "BMI",
+      "explanation": "体重を身長の二乗で割って求める、体格の目安となる数値。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "びーえむあい",
+        "sources": [
+          "https://kennet.mhlw.go.jp/information/information/dictionary/metabolic/ym-002.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ツボ",
+      "explanation": "鍼灸や指圧で刺激する、体の決まった場所の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つぼ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "足ツボ",
+        "ツボ押し",
+        "肩のツボ",
+        "指圧のツボ",
+        "足のツボ",
+        "ツボを押",
+        "ツボに鍼"
+      ]
+    },
+    {
+      "term": "整体",
+      "explanation": "手技で筋肉や関節に働きかけ、体を整えようとする施術。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいたい",
+        "sources": [
+          "https://kotobank.jp/word/%E6%95%B4%E4%BD%93-545769"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湿布",
+      "explanation": "体を冷やしたり温めたりするため、当てる布や貼り薬。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しっぷ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B9%BF%E5%B8%83-74205"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "絆創膏",
+      "explanation": "傷口を覆ったり、ガーゼを固定したりする粘着材。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばんそうこう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B5%86%E5%89%B5%E8%86%8F-118217"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寝相",
+      "explanation": "横になって眠っているときの、体の向きや姿勢。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねぞう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AF%9D%E7%9B%B8-595052"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "いびき",
+      "explanation": "眠っているとき、呼吸に伴ってのどなどから出る音。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いびき",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%84%E3%81%B3%E3%81%8D-32010"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "歯ぎしり",
+      "explanation": "睡眠中などに、上下の歯を強くこすり合わせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はぎしり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%AD%AF%E3%81%8E%E3%81%97%E3%82%8A-113558"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "親知らず",
+      "explanation": "生える時期が遅く、歯列のいちばん奥に位置する永久歯。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おやしらず",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A6%AA%E7%9F%A5%E3%82%89%E3%81%9A-41316"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "親知らずを抜",
+        "親知らずが痛",
+        "親知らずの歯",
+        "親知らずが生",
+        "親知らずの抜歯",
+        "親知らずが腫",
+        "歯の親知らず"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "八重歯",
+      "explanation": "歯列からずれ、ほかの歯と重なるように生えた歯。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やえば",
+        "sources": [
+          "https://kotobank.jp/word/%E5%85%AB%E9%87%8D%E6%AD%AF-143407"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "利き手",
+      "explanation": "字を書いたり物を投げたりするとき、使いやすいほうの手。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ききて",
+        "sources": [
+          "https://kotobank.jp/word/%E5%88%A9%E3%81%8D%E6%89%8B-1297317"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "左利き",
+      "explanation": "手を使う作業で、主に左手を使うことや、その人。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひだりきき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B7%A6%E5%88%A9%E3%81%8D-610575"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

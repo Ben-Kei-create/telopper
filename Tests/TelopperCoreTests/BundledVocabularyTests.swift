@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 8349)
-        XCTAssertEqual(catalog.terms.count, 8531)
+        XCTAssertEqual(words.count, 8422)
+        XCTAssertEqual(catalog.terms.count, 8604)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -19,6 +19,20 @@ final class BundledVocabularyTests: XCTestCase {
             XCTAssertTrue(catalog.candidates(in: example).contains { $0.id == term.id }, term.id)
         }
     }
+
+    func testHealthAndBeautyWordsKeepOtherMeaningsSeparate() {
+        let catalog = GlossaryCatalog()
+        let unrelated = "山でクマを見た。笑いのツボが浅い。ささくれた心。マックス・プランクを読んだ。くすみカラーの服。ストレッチ素材のパンツ。"
+        let contextTerms: Set<String> = ["クマ", "ツボ", "ささくれ", "プランク", "くすみ", "ストレッチ"]
+        XCTAssertTrue(Set(catalog.candidates(in: unrelated).map(\.id)).isDisjoint(with: contextTerms))
+
+        let related = "目の下にクマができた。足ツボが気になる。指にささくれができた。サイドプランクで体幹を鍛える。肌のくすみをカバーして、筋肉のストレッチもする。スポーツジムで筋力トレーニングをした。"
+        XCTAssertTrue(Set(catalog.candidates(in: related).map(\.id)).isSuperset(of: contextTerms.union(["ジム", "筋トレ"])))
+        for id in ["熱中症", "BMI", "二重瞼"] {
+            XCTAssertTrue(catalog.terms.first { $0.id == id }?.excludedFromChallenge == true, id)
+        }
+    }
+
     func testImportedDailyWordsKeepAliasesAndLiteralMeaningsSeparate() {
         let catalog = GlossaryCatalog()
         let words = Set(catalog.candidates(in: "ゲーセンからコンビニへ。シャーペンとメアドを確認した。").map(\.id))

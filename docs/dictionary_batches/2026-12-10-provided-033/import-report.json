@@ -1,0 +1,677 @@
+{
+  "checkedAt": "2026-12-10",
+  "batches": [
+    "claude-health-001",
+    "claude-beauty-fitness-001"
+  ],
+  "entries": [
+    {
+      "original": "肩こり",
+      "result": "既存見出し",
+      "canonical": "肩こり"
+    },
+    {
+      "original": "筋肉痛",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E7%AD%8B%E8%82%89%E7%97%9B-481643"
+      ]
+    },
+    {
+      "original": "冷え性",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%86%B7%E3%81%88%E6%80%A7-608425"
+      ]
+    },
+    {
+      "original": "寝違え",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AF%9D%E9%81%95%E3%81%88-595096"
+      ]
+    },
+    {
+      "original": "鳥肌",
+      "result": "既存見出し",
+      "canonical": "鳥肌"
+    },
+    {
+      "original": "こむら返り",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1570940"
+      ]
+    },
+    {
+      "original": "しゃっくり",
+      "result": "採用",
+      "sources": [
+        "https://medlineplus.gov/hiccups.html",
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1005650"
+      ]
+    },
+    {
+      "original": "ぎっくり腰",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1003580"
+      ]
+    },
+    {
+      "original": "五十肩",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%94%E5%8D%81%E8%82%A9-64763"
+      ]
+    },
+    {
+      "original": "立ちくらみ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E7%AB%8B%E3%81%A1%E3%81%8F%E3%82%89%E3%81%BF-1361662"
+      ]
+    },
+    {
+      "original": "貧乏ゆすり",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1490950"
+      ]
+    },
+    {
+      "original": "夏バテ",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1191590",
+        "1610990"
+      ]
+    },
+    {
+      "original": "熱中症",
+      "result": "採用",
+      "sources": [
+        "https://www.wbgt.env.go.jp/heatillness.php",
+        "https://kotobank.jp/word/%E7%86%B1%E4%B8%AD%E7%97%87-177119"
+      ]
+    },
+    {
+      "original": "花粉症",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8A%B1%E7%B2%89%E7%97%87-46359"
+      ]
+    },
+    {
+      "original": "猫背",
+      "result": "既存見出し",
+      "canonical": "猫背"
+    },
+    {
+      "original": "ものもらい",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%82%82%E3%81%AE%E3%82%82%E3%82%89%E3%81%84-142677"
+      ]
+    },
+    {
+      "original": "しもやけ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%97%E3%82%82%E3%82%84%E3%81%91-75421"
+      ]
+    },
+    {
+      "original": "ささくれ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%95%E3%81%95%E3%81%8F%E3%82%8C-510153"
+      ]
+    },
+    {
+      "original": "たんこぶ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%9F%E3%82%93%E3%81%93%E3%81%B6-1363850"
+      ]
+    },
+    {
+      "original": "鼻づまり",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1486910"
+      ]
+    },
+    {
+      "original": "自律神経",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E8%87%AA%E5%BE%8B%E7%A5%9E%E7%B5%8C-535829"
+      ]
+    },
+    {
+      "original": "体内時計",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BD%93%E5%86%85%E6%99%82%E8%A8%88-172974"
+      ]
+    },
+    {
+      "original": "基礎代謝",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%9F%BA%E7%A4%8E%E4%BB%A3%E8%AC%9D-50761"
+      ]
+    },
+    {
+      "original": "平熱",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B9%B3%E7%86%B1-624223"
+      ]
+    },
+    {
+      "original": "微熱",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BE%AE%E7%86%B1-611986"
+      ]
+    },
+    {
+      "original": "人間ドック",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1638750"
+      ]
+    },
+    {
+      "original": "BMI",
+      "result": "採用",
+      "sources": [
+        "https://kennet.mhlw.go.jp/information/information/dictionary/metabolic/ym-002.html"
+      ]
+    },
+    {
+      "original": "メタボ",
+      "result": "既存見出し",
+      "canonical": "メタボリックシンドローム"
+    },
+    {
+      "original": "ツボ",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1433870",
+        "2215030"
+      ]
+    },
+    {
+      "original": "整体",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%95%B4%E4%BD%93-545769"
+      ]
+    },
+    {
+      "original": "湿布",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B9%BF%E5%B8%83-74205"
+      ]
+    },
+    {
+      "original": "絆創膏",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B5%86%E5%89%B5%E8%86%8F-118217"
+      ]
+    },
+    {
+      "original": "寝相",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AF%9D%E7%9B%B8-595052"
+      ]
+    },
+    {
+      "original": "いびき",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%84%E3%81%B3%E3%81%8D-32010"
+      ]
+    },
+    {
+      "original": "歯ぎしり",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%AD%AF%E3%81%8E%E3%81%97%E3%82%8A-113558"
+      ]
+    },
+    {
+      "original": "親知らず",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A6%AA%E7%9F%A5%E3%82%89%E3%81%9A-41316"
+      ]
+    },
+    {
+      "original": "八重歯",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%85%AB%E9%87%8D%E6%AD%AF-143407"
+      ]
+    },
+    {
+      "original": "利き手",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%88%A9%E3%81%8D%E6%89%8B-1297317"
+      ]
+    },
+    {
+      "original": "左利き",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B7%A6%E5%88%A9%E3%81%8D-610575"
+      ]
+    },
+    {
+      "original": "日焼け止め",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%97%A5%E7%84%BC%E3%81%91%E6%AD%A2%E3%82%81-682403"
+      ]
+    },
+    {
+      "original": "化粧水",
+      "result": "採用",
+      "sources": [
+        "https://www.shiseido.co.jp/sw/beautyinfo/DB008128/",
+        "https://kotobank.jp/word/%E5%8C%96%E7%B2%A7%E6%B0%B4-162681",
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1577050",
+        "2694320"
+      ]
+    },
+    {
+      "original": "二重瞼",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%8C%E9%87%8D%E7%9E%BC-124917"
+      ]
+    },
+    {
+      "original": "有酸素運動",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9C%89%E9%85%B8%E7%B4%A0%E9%81%8B%E5%8B%95-188021"
+      ]
+    },
+    {
+      "original": "準備運動",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BA%96%E5%82%99%E9%81%8B%E5%8B%95-1996503"
+      ]
+    },
+    {
+      "original": "万歩計",
+      "result": "採用",
+      "sources": [
+        "https://www.yamasa-tokei.co.jp/top_category/pedometer_registered_trademark.html",
+        "https://kotobank.jp/word/%E4%B8%87%E6%AD%A9%E8%A8%88-636845"
+      ]
+    },
+    {
+      "original": "すっぴん",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1919470"
+      ]
+    },
+    {
+      "original": "ラジオ体操",
+      "result": "採用",
+      "sources": [
+        "https://www.jp-life.japanpost.jp/radio/",
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2221140"
+      ]
+    },
+    {
+      "original": "保湿",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BF%9D%E6%B9%BF-629919"
+      ]
+    },
+    {
+      "original": "乳液",
+      "result": "採用",
+      "sources": [
+        "https://www.shiseido.co.jp/sw/beautyinfo/DB008128/",
+        "https://kotobank.jp/word/%E4%B9%B3%E6%B6%B2-162704"
+      ]
+    },
+    {
+      "original": "美容液",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E7%BE%8E%E5%AE%B9%E6%B6%B2-162715"
+      ]
+    },
+    {
+      "original": "クレンジング",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2182130"
+      ]
+    },
+    {
+      "original": "ファンデーション",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1108730",
+        "2782480"
+      ]
+    },
+    {
+      "original": "スキンケア",
+      "result": "採用",
+      "sources": [
+        "https://www.shiseido.co.jp/sw/beautyinfo/DB008128/",
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1068120"
+      ]
+    },
+    {
+      "original": "毛穴",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E6%AF%9B%E7%A9%B4-187553"
+      ]
+    },
+    {
+      "original": "くすみ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%8F%E3%81%99%E3%81%BF-187561"
+      ]
+    },
+    {
+      "original": "ほうれい線",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2699830"
+      ]
+    },
+    {
+      "original": "クマ",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2131810"
+      ]
+    },
+    {
+      "original": "むくみ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E3%82%80%E3%81%8F%E3%81%BF-14169"
+      ]
+    },
+    {
+      "original": "ネイル",
+      "result": "採用",
+      "sources": [
+        "https://www.nail.or.jp/about/index.html#aboutNailist",
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2112430"
+      ]
+    },
+    {
+      "original": "まつエク",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2716610",
+        "2716620",
+        "2716630"
+      ]
+    },
+    {
+      "original": "縮毛矯正",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2266890"
+      ]
+    },
+    {
+      "original": "白髪染め",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E7%99%BD%E9%AB%AA%E6%9F%93%E3%82%81-1341857"
+      ]
+    },
+    {
+      "original": "イメチェン",
+      "result": "既存見出し",
+      "canonical": "イメチェン",
+      "addedAlias": "イメージチェンジ",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ]
+    },
+    {
+      "original": "筋トレ",
+      "result": "既存見出し",
+      "canonical": "筋トレ",
+      "addedAlias": "筋力トレーニング",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ]
+    },
+    {
+      "original": "腹筋",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E8%85%B9%E7%AD%8B-604964",
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1501160"
+      ]
+    },
+    {
+      "original": "腕立て伏せ",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E8%85%95%E7%AB%8B%E3%81%A6%E4%BC%8F%E3%81%9B-440984"
+      ]
+    },
+    {
+      "original": "スクワット",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1068740"
+      ]
+    },
+    {
+      "original": "プランク",
+      "result": "採用",
+      "sources": [
+        "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/"
+      ]
+    },
+    {
+      "original": "ストレッチ",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1071500",
+        "1071510"
+      ]
+    },
+    {
+      "original": "体幹",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BD%93%E5%B9%B9-90925"
+      ]
+    },
+    {
+      "original": "インナーマッスル",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2861246"
+      ]
+    },
+    {
+      "original": "プロテイン",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1117530"
+      ]
+    },
+    {
+      "original": "ジム",
+      "result": "既存見出し",
+      "canonical": "ジム",
+      "addedAlias": "スポーツジム",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ]
+    },
+    {
+      "original": "ウォーキング",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2187680"
+      ]
+    },
+    {
+      "original": "ジョギング",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1066360"
+      ]
+    },
+    {
+      "original": "ヨガ",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1137490"
+      ]
+    },
+    {
+      "original": "ピラティス",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "2145290"
+      ]
+    },
+    {
+      "original": "クールダウン",
+      "result": "採用",
+      "sources": [
+        "https://www.edrdg.org/jmdict/j_jmdict.html"
+      ],
+      "jmdictIds": [
+        "1043370",
+        "1043400"
+      ]
+    },
+    {
+      "original": "サウナ",
+      "result": "既存見出し",
+      "canonical": "サウナ"
+    },
+    {
+      "original": "岩盤浴",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B2%A9%E7%9B%A4%E6%B5%B4-471295"
+      ]
+    },
+    {
+      "original": "半身浴",
+      "result": "採用",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8D%8A%E8%BA%AB%E6%B5%B4-606651"
+      ]
+    }
+  ]
+}

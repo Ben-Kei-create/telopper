@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-033-beauty-fitness",
+  "entries": [
+    {
+      "term": "日焼け止め",
+      "explanation": "肌に塗って、肌に届く紫外線を減らすための化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひやけどめ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%97%A5%E7%84%BC%E3%81%91%E6%AD%A2%E3%82%81-682403"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "化粧水",
+      "explanation": "肌の手入れで、水分を補うために使う液状の化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けしょうすい",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/DB008128/",
+          "https://kotobank.jp/word/%E5%8C%96%E7%B2%A7%E6%B0%B4-162681",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二重瞼",
+      "explanation": "上まぶたに折り目があり、線が二重に見えるまぶた。",
+      "aliases": [
+        "二重まぶた"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふたえまぶた",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%8C%E9%87%8D%E7%9E%BC-124917"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "有酸素運動",
+      "explanation": "酸素を使ってエネルギーを作りながら続ける運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうさんそうんどう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9C%89%E9%85%B8%E7%B4%A0%E9%81%8B%E5%8B%95-188021"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "準備運動",
+      "explanation": "本格的に体を動かす前に、動きに慣らすために行う運動。",
+      "aliases": [
+        "ウォーミングアップ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅんびうんどう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%BA%96%E5%82%99%E9%81%8B%E5%8B%95-1996503"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "万歩計",
+      "explanation": "歩いた回数を数える機器に使われる、山佐の登録商標。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんぽけい",
+        "sources": [
+          "https://www.yamasa-tokei.co.jp/top_category/pedometer_registered_trademark.html",
+          "https://kotobank.jp/word/%E4%B8%87%E6%AD%A9%E8%A8%88-636845"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "すっぴん",
+      "explanation": "化粧を落とした後などの、化粧をしていない顔。",
+      "aliases": [
+        "素っぴん"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "すっぴん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "すっぴんで出かけ",
+        "すっぴんで外出",
+        "すっぴんの顔",
+        "すっぴんの肌",
+        "化粧を落としてすっぴん",
+        "素っぴんで出かけ",
+        "すっぴん写真"
+      ]
+    },
+    {
+      "term": "ラジオ体操",
+      "explanation": "放送などで流れる音楽と号令に合わせて行う体操。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らじおたいそう",
+        "sources": [
+          "https://www.jp-life.japanpost.jp/radio/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "保湿",
+      "explanation": "肌などにうるおいを保ち、乾燥しにくくすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほしつ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BF%9D%E6%B9%BF-629919"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "乳液",
+      "explanation": "肌に水分や油分を補うために使う、乳状の化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にゅうえき",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/DB008128/",
+          "https://kotobank.jp/word/%E4%B9%B3%E6%B6%B2-162704"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "乳液を塗",
+        "乳液をつけ",
+        "化粧水と乳液",
+        "化粧水の後に乳液",
+        "乳液で保湿",
+        "肌に乳液",
+        "顔に乳液"
+      ]
+    },
+    {
+      "term": "美容液",
+      "explanation": "肌の手入れで、目的に応じて使う基礎化粧品の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びようえき",
+        "sources": [
+          "https://kotobank.jp/word/%E7%BE%8E%E5%AE%B9%E6%B6%B2-162715"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クレンジング",
+      "explanation": "メイクや余分な皮脂を落とすこと。また、そのための化粧品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くれんじんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "クレンジングオイル",
+        "クレンジングバーム",
+        "メイクのクレンジング",
+        "クレンジングでメイク",
+        "肌のクレンジング",
+        "クレンジングで化粧"
+      ]
+    },
+    {
+      "term": "ファンデーション",
+      "explanation": "顔などに塗り、肌の色むらを整えて見せる化粧品。",
+      "aliases": [
+        "ファンデ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぁんでーしょん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ファンデーションを塗",
+        "リキッドファンデーション",
+        "パウダーファンデーション",
+        "ファンデを塗",
+        "ファンデの色",
+        "肌のファンデーション"
+      ]
+    },
+    {
+      "term": "スキンケア",
+      "explanation": "洗顔や保湿など、皮膚を清潔に保ち整える日々の手入れ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すきんけあ",
+        "sources": [
+          "https://www.shiseido.co.jp/sw/beautyinfo/DB008128/",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "毛穴",
+      "explanation": "皮膚の表面にある、毛が通って生えてくる小さな開口部。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けあな",
+        "sources": [
+          "https://kotobank.jp/word/%E6%AF%9B%E7%A9%B4-187553"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "くすみ",
+      "explanation": "顔などの肌が、普段より暗く色が鈍って見えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くすみ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8F%E3%81%99%E3%81%BF-187561"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "肌のくすみ",
+        "肌にくすみ",
+        "顔のくすみ",
+        "頬のくすみ",
+        "目元のくすみ",
+        "肌がくすみ",
+        "くすみをカバー"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ほうれい線",
+      "explanation": "鼻の両脇から口角の近くにかけて伸びる、皮膚の溝。",
+      "aliases": [
+        "法令線"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうれいせん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "クマ",
+      "explanation": "目の下にできる、周りより黒っぽく見える影や色。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くま",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "目の下のクマ",
+        "目の下にクマ",
+        "目元のクマ",
+        "目の下のくま",
+        "目の下にくま",
+        "目の下の隈",
+        "目の下に隈"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "むくみ",
+      "explanation": "組織に水分がたまり、顔や手足などが腫れぼったくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むくみ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%82%80%E3%81%8F%E3%81%BF-14169"
+        ]
+      },
+      "conversationTags": [
+        "empathy",
+        "curiosity"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ネイル",
+      "explanation": "爪に色や飾りをつけたり、形を整えたりするおしゃれ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねいる",
+        "sources": [
+          "https://www.nail.or.jp/about/index.html#aboutNailist",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ネイルを塗",
+        "ネイルの色",
+        "ジェルネイル",
+        "ネイルサロン",
+        "ネイルを変",
+        "ネイルを替",
+        "ネイルのデザイン"
+      ]
+    },
+    {
+      "term": "まつエク",
+      "explanation": "自分のまつげに人工の毛を付け、長さや量を出す施術。",
+      "aliases": [
+        "まつげエクステ",
+        "まつげエクステンション",
+        "マツエク"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "まつえく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ]
+    },
+    {
+      "term": "縮毛矯正",
+      "explanation": "薬剤などを使って、くせのある髪をまっすぐに整える施術。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅくもうきょうせい",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白髪染め",
+      "explanation": "白髪に色を入れて目立ちにくくすること。また、その染料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しらがぞめ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%99%BD%E9%AB%AA%E6%9F%93%E3%82%81-1341857"
+        ]
+      },
+      "conversationTags": [
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "腹筋",
+      "explanation": "体の前や横を支える、おなかの部分にある筋肉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふっきん",
+        "sources": [
+          "https://kotobank.jp/word/%E8%85%B9%E7%AD%8B-604964",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "腕立て伏せ",
+      "explanation": "うつぶせで体を支え、腕を曲げ伸ばしして体を上下する運動。",
+      "aliases": [
+        "腕立て"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うでたてふせ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%85%95%E7%AB%8B%E3%81%A6%E4%BC%8F%E3%81%9B-440984"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スクワット",
+      "explanation": "立った姿勢から腰を落とし、再び立ち上がる運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すくわっと",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プランク",
+      "explanation": "ひじなどで体を支え、胴体をまっすぐ保つ運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらんく",
+        "sources": [
+          "https://www.acefitness.org/resources/everyone/exercise-library/32/front-plank/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ひじをついてプランク",
+        "肘をついてプランク",
+        "プランクで体幹",
+        "筋トレのプランク",
+        "体幹のプランク",
+        "プランクを30秒",
+        "サイドプランク"
+      ]
+    },
+    {
+      "term": "ストレッチ",
+      "explanation": "体を動かすときなどに、筋肉を伸ばすための運動。",
+      "aliases": [
+        "ストレッチング"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すとれっち",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "筋肉のストレッチ",
+        "体のストレッチ",
+        "ストレッチをする",
+        "ストレッチをして",
+        "ストレッチした",
+        "ストレッチで体",
+        "ストレッチング",
+        "寝る前のストレッチ",
+        "運動前のストレッチ"
+      ]
+    },
+    {
+      "term": "体幹",
+      "explanation": "人の体のうち、頭や手足を除いた胴体の部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいかん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BD%93%E5%B9%B9-90925"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "インナーマッスル",
+      "explanation": "体の表面から離れ、体の深い所に位置する筋肉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんなーまっする",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "プロテイン",
+      "explanation": "食事などでたんぱく質を補うための、粉末などの食品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷろていん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "プロテインを飲",
+        "プロテインを溶",
+        "プロテインパウダー",
+        "粉末のプロテイン",
+        "プロテインバー",
+        "プロテインドリンク"
+      ]
+    },
+    {
+      "term": "ウォーキング",
+      "explanation": "運動や健康づくりとして、意識して歩くこと。",
+      "aliases": [
+        "ウオーキング"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うぉーきんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ジョギング",
+      "explanation": "体力づくりなどのために、無理のない速さで走る運動。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょぎんぐ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ヨガ",
+      "explanation": "インドに由来し、姿勢や呼吸、瞑想などを使う心身の鍛錬法。",
+      "aliases": [
+        "ヨーガ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よが",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ピラティス",
+      "explanation": "呼吸と体の動きを意識し、姿勢や動作を整える運動法。",
+      "aliases": [
+        "ピラテス"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴらてぃす",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "クールダウン",
+      "explanation": "運動後に動きをゆるめ、呼吸や心拍を落ち着かせること。",
+      "aliases": [
+        "クーリングダウン"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くーるだうん",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "運動後のクールダウン",
+        "練習後にクールダウン",
+        "ランニングのクールダウン",
+        "クールダウンで歩",
+        "クールダウンのストレッチ",
+        "筋トレのクールダウン"
+      ]
+    },
+    {
+      "term": "岩盤浴",
+      "explanation": "温めた石の板の上に横になり、体を温める入浴法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がんばんよく",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B2%A9%E7%9B%A4%E6%B5%B4-471295"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "半身浴",
+      "explanation": "湯の中にみぞおちのあたりまで入り、下半身を温める入浴法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はんしんよく",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%8A%E8%BA%AB%E6%B5%B4-606651"
+        ]
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

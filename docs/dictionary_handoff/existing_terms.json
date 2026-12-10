@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-10",
-  "count": 8718,
+  "count": 8791,
   "terms": [
     {
       "term": "サウナ",
@@ -2226,7 +2226,9 @@
     },
     {
       "term": "ジム",
-      "aliases": []
+      "aliases": [
+        "スポーツジム"
+      ]
     },
     {
       "term": "テニス",
@@ -34494,7 +34496,9 @@
     },
     {
       "term": "イメチェン",
-      "aliases": []
+      "aliases": [
+        "イメージチェンジ"
+      ]
     },
     {
       "term": "イメージアップ",
@@ -35036,7 +35040,9 @@
     },
     {
       "term": "筋トレ",
-      "aliases": []
+      "aliases": [
+        "筋力トレーニング"
+      ]
     },
     {
       "term": "キーホルダー",
@@ -38441,6 +38447,334 @@
     },
     {
       "term": "登校班",
+      "aliases": []
+    },
+    {
+      "term": "筋肉痛",
+      "aliases": []
+    },
+    {
+      "term": "冷え性",
+      "aliases": [
+        "冷え症"
+      ]
+    },
+    {
+      "term": "寝違え",
+      "aliases": []
+    },
+    {
+      "term": "こむら返り",
+      "aliases": []
+    },
+    {
+      "term": "しゃっくり",
+      "aliases": []
+    },
+    {
+      "term": "ぎっくり腰",
+      "aliases": []
+    },
+    {
+      "term": "五十肩",
+      "aliases": [
+        "四十肩"
+      ]
+    },
+    {
+      "term": "立ちくらみ",
+      "aliases": []
+    },
+    {
+      "term": "貧乏ゆすり",
+      "aliases": [
+        "貧乏揺すり"
+      ]
+    },
+    {
+      "term": "夏バテ",
+      "aliases": [
+        "夏ばて"
+      ]
+    },
+    {
+      "term": "熱中症",
+      "aliases": []
+    },
+    {
+      "term": "花粉症",
+      "aliases": []
+    },
+    {
+      "term": "ものもらい",
+      "aliases": []
+    },
+    {
+      "term": "しもやけ",
+      "aliases": []
+    },
+    {
+      "term": "ささくれ",
+      "aliases": []
+    },
+    {
+      "term": "たんこぶ",
+      "aliases": []
+    },
+    {
+      "term": "鼻づまり",
+      "aliases": [
+        "鼻詰まり"
+      ]
+    },
+    {
+      "term": "自律神経",
+      "aliases": []
+    },
+    {
+      "term": "体内時計",
+      "aliases": []
+    },
+    {
+      "term": "基礎代謝",
+      "aliases": []
+    },
+    {
+      "term": "平熱",
+      "aliases": []
+    },
+    {
+      "term": "微熱",
+      "aliases": []
+    },
+    {
+      "term": "人間ドック",
+      "aliases": []
+    },
+    {
+      "term": "BMI",
+      "aliases": []
+    },
+    {
+      "term": "ツボ",
+      "aliases": []
+    },
+    {
+      "term": "整体",
+      "aliases": []
+    },
+    {
+      "term": "湿布",
+      "aliases": []
+    },
+    {
+      "term": "絆創膏",
+      "aliases": []
+    },
+    {
+      "term": "寝相",
+      "aliases": []
+    },
+    {
+      "term": "いびき",
+      "aliases": []
+    },
+    {
+      "term": "歯ぎしり",
+      "aliases": []
+    },
+    {
+      "term": "親知らず",
+      "aliases": []
+    },
+    {
+      "term": "八重歯",
+      "aliases": []
+    },
+    {
+      "term": "利き手",
+      "aliases": []
+    },
+    {
+      "term": "左利き",
+      "aliases": []
+    },
+    {
+      "term": "日焼け止め",
+      "aliases": []
+    },
+    {
+      "term": "化粧水",
+      "aliases": []
+    },
+    {
+      "term": "二重瞼",
+      "aliases": [
+        "二重まぶた"
+      ]
+    },
+    {
+      "term": "有酸素運動",
+      "aliases": []
+    },
+    {
+      "term": "準備運動",
+      "aliases": [
+        "ウォーミングアップ"
+      ]
+    },
+    {
+      "term": "万歩計",
+      "aliases": []
+    },
+    {
+      "term": "すっぴん",
+      "aliases": [
+        "素っぴん"
+      ]
+    },
+    {
+      "term": "ラジオ体操",
+      "aliases": []
+    },
+    {
+      "term": "保湿",
+      "aliases": []
+    },
+    {
+      "term": "乳液",
+      "aliases": []
+    },
+    {
+      "term": "美容液",
+      "aliases": []
+    },
+    {
+      "term": "クレンジング",
+      "aliases": []
+    },
+    {
+      "term": "ファンデーション",
+      "aliases": [
+        "ファンデ"
+      ]
+    },
+    {
+      "term": "スキンケア",
+      "aliases": []
+    },
+    {
+      "term": "毛穴",
+      "aliases": []
+    },
+    {
+      "term": "くすみ",
+      "aliases": []
+    },
+    {
+      "term": "ほうれい線",
+      "aliases": [
+        "法令線"
+      ]
+    },
+    {
+      "term": "クマ",
+      "aliases": []
+    },
+    {
+      "term": "むくみ",
+      "aliases": []
+    },
+    {
+      "term": "ネイル",
+      "aliases": []
+    },
+    {
+      "term": "まつエク",
+      "aliases": [
+        "まつげエクステ",
+        "まつげエクステンション",
+        "マツエク"
+      ]
+    },
+    {
+      "term": "縮毛矯正",
+      "aliases": []
+    },
+    {
+      "term": "白髪染め",
+      "aliases": []
+    },
+    {
+      "term": "腹筋",
+      "aliases": []
+    },
+    {
+      "term": "腕立て伏せ",
+      "aliases": [
+        "腕立て"
+      ]
+    },
+    {
+      "term": "スクワット",
+      "aliases": []
+    },
+    {
+      "term": "プランク",
+      "aliases": []
+    },
+    {
+      "term": "ストレッチ",
+      "aliases": [
+        "ストレッチング"
+      ]
+    },
+    {
+      "term": "体幹",
+      "aliases": []
+    },
+    {
+      "term": "インナーマッスル",
+      "aliases": []
+    },
+    {
+      "term": "プロテイン",
+      "aliases": []
+    },
+    {
+      "term": "ウォーキング",
+      "aliases": [
+        "ウオーキング"
+      ]
+    },
+    {
+      "term": "ジョギング",
+      "aliases": []
+    },
+    {
+      "term": "ヨガ",
+      "aliases": [
+        "ヨーガ"
+      ]
+    },
+    {
+      "term": "ピラティス",
+      "aliases": [
+        "ピラテス"
+      ]
+    },
+    {
+      "term": "クールダウン",
+      "aliases": [
+        "クーリングダウン"
+      ]
+    },
+    {
+      "term": "岩盤浴",
+      "aliases": []
+    },
+    {
+      "term": "半身浴",
       "aliases": []
     }
   ]
