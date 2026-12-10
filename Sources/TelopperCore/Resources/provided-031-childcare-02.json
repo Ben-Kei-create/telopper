@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-031-childcare-02",
+  "entries": [
+    {
+      "term": "お遊戯会",
+      "explanation": "園児などが歌や踊り、劇などを披露する発表会。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おゆうぎかい",
+        "sources": [
+          "https://www.kainan-kdg.ed.jp/news/14426"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "英才教育",
+      "explanation": "優れた才能を持つ子供の能力を伸ばすための特別な教育。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えいさいきょういく",
+        "sources": [
+          "https://kotobank.jp/word/%E8%8B%B1%E6%89%8D%E6%95%99%E8%82%B2-35876"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お受験",
+      "explanation": "幼稚園や小学校などの受験や、その準備を指す俗な言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "おじゅけん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%A1%E5%8F%97%E9%A8%93-452535"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "思春期",
+      "explanation": "子供から大人へと、心身が大きく変化していく時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ししゅんき",
+        "sources": [
+          "https://kotobank.jp/word/%E6%80%9D%E6%98%A5%E6%9C%9F-519324"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "過保護",
+      "explanation": "子供などに対して、必要以上に保護を与えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かほご",
+        "sources": [
+          "https://kotobank.jp/word/%E9%81%8E%E4%BF%9D%E8%AD%B7-46466"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "チャイルドシート",
+      "explanation": "車の座席に取り付け、子供の体を支えて守る補助座席。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃいるどしーと",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A1%E3%82%84%E3%81%84%E3%82%8B%E3%81%A9%E3%81%97%E3%83%BC%E3%81%A8-3159029"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トイトレ",
+      "explanation": "子供などがトイレで排泄できるようにする練習の略称。",
+      "aliases": [
+        "トイレトレーニング"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "といとれ",
+        "sources": [
+          "https://pigeon.info/toleppy/process/index.html"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

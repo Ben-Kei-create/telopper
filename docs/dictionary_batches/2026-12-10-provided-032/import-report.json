@@ -1,0 +1,349 @@
+{
+  "batchId": "claude-school-001",
+  "inputCount": 56,
+  "counts": {
+    "added": 42,
+    "duplicate": 14
+  },
+  "held": 0,
+  "excluded": 0,
+  "entries": [
+    {
+      "term": "内申書",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "偏差値",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "偏差値"
+    },
+    {
+      "term": "授業参観",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "授業参観"
+    },
+    {
+      "term": "通知表",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "通知表"
+    },
+    {
+      "term": "林間学校",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "浪人",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "五月病",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "寺子屋",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "皆勤賞",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "三者面談",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "家庭訪問",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "学級委員",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "日直",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "日直"
+    },
+    {
+      "term": "上履き",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "連絡帳",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "連絡帳"
+    },
+    {
+      "term": "始業式",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "終業式",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "定期テスト",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "定期テスト"
+    },
+    {
+      "term": "内申点",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "推薦入試",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "共通テスト",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "模試",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "滑り止め",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "併願",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "専願",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "過去問",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "赤点",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "追試",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "追試験",
+      "reason": "提供された別名「追試験」が既存の見出し。実験の追試とは区別する。"
+    },
+    {
+      "term": "補習",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "帰宅部",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "部活動",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "部活"
+    },
+    {
+      "term": "文化祭",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "文化祭"
+    },
+    {
+      "term": "修学旅行",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "修学旅行"
+    },
+    {
+      "term": "遠足",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "遠足"
+    },
+    {
+      "term": "卒業アルバム",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "学ラン",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-01"
+    },
+    {
+      "term": "校則",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "自由研究",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "自由研究"
+    },
+    {
+      "term": "読書感想文",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "夏期講習",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "冬期講習",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "一夜漬け",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "ノー勉",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "飛び級",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "留年",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "休学",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "単位",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "ゼミ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "オープンキャンパス",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "奨学金",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "学割",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "担任",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "担任"
+    },
+    {
+      "term": "教育実習",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "PTA",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "登校班",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-032-school-02"
+    },
+    {
+      "term": "放課後",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "放課後"
+    }
+  ]
+}

@@ -1,0 +1,829 @@
+{
+  "sourceURL": "https://claude.ai/public/artifacts/e2bb52e2-5831-4a19-8eab-cdd0335faa05",
+  "batchId": "claude-idioms-001",
+  "inputCount": 136,
+  "counts": {
+    "duplicate": 95,
+    "added": 7,
+    "excluded": 1,
+    "unverified": 33
+  },
+  "entries": [
+    {
+      "term": "朝飯前",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "朝飯前"
+    },
+    {
+      "term": "腑に落ちる",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "腑に落ちる"
+    },
+    {
+      "term": "耳が痛い",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "耳が痛い"
+    },
+    {
+      "term": "油を売る",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "油を売る"
+    },
+    {
+      "term": "犬猿の仲",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "犬猿の仲"
+    },
+    {
+      "term": "三日坊主",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "三日坊主"
+    },
+    {
+      "term": "一期一会",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "一期一会"
+    },
+    {
+      "term": "灯台下暗し",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "灯台下暗し"
+    },
+    {
+      "term": "情けは人の為ならず",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "情けは人の為ならず"
+    },
+    {
+      "term": "役不足",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "気が置けない",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "他力本願",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "他力本願"
+    },
+    {
+      "term": "二つ返事",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "太鼓判",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "八方美人",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "八方美人"
+    },
+    {
+      "term": "確信犯",
+      "section": "candidates",
+      "status": "excluded",
+      "reason": "犯罪を扱う語としてオーナーの掲載対象外方針を適用"
+    },
+    {
+      "term": "姑息",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "姑息"
+    },
+    {
+      "term": "檄を飛ばす",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "棚から牡丹餅",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "棚から牡丹餅"
+    },
+    {
+      "term": "敷居が高い",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "鯖を読む",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "猫の手も借りたい",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "猫の手も借りたい"
+    },
+    {
+      "term": "猫に小判",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "猫に小判"
+    },
+    {
+      "term": "馬の耳に念仏",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "馬の耳に念仏"
+    },
+    {
+      "term": "焼け石に水",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "焼け石に水"
+    },
+    {
+      "term": "寝耳に水",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "寝耳に水"
+    },
+    {
+      "term": "急がば回れ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "急がば回れ"
+    },
+    {
+      "term": "石の上にも三年",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "石の上にも三年"
+    },
+    {
+      "term": "猿も木から落ちる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "猿も木から落ちる"
+    },
+    {
+      "term": "花より団子",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "花より団子"
+    },
+    {
+      "term": "雨降って地固まる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "雨降って地固まる"
+    },
+    {
+      "term": "鬼に金棒",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "口は災いの元",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "口は災いの元"
+    },
+    {
+      "term": "後の祭り",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "後の祭り"
+    },
+    {
+      "term": "住めば都",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "住めば都"
+    },
+    {
+      "term": "知らぬが仏",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "知らぬが仏"
+    },
+    {
+      "term": "二度あることは三度ある",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "二度あることは三度ある"
+    },
+    {
+      "term": "泣きっ面に蜂",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "泣きっ面に蜂"
+    },
+    {
+      "term": "能ある鷹は爪を隠す",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "能ある鷹は爪を隠す"
+    },
+    {
+      "term": "弘法も筆の誤り",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "弘法も筆の誤り"
+    },
+    {
+      "term": "良薬は口に苦し",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "良薬は口に苦し"
+    },
+    {
+      "term": "転ばぬ先の杖",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "転ばぬ先の杖"
+    },
+    {
+      "term": "三人寄れば文殊の知恵",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "三人寄れば文殊の知恵"
+    },
+    {
+      "term": "親しき仲にも礼儀あり",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "親しき仲にも礼儀あり"
+    },
+    {
+      "term": "類は友を呼ぶ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "類は友を呼ぶ"
+    },
+    {
+      "term": "備えあれば憂いなし",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "備えあれば憂いなし"
+    },
+    {
+      "term": "塵も積もれば山となる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "塵も積もれば山となる"
+    },
+    {
+      "term": "早起きは三文の徳",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "早起きは三文の徳"
+    },
+    {
+      "term": "笑う門には福来る",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "笑う門には福来る"
+    },
+    {
+      "term": "百聞は一見にしかず",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "百聞は一見にしかず"
+    },
+    {
+      "term": "井の中の蛙",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "井の中の蛙"
+    },
+    {
+      "term": "河童の川流れ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "河童の川流れ"
+    },
+    {
+      "term": "目から鱗",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "目から鱗"
+    },
+    {
+      "term": "顔が広い",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "顔が広い"
+    },
+    {
+      "term": "口が堅い",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "口が堅い"
+    },
+    {
+      "term": "口が滑る",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "口が滑る"
+    },
+    {
+      "term": "足を引っ張る",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "足を引っ張る"
+    },
+    {
+      "term": "首を長くする",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "首を長くする"
+    },
+    {
+      "term": "手を焼く",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "手を焼く"
+    },
+    {
+      "term": "骨が折れる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "骨が折れる"
+    },
+    {
+      "term": "羽を伸ばす",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "羽を伸ばす"
+    },
+    {
+      "term": "釘を刺す",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "釘を刺す"
+    },
+    {
+      "term": "棚に上げる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "棚に上げる"
+    },
+    {
+      "term": "水に流す",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "水に流す"
+    },
+    {
+      "term": "図に乗る",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "図に乗る"
+    },
+    {
+      "term": "馬が合う",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "馬が合う"
+    },
+    {
+      "term": "腕が鳴る",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "腕が鳴る"
+    },
+    {
+      "term": "鼻が高い",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "鼻が高い"
+    },
+    {
+      "term": "顔に泥を塗る",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "顔に泥を塗る"
+    },
+    {
+      "term": "頭が上がらない",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "頭が上がらない"
+    },
+    {
+      "term": "目がない",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "目がない"
+    },
+    {
+      "term": "揚げ足を取る",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "一目置く",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "二の足を踏む",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "二の舞",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "白羽の矢が立つ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "お茶を濁す",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "さじを投げる",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "根掘り葉掘り",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "埒が明かない",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "けりをつける",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "一石二鳥",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "一石二鳥"
+    },
+    {
+      "term": "自業自得",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "自業自得"
+    },
+    {
+      "term": "以心伝心",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "以心伝心"
+    },
+    {
+      "term": "十人十色",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "十人十色"
+    },
+    {
+      "term": "一長一短",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "一長一短"
+    },
+    {
+      "term": "一目瞭然",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "一目瞭然"
+    },
+    {
+      "term": "右往左往",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "右往左往"
+    },
+    {
+      "term": "臨機応変",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "臨機応変"
+    },
+    {
+      "term": "優柔不断",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "優柔不断"
+    },
+    {
+      "term": "半信半疑",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "半信半疑"
+    },
+    {
+      "term": "本末転倒",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "本末転倒"
+    },
+    {
+      "term": "試行錯誤",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "試行錯誤"
+    },
+    {
+      "term": "五里霧中",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "五里霧中"
+    },
+    {
+      "term": "四苦八苦",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "四苦八苦"
+    },
+    {
+      "term": "無我夢中",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "無我夢中"
+    },
+    {
+      "term": "心機一転",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "心機一転"
+    },
+    {
+      "term": "起死回生",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "起死回生"
+    },
+    {
+      "term": "異口同音",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "異口同音"
+    },
+    {
+      "term": "適材適所",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "適材適所"
+    },
+    {
+      "term": "温故知新",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "温故知新"
+    },
+    {
+      "term": "大器晩成",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "大器晩成"
+    },
+    {
+      "term": "言語道断",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "言語道断"
+    },
+    {
+      "term": "前代未聞",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "前代未聞"
+    },
+    {
+      "term": "紆余曲折",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "紆余曲折"
+    },
+    {
+      "term": "喜怒哀楽",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "喜怒哀楽"
+    },
+    {
+      "term": "和洋折衷",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "和洋折衷"
+    },
+    {
+      "term": "疑心暗鬼",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "疑心暗鬼"
+    },
+    {
+      "term": "我田引水",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "我田引水"
+    },
+    {
+      "term": "針小棒大",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "針小棒大"
+    },
+    {
+      "term": "付和雷同",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "付和雷同"
+    },
+    {
+      "term": "青天の霹靂",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "杞憂",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "杞憂"
+    },
+    {
+      "term": "蛇足",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "矛盾",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "漁夫の利",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "背水の陣",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "背水の陣"
+    },
+    {
+      "term": "呉越同舟",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "破天荒",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "失笑",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "失笑"
+    },
+    {
+      "term": "なし崩し",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "世間ずれ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "煮詰まる",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "流れに棹さす",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "御の字",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "手前味噌",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "内弁慶",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "判官贔屓",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "天狗になる",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "ピンからキリまで",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "折り紙付き",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "玄人はだし",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "目くじらを立てる",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "腹を割って話す",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "鶴の一声",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "縁の下の力持ち",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    }
+  ],
+  "followUp": {
+    "reviewedAt": "2026-12-10",
+    "previouslyUnverified": 33,
+    "added": 33,
+    "remainingHeld": 0,
+    "report": "../2026-12-10-provided-027/import-report.json"
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-030-life-02",
+  "entries": [
+    {
+      "term": "まとめ買い",
+      "explanation": "食料や日用品などを、一度にたくさん買うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まとめがい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%BA%8F%E3%82%81%E8%B2%B7%E3%81%84-635285"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見切り品",
+      "explanation": "売れ残りなどのため、値段を大きく下げて売る商品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みきりひん",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A6%8B%E5%88%87%E3%82%8A%E5%93%81-637393"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポイ活",
+      "explanation": "買い物などでポイントを効率よく貯め、活用すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ぽいかつ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BD%E3%81%84%E6%B4%BB-2335804"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "エコバッグ",
+      "explanation": "買った品物を入れるため、店へ持参して使う袋。",
+      "aliases": [
+        "マイバッグ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えこばっぐ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BE%E3%81%84%E3%81%B0%E3%81%A4%E3%81%90-633048"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "キャッシュレス",
+      "explanation": "現金を直接使わず、カードなどで支払いや受取をすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっしゅれす",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8D%E3%82%84%E3%81%A4%E3%81%97%E3%82%86%E3%82%8C%E3%81%99-3209742"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "固定費",
+      "explanation": "活動量などの増減によらず、一定してかかる費用。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こていひ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9B%BA%E5%AE%9A%E8%B2%BB%E7%94%A8-502764"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "へそくり",
+      "explanation": "家計とは別に、家族に内緒で貯めるなどした私的なお金。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へそくり",
+        "sources": [
+          "https://kotobank.jp/word/%25E3%2581%25B8%25E3%2581%259D%25E3%2581%258F%25E3%2582%258A-867825"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "医療費控除",
+      "explanation": "支払った医療費が一定額を超えた場合の所得控除。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いりょうひこうじょ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8C%BB%E7%99%82%E8%B2%BB%E6%8E%A7%E9%99%A4-32478"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お中元",
+      "explanation": "夏の時期に、世話になった人へ品物を贈る習慣やその品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おちゅうげん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%AD%E5%85%83-97155"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お歳暮",
+      "explanation": "一年の終わりに、世話になった人へ贈る品物や習慣。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おせいぼ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%AD%B3%E6%9A%AE-86468"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "寸志",
+      "explanation": "ささやかな贈り物や気持ちを、自分からへりくだっていう語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すんし",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AF%B8%E5%BF%97-544266"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心付け",
+      "explanation": "世話になった人に、感謝を表して渡す金銭や品物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こころづけ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%83%E4%BB%98%E3%81%91-500656"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "香典",
+      "explanation": "葬儀などで、香や花に代えて故人に供える金品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうでん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%A6%99%E5%85%B8-62819"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "水引",
+      "explanation": "贈り物の包みや祝儀袋などに掛ける、紙製の飾りひも。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずひき",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B0%B4%E5%BC%95-138668"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "水引を選",
+        "水引を結",
+        "水引の結び",
+        "祝儀袋の水引",
+        "結び切りの水引",
+        "水引飾り"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "回覧板",
+      "explanation": "地域などで連絡文書を順番に回して読むための板。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいらんばん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9B%9E%E8%A6%A7%E6%9D%BF-458680"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "町内会",
+      "explanation": "地域の住民が、親睦や共同活動のために作る自治組織。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうないかい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%94%BA%E5%86%85%E4%BC%9A-98123"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "再配達",
+      "explanation": "不在などで届けられなかった荷物を、もう一度配ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいはいたつ",
+        "sources": [
+          "https://www.post.japanpost.jp/receive/"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湯たんぽ",
+      "explanation": "容器に入れたお湯の熱で、寝床などを温める道具。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆたんぽ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B9%AF%E3%81%9F%E3%82%93%E3%81%BD-1213381"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "床暖房",
+      "explanation": "床の下などに熱源を置き、床面から室内を暖める設備。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆかだんぼう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BA%8A%E6%9A%96%E6%88%BF-162469"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "追い焚き",
+      "explanation": "冷めた風呂のお湯を、もう一度温め直すこと。",
+      "aliases": [
+        "追いだき"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おいだき",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BF%BD%E7%82%8A%E3%81%8D-448495"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二世帯住宅",
+      "explanation": "親と子など、二つの世帯が暮らせるように設計した住宅。",
+      "aliases": [
+        "2世帯住宅"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にせたいじゅうたく",
+        "sources": [
+          "https://kotobank.jp/word/2%E4%B8%96%E5%B8%AF%E4%BD%8F%E5%AE%85-160140"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "持ち家",
+      "explanation": "人から借りているものではなく、自分が所有する家。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もちいえ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%8C%81%E5%AE%B6-645691"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "住宅ローン",
+      "explanation": "住宅の購入や建築、改良などのために受ける融資。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうたくろーん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BD%8F%E5%AE%85%E3%82%8D%E3%83%BC%E3%82%93-3155612"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "頭金",
+      "explanation": "分割払いなどの最初に、代金の一部として払うまとまった金。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あたまきん",
+        "sources": [
+          "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/representation_cms214_211109_09.pdf"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "家の頭金",
+        "住宅の頭金",
+        "頭金を貯め",
+        "頭金として",
+        "車の頭金",
+        "頭金を払って家",
+        "頭金を払って車"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "固定資産税",
+      "explanation": "土地や家屋、償却資産の所有者に課される地方税。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こていしさんぜい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9B%BA%E5%AE%9A%E8%B3%87%E7%94%A3%E7%A8%8E-65406"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -69,7 +69,7 @@ struct HistoryView: View {
                         } else {
                             HStack(alignment: .center, spacing: 8) {
                                 NavigationLink { SessionDetailView(session: session) } label: { row(session) }
-                                    .buttonStyle(.plain)
+                                    .buttonStyle(CardPressStyle())
                                 Menu {
                                     Button(role: .destructive) {
                                         deletingIDs = [session.id]
@@ -82,7 +82,7 @@ struct HistoryView: View {
                                         .frame(width: 44, height: 44)
                                         .tvGlass(in: Circle(), interactive: true)
                                 }
-                                .buttonStyle(.plain)
+                                .buttonStyle(CardPressStyle())
                                 .accessibilityLabel("履歴の操作")
                             }
                         }
@@ -204,7 +204,7 @@ struct SessionDetailView: View {
                                             .frame(maxWidth: .infinity, alignment: .leading)
                                             .background(TVTheme.lime, in: RoundedRectangle(cornerRadius: 10))
                                     }
-                                    .buttonStyle(.plain)
+                                    .buttonStyle(CardPressStyle())
                                     .accessibilityLabel("\(term.term)、この会話で使用。前後の字幕を開く")
                                 }
                             }

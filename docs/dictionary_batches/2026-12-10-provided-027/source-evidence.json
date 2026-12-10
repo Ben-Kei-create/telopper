@@ -1,0 +1,271 @@
+{
+  "checkedAt": "2026-12-10",
+  "method": "提供者の検証済み表示に依存せず、公開辞書・編集者解説等で語義を確認。語釈は独自編集。",
+  "origin": "docs/dictionary_batches/2026-12-10-provided-025",
+  "entries": [
+    {
+      "term": "鬼に金棒",
+      "sources": [
+        "https://kotobank.jp/word/%E9%AC%BC%E3%81%AB%E9%87%91%E6%A3%92-453650"
+      ],
+      "adoptedMeaning": "もともと強いものに、さらに強みが加わること。",
+      "requiresContext": false
+    },
+    {
+      "term": "揚げ足を取る",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8F%9A%E3%81%92%E8%B6%B3%E3%82%92%E5%8F%96%E3%82%8B-3227185"
+      ],
+      "adoptedMeaning": "言い間違いや言葉尻を捉え、責めたりからかったりする。",
+      "requiresContext": false
+    },
+    {
+      "term": "一目置く",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%80%E7%9B%AE%E7%BD%AE%E3%81%8F-433733"
+      ],
+      "adoptedMeaning": "相手の実力を認めて、一段優れた存在として扱う。",
+      "requiresContext": false
+    },
+    {
+      "term": "二の足を踏む",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%8C%E3%81%AE%E8%B6%B3%E3%82%92%E8%B8%8F%E3%82%80-592531"
+      ],
+      "adoptedMeaning": "物事を始めるのをためらい、しりごみすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "二の舞",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%8C%E3%81%AE%E8%88%9E-592553"
+      ],
+      "adoptedMeaning": "ほかの人と同じ失敗を、繰り返してしまうこと。",
+      "requiresContext": true
+    },
+    {
+      "term": "白羽の矢が立つ",
+      "sources": [
+        "https://kotobank.jp/word/%E7%99%BD%E7%BE%BD%E3%81%AE%E7%9F%A2%E3%81%8C%E7%AB%8B%E3%81%A4-535558"
+      ],
+      "adoptedMeaning": "多くの候補の中から、特定の人が選ばれること。",
+      "requiresContext": false
+    },
+    {
+      "term": "お茶を濁す",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8C%B6%E3%82%92%E6%BF%81%E3%81%99-566535"
+      ],
+      "adoptedMeaning": "その場を適当に取り繕い、ごまかして済ませること。",
+      "requiresContext": false
+    },
+    {
+      "term": "さじを投げる",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8C%99%E3%82%92%E6%8A%95%E3%81%92%E3%82%8B-510298"
+      ],
+      "adoptedMeaning": "見込みがないと判断し、解決への努力をやめること。",
+      "requiresContext": true
+    },
+    {
+      "term": "根掘り葉掘り",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A0%B9%E6%8E%98%E3%82%8A%E8%91%89%E6%8E%98%E3%82%8A-595588"
+      ],
+      "adoptedMeaning": "細かいことまで、しつこく徹底的に尋ねる様子。",
+      "requiresContext": false
+    },
+    {
+      "term": "埒が明かない",
+      "sources": [
+        "https://kotobank.jp/word/%E5%9F%92%E3%81%8C%E6%98%8E%E3%81%8F-656204"
+      ],
+      "adoptedMeaning": "話や作業が進まず、決着がつかないこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "けりをつける",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%91%E3%82%8A%E3%82%92%E4%BB%98%E3%81%91%E3%82%8B-491131"
+      ],
+      "adoptedMeaning": "続いていた物事に決着をつけ、終わらせること。",
+      "requiresContext": false
+    },
+    {
+      "term": "青天の霹靂",
+      "sources": [
+        "https://kotobank.jp/word/%E9%9D%92%E5%A4%A9%E3%81%AE%E9%9C%B9%E9%9D%82-545926"
+      ],
+      "adoptedMeaning": "予想していなかった大事件や、突然の衝撃のたとえ。",
+      "requiresContext": false
+    },
+    {
+      "term": "蛇足",
+      "sources": [
+        "https://kotobank.jp/word/%E8%9B%87%E8%B6%B3-560630"
+      ],
+      "adoptedMeaning": "なくてもよいものを加えて、かえって損なうこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "矛盾",
+      "sources": [
+        "https://kotobank.jp/word/%E7%9F%9B%E7%9B%BE-140478"
+      ],
+      "adoptedMeaning": "二つの事柄や主張が、互いに食い違っていること。",
+      "requiresContext": false
+    },
+    {
+      "term": "漁夫の利",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BC%81%E5%A4%AB%E3%81%AE%E5%88%A9-479910"
+      ],
+      "adoptedMeaning": "争う当事者をよそに、第三者が利益を得ること。",
+      "requiresContext": false
+    },
+    {
+      "term": "呉越同舟",
+      "sources": [
+        "https://kotobank.jp/word/%E5%91%89%E8%B6%8A%E5%90%8C%E8%88%9F-498116"
+      ],
+      "adoptedMeaning": "仲の悪い者同士が、同じ場に居たり協力したりすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "破天荒",
+      "sources": [
+        "https://kotobank.jp/word/%E7%A0%B4%E5%A4%A9%E8%8D%92-603153"
+      ],
+      "adoptedMeaning": "本来は、前例のないことを初めて成し遂げること。",
+      "requiresContext": false
+    },
+    {
+      "term": "なし崩し",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B8%88%E3%81%97%E5%B4%A9%E3%81%97-588667"
+      ],
+      "adoptedMeaning": "少しずつ物事を片付けること。曖昧に変える意味にも。",
+      "requiresContext": false
+    },
+    {
+      "term": "世間ずれ",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%96%E9%96%93%E6%93%A6%E3%82%8C-547618"
+      ],
+      "adoptedMeaning": "世間での経験を重ね、ずる賢くなっていること。",
+      "requiresContext": false
+    },
+    {
+      "term": "煮詰まる",
+      "sources": [
+        "https://kotobank.jp/word/%E7%85%AE%E8%A9%B0%E3%82%8B-592412"
+      ],
+      "adoptedMeaning": "議論が結論に近づくこと。行き詰まりの意味にも使う。",
+      "requiresContext": true
+    },
+    {
+      "term": "流れに棹さす",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%81%E3%82%8C%E3%81%AB%E6%A3%B9%E3%81%95%E3%81%99-588227"
+      ],
+      "adoptedMeaning": "物事の勢いに乗り、さらに調子をよくすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "御の字",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BE%A1%E3%81%AE%E5%AD%97-456127"
+      ],
+      "adoptedMeaning": "十分に満足でき、たいへんありがたいと思うこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "手前味噌",
+      "sources": [
+        "https://kotobank.jp/word/%E6%89%8B%E5%89%8D%E5%91%B3%E5%99%8C-576802"
+      ],
+      "adoptedMeaning": "自分で自分のことを、得意になって褒めること。",
+      "requiresContext": false
+    },
+    {
+      "term": "内弁慶",
+      "sources": [
+        "https://kotobank.jp/word/%E5%86%85%E5%BC%81%E6%85%B6-440572"
+      ],
+      "adoptedMeaning": "身内には強気なのに、外では気が弱いこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "判官贔屓",
+      "sources": [
+        "https://kotobank.jp/word/%E5%88%A4%E5%AE%98%E8%B4%94%E5%B1%93-606178"
+      ],
+      "adoptedMeaning": "弱い立場や敗れた側に同情し、肩入れすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "天狗になる",
+      "sources": [
+        "https://kotobank.jp/word/%E5%A4%A9%E7%8B%97%E3%81%AB%E3%81%AA%E3%82%8B-577811"
+      ],
+      "adoptedMeaning": "自分の力を過信し、得意になって思い上がること。",
+      "requiresContext": false
+    },
+    {
+      "term": "ピンからキリまで",
+      "sources": [
+        "https://www.nihongokentei.jp/organ/pdf/31_r04spr.pdf"
+      ],
+      "adoptedMeaning": "最上から最低までなど、幅広い違いがあること。",
+      "requiresContext": false
+    },
+    {
+      "term": "折り紙付き",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8A%98%E7%B4%99%E4%BB%98-3139948"
+      ],
+      "adoptedMeaning": "実力や品質などが、確かだと認められていること。",
+      "requiresContext": true
+    },
+    {
+      "term": "玄人はだし",
+      "sources": [
+        "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=116"
+      ],
+      "adoptedMeaning": "専門家ではないのに、専門家顔負けの腕前であること。",
+      "requiresContext": false
+    },
+    {
+      "term": "目くじらを立てる",
+      "sources": [
+        "https://kotobank.jp/word/%E7%9B%AE%E3%81%8F%E3%81%98%E3%82%89%E3%82%92%E7%AB%8B%E3%81%A6%E3%82%8B-643583"
+      ],
+      "adoptedMeaning": "小さな欠点を取り上げ、厳しくとがめること。",
+      "requiresContext": false
+    },
+    {
+      "term": "腹を割って話す",
+      "sources": [
+        "https://kotobank.jp/word/%E8%85%B9%E3%82%92%E5%89%B2%E3%82%8B-604834"
+      ],
+      "adoptedMeaning": "思っていることを隠さず、本音で話すこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "鶴の一声",
+      "sources": [
+        "https://kotobank.jp/word/%E9%B6%B4%E3%81%AE%E4%B8%80%E5%A3%B0-572887"
+      ],
+      "adoptedMeaning": "多くの意見を抑え、決着させる有力者の一言。",
+      "requiresContext": false
+    },
+    {
+      "term": "縁の下の力持ち",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B8%81%E4%B8%8B%E3%81%AE%E5%8A%9B%E6%8C%81%E3%81%A1-2013883"
+      ],
+      "adoptedMeaning": "人目につかないところで、周囲を支える人。",
+      "requiresContext": false
+    }
+  ]
+}

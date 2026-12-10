@@ -2,21 +2,18 @@ import SwiftUI
 import TelopperCore
 
 struct AboutView: View {
-    @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
-
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
-
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 24) {
                 Text("会話を、気持ちよく楽しむために。")
                     .font(TVTheme.font(25, relativeTo: .title).weight(.bold))
-                TVPanel {
-                    Toggle("テロップが出たときに振動", isOn: $telopHapticsEnabled)
+                NavigationLink { VoiceTutorialView() } label: {
+                    Label("声でテロップを試す", systemImage: "mic.badge.plus")
+                        .font(TVTheme.font(17).weight(.bold))
+                }
+                NavigationLink { RecordingOptionsView() } label: {
+                    Label("詳細設定・バイブレーション", systemImage: "slider.horizontal.3")
                         .font(TVTheme.font(15))
-                        .tint(TVTheme.pink)
-                    Toggle("クリア・結果発表で振動", isOn: $resultHapticsEnabled)
-                        .font(TVTheme.font(15)).tint(TVTheme.pink)
                 }
                 #if DEBUG
                 NavigationLink { PlusPlanPreview() } label: {
@@ -33,7 +30,7 @@ struct AboutView: View {
                 section("端末に残るもの", text: "会話の字幕・解説テロップ・日時・番組の雰囲気・収録時間を、端末内の履歴に保存します。「履歴」から会話ごとに削除できます。端末のバックアップには、OSの設定により含まれる場合があります。")
                 section("ことば図鑑", text: "保存された字幕に出た登録語に、自動でチェックが付きます。単語の意味と登場した会話を見返せます。コンプリート率は登録語全体のうち使用済みの割合です。手動ではチェックを付けられません。会話を削除し、その語が他の履歴にもなければチェックは外れます。音声認識の聞き間違いが反映されることもあります。")
                 section("解説について", text: "この試作版では、登録済みの用語を端末内の辞書から探し、すぐに解説を表示します。生成AIや外部APIは使用していません。解説は一般的な意味の目安で、文脈に合わないこともあります。カード右上のメニューから、その言葉を今回の収録で非表示にできます。通報の外部送信は行いません。")
-                section("今できること", text: "日本語字幕、辞書解説、同意画面、字幕とテロップの履歴、ことば図鑑、よく出ることばTOP10、図鑑の達成率に応じたスタンプ。1回10分で自動終了します。収録中も設定と残り時間の表示・明るさを変更できます。同じことばの解説は1回の収録につき1度です。")
+                section("今できること", text: "日本語字幕、辞書解説、同意画面、字幕とテロップの履歴、ことば図鑑、使う言葉TOP3、語彙力の表示、会話が増えると登場するタイプ名。1回10分で自動終了します。収録中も設定と残り時間の表示・明るさを変更できます。同じことばの解説は1回の収録につき1度です。")
                 section("ことばの提案", text: "図鑑やこの画面から、追加してほしいことばと解説を開発者へ提案できます。GitHubのアカウントが必要で、投稿は公開されます。性的な内容・犯罪関連の語は掲載対象外です。開発者が確認後に採用を判断し、自動登録はしません。")
                 section("これからのこと", text: "AIによる解説生成、動画クリップ書き出し、話者の色分け、英語モード、課金は未対応です。この試作版で料金は発生しません。")
                 NavigationLink { WordEncyclopediaView() } label: {

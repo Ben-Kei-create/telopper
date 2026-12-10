@@ -1,0 +1,255 @@
+{
+  "checkedAt": "2026-12-10",
+  "method": "提供者の検証済み表示に依存せず、公開辞書・編集者解説等で語義を確認。語釈は独自編集。",
+  "origin": "docs/dictionary_batches/2026-12-10-provided-026",
+  "entries": [
+    {
+      "term": "根回し",
+      "sources": [
+        "https://www.iibc-global.org/toeic/support/englishupgrader/business/how_7.html"
+      ],
+      "adoptedMeaning": "物事を円滑に進めるため、関係者に先に話を通すこと。",
+      "requiresContext": true
+    },
+    {
+      "term": "落とし所",
+      "sources": [
+        "https://kotobank.jp/word/%E8%90%BD%E3%81%97%E6%89%80-453432"
+      ],
+      "adoptedMeaning": "話し合いで、双方が納得して決着できる地点。",
+      "requiresContext": false
+    },
+    {
+      "term": "正念場",
+      "sources": [
+        "https://kotobank.jp/word/%E6%AD%A3%E5%BF%B5%E5%A0%B4-532892"
+      ],
+      "adoptedMeaning": "実力や真価が問われる、非常に大切な局面。",
+      "requiresContext": false
+    },
+    {
+      "term": "下馬評",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%8B%E9%A6%AC%E8%A9%95-490926"
+      ],
+      "adoptedMeaning": "関係者ではない人たちがする、予想や評判。",
+      "requiresContext": false
+    },
+    {
+      "term": "金字塔",
+      "sources": [
+        "https://kotobank.jp/word/%E9%87%91%E5%AD%97%E5%A1%94-481226"
+      ],
+      "adoptedMeaning": "後の世まで長く残る、特に優れた業績のたとえ。",
+      "requiresContext": true
+    },
+    {
+      "term": "赤の他人",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B5%A4%E3%81%AE%E4%BB%96%E4%BA%BA-422767"
+      ],
+      "adoptedMeaning": "血縁や特別な関係のない、全くの他人のこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "一張羅",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%80%E5%BC%B5%E7%BE%85-434403"
+      ],
+      "adoptedMeaning": "とっておきの上等な服。また、替えのない一着。",
+      "requiresContext": false
+    },
+    {
+      "term": "験担ぎ",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A8%93%E6%8B%85%E3%81%8E-491570"
+      ],
+      "adoptedMeaning": "よい結果を願い、縁起によい行動や物を選ぶこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "厄年",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8E%84%E5%B9%B4-143538"
+      ],
+      "adoptedMeaning": "災難が多いとされ、身を慎む風習のある年齢。",
+      "requiresContext": false
+    },
+    {
+      "term": "仏滅",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BB%8F%E6%BB%85-866001"
+      ],
+      "adoptedMeaning": "六曜の一つで、万事に凶とされてきた日。",
+      "requiresContext": true
+    },
+    {
+      "term": "大安",
+      "sources": [
+        "https://kotobank.jp/word/%E5%A4%A7%E5%AE%89-316093"
+      ],
+      "adoptedMeaning": "六曜の一つで、何事にも吉とされてきた日。",
+      "requiresContext": false
+    },
+    {
+      "term": "友引",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%8B%E5%BC%95-343473"
+      ],
+      "adoptedMeaning": "六曜の一つで、勝負の決着がつかないとされる日。",
+      "requiresContext": false
+    },
+    {
+      "term": "還暦",
+      "sources": [
+        "https://kotobank.jp/word/%E9%82%84%E6%9A%A6-49781"
+      ],
+      "adoptedMeaning": "干支が一巡する満六十歳を迎えたことを祝う節目。",
+      "requiresContext": false
+    },
+    {
+      "term": "喜寿",
+      "sources": [
+        "https://kotobank.jp/word/%E5%96%9C%E5%AF%BF-50424"
+      ],
+      "adoptedMeaning": "七十七歳の長寿を祝うこと。また、その年齢。",
+      "requiresContext": false
+    },
+    {
+      "term": "米寿",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B1%B3%E5%AF%BF-128945"
+      ],
+      "adoptedMeaning": "八十八歳の長寿を祝うこと。また、その年齢。",
+      "requiresContext": false
+    },
+    {
+      "term": "白寿",
+      "sources": [
+        "https://kotobank.jp/word/%E7%99%BD%E5%AF%BF-600231"
+      ],
+      "adoptedMeaning": "九十九歳の長寿を祝うこと。また、その年齢。",
+      "requiresContext": false
+    },
+    {
+      "term": "古希",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8F%A4%E5%B8%8C-63624"
+      ],
+      "adoptedMeaning": "七十歳の長寿を祝うこと。また、その年齢。",
+      "requiresContext": false
+    },
+    {
+      "term": "金星",
+      "sources": [
+        "https://www.jlogos.com/d001/704987810.html"
+      ],
+      "adoptedMeaning": "相撲で平幕が横綱に勝つこと。転じて大きな手柄。",
+      "requiresContext": true
+    },
+    {
+      "term": "二枚目",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%8C%E6%9E%9A%E7%9B%AE-162216"
+      ],
+      "adoptedMeaning": "歌舞伎の美男役に由来する、容姿のよい男性の呼び名。",
+      "requiresContext": true
+    },
+    {
+      "term": "三枚目",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%89%E6%9E%9A%E7%9B%AE-71495"
+      ],
+      "adoptedMeaning": "歌舞伎の道化役に由来する、人を笑わせる役回り。",
+      "requiresContext": true
+    },
+    {
+      "term": "幕の内弁当",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B9%95%E3%81%AE%E5%86%85%E5%BC%81%E5%BD%93-633729"
+      ],
+      "adoptedMeaning": "白いご飯に、いろいろなおかずを添えた弁当。",
+      "requiresContext": false
+    },
+    {
+      "term": "鏡開き",
+      "sources": [
+        "https://kotobank.jp/word/%E9%8F%A1%E9%96%8B%E3%81%8D-43403"
+      ],
+      "adoptedMeaning": "正月に供えた鏡餅を下げ、割って食べる行事。",
+      "requiresContext": true
+    },
+    {
+      "term": "五月晴れ",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%94%E6%9C%88%E6%99%B4%E3%82%8C-69155"
+      ],
+      "adoptedMeaning": "梅雨の合間の晴れ。また、五月の爽やかな晴天。",
+      "requiresContext": false
+    },
+    {
+      "term": "花冷え",
+      "sources": [
+        "https://kotobank.jp/word/%E8%8A%B1%E5%86%B7%E3%81%88-603689"
+      ],
+      "adoptedMeaning": "桜の花が咲くころに訪れる、一時的な冷え込み。",
+      "requiresContext": false
+    },
+    {
+      "term": "暑さ寒さも彼岸まで",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9A%91%E3%81%95%E5%AF%92%E3%81%95%E3%82%82%E5%BD%BC%E5%B2%B8%E3%81%BE%E3%81%A7-425482"
+      ],
+      "adoptedMeaning": "厳しい暑さや寒さも、彼岸ごろには和らぐということ。",
+      "requiresContext": false
+    },
+    {
+      "term": "辛党",
+      "sources": [
+        "https://kotobank.jp/word/%E8%BE%9B%E5%85%9A-467552"
+      ],
+      "adoptedMeaning": "本来は、甘いものより酒を好む人を指す言葉。",
+      "requiresContext": true
+    },
+    {
+      "term": "炎上",
+      "sources": [
+        "https://kotobank.jp/word/%E7%82%8E%E4%B8%8A-447739"
+      ],
+      "adoptedMeaning": "ネット上の発言などに、批判が大量に集まること。",
+      "requiresContext": true
+    },
+    {
+      "term": "陽キャ",
+      "sources": [
+        "https://www.town.kamikawa.hyogo.jp/kanzaki-hp/0000002817.html"
+      ],
+      "adoptedMeaning": "明るく社交的な人を指して使われる、くだけた呼び名。",
+      "requiresContext": false
+    },
+    {
+      "term": "陰キャ",
+      "sources": [
+        "https://www.town.kamikawa.hyogo.jp/kanzaki-hp/0000002817.html"
+      ],
+      "adoptedMeaning": "内向的で目立たない人を指して使われる俗な呼び名。",
+      "requiresContext": false
+    },
+    {
+      "term": "中二病",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%AD%E4%BA%8C%E7%97%85-689483"
+      ],
+      "adoptedMeaning": "特別な自分を演出する言動の俗称。医学上の病名ではない。",
+      "requiresContext": false
+    },
+    {
+      "term": "親ガチャ",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A6%AA%E3%81%8C%E3%81%A1%E3%82%83-3204068"
+      ],
+      "adoptedMeaning": "選べない家庭環境を、くじの当たり外れに例える俗語。",
+      "requiresContext": false
+    }
+  ]
+}

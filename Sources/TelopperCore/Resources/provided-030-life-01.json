@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-030-life-01",
+  "entries": [
+    {
+      "term": "礼金",
+      "explanation": "家や部屋を借りる際、謝礼として貸主に払う一時金。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいきん",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A4%BC%E9%87%91-660923"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "礼金ゼロ",
+        "敷金と礼金",
+        "礼金と敷金",
+        "礼金がかか",
+        "物件の礼金",
+        "家賃と礼金"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "印鑑証明",
+      "explanation": "印影が登録済みの印鑑と同じだと公的に証明すること。",
+      "aliases": [
+        "印鑑登録証明書"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんかんしょうめい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%B0%E9%91%91%E8%A8%BC%E6%98%8E-32806"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "内祝い",
+      "explanation": "自分の家の祝い事に際して、親しい人へ贈る品など。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うちいわい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%86%85%E7%A5%9D%E3%81%84-1508180"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "熨斗",
+      "explanation": "祝いの贈り物に添える、のし鮑に由来する飾り。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のし",
+        "sources": [
+          "https://kotobank.jp/word/%E7%86%A8%E6%96%97-112174"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "熨斗紙",
+        "のし紙",
+        "熨斗をつけ",
+        "のしをつけ",
+        "熨斗を付け",
+        "のしを付け"
+      ],
+      "requiresContext": true,
+      "excludedSuffixes": [
+        "て返す",
+        "て返し",
+        "て返せ",
+        "て返そ"
+      ]
+    },
+    {
+      "term": "結露",
+      "explanation": "冷えた物の表面などで、水蒸気が水滴になる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けつろ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B5%90%E9%9C%B2-490796"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内見",
+      "explanation": "契約の検討などのため、建物や部屋の中を見学すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないけん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%86%85%E8%A6%8B-587053"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "部屋の内見",
+        "物件の内見",
+        "内見に行",
+        "内見を予約",
+        "内見の予約"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "間取り",
+      "explanation": "住まいなどにある、各部屋の位置や配置のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まどり",
+        "sources": [
+          "https://kotobank.jp/word/%E9%96%93%E5%8F%96%E3%82%8A-136896"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "更新料",
+      "explanation": "賃貸などの契約を更新する際、貸主に払う金銭。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうしんりょう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9B%B4%E6%96%B0%E6%96%99-495914"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "共益費",
+      "explanation": "建物の廊下や照明など、共用部分を維持する費用。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうえきひ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%85%B1%E7%9B%8A%E8%B2%BB-477765"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仲介手数料",
+      "explanation": "売買や賃貸の契約を仲立ちした業者へ支払う報酬。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうかいてすうりょう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BB%B2%E4%BB%8B%E6%89%8B%E6%95%B0%E6%96%99-774989"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "連帯保証人",
+      "explanation": "主な債務者と連帯して、返済などの義務を負う保証人。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れんたいほしょうにん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%80%A3%E5%B8%AF%E4%BF%9D%E8%A8%BC%E4%BA%BA-662216"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "角部屋",
+      "explanation": "集合住宅などで、各階の角に位置している部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かどべや",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A7%92%E9%83%A8%E5%B1%8B-3257583"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイナンバー",
+      "explanation": "日本国内で住民票を持つ人に割り当てられる十二桁の番号。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいなんばー",
+        "sources": [
+          "https://www.digital.go.jp/policies/mynumber/explanation"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "戸籍謄本",
+      "explanation": "一つの戸籍に記載された、全員分の内容を写した証明書。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こせきとうほん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%88%B8%E7%B1%8D%E8%AC%84%E6%9C%AC-186687"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "実印",
+      "explanation": "市区町村に届け出て、印鑑登録をしてある印鑑。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じついん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AE%9F%E5%8D%B0-73941"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "認印",
+      "explanation": "実印以外の普段使いの印鑑や、承認のしるしに押す印。",
+      "aliases": [
+        "認め印"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みとめいん",
+        "sources": [
+          "https://kotobank.jp/word/%E8%AA%8D%E5%8D%B0-139023"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "粗大ごみ",
+      "explanation": "家具など、普通のごみとは別に扱われる大型のごみ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そだいごみ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B2%97%E5%A4%A7%E5%A1%B5-554529"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "資源ごみ",
+      "explanation": "缶や瓶、古紙など、資源として再利用できるごみ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しげんごみ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%B3%87%E6%BA%90%E5%A1%B5-518461"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "燃えるごみ",
+      "explanation": "自治体の分別で、焼却して処理する区分のごみ。",
+      "aliases": [
+        "可燃ごみ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もえるごみ",
+        "sources": [
+          "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00002.html"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "時短",
+      "explanation": "仕事や家事などにかかる時間を、短くすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じたん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%99%82%E7%9F%AD-179238"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名もなき家事",
+      "explanation": "日々の暮らしに必要な、目立ちにくい細かな家事。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なもなきかじ",
+        "sources": [
+          "https://team-kaji-ikuji.metro.tokyo.lg.jp/couple/20230310-1/"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "柔軟剤",
+      "explanation": "洗濯物の繊維を滑らかにし、柔らかく仕上げる剤。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうなんざい",
+        "sources": [
+          "https://www.kao.com/jp/innovation/research-development/network/softener-base-design/"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "重曹",
+      "explanation": "炭酸水素ナトリウムの通称。掃除や食品の加工にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅうそう",
+        "sources": [
+          "https://kotobank.jp/word/%E9%87%8D%E6%9B%B9-77125"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "断捨離",
+      "explanation": "不要な物を断ち、捨て、物への執着から離れる生活術。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんしゃり",
+        "sources": [
+          "https://crd.ndl.go.jp/reference/entry/index.php?id=1000204026&page=ref_view"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "買い置き",
+      "explanation": "後で使えるように、品物を買って蓄えておくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいおき",
+        "sources": [
+          "https://kotobank.jp/word/%E8%B2%B7%E7%BD%AE%E3%81%8D-456810"
+        ],
+        "dictionarySource": "Claude提供ファイルの新規語を公開辞書・公的資料・専門解説で確認し、独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

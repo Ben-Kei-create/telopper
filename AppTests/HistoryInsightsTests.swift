@@ -80,3 +80,23 @@ extension HistoryInsightsTests {
         XCTAssertTrue(license.contains("Permission to use, copy, modify and distribute"))
     }
 }
+
+extension HistoryInsightsTests {
+    func testConversationPersonaAppearsAndIsRemovedWhenItsEvidenceIsDeleted() {
+        let store = HistoryStore(previewSessions: [])
+        let start = Date(timeIntervalSince1970: 1_700_000_000)
+        let texts = ["サウナで整う。", "発酵とうま味。", "オチと伏線の話。"]
+        let recordings = texts.enumerated().map { index, text in
+            RecordingSession(startedAt: start.addingTimeInterval(Double(index) * 30),
+                             endedAt: start.addingTimeInterval(Double(index) * 30 + 20), style: .variety,
+                             segments: [.init(text: text, startTime: 0, endTime: 15)], telops: [])
+        }
+        XCTAssertTrue(store.save(recordings[0]))
+        XCTAssertTrue(store.save(recordings[1]))
+        XCTAssertNil(store.persona)
+        XCTAssertTrue(store.save(recordings[2]))
+        XCTAssertNotNil(store.persona)
+        store.delete(recordings[2])
+        XCTAssertNil(store.persona)
+    }
+}

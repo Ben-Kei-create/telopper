@@ -1,0 +1,514 @@
+{
+  "sourceURL": "https://claude.ai/public/artifacts/136f9e9f-517f-404d-832b-5de755c4b553",
+  "batchId": "claude-life-culture-001",
+  "inputCount": 83,
+  "counts": {
+    "duplicate": 49,
+    "added": 3,
+    "unverified": 31
+  },
+  "entries": [
+    {
+      "term": "猫舌",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "猫舌"
+    },
+    {
+      "term": "五月雨式",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "十八番",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "青田買い",
+      "section": "candidates",
+      "status": "added"
+    },
+    {
+      "term": "土用の丑の日",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "土用の丑の日"
+    },
+    {
+      "term": "二日酔い",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "二日酔い"
+    },
+    {
+      "term": "根回し",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "落とし所",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "正念場",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "修羅場",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "修羅場"
+    },
+    {
+      "term": "下馬評",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "金字塔",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "赤の他人",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "一張羅",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "野暮",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "野暮"
+    },
+    {
+      "term": "験担ぎ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "厄年",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "仏滅",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "大安",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "友引",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "還暦",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "喜寿",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "米寿",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "白寿",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "古希",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "千秋楽",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "千秋楽"
+    },
+    {
+      "term": "金星",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "二枚目",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "三枚目",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "幕の内弁当",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "冬至",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "冬至"
+    },
+    {
+      "term": "大晦日",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "大晦日"
+    },
+    {
+      "term": "年越しそば",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "年越しそば"
+    },
+    {
+      "term": "七草粥",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "七草がゆ"
+    },
+    {
+      "term": "鏡開き",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "節分",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "節分"
+    },
+    {
+      "term": "三寒四温",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "三寒四温"
+    },
+    {
+      "term": "小春日和",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "小春日和"
+    },
+    {
+      "term": "五月晴れ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "花冷え",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "熱帯夜",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "熱帯夜"
+    },
+    {
+      "term": "真夏日",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "真夏日"
+    },
+    {
+      "term": "猛暑日",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "猛暑日"
+    },
+    {
+      "term": "夕立",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "夕立"
+    },
+    {
+      "term": "暑さ寒さも彼岸まで",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "腹八分目",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "腹八分目"
+    },
+    {
+      "term": "甘党",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "甘党"
+    },
+    {
+      "term": "辛党",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "ペーパードライバー",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ペーパードライバー"
+    },
+    {
+      "term": "割り勘",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "割り勘"
+    },
+    {
+      "term": "ドタキャン",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ドタキャン"
+    },
+    {
+      "term": "コンセント",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "コンセント"
+    },
+    {
+      "term": "マンション",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "マンション"
+    },
+    {
+      "term": "サラリーマン",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "サラリーマン"
+    },
+    {
+      "term": "クレーム",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "クレーム"
+    },
+    {
+      "term": "ベッドタウン",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ベッドタウン"
+    },
+    {
+      "term": "ガソリンスタンド",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ガソリンスタンド"
+    },
+    {
+      "term": "ワンピース",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ワンピース"
+    },
+    {
+      "term": "ドンマイ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ドンマイ"
+    },
+    {
+      "term": "ノルマ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ノルマ"
+    },
+    {
+      "term": "アルバイト",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "アルバイト"
+    },
+    {
+      "term": "ゲームセンター",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ゲームセンター"
+    },
+    {
+      "term": "炎上",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "ググる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ググる"
+    },
+    {
+      "term": "バズる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "バズる"
+    },
+    {
+      "term": "ディスる",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ディスる"
+    },
+    {
+      "term": "推し",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "推し"
+    },
+    {
+      "term": "推し活",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "推し活"
+    },
+    {
+      "term": "沼",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "沼"
+    },
+    {
+      "term": "陽キャ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "陰キャ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "黒歴史",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "黒歴史"
+    },
+    {
+      "term": "中二病",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "ドヤ顔",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ドヤ顔"
+    },
+    {
+      "term": "ぶっちゃけ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ぶっちゃけ"
+    },
+    {
+      "term": "タメ口",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "タメ口"
+    },
+    {
+      "term": "ワンチャン",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ワンチャン"
+    },
+    {
+      "term": "コスパ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "コスパ"
+    },
+    {
+      "term": "タイパ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "タイパ"
+    },
+    {
+      "term": "親ガチャ",
+      "section": "unverified",
+      "status": "unverified",
+      "reason": "提供者が未検証と明記。今回の確認済み採用分とは分離"
+    },
+    {
+      "term": "蛙化現象",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "蛙化現象"
+    },
+    {
+      "term": "既読スルー",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "既読無視"
+    },
+    {
+      "term": "ガラケー",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ガラケー"
+    }
+  ],
+  "followUp": {
+    "reviewedAt": "2026-12-10",
+    "previouslyUnverified": 31,
+    "added": 31,
+    "remainingHeld": 0,
+    "report": "../2026-12-10-provided-028/import-report.json"
+  }
+}

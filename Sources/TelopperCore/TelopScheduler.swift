@@ -33,18 +33,33 @@ public struct TelopScheduler: Sendable {
         var added: [TelopEvent] = []
         for candidate in candidates {
             guard slots > 0, emittedCount < maxEvents else { break }
-            guard !hiddenTerms.contains(candidate.term) else { continue }
             guard !previouslyRecognized.contains(candidate.term) else { continue }
-            guard !emittedTerms.contains(candidate.term), !excludedTerms.contains(candidate.term) else { continue }
-            let event = TelopEvent(term: candidate.term, explanation: candidate.explanation,
-                                   startTime: elapsed)
-            events.append(event)
-            emittedCount += 1
+            guard let event = emit(candidate, at: elapsed) else { continue }
             added.append(event)
-            emittedTerms.insert(candidate.term)
             slots -= 1
         }
         return added
+    }
+
+    /// A solved challenge already identifies its canonical word. Do not scan its name for other words.
+    public mutating func processRecognizedTerm(id: String, at elapsed: TimeInterval) -> [TelopEvent] {
+        guard elapsed.isFinite, elapsed >= lastTimestamp, elapsed >= 0,
+              let term = catalog.terms.first(where: { $0.id == id }) else { return [] }
+        lastTimestamp = elapsed
+        defer { previouslyRecognized = [id] }
+        guard !previouslyRecognized.contains(id), let event = emit(term, at: elapsed) else { return [] }
+        return [event]
+    }
+
+    private mutating func emit(_ candidate: GlossaryTerm, at elapsed: TimeInterval) -> TelopEvent? {
+        guard activeEvents(at: elapsed).count < 2, emittedCount < maxEvents,
+              !hiddenTerms.contains(candidate.id), !emittedTerms.contains(candidate.id),
+              !excludedTerms.contains(candidate.id) else { return nil }
+        let event = TelopEvent(term: candidate.term, explanation: candidate.explanation, startTime: elapsed)
+        events.append(event)
+        emittedCount += 1
+        emittedTerms.insert(candidate.id)
+        return event
     }
 
     public func activeEvents(at elapsed: TimeInterval) -> [TelopEvent] {

@@ -1,0 +1,469 @@
+{
+  "batchId": "claude-work-001",
+  "inputCount": 76,
+  "counts": {
+    "added": 47,
+    "duplicate": 29,
+    "excluded": 0,
+    "held": 0
+  },
+  "entries": [
+    {
+      "term": "稟議",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "叩き台",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "たたき台"
+    },
+    {
+      "term": "言質",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "棚卸し",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "仕事納め",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "年末調整",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "年末調整"
+    },
+    {
+      "term": "源泉徴収",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "源泉徴収"
+    },
+    {
+      "term": "一見",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "相見積もり",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "相見積もり"
+    },
+    {
+      "term": "申し送り",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "引き継ぎ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "引き継ぎ"
+    },
+    {
+      "term": "報連相",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "報連相"
+    },
+    {
+      "term": "腹落ち",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "落とし込む",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "巻き取る",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "アサイン",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "アサイン"
+    },
+    {
+      "term": "エビデンス",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "エビデンス"
+    },
+    {
+      "term": "コンセンサス",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "コンセンサス"
+    },
+    {
+      "term": "アジェンダ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "アジェンダ"
+    },
+    {
+      "term": "リスケ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "リスケ"
+    },
+    {
+      "term": "バッファ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "バッファ"
+    },
+    {
+      "term": "ペンディング",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ペンディング"
+    },
+    {
+      "term": "フィックス",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "フィックス"
+    },
+    {
+      "term": "ブラッシュアップ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ブラッシュアップ"
+    },
+    {
+      "term": "キックオフ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "キックオフ"
+    },
+    {
+      "term": "ステークホルダー",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ステークホルダー"
+    },
+    {
+      "term": "KPI",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "KPI"
+    },
+    {
+      "term": "PDCA",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "PDCA"
+    },
+    {
+      "term": "OJT",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "OJT"
+    },
+    {
+      "term": "ブレスト",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ブレスト"
+    },
+    {
+      "term": "ナレッジ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ナレッジ"
+    },
+    {
+      "term": "ご査収",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "ご足労",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "ご放念",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "善処",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "社外秘",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "直行直帰",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "中抜け",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "半休",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "代休",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "有給休暇",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "有給",
+      "reason": "既存の「有給」が有給休暇の略義も説明しており、同じ概念として統合扱い。"
+    },
+    {
+      "term": "福利厚生",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "手取り",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "額面",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "天引き",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "繁忙期",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "繁忙期"
+    },
+    {
+      "term": "閑散期",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "決算",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "四半期",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "上期",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "歩留まり",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "段取り八分",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "ヒヤリハット",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ヒヤリハット"
+    },
+    {
+      "term": "指差し確認",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "朝礼",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "お通し",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "常連",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "看板メニュー",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "ラストオーダー",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "お冷",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "ワンオペ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "バックヤード",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "品出し",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "レジ締め",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "レジ締め"
+    },
+    {
+      "term": "シフト",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "飛び込み営業",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "テレアポ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "アポ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "アポ"
+    },
+    {
+      "term": "名刺交換",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "上座",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "下座",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "手土産",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "手土産"
+    },
+    {
+      "term": "働き方改革",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "テレワーク",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "テレワーク"
+    },
+    {
+      "term": "フレックス",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    },
+    {
+      "term": "副業",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-029-work"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-026-life-culture",
+  "entries": [
+    {
+      "term": "五月雨式",
+      "explanation": "物事を一度で終えず、断続的に進めるやり方。",
+      "aliases": [
+        "さみだれ式"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さみだれしき",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%94%E6%9C%88%E9%9B%A8-510965",
+          "https://gogen-yurai.jp/samidareshiki/"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "十八番",
+      "explanation": "その人が最も得意とする、芸や物事のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おはこ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%81%E5%85%AB%E7%95%AA-527533"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "humor"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "私の十八番",
+        "彼の十八番",
+        "十八番の曲",
+        "十八番の歌",
+        "十八番を歌",
+        "おはこの歌",
+        "おはこの曲"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "青田買い",
+      "explanation": "収穫前の稲を先買いすること。早期の人材確保にもいう。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あおたがい",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9D%92%E7%94%B0%E8%B2%B7%E3%81%84-24138"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

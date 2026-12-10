@@ -26,6 +26,7 @@ final class HistoryStore: ObservableObject {
     @Published var errorMessage: String?
     @Published private(set) var ignoredFileCount = 0
     @Published private(set) var encyclopedia = WordEncyclopedia(sessions: [])
+    @Published private(set) var persona: ConversationPersona?
     @Published private(set) var wordRanking: [WordFrequency] = []
     @Published private(set) var conversationScenes: [ConversationSceneHistory] = []
     private var repository: SessionRepository?
@@ -54,6 +55,9 @@ final class HistoryStore: ObservableObject {
     static func makeForLaunch() -> HistoryStore {
         #if DEBUG
         let arguments = ProcessInfo.processInfo.arguments
+        if arguments.contains("-SCREENSHOT_MODE"), arguments.contains("-TELOPPER_EMPTY_HOME") {
+            return HistoryStore(previewSessions: [])
+        }
         let previewRoutes = ["-TELOPPER_DISCOVERY_SETTINGS", "-TELOPPER_WORD_CONTEXT", "-TELOPPER_HISTORY_MANAGER", "-TELOPPER_RECOVERY", "-TELOPPER_RESULTS", "-TELOPPER_SCENES", "-TELOPPER_PERIOD_RECAP", "-TELOPPER_HOME_DATA", "-TELOPPER_ENCYCLOPEDIA", "-TELOPPER_WORD_DETAIL",
                              "-TELOPPER_SESSION_WORDS", "-TELOPPER_SESSION_DETAIL"]
         if arguments.contains("-SCREENSHOT_MODE"), previewRoutes.contains(where: arguments.contains) {
@@ -170,6 +174,7 @@ final class HistoryStore: ObservableObject {
     }
     private func updateInsights() {
         encyclopedia = WordEncyclopedia(sessions: sessions)
+        persona = ConversationPersona.make(from: encyclopedia)
         wordRanking = WordFrequency.topTen(in: sessions)
         conversationScenes = ConversationSceneHistory.discovered(in: sessions)
     }

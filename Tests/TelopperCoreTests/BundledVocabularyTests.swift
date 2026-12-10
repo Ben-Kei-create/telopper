@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 7330)
-        XCTAssertEqual(catalog.terms.count, 7512)
+        XCTAssertEqual(words.count, 8349)
+        XCTAssertEqual(catalog.terms.count, 8531)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -19,6 +19,84 @@ final class BundledVocabularyTests: XCTestCase {
             XCTAssertTrue(catalog.candidates(in: example).contains { $0.id == term.id }, term.id)
         }
     }
+    func testImportedDailyWordsKeepAliasesAndLiteralMeaningsSeparate() {
+        let catalog = GlossaryCatalog()
+        let words = Set(catalog.candidates(in: "ゲーセンからコンビニへ。シャーペンとメアドを確認した。").map(\.id))
+        XCTAssertTrue(words.isSuperset(of: ["ゲームセンター", "コンビニ", "シャープペンシル", "メールアドレス"]))
+        let literal = Set(catalog.candidates(in: "耳が痛い。骨が折れる。荷物を棚に上げる。大家の著作を読む。眼鏡橋を渡る。").map(\.id))
+        XCTAssertTrue(literal.isDisjoint(with: ["耳が痛い", "骨が折れる", "棚に上げる", "大家", "眼鏡"]))
+        let idioms = Set(catalog.candidates(in: "耳が痛い指摘だ。なかなか骨が折れる仕事だ。甘いものに目がない。大家さんに相談した。").map(\.id))
+        XCTAssertTrue(idioms.isSuperset(of: ["耳が痛い", "骨が折れる", "目がない", "大家"]))
+        XCTAssertTrue(catalog.terms.first { $0.id == "暗証番号" }?.excludedFromChallenge == true)
+    }
+
+    func testClaudeArtifactIdiomsAvoidNumbersAndProductLabels() {
+        let catalog = GlossaryCatalog()
+        let ordinary = Set(catalog.candidates(in: "十八番線で待つ。太鼓判という銘柄の話。").map(\.id))
+        XCTAssertTrue(ordinary.isDisjoint(with: ["十八番", "太鼓判"]))
+        let conversation = Set(catalog.candidates(in: "彼の十八番を聞こう。先生が太鼓判を押してくれた。二つ返事で引き受け、五月雨式に連絡した。年齢を鯖読んでるね。").map(\.id))
+        XCTAssertTrue(conversation.isSuperset(of: ["十八番", "太鼓判", "二つ返事", "五月雨式", "鯖を読む"]))
+        XCTAssertFalse(catalog.terms.contains { $0.id == "確信犯" })
+    }
+
+    func testReviewedArtifactWordsDistinguishFigurativeAndLiteralContexts() {
+        let catalog = GlossaryCatalog()
+        let literal = "望遠鏡で金星を見た。建物が炎上した。切符は二枚目、写真は三枚目だ。ソースが煮詰まる。折り紙付きの工作セット。"
+        let literalTerms = Set(catalog.candidates(in: literal).map(\.id))
+        XCTAssertTrue(literalTerms.isDisjoint(with: ["金星", "炎上", "二枚目", "三枚目", "煮詰まる", "折り紙付き"]))
+        let figurative = "横綱から金星を挙げた。投稿が炎上した。二枚目俳優が三枚目の役を演じる。議論が煮詰まる。実力は折り紙付きだ。"
+        let figurativeTerms = Set(catalog.candidates(in: figurative).map(\.id))
+        XCTAssertTrue(figurativeTerms.isSuperset(of: ["金星", "炎上", "二枚目", "三枚目", "煮詰まる", "折り紙付き"]))
+        XCTAssertTrue(catalog.candidates(in: "一目置いている人と腹を割って話そう。").contains { $0.id == "腹を割って話す" })
+        for id in ["陽キャ", "陰キャ", "中二病", "親ガチャ"] {
+            XCTAssertTrue(catalog.terms.first { $0.id == id }?.excludedFromChallenge == true, id)
+        }
+    }
+
+    func testWorkVocabularyDoesNotExplainLiteralActionsAsOfficeJargon() {
+        let catalog = GlossaryCatalog()
+        let literal = "穴に落とし込む。ケーブルを巻き取っておく。ギアをシフトする。一見簡単そうに見える。トランポリンで腹落ちを練習する。上座部仏教と下座音楽の話。"
+        let ids = Set(catalog.candidates(in: literal).map(\.id))
+        XCTAssertTrue(ids.isDisjoint(with: ["落とし込む", "巻き取る", "シフト", "一見", "腹落ち", "上座", "下座"]))
+        let work = "目標を日々の行動に落とし込む。その作業、こっちで巻き取ります。来週のシフト出した？この店は一見さんお断り。その説明で腹落ちした。部長には上座に座ってもらう。新人は下座に座る。"
+        let workIDs = Set(catalog.candidates(in: work).map(\.id))
+        XCTAssertTrue(workIDs.isSuperset(of: ["落とし込む", "巻き取る", "シフト", "一見", "腹落ち", "上座", "下座"]))
+        XCTAssertFalse(catalog.candidates(in: "キャリアの棚卸しをした。").contains { $0.id == "棚卸し" })
+        XCTAssertTrue(catalog.candidates(in: "今夜は店の棚卸しで残業だ。").contains { $0.id == "棚卸し" })
+        XCTAssertTrue(catalog.candidates(in: "指差し確認を徹底しよう。").contains { $0.id == "指差し確認" })
+        XCTAssertFalse(catalog.candidates(in: "指差呼称を行う。").contains { $0.id == "指差し確認" })
+    }
+
+    func testLifeVocabularySeparatesGiftsPlantsAndOtherWordMeanings() {
+        let catalog = GlossaryCatalog()
+        let negative = "庭に水引の花が咲いた。のしをつけて返す。ご飯を追い炊きする。委員会の報告を内見する。"
+        let negativeIDs = Set(catalog.candidates(in: negative).map(\.id))
+        XCTAssertTrue(negativeIDs.isDisjoint(with: ["水引", "熨斗", "追い焚き", "内見"]))
+        let positive = "結び切りの水引を選ぶ。お歳暮に熨斗をつけてください。お風呂を追い焚きしておいて。土曜に部屋の内見に行く。礼金ゼロの物件を探す。"
+        let positiveIDs = Set(catalog.candidates(in: positive).map(\.id))
+        XCTAssertTrue(positiveIDs.isSuperset(of: ["水引", "熨斗", "追い焚き", "内見", "礼金"]))
+        XCTAssertTrue(catalog.candidates(in: "2世帯住宅で暮らし、認め印を用意する。").contains { $0.id == "二世帯住宅" })
+        XCTAssertTrue(catalog.candidates(in: "2世帯住宅で暮らし、認め印を用意する。").contains { $0.id == "認印" })
+        XCTAssertFalse(catalog.candidates(in: "資産管理費を確認する。").contains { $0.id == "共益費" })
+        XCTAssertTrue(catalog.terms.first { $0.id == "マイナンバー" }?.excludedFromChallenge == true)
+    }
+
+    func testChildcareAndSchoolWordsKeepOtherMeaningsSeparate() {
+        let catalog = GlossaryCatalog()
+        let negative = "はいはい、分かったよ。学童の人数を数える。味方の寝返りを恐れる。靴に滑り止めのゴムをつける。一夜漬けの白菜を食べる。長さの単位はメートル。PTAを原料にポリエステルを作る。卒アルで禁酒を始めた。"
+        let negativeIDs = Set(catalog.candidates(in: negative).map(\.id))
+        XCTAssertTrue(negativeIDs.isDisjoint(with: ["ハイハイ", "学童保育", "寝返り", "滑り止め", "一夜漬け", "単位", "PTA", "卒業アルバム"]))
+        let positive = "ハイハイが上手になってきた。学童に預ける。赤ちゃんが寝返りできる。滑り止めに私立を受ける。テストは一夜漬けだ。語学の単位を落とした。PTAの役員になった。卒アルの写真を見る。"
+        let positiveIDs = Set(catalog.candidates(in: positive).map(\.id))
+        XCTAssertTrue(positiveIDs.isSuperset(of: ["ハイハイ", "学童保育", "寝返り", "滑り止め", "一夜漬け", "単位", "PTA", "卒業アルバム"]))
+        XCTAssertFalse(catalog.terms.contains { $0.id == "追試" })
+        XCTAssertTrue(catalog.terms.contains { $0.id == "追試験" })
+        XCTAssertFalse(catalog.terms.first { $0.id == "教育実習" }!.aliases.contains("教育実習生"))
+        for id in ["五月病", "過保護", "留年"] {
+            XCTAssertTrue(catalog.terms.first { $0.id == id }?.excludedFromChallenge == true)
+        }
+    }
+
     func testNewKanjiWordsDoNotMatchInsideUnrelatedCompounds() {
         let catalog = GlossaryCatalog()
         for (negative, id) in [("食器棚を買った", "食器"), ("流体重量を測定した", "体重")] {

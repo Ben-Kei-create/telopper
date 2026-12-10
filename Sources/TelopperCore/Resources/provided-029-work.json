@@ -1,0 +1,1167 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-029-work",
+  "entries": [
+    {
+      "term": "稟議",
+      "explanation": "担当者が案を関係者に回し、承認を求める手続き。",
+      "aliases": [
+        "禀議"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りんぎ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A8%9F%E8%AD%B0-614557"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "言質",
+      "explanation": "後で証拠として扱える、相手が口にした言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "げんち",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A8%80%E8%91%89%E8%B3%AA-503202"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "言質を取",
+        "言質をと",
+        "言質を与え",
+        "言質を得"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "棚卸し",
+      "explanation": "在庫の数量や状態を調べ、価値を確かめる作業。",
+      "aliases": [
+        "棚卸"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たなおろし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%A3%9A%E5%8D%B8%E3%81%97-12438"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "在庫の棚卸し",
+        "店の棚卸し",
+        "商品の棚卸し",
+        "棚卸しで残業",
+        "棚卸し作業",
+        "倉庫の棚卸し"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "仕事納め",
+      "explanation": "年末にその年の仕事を終えること。また、その日。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しごとおさめ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BB%95%E4%BA%8B%E7%B4%8D%E3%82%81-180531"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一見",
+      "explanation": "その店になじみがなく、初めて訪れた客のこと。",
+      "aliases": [
+        "一見さん"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちげん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%80%E8%A6%8B-433281"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "一見さん",
+        "一見の客",
+        "一見お断り",
+        "一見客"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "申し送り",
+      "explanation": "仕事の内容や注意点を、次の担当者に伝えること。",
+      "aliases": [
+        "申送り"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "もうしおくり",
+        "sources": [
+          "https://kotobank.jp/word/%E7%94%B3%E9%80%81%E3%82%8A-644918"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "腹落ち",
+      "explanation": "説明などを十分に理解して、心から納得すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "はらおち",
+        "sources": [
+          "https://nikkoku-tomonokai.japanknowledge.jp/detail.php?id=121248"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "説明で腹落ち",
+        "説明に腹落ち",
+        "話が腹落ち",
+        "腹落ちする説明",
+        "腹落ちした説明"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "落とし込む",
+      "explanation": "抽象的な方針や考えを、具体的な行動や形にすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おとしこむ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%90%BD%E3%81%97%E8%BE%BC%E3%82%80-674581"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "行動に落とし込",
+        "計画に落とし込",
+        "資料に落とし込",
+        "デザインに落とし込",
+        "具体策に落とし込",
+        "目標に落とし込",
+        "企画に落とし込"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "巻き取る",
+      "explanation": "仕事で、他の人の担当作業を引き受けて代行すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "まきとる",
+        "sources": [
+          "https://dime.jp/genre/1578233/"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "作業を巻き取",
+        "仕事を巻き取",
+        "タスクを巻き取",
+        "案件を巻き取",
+        "その作業、こっちで巻き取"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ご査収",
+      "explanation": "書類や品物をよく確認して、受け取ってもらうこと。",
+      "aliases": [
+        "御査収"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごさしゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9F%BB%E5%8F%8E-510625"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ご足労",
+      "explanation": "相手がわざわざ出向くことを、敬っていう表現。",
+      "aliases": [
+        "御足労"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごそくろう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%A1%E8%B6%B3%E5%8A%B4-501988"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ご放念",
+      "explanation": "気にかけず、心配しないでほしいと伝える丁寧な表現。",
+      "aliases": [
+        "御放念"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごほうねん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%94%BE%E5%BF%B5-628384"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "善処",
+      "explanation": "その場の状況に応じて、適切に対処すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんしょ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%96%84%E5%87%A6-550182"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "社外秘",
+      "explanation": "会社の外に漏らしてはならない情報や資料の区分。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゃがいひ",
+        "sources": [
+          "https://jp.indeed.com/career-advice/career-development/confidential-internal-use-only"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "直行直帰",
+      "explanation": "会社に寄らず現地へ向かい、現地から自宅へ帰る働き方。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょっこうちょっき",
+        "sources": [
+          "https://jp.indeed.com/career-advice/useful-business-tips/meaning-of-chokko-chokki-and-labor-management"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "中抜け",
+      "explanation": "勤務の途中で、私用などのため一時的に職場を離れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "なかぬけ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%AD%E6%8A%9C%E3%81%91-587967"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "半休",
+      "explanation": "一日の勤務時間のうち、半分だけ休暇を取ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はんきゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%8A%E4%BC%91-606205"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代休",
+      "explanation": "休日に出勤した後、代わりに別の日に取る休み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だいきゅう",
+        "sources": [
+          "https://kotobank.jp/jeword/%E4%BB%A3%E4%BC%91"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "福利厚生",
+      "explanation": "会社が従業員や家族の暮らしを支える制度やサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくりこうせい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A6%8F%E5%88%A9%E5%8E%9A%E7%94%9F-169229"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手取り",
+      "explanation": "給与などから税金や保険料を引き、実際に受け取る額。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てどり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%89%8B%E5%8F%96%E3%82%8A-576471"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "手取りが",
+        "手取りは",
+        "手取りで",
+        "手取り額",
+        "手取りを増や",
+        "給与の手取り"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "額面",
+      "explanation": "給与では、税金や保険料などを差し引く前の金額。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "がくめん",
+        "sources": [
+          "https://jsite.mhlw.go.jp/tokyo-hellowork/content/contents/002694700.pdf"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "額面給与",
+        "給与の額面",
+        "給料の額面",
+        "額面だと",
+        "月給は額面",
+        "年収は額面",
+        "額面で三十",
+        "額面は三十"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "天引き",
+      "explanation": "給与などを払う際、税金や保険料などを先に引くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てんびき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A4%A9%E5%BC%95%E3%81%8D-578814"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "閑散期",
+      "explanation": "客や仕事の量が減り、比較的忙しくなくなる時期。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かんさんき",
+        "sources": [
+          "https://kotobank.jp/jazhword/%E9%96%91%E6%95%A3"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "決算",
+      "explanation": "一定期間の収支や、期末の財政状態をまとめる手続き。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "けっさん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B1%BA%E7%AE%97-59594"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "四半期",
+      "explanation": "一年を四つに等分した、それぞれ三か月の期間。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しはんき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9B%9B%E5%8D%8A%E6%9C%9F-179116"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上期",
+      "explanation": "会計年度などを二分したときの、前半六か月。",
+      "aliases": [
+        "上半期"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "かみき",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8A%E6%9C%9F-466405"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歩留まり",
+      "explanation": "使った原料や生産量に対して、得られた良品の割合。",
+      "aliases": [
+        "歩留り"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぶどまり",
+        "sources": [
+          "https://fa-dic.mitsubishielectric.co.jp/faq/show/38402"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "段取り八分",
+      "explanation": "仕事の成否は準備で大きく決まる、という教え。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "だんどりはちぶ",
+        "sources": [
+          "https://monozukuri-meister.mhlw.go.jp/mm/export/sites/default/contents/.content/gallery-download/H28/H28saposte/06-1_dandor.pdf"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "指差し確認",
+      "explanation": "確認する対象を指で差し、安全や状態を確かめること。",
+      "aliases": [
+        "指さし確認"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ゆびさしかくにん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%8C%87%E5%B7%AE-652180"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "朝礼",
+      "explanation": "学校や職場で、始業前に集まり挨拶や連絡をする行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ちょうれい",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9C%9D%E7%A4%BC-569195"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お通し",
+      "explanation": "飲食店で、注文した料理より先に出される簡単な一品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おとおし",
+        "sources": [
+          "https://www.jlogos.com/d001/704913100.html"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "常連",
+      "explanation": "店などにいつも通う客や、同じ場所によく集まる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうれん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B8%B8%E9%80%A3-533750"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "看板メニュー",
+      "explanation": "その店を代表し、人気や売りとなっている料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんばんめにゅー",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9C%8B%E6%9D%BF-49507"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラストオーダー",
+      "explanation": "閉店前の最後の注文。また、注文を受ける最後の時刻。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らすとおーだー",
+        "sources": [
+          "https://kotobank.jp/word/%E3%82%89%E3%81%99%E3%81%A8%E3%81%8A%E3%83%BC%E3%81%A0%E3%83%BC-680458"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お冷",
+      "explanation": "飲食店などで、冷たい飲み水を丁寧に呼ぶ言葉。",
+      "aliases": [
+        "おひや"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おひや",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%A1%E5%86%B7-2016780"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ワンオペ",
+      "explanation": "店などで、一人がすべての作業を担当すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "わんおぺ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%82%8F%E3%82%93%E3%81%8A%E3%81%BA%E3%82%8C%E3%83%BC%E3%81%97%E3%82%87%E3%82%93-1730056"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バックヤード",
+      "explanation": "店舗で、売り場以外の倉庫や調理場などの作業場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばっくやーど",
+        "sources": [
+          "https://kotobank.jp/word/%25E3%2581%25B0%25E3%2581%25A4%25E3%2581%258F%25E3%2582%2584%25E3%2583%25BC%25E3%2581%25A9-3216190"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "店のバックヤード",
+        "バックヤードに在庫",
+        "在庫はバックヤード",
+        "バックヤードの倉庫",
+        "バックヤードで作業",
+        "バックヤードに商品"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "品出し",
+      "explanation": "店の奥から商品を出し、売り場の棚に並べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しなだし",
+        "sources": [
+          "https://kotobank.jp/word/%E5%93%81%E5%87%BA%E3%81%97-686245"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シフト",
+      "explanation": "交代で働く際の、勤務時間や担当の割り振り。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しふと",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%97%E3%81%B5%E3%81%A8-3211935"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "シフトに入",
+        "シフト表",
+        "シフトを組",
+        "来週のシフト",
+        "今日のシフト",
+        "勤務シフト",
+        "シフトを提出",
+        "シフト出した"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "飛び込み営業",
+      "explanation": "事前の約束をせず、新しい顧客を訪ねる営業方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "とびこみえいぎょう",
+        "sources": [
+          "https://kotobank.jp/word/%E9%A3%9B%E8%BE%BC%E3%81%BF%E5%96%B6%E6%A5%AD-679198"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テレアポ",
+      "explanation": "電話を使って、面会や訪問の約束を取り付けること。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "てれあぽ",
+        "sources": [
+          "https://www.kcsf.co.jp/contact/telephone-appointment.html"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名刺交換",
+      "explanation": "互いの名前や所属を伝えるため、名刺を渡し合うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいしこうかん",
+        "sources": [
+          "https://bunpro.jp/ja/vocabs/%E5%90%8D%E5%88%BA?deck_id=26"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上座",
+      "explanation": "席の中で、目上の人や大切な客を迎える位置。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かみざ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8A%E5%BA%A7-46670"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "上座に座",
+        "上座の席",
+        "上座へ案内",
+        "上座に案内",
+        "上座と下座",
+        "上座を勧め"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "下座",
+      "explanation": "席の中で、上座に対して下位に当たる位置。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しもざ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8B%E5%BA%A7-59350"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "下座に座",
+        "下座の席",
+        "上座と下座",
+        "下座に着",
+        "下座へ案内"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "働き方改革",
+      "explanation": "長時間労働の是正など、働く環境を見直す取り組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "はたらきかたかいかく",
+        "sources": [
+          "https://www.check-roudou.mhlw.go.jp/study/roudousya_hatarakikatakaikaku.html"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フレックス",
+      "explanation": "定めた労働時間の枠内で、出退勤の時刻を選べる制度。",
+      "aliases": [
+        "フレックスタイム"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふれっくす",
+        "sources": [
+          "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/flextime01.html"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "フレックスタイム",
+        "フレックス制度",
+        "フレックス勤務",
+        "フレックスだから",
+        "フレックスで出社"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "副業",
+      "explanation": "主な仕事とは別に、収入を得るために行う仕事。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ふくぎょう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%89%AF%E6%A5%AD%E3%81%A8%E5%85%BC%E6%A5%AD-3204114"
+        ],
+        "dictionarySource": "Claude提供76語を既存辞書と照合し、新規語は公開辞書・公的資料・専門解説で確認して独自短文に編集。"
+      },
+      "conversationTags": [
+        "planning",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

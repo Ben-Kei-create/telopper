@@ -1,0 +1,1209 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-school-001",
+  "producer": "Claude",
+  "scope": "学校（学校生活・行事・成績・受験・塾・大学）",
+  "candidates": [
+    {
+      "term": "内申書",
+      "reading": "ないしんしょ",
+      "explanation": "成績や出欠などを、志望校へ送る出身校の書類",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "内申書に響くから遅刻しないで"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%86%85%E7%94%B3%E6%9B%B8",
+          "supports": "読み「ないしんしょ」、語義「志願者の成績・出欠などを記し出身校長から志望校長へ出す調書」、法令上は「調査書」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "確認したページは2026-11-26（UTC）取得の保存版"
+    },
+    {
+      "term": "偏差値",
+      "reading": "へんさち",
+      "explanation": "平均を50として、集団の中の位置を表す数値",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "偏差値が五上がった"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%81%8F%E5%B7%AE%E5%80%A4",
+          "supports": "読み「へんさち」、語義と平均が50になる算出方法（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "確認したページは2026-11-26（UTC）取得の保存版"
+    },
+    {
+      "term": "授業参観",
+      "reading": "じゅぎょうさんかん",
+      "explanation": "保護者などが、学校の授業を見学すること",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "明日は授業参観だから休めない"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E6%8E%88%E6%A5%AD%E5%8F%82%E8%A6%B3",
+          "supports": "読み「じゅぎょうさんかん」、語義「保護者や地域住民などが授業を見学すること」（精選版日本国語大辞典・日本大百科全書）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "通知表",
+      "reading": "つうちひょう",
+      "explanation": "学期末に、学校から家庭へ渡す成績の記録",
+      "aliases": [
+        "通信簿",
+        "通知簿"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "通知表、見せるのが怖い"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E9%80%9A%E7%9F%A5%E8%A1%A8",
+          "supports": "読み「つうちひょう」、語義、別名（通信簿・通知簿・あゆみ）と法律上の作成義務がない旨（デジタル大辞泉・日本大百科全書ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "法律上の作成義務はなく、形式は学校ごとに異なる。確認したページは2026-10-29（UTC）取得の保存版"
+    },
+    {
+      "term": "林間学校",
+      "reading": "りんかんがっこう",
+      "explanation": "夏に涼しい高原などで、児童が集団生活する行事",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "五年生の夏に林間学校がある"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E6%9E%97%E9%96%93%E5%AD%A6%E6%A0%A1",
+          "supports": "読み「りんかんがっこう」、語義「夏休みなどに涼しい土地で児童生徒を合宿させ指導すること」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "浪人",
+      "reading": "ろうにん",
+      "explanation": "入試に落ちて、次の受験に備えている人",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "受験",
+        "歴史"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "浪人して",
+        "一浪",
+        "浪人生",
+        "浪人中"
+      ],
+      "positiveExamples": [
+        "一年浪人して志望校に入った"
+      ],
+      "negativeExamples": [
+        "浪人が江戸の町をさまよう"
+      ],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E6%B5%AA%E4%BA%BA",
+          "supports": "読み「ろうにん」、語義（主家を失った武士、入試に不合格で進学できずにいる人など）（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "主家を失った武士の意味と区別。確認したページは2026-11-23（UTC）取得の保存版"
+    },
+    {
+      "term": "五月病",
+      "reading": "ごがつびょう",
+      "explanation": "新生活の疲れで、五月頃に気分が落ち込むこと",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "仕事・職場"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "連休明けから五月病っぽい"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E4%BA%94%E6%9C%88%E7%97%85",
+          "supports": "読み「ごがつびょう」、語義「4月に入学・入社した人が5月頃に陥る不安定な状態」、医学用語ではない通称（デジタル大辞泉・ブリタニカほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "医学用語ではなく通称"
+    },
+    {
+      "term": "寺子屋",
+      "reading": "てらこや",
+      "explanation": "江戸時代、庶民に読み書きそろばんを教えた所",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "歴史"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "昔の寺子屋みたいな塾だね"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%AF%BA%E5%AD%90%E5%B1%8B",
+          "supports": "読み「てらこや」、語義「江戸時代の庶民の教育施設、読み・書き・そろばんを教えた」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "確認したページは2026-12-04（UTC）取得の保存版"
+    }
+  ],
+  "unverified": [
+    {
+      "term": "皆勤賞",
+      "reading": "かいきんしょう",
+      "explanation": "一定期間、一日も休まず出席した人への賞",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "三年間皆勤賞だった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。コトバンクの取得に失敗したため保留"
+    },
+    {
+      "term": "三者面談",
+      "reading": "さんしゃめんだん",
+      "explanation": "生徒・保護者・先生の三人で行う面談",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "来週三者面談で志望校を決める"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "家庭訪問",
+      "reading": "かていほうもん",
+      "explanation": "先生が、児童の家を訪ねて話をすること",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "家庭訪問の前に部屋を片付ける"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "学級委員",
+      "reading": "がっきゅういいん",
+      "explanation": "クラスのまとめ役として選ばれた児童生徒",
+      "aliases": [
+        "学級委員長"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "学級委員に選ばれた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "日直",
+      "reading": "にっちょく",
+      "explanation": "その日の当番として、クラスの仕事をする役",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "今日は日直で早く行く"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "上履き",
+      "reading": "うわばき",
+      "explanation": "校舎などの建物の中で、履き替えて使う靴",
+      "aliases": [
+        "上靴"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "週末に上履きを洗う"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "連絡帳",
+      "reading": "れんらくちょう",
+      "explanation": "学校と家庭の間で、伝言をやり取りする帳面",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "連絡帳に書いておきます"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "始業式",
+      "reading": "しぎょうしき",
+      "explanation": "学期の始めに、全校で行われる式",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "明日は始業式だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "終業式",
+      "reading": "しゅうぎょうしき",
+      "explanation": "学期の終わりに、全校で行われる式",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "終業式で通知表をもらう"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "定期テスト",
+      "reading": "ていきてすと",
+      "explanation": "学期中に、時期を決めて行われる試験",
+      "aliases": [
+        "定期考査"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "定期テストまであと一週間"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "内申点",
+      "reading": "ないしんてん",
+      "explanation": "通知表の成績を、高校入試用に点数化したもの",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "内申点が足りないかも"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "推薦入試",
+      "reading": "すいせんにゅうし",
+      "explanation": "学校の推薦などをもとに、選抜する入試",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "推薦入試で合格した"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "共通テスト",
+      "reading": "きょうつうてすと",
+      "explanation": "大学入学のために、全国一斉に行う試験",
+      "aliases": [
+        "大学入学共通テスト"
+      ],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "共通テストまであと一か月"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "模試",
+      "reading": "もし",
+      "explanation": "本番の入試に似せて行う、練習のための試験",
+      "aliases": [
+        "模擬試験"
+      ],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "模試の結果",
+        "模試を受け",
+        "模試で",
+        "模試の判定"
+      ],
+      "positiveExamples": [
+        "模試でB判定だった"
+      ],
+      "negativeExamples": [
+        "もし雨だったら中止"
+      ],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。「もし（仮定）」と区別が必須"
+    },
+    {
+      "term": "滑り止め",
+      "reading": "すべりどめ",
+      "explanation": "第一志望に落ちた時に備えて、受ける学校",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "滑り止めの",
+        "滑り止めで受け",
+        "滑り止めに受"
+      ],
+      "positiveExamples": [
+        "滑り止めに私立を受ける"
+      ],
+      "negativeExamples": [
+        "床に滑り止めを敷く"
+      ],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。物の滑り止めと区別"
+    },
+    {
+      "term": "併願",
+      "reading": "へいがん",
+      "explanation": "複数の学校や学部に、同時に出願すること",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "私立を併願で受ける"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "専願",
+      "reading": "せんがん",
+      "explanation": "合格したら必ず入学する約束で、出願すること",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "その高校は専願で受けます"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "過去問",
+      "reading": "かこもん",
+      "explanation": "以前に出題された、試験問題のこと",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "過去問を五年分解いた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "赤点",
+      "reading": "あかてん",
+      "explanation": "落第の基準に届かない、低い点数",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "数学で赤点を取った"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "追試",
+      "reading": "ついし",
+      "explanation": "試験を受けられなかった人などに行う再試験",
+      "aliases": [
+        "追試験"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "赤点で追試を受ける"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "補習",
+      "reading": "ほしゅう",
+      "explanation": "学習の遅れを補うため、追加で行う授業",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "放課後に補習がある"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "帰宅部",
+      "reading": "きたくぶ",
+      "explanation": "部活動に入らず、放課後すぐ帰る生徒の俗称",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "俗語"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "中学では帰宅部だった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "部活動",
+      "reading": "ぶかつどう",
+      "explanation": "生徒が放課後などに行う、学校のクラブ活動",
+      "aliases": [
+        "部活"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "部活で毎日遅い"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "文化祭",
+      "reading": "ぶんかさい",
+      "explanation": "学校で、日頃の成果を展示や発表で見せる催し",
+      "aliases": [
+        "学園祭"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "文化祭でお化け屋敷をやる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "修学旅行",
+      "reading": "しゅうがくりょこう",
+      "explanation": "学校行事として行う、泊まりがけの見学旅行",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "修学旅行は京都だった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "遠足",
+      "reading": "えんそく",
+      "explanation": "学校から日帰りで、見学や野外活動に行く行事",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "遠足のおやつは三百円まで"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "卒業アルバム",
+      "reading": "そつぎょうあるばむ",
+      "explanation": "卒業の記念に作る、写真入りの冊子",
+      "aliases": [
+        "卒アル"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "卒業アルバムを見返す"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "学ラン",
+      "reading": "がくらん",
+      "explanation": "詰め襟の黒い男子学生服を指す、くだけた呼び名",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "高校は学ランだった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "校則",
+      "reading": "こうそく",
+      "explanation": "学校が定めた、生徒が守るべき決まり",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "校則で髪を染められない"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "自由研究",
+      "reading": "じゆうけんきゅう",
+      "explanation": "夏休みなどに、テーマを決めて調べる課題",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "自由研究で朝顔を観察した"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "読書感想文",
+      "reading": "どくしょかんそうぶん",
+      "explanation": "本を読んで、感じたことをまとめる作文",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "読書感想文がまだ終わらない"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "夏期講習",
+      "reading": "かきこうしゅう",
+      "explanation": "夏休みに、塾などで集中して行う授業",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "塾の夏期講習に申し込んだ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。「夏季講習」と書く場合もある"
+    },
+    {
+      "term": "冬期講習",
+      "reading": "とうきこうしゅう",
+      "explanation": "冬休みに、塾などで集中して行う授業",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "冬期講習は毎日五時間だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。「冬季講習」と書く場合もある"
+    },
+    {
+      "term": "一夜漬け",
+      "reading": "いちやづけ",
+      "explanation": "試験の直前に、一晩で詰め込む勉強",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "一夜漬けで",
+        "一夜漬けの勉強",
+        "一夜漬けした"
+      ],
+      "positiveExamples": [
+        "一夜漬けで何とかなった"
+      ],
+      "negativeExamples": [
+        "大根の一夜漬け"
+      ],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。漬物の意味と区別"
+    },
+    {
+      "term": "ノー勉",
+      "reading": "のーべん",
+      "explanation": "試験に向けて、全く勉強しないこと",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "俗語"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ノー勉でテストに挑んだ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "飛び級",
+      "reading": "とびきゅう",
+      "explanation": "成績が優秀で、学年を飛ばして進級すること",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "海外では飛び級もある"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "留年",
+      "reading": "りゅうねん",
+      "explanation": "進級できずに、同じ学年をもう一度やること",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "単位が足りず留年した"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "休学",
+      "reading": "きゅうがく",
+      "explanation": "学籍を残したまま、一定期間学校を休むこと",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "一年休学して留学する"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "単位",
+      "reading": "たんい",
+      "explanation": "大学などで、科目を修めた量を示す基準",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "単位を落と",
+        "単位が足り",
+        "単位を取"
+      ],
+      "positiveExamples": [
+        "語学の単位を落とした"
+      ],
+      "negativeExamples": [
+        "長さの単位はメートル"
+      ],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。計量の単位と区別が必須"
+    },
+    {
+      "term": "ゼミ",
+      "reading": "ぜみ",
+      "explanation": "少人数で発表や討論をする、大学の授業",
+      "aliases": [
+        "ゼミナール"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "三年からゼミに入る"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "オープンキャンパス",
+      "reading": "おーぷんきゃんぱす",
+      "explanation": "入学希望者に、大学などを公開する催し",
+      "aliases": [
+        "オーキャン"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "オープンキャンパスに行ってきた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "奨学金",
+      "reading": "しょうがくきん",
+      "explanation": "学費などのために、給付や貸与されるお金",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "奨学金を借りて大学に通った"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "学割",
+      "reading": "がくわり",
+      "explanation": "学生向けに、料金を安くする割引制度",
+      "aliases": [
+        "学生割引"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "学割で映画を見る"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "担任",
+      "reading": "たんにん",
+      "explanation": "クラスを受け持って、指導する先生",
+      "aliases": [
+        "担任の先生"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "担任の先生に相談した"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "教育実習",
+      "reading": "きょういくじっしゅう",
+      "explanation": "教員を目指す学生が、学校で実際に教える実習",
+      "aliases": [
+        "教育実習生"
+      ],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "母校で教育実習をした"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "PTA",
+      "reading": "ぴーてぃーえー",
+      "explanation": "保護者と教職員で作る、学校ごとの団体",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "子育て"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "今年はPTAの役員になった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "登校班",
+      "reading": "とうこうはん",
+      "explanation": "近所の子供たちが、集まって登校する班",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校",
+        "子育て"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "登校班の集合場所に送る"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "放課後",
+      "reading": "ほうかご",
+      "explanation": "その日の授業が、すべて終わった後の時間",
+      "aliases": [],
+      "category": "学校",
+      "tags": [
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "放課後に図書室へ行く"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    }
+  ]
+}

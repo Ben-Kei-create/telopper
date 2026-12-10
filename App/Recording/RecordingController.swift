@@ -108,11 +108,12 @@ final class RecordingController: ObservableObject {
     func start(style: ProgramStyle, hapticsEnabled: Bool = false,
                includeKnownWords: Bool = true, knownTerms: Set<String> = [], challengeEnabled: Bool = false,
                persistDraft: ((RecordingDraft) -> Void)? = nil,
+               catalog: GlossaryCatalog = .init(),
                persist: @escaping (RecordingSession) -> Bool) {
         guard state != .preparing, state != .recording else { return }
         reset(style: style, demo: false)
         knownTermsAtStart = knownTerms
-        scheduler = TelopScheduler(excludedTerms: includeKnownWords ? [] : knownTerms)
+        scheduler = TelopScheduler(catalog: catalog, excludedTerms: includeKnownWords ? [] : knownTerms)
         if challengeEnabled {
             challenge = WordChallenge(terms: GlossaryCatalog.defaultTerms.shuffled(), knownTerms: knownTerms)
             scheduler = TelopScheduler()
@@ -298,7 +299,7 @@ final class RecordingController: ObservableObject {
         if var challenge {
             if let word = challenge.recognize(in: partialText) {
                 scheduler.clearDisplay()
-                _ = scheduler.process(text: word.term, at: elapsed)
+                _ = scheduler.processRecognizedTerm(id: word.id, at: elapsed)
             }
             self.challenge = challenge
         } else {

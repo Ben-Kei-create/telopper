@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-027-reviewed-idioms",
+  "entries": [
+    {
+      "term": "鬼に金棒",
+      "explanation": "もともと強いものに、さらに強みが加わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おににかなぼう",
+        "sources": [
+          "https://kotobank.jp/word/%E9%AC%BC%E3%81%AB%E9%87%91%E6%A3%92-453650"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "揚げ足を取る",
+      "explanation": "言い間違いや言葉尻を捉え、責めたりからかったりする。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あげあしをとる",
+        "sources": [
+          "https://kotobank.jp/word/%E6%8F%9A%E3%81%92%E8%B6%B3%E3%82%92%E5%8F%96%E3%82%8B-3227185"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "揚げ足を取って",
+        "揚げ足を取った"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "一目置く",
+      "explanation": "相手の実力を認めて、一段優れた存在として扱う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちもくおく",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%80%E7%9B%AE%E7%BD%AE%E3%81%8F-433733"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "一目置いて",
+        "一目置かれ"
+      ]
+    },
+    {
+      "term": "二の足を踏む",
+      "explanation": "物事を始めるのをためらい、しりごみすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にのあしをふむ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%8C%E3%81%AE%E8%B6%B3%E3%82%92%E8%B8%8F%E3%82%80-592531"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "二の足を踏んで",
+        "二の足を踏んだ"
+      ]
+    },
+    {
+      "term": "二の舞",
+      "explanation": "ほかの人と同じ失敗を、繰り返してしまうこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にのまい",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%8C%E3%81%AE%E8%88%9E-592553"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "二の舞になる",
+        "二の舞になった",
+        "二の舞を演じ",
+        "二の舞は避け",
+        "失敗の二の舞"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "白羽の矢が立つ",
+      "explanation": "多くの候補の中から、特定の人が選ばれること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しらはのやがたつ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%99%BD%E7%BE%BD%E3%81%AE%E7%9F%A2%E3%81%8C%E7%AB%8B%E3%81%A4-535558"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "白羽の矢が立った",
+        "白羽の矢が立ち"
+      ]
+    },
+    {
+      "term": "お茶を濁す",
+      "explanation": "その場を適当に取り繕い、ごまかして済ませること。",
+      "aliases": [
+        "茶を濁す"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おちゃをにごす",
+        "sources": [
+          "https://kotobank.jp/word/%E8%8C%B6%E3%82%92%E6%BF%81%E3%81%99-566535"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "お茶を濁した",
+        "お茶を濁して"
+      ]
+    },
+    {
+      "term": "さじを投げる",
+      "explanation": "見込みがないと判断し、解決への努力をやめること。",
+      "aliases": [
+        "匙を投げる"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さじをなげる",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8C%99%E3%82%92%E6%8A%95%E3%81%92%E3%82%8B-510298"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "問題にさじを投げ",
+        "問題に匙を投げ",
+        "解決にさじを投げ",
+        "解決に匙を投げ",
+        "さじを投げたくなる",
+        "匙を投げたくなる"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "根掘り葉掘り",
+      "explanation": "細かいことまで、しつこく徹底的に尋ねる様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねほりはほり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%A0%B9%E6%8E%98%E3%82%8A%E8%91%89%E6%8E%98%E3%82%8A-595588"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "埒が明かない",
+      "explanation": "話や作業が進まず、決着がつかないこと。",
+      "aliases": [
+        "らちがあかない"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らちがあかない",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9F%92%E3%81%8C%E6%98%8E%E3%81%8F-656204"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "けりをつける",
+      "explanation": "続いていた物事に決着をつけ、終わらせること。",
+      "aliases": [
+        "けりを付ける"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けりをつける",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%91%E3%82%8A%E3%82%92%E4%BB%98%E3%81%91%E3%82%8B-491131"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "けりをつけた",
+        "けりをつけて"
+      ]
+    },
+    {
+      "term": "青天の霹靂",
+      "explanation": "予想していなかった大事件や、突然の衝撃のたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せいてんのへきれき",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9D%92%E5%A4%A9%E3%81%AE%E9%9C%B9%E9%9D%82-545926"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蛇足",
+      "explanation": "なくてもよいものを加えて、かえって損なうこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だそく",
+        "sources": [
+          "https://kotobank.jp/word/%E8%9B%87%E8%B6%B3-560630"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "矛盾",
+      "explanation": "二つの事柄や主張が、互いに食い違っていること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むじゅん",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9F%9B%E7%9B%BE-140478"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "漁夫の利",
+      "explanation": "争う当事者をよそに、第三者が利益を得ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぎょふのり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%BC%81%E5%A4%AB%E3%81%AE%E5%88%A9-479910"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "呉越同舟",
+      "explanation": "仲の悪い者同士が、同じ場に居たり協力したりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごえつどうしゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%91%89%E8%B6%8A%E5%90%8C%E8%88%9F-498116"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "破天荒",
+      "explanation": "本来は、前例のないことを初めて成し遂げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はてんこう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A0%B4%E5%A4%A9%E8%8D%92-603153"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "なし崩し",
+      "explanation": "少しずつ物事を片付けること。曖昧に変える意味にも。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "なしくずし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B8%88%E3%81%97%E5%B4%A9%E3%81%97-588667"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "世間ずれ",
+      "explanation": "世間での経験を重ね、ずる賢くなっていること。",
+      "aliases": [
+        "世間擦れ"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せけんずれ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%96%E9%96%93%E6%93%A6%E3%82%8C-547618"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "煮詰まる",
+      "explanation": "議論が結論に近づくこと。行き詰まりの意味にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "につまる",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E8%A9%B0%E3%82%8B-592412"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "議論が煮詰ま",
+        "話が煮詰ま",
+        "企画が煮詰ま",
+        "考えが煮詰ま",
+        "議論も煮詰ま"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "流れに棹さす",
+      "explanation": "物事の勢いに乗り、さらに調子をよくすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ながれにさおさす",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B5%81%E3%82%8C%E3%81%AB%E6%A3%B9%E3%81%95%E3%81%99-588227"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "御の字",
+      "explanation": "十分に満足でき、たいへんありがたいと思うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おんのじ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%A1%E3%81%AE%E5%AD%97-456127"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "手前味噌",
+      "explanation": "自分で自分のことを、得意になって褒めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てまえみそ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%89%8B%E5%89%8D%E5%91%B3%E5%99%8C-576802"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内弁慶",
+      "explanation": "身内には強気なのに、外では気が弱いこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うちべんけい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%86%85%E5%BC%81%E6%85%B6-440572"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "判官贔屓",
+      "explanation": "弱い立場や敗れた側に同情し、肩入れすること。",
+      "aliases": [
+        "判官びいき"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうがんびいき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%88%A4%E5%AE%98%E8%B4%94%E5%B1%93-606178"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "天狗になる",
+      "explanation": "自分の力を過信し、得意になって思い上がること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てんぐになる",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A4%A9%E7%8B%97%E3%81%AB%E3%81%AA%E3%82%8B-577811"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "天狗になった",
+        "天狗になって"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ピンからキリまで",
+      "explanation": "最上から最低までなど、幅広い違いがあること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴんからきりまで",
+        "sources": [
+          "https://www.nihongokentei.jp/organ/pdf/31_r04spr.pdf"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "折り紙付き",
+      "explanation": "実力や品質などが、確かだと認められていること。",
+      "aliases": [
+        "折り紙つき"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おりがみつき",
+        "sources": [
+          "https://kotobank.jp/word/%E6%8A%98%E7%B4%99%E4%BB%98-3139948"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "実力は折り紙付き",
+        "腕は折り紙付き",
+        "品質は折り紙付き",
+        "折り紙付きの実力",
+        "折り紙付きの品質",
+        "実力は折り紙つき"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "玄人はだし",
+      "explanation": "専門家ではないのに、専門家顔負けの腕前であること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くろうとはだし",
+        "sources": [
+          "https://japanknowledge.com/articles/blognihongo/entry.html?entryid=116"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目くじらを立てる",
+      "explanation": "小さな欠点を取り上げ、厳しくとがめること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めくじらをたてる",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9B%AE%E3%81%8F%E3%81%98%E3%82%89%E3%82%92%E7%AB%8B%E3%81%A6%E3%82%8B-643583"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "目くじらを立てた",
+        "目くじらを立てて"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "腹を割って話す",
+      "explanation": "思っていることを隠さず、本音で話すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はらをわってはなす",
+        "sources": [
+          "https://kotobank.jp/word/%E8%85%B9%E3%82%92%E5%89%B2%E3%82%8B-604834"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "腹を割って話した",
+        "腹を割って話そう",
+        "腹を割って話し合う"
+      ]
+    },
+    {
+      "term": "鶴の一声",
+      "explanation": "多くの意見を抑え、決着させる有力者の一言。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つるのひとこえ",
+        "sources": [
+          "https://kotobank.jp/word/%E9%B6%B4%E3%81%AE%E4%B8%80%E5%A3%B0-572887"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "縁の下の力持ち",
+      "explanation": "人目につかないところで、周囲を支える人。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんのしたのちからもち",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B8%81%E4%B8%8B%E3%81%AE%E5%8A%9B%E6%8C%81%E3%81%A1-2013883"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -9,7 +9,9 @@ struct RecordingResultsView: View {
     var challenge: RecordingChallengeProgress?
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var revealStage = 1
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
+    @EnvironmentObject private var preferences: RecordingPreferences
+    @EnvironmentObject private var haptics: TelopHaptics
+    private var resultHapticsEnabled: Bool { preferences.current.resultVibration }
     @Environment(\.scenePhase) private var scenePhase
 
     init(session: RecordingSession, knownTerms: Set<String>, isSaved: Bool, challenge: RecordingChallengeProgress? = nil) {
@@ -49,10 +51,13 @@ struct RecordingResultsView: View {
                 }
             } catch { }
         }
+        .onDisappear { haptics.stop() }
+        .onChange(of: preferences.current.resultVibration) { _, enabled in if !enabled { haptics.stop() } }
+        .onChange(of: scenePhase) { _, phase in if phase != .active { haptics.stop() } }
         .onChange(of: revealStage) { _, stage in
             if resultHapticsEnabled, scenePhase == .active, !reduceMotion,
                !UIAccessibility.isVoiceOverRunning, stage == 2 {
-                UIImpactFeedbackGenerator(style: .light).impactOccurred(intensity: 0.6)
+                haptics.play(.word, enabled: resultHapticsEnabled)
             }
 
         }
@@ -97,7 +102,9 @@ private struct VocabularyGrowthView: View {
     let results: RecordingResults
     let isSaved: Bool
     let challengeCleared: Bool
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
+    @EnvironmentObject private var preferences: RecordingPreferences
+    @EnvironmentObject private var haptics: TelopHaptics
+    private var resultHapticsEnabled: Bool { preferences.current.resultVibration }
     @Environment(\.scenePhase) private var scenePhase
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var progress: Double
@@ -179,7 +186,7 @@ private struct VocabularyGrowthView: View {
                 celebrated = true
                 showBurst = true
                 if resultHapticsEnabled {
-                    UINotificationFeedbackGenerator().notificationOccurred(.success)
+                    haptics.play(.success, enabled: resultHapticsEnabled)
                 }
             } catch { }
         }

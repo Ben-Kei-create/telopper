@@ -11,11 +11,14 @@ struct StudioView: View {
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @EnvironmentObject private var history: HistoryStore
-    @AppStorage("telopHapticsEnabled") private var telopHapticsEnabled = false
-    @AppStorage("resultHapticsEnabled") private var resultHapticsEnabled = false
-    @AppStorage("showRemainingTime") private var showRemainingTime = true
-    @AppStorage("includeKnownWords") private var includeKnownWords = true
-    @AppStorage("challengeEnabled") private var challengeEnabled = false
+    @EnvironmentObject private var preferences: RecordingPreferences
+    @EnvironmentObject private var haptics: TelopHaptics
+    @State private var hapticSequence = TelopHapticSequence()
+    private var telopHapticsEnabled: Bool { preferences.current.hapticsEnabled }
+    private var resultHapticsEnabled: Bool { preferences.current.resultVibration }
+    private var showRemainingTime: Bool { preferences.current.showRemainingTime }
+    private var includeKnownWords: Bool { preferences.current.includeKnownWords }
+    private var challengeEnabled: Bool { preferences.current.challengeEnabled }
     @StateObject private var controller = RecordingController()
     @StateObject private var brightness = ScreenBrightnessController()
     @State private var confirmingDiscard = false
@@ -39,6 +42,7 @@ struct StudioView: View {
         }
         .foregroundStyle(TVTheme.ink)
         .background(TVTheme.background.ignoresSafeArea())
+        .testAdBar()
         .task {
             if let recoveredDraft {
                 controller.restore(recoveredDraft) { [history] session in history.finishRecording(session) }
@@ -59,19 +63,18 @@ struct StudioView: View {
             }
         }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .background { brightness.restore() }
+            if phase != .active { brightness.restore(); haptics.stop() }
             if phase == .active, controller.state == .recording { brightness.begin() }
         }
-        .onChange(of: telopHapticsEnabled) { _, enabled in
-            controller.updateHapticsEnabled(enabled || (challengeEnabled && resultHapticsEnabled))
-        }
-        .onChange(of: resultHapticsEnabled) { _, enabled in
-            controller.updateHapticsEnabled(telopHapticsEnabled || (challengeEnabled && enabled))
+        .onChange(of: preferences.current) { _, settings in
+            controller.updateHapticsEnabled(settings.hapticsEnabled)
+            _ = hapticSequence.receive(ids: controller.activeTelops.map(\.id), at: controller.elapsed, enabled: false)
+            if !settings.hapticsEnabled { haptics.stop() }
         }
         .onChange(of: controller.challenge?.isComplete) { previous, complete in
             guard complete == true, previous != true, resultHapticsEnabled,
                   !isDemo, scenePhase == .active, controller.state == .recording else { return }
-            UINotificationFeedbackGenerator().notificationOccurred(.success)
+            haptics.play(.success, enabled: resultHapticsEnabled)
         }
         .onChange(of: controller.state) { _, state in
             if state == .recording, scenePhase == .active { brightness.begin() }
@@ -81,12 +84,14 @@ struct StudioView: View {
             guard didSave, !isDemo else { return }
             toast = TVToast(message: recoveredDraft == nil ? "履歴に保存しました" : "前回の収録を復元しました")
         }
-        .onChange(of: controller.activeTelops.map(\.id)) { previous, current in
-            guard controller.challenge?.isComplete != true, telopHapticsEnabled, scenePhase == .active, controller.state == .recording,
-                  current.contains(where: { !previous.contains($0) }) else { return }
-            UIImpactFeedbackGenerator(style: .light).impactOccurred()
+        .onChange(of: controller.activeTelops.map(\.id)) { _, current in
+            let enabled = telopHapticsEnabled && !isDemo && !showingOptions && scenePhase == .active && controller.state == .recording
+            if let cue = hapticSequence.receive(ids: current, at: controller.elapsed, enabled: enabled),
+               controller.challenge?.isComplete != true {
+                haptics.play(cue, enabled: enabled)
+            }
         }
-        .onDisappear { controller.stop(); brightness.restore() }
+        .onDisappear { controller.stop(); brightness.restore(); haptics.stop() }
         .tvToast($toast)
         .sheet(isPresented: $showingOptions) { RecordingOptionsView(isRecording: true) }
         .alert("保存せずに戻りますか？", isPresented: $confirmingDiscard) {
@@ -196,7 +201,7 @@ struct StudioView: View {
                 Text("残り \(TVTheme.duration(Double(controller.remainingSeconds)))")
                     .font(TVTheme.number(16, relativeTo: .headline).weight(.bold))
             }
-            Button { showRemainingTime.toggle() } label: {
+            Button { preferences.current.showRemainingTime.toggle() } label: {
                 Image(systemName: showRemainingTime ? "eye.slash" : "timer")
                     .font(.system(size: 18, weight: .bold))
                     .frame(width: 44, height: 44)

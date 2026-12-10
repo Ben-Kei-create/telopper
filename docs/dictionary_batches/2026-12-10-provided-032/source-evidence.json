@@ -1,0 +1,342 @@
+{
+  "checkedAt": "2026-12-10",
+  "method": "提供元の検証済み欄・保存版の主張だけで採用せず、新規語は語義を別途確認。読み・語釈・文脈条件を編集。",
+  "entries": [
+    {
+      "term": "内申書",
+      "sources": [
+        "https://kotobank.jp/word/%E5%86%85%E7%94%B3%E6%9B%B8-107331"
+      ],
+      "adoptedMeaning": "入学者選抜のため、出身校が成績や出欠などを記した書類。",
+      "requiresContext": true
+    },
+    {
+      "term": "林間学校",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9E%97%E9%96%93%E5%AD%A6%E6%A0%A1-150276"
+      ],
+      "adoptedMeaning": "高原などで、児童生徒が野外活動や集団生活をする行事。",
+      "requiresContext": false
+    },
+    {
+      "term": "浪人",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B5%AA%E4%BA%BA-152523"
+      ],
+      "adoptedMeaning": "受験で進学先が決まらず、次の機会に備えている人や状態。",
+      "requiresContext": true
+    },
+    {
+      "term": "五月病",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BA%94%E6%9C%88%E7%97%85-178560"
+      ],
+      "adoptedMeaning": "新生活の後に見られる、意欲低下や不調などを指す通称。",
+      "requiresContext": false
+    },
+    {
+      "term": "寺子屋",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AF%BA%E5%AD%90%E5%B1%8B-101763"
+      ],
+      "adoptedMeaning": "江戸時代を中心に、庶民の子に読み書きなどを教えた所。",
+      "requiresContext": false
+    },
+    {
+      "term": "皆勤賞",
+      "sources": [
+        "https://kotobank.jp/jazhword/%E7%9A%86%E5%8B%A4"
+      ],
+      "adoptedMeaning": "一定期間、欠席や欠勤なく通った人に贈る賞。",
+      "requiresContext": false
+    },
+    {
+      "term": "三者面談",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%89%E8%80%85%E9%9D%A2%E8%AB%87-3241608"
+      ],
+      "adoptedMeaning": "学校で、生徒・保護者・教師の三者が行う話し合い。",
+      "requiresContext": false
+    },
+    {
+      "term": "家庭訪問",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AE%B6%E5%BA%AD%E8%A8%AA%E5%95%8F-464714"
+      ],
+      "adoptedMeaning": "教師などが子供の家庭を訪ね、様子の把握や連絡をすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "学級委員",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AD%A6%E7%B4%9A%E5%A7%94%E5%93%A1-464175"
+      ],
+      "adoptedMeaning": "学級の中から選ばれ、クラスをまとめる役を務める児童生徒。",
+      "requiresContext": false
+    },
+    {
+      "term": "上履き",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%8A%E5%B1%A5-442453"
+      ],
+      "adoptedMeaning": "学校の校舎など、建物の中で使うための履き物。",
+      "requiresContext": false
+    },
+    {
+      "term": "始業式",
+      "sources": [
+        "https://kotobank.jp/word/%E5%A7%8B%E6%A5%AD%E5%BC%8F-518043"
+      ],
+      "adoptedMeaning": "新しい学期の授業を始める際に、学校などで行う式。",
+      "requiresContext": false
+    },
+    {
+      "term": "終業式",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B5%82%E6%A5%AD%E5%BC%8F-1691313"
+      ],
+      "adoptedMeaning": "学期の授業を終える際に、学校などで行う式。",
+      "requiresContext": false
+    },
+    {
+      "term": "内申点",
+      "sources": [
+        "https://kotobank.jp/word/%E5%86%85%E7%94%B3%E7%82%B9-1721324"
+      ],
+      "adoptedMeaning": "内申書に記載される成績のうち、数値で表した部分。",
+      "requiresContext": false
+    },
+    {
+      "term": "推薦入試",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8E%A8%E8%96%A6%E5%85%A5%E5%AD%A6-170809"
+      ],
+      "adoptedMeaning": "出身校などの推薦をもとに、入学者を選ぶ入試方式。",
+      "requiresContext": false
+    },
+    {
+      "term": "共通テスト",
+      "sources": [
+        "https://www.dnc.ac.jp/kyotsu/shiken_gaiyou/shikumi_unei.html"
+      ],
+      "adoptedMeaning": "大学入試センターと利用大学が共同で実施する入学者選抜試験。",
+      "requiresContext": false
+    },
+    {
+      "term": "模試",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93-645242"
+      ],
+      "adoptedMeaning": "本番の入試や資格試験になぞらえて行う、練習用の試験。",
+      "requiresContext": true
+    },
+    {
+      "term": "滑り止め",
+      "sources": [
+        "https://kotobank.jp/word/%E6%BB%91%E3%82%8A%E6%AD%A2%E3%82%81-543299"
+      ],
+      "adoptedMeaning": "志望校に入れない場合に備え、別の学校も受験しておくこと。",
+      "requiresContext": true
+    },
+    {
+      "term": "併願",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BD%B5%E9%A1%98-623869"
+      ],
+      "adoptedMeaning": "受験で、複数の学校や学部に同時に出願すること。",
+      "requiresContext": false
+    },
+    {
+      "term": "専願",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8D%98%E9%A1%98-563741"
+      ],
+      "adoptedMeaning": "受験で、特定の一校だけに願書を提出すること。",
+      "requiresContext": false
+    },
+    {
+      "term": "過去問",
+      "sources": [
+        "https://kotobank.jp/word/%E9%81%8E%E5%8E%BB%E5%95%8F-461517"
+      ],
+      "adoptedMeaning": "入試や資格試験などで、以前に出題された問題。",
+      "requiresContext": false
+    },
+    {
+      "term": "赤点",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B5%A4%E7%82%B9-422733"
+      ],
+      "adoptedMeaning": "学校の試験などで、合格や進級の基準に届かない点数。",
+      "requiresContext": false
+    },
+    {
+      "term": "補習",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A3%9C%E7%BF%92-170764"
+      ],
+      "adoptedMeaning": "学習内容を補うため、通常の授業以外に行う授業。",
+      "requiresContext": false
+    },
+    {
+      "term": "帰宅部",
+      "sources": [
+        "https://kotobank.jp/word/%E5%B8%B0%E5%AE%85%E9%83%A8-677401"
+      ],
+      "adoptedMeaning": "学校の部活動に入っていない生徒を指す俗な呼び名。",
+      "requiresContext": false
+    },
+    {
+      "term": "卒業アルバム",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8D%92%E6%A5%AD%E3%81%82%E3%82%8B%E3%81%B0%E3%82%80-554611"
+      ],
+      "adoptedMeaning": "卒業の記念に、在学中の写真などをまとめて作る冊子。",
+      "requiresContext": true
+    },
+    {
+      "term": "学ラン",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AD%A6%E3%82%89%E3%82%93-460864"
+      ],
+      "adoptedMeaning": "襟が立った詰め襟の学生服を指す、くだけた呼び名。",
+      "requiresContext": false
+    },
+    {
+      "term": "校則",
+      "sources": [
+        "https://kotobank.jp/word/%E6%A0%A1%E5%89%87-155066"
+      ],
+      "adoptedMeaning": "学校生活について、学校が児童生徒などに定めた決まり。",
+      "requiresContext": false
+    },
+    {
+      "term": "読書感想文",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AA%AD%E6%9B%B8%E6%84%9F%E6%83%B3%E6%96%87-682095"
+      ],
+      "adoptedMeaning": "本を読んで感じたことや考えたことを、まとめた文章。",
+      "requiresContext": false
+    },
+    {
+      "term": "夏期講習",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%95%E3%81%BE%E3%83%BC%E3%81%99%E3%81%8F%E3%83%BC%E3%82%8B-3211365"
+      ],
+      "adoptedMeaning": "夏休みなどに、塾や予備校などで集中的に行う授業。",
+      "requiresContext": false
+    },
+    {
+      "term": "冬期講習",
+      "sources": [
+        "https://kotobank.jp/jeword/%E8%AC%9B%E7%BF%92"
+      ],
+      "adoptedMeaning": "冬休みなどに、塾や予備校などで集中的に行う授業。",
+      "requiresContext": false
+    },
+    {
+      "term": "一夜漬け",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%80%E5%A4%9C%E6%BC%AC%E3%81%91-1494218"
+      ],
+      "adoptedMeaning": "試験などの直前に、短時間で大急ぎに詰め込む勉強。",
+      "requiresContext": true
+    },
+    {
+      "term": "ノー勉",
+      "sources": [
+        "https://gakumado.mynavi.jp/gmd/articles/58724?page=2"
+      ],
+      "adoptedMeaning": "試験などのための勉強を、全くしていないという俗な表現。",
+      "requiresContext": false
+    },
+    {
+      "term": "飛び級",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A3%9B%E7%B4%9A-3228484"
+      ],
+      "adoptedMeaning": "優れた学力などを理由に、学年や課程を飛ばして進むこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "留年",
+      "sources": [
+        "https://kotobank.jp/word/%E7%95%99%E5%B9%B4-170811"
+      ],
+      "adoptedMeaning": "進級や卒業をせず、同じ学年や課程にとどまること。",
+      "requiresContext": false
+    },
+    {
+      "term": "休学",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BC%91%E5%AD%A6-476658"
+      ],
+      "adoptedMeaning": "学校に籍を置いたまま、一定期間学業を休むこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "単位",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8D%98%E4%BD%8D-94852"
+      ],
+      "adoptedMeaning": "高校や大学などで、科目を履修した量を表す基準。",
+      "requiresContext": true
+    },
+    {
+      "term": "ゼミ",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%9C%E3%81%BF%E3%81%AA%E3%83%BC%E3%82%8B-3157487"
+      ],
+      "adoptedMeaning": "少人数で特定のテーマを研究し、発表や討論を行う授業。",
+      "requiresContext": false
+    },
+    {
+      "term": "オープンキャンパス",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%81%B7%E3%82%93%E3%81%8D%E3%82%84%E3%82%93%E3%81%B1%E3%81%99-3208709"
+      ],
+      "adoptedMeaning": "入学希望者などに学校を公開し、見学や説明を行う催し。",
+      "requiresContext": false
+    },
+    {
+      "term": "奨学金",
+      "sources": [
+        "https://kotobank.jp/word/%E5%A5%A8%E5%AD%A6%E9%87%91-530848"
+      ],
+      "adoptedMeaning": "学費や生活費などのために、給付や貸与を受ける資金。",
+      "requiresContext": false
+    },
+    {
+      "term": "学割",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AD%A6%E5%89%B2-460962"
+      ],
+      "adoptedMeaning": "学生を対象に、交通や施設などの料金を安くする割引。",
+      "requiresContext": false
+    },
+    {
+      "term": "教育実習",
+      "sources": [
+        "https://kotobank.jp/word/%E6%95%99%E8%82%B2%E5%AE%9F%E7%BF%92-52397"
+      ],
+      "adoptedMeaning": "教員を目指す人が、学校現場で授業などを体験する実習。",
+      "requiresContext": false
+    },
+    {
+      "term": "PTA",
+      "sources": [
+        "https://kotobank.jp/word/pta-3166439"
+      ],
+      "adoptedMeaning": "子供の教育や生活のため、保護者と教職員が協力する団体。",
+      "requiresContext": true
+    },
+    {
+      "term": "登校班",
+      "sources": [
+        "https://www.kawachinagano.ed.jp/kagasho/img/file65.pdf"
+      ],
+      "adoptedMeaning": "近所の子供などが、まとまって学校へ通うための班。",
+      "requiresContext": false
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "batchId": "claude-childcare-001",
+  "inputCount": 43,
+  "counts": {
+    "added": 32,
+    "duplicate": 11
+  },
+  "held": 0,
+  "excluded": 0,
+  "entries": [
+    {
+      "term": "夜泣き",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "人見知り",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "人見知り"
+    },
+    {
+      "term": "離乳食",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "離乳食"
+    },
+    {
+      "term": "反抗期",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "七五三",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "お宮参り",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "学童保育",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "お食い初め",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "慣らし保育",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "慣らし保育"
+    },
+    {
+      "term": "保活",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "保活"
+    },
+    {
+      "term": "待機児童",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "待機児童"
+    },
+    {
+      "term": "イヤイヤ期",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "寝かしつけ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "添い寝",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "抱っこ紐",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "授乳",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "授乳"
+    },
+    {
+      "term": "粉ミルク",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "哺乳瓶",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "沐浴",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "寝返り",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "ハイハイ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "つかまり立ち",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "喃語",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "乳歯",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "母子手帳",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "母子健康手帳"
+    },
+    {
+      "term": "乳幼児健診",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "里帰り出産",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "育休",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "育児休業"
+    },
+    {
+      "term": "産休",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "ワンオペ育児",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "ママ友",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "お下がり",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "読み聞かせ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-01"
+    },
+    {
+      "term": "お遊戯会",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    },
+    {
+      "term": "習い事",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "習い事"
+    },
+    {
+      "term": "英才教育",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    },
+    {
+      "term": "お受験",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    },
+    {
+      "term": "思春期",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    },
+    {
+      "term": "お小遣い",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "お小遣い"
+    },
+    {
+      "term": "過保護",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    },
+    {
+      "term": "チャイルドシート",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    },
+    {
+      "term": "ベビーカー",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ベビーカー"
+    },
+    {
+      "term": "トイトレ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-031-childcare-02"
+    }
+  ]
+}

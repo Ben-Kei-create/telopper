@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-032-school-01",
+  "entries": [
+    {
+      "term": "内申書",
+      "explanation": "入学者選抜のため、出身校が成績や出欠などを記した書類。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないしんしょ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%86%85%E7%94%B3%E6%9B%B8-107331"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "高校の内申書",
+        "内申書の成績",
+        "入試の内申書",
+        "内申書を志望校",
+        "内申書を学校"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "林間学校",
+      "explanation": "高原などで、児童生徒が野外活動や集団生活をする行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りんかんがっこう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9E%97%E9%96%93%E5%AD%A6%E6%A0%A1-150276"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "浪人",
+      "explanation": "受験で進学先が決まらず、次の機会に備えている人や状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろうにん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B5%AA%E4%BA%BA-152523"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "一年浪人して志望校",
+        "大学受験で浪人",
+        "浪人生",
+        "浪人して大学",
+        "浪人中の受験"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "五月病",
+      "explanation": "新生活の後に見られる、意欲低下や不調などを指す通称。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごがつびょう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%94%E6%9C%88%E7%97%85-178560"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "寺子屋",
+      "explanation": "江戸時代を中心に、庶民の子に読み書きなどを教えた所。",
+      "aliases": [],
+      "metadata": {
+        "category": "history",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てらこや",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AF%BA%E5%AD%90%E5%B1%8B-101763"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "皆勤賞",
+      "explanation": "一定期間、欠席や欠勤なく通った人に贈る賞。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいきんしょう",
+        "sources": [
+          "https://kotobank.jp/jazhword/%E7%9A%86%E5%8B%A4"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三者面談",
+      "explanation": "学校で、生徒・保護者・教師の三者が行う話し合い。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんしゃめんだん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%89%E8%80%85%E9%9D%A2%E8%AB%87-3241608"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "家庭訪問",
+      "explanation": "教師などが子供の家庭を訪ね、様子の把握や連絡をすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かていほうもん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AE%B6%E5%BA%AD%E8%A8%AA%E5%95%8F-464714"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "学級委員",
+      "explanation": "学級の中から選ばれ、クラスをまとめる役を務める児童生徒。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がっきゅういいん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AD%A6%E7%B4%9A%E5%A7%94%E5%93%A1-464175"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "上履き",
+      "explanation": "学校の校舎など、建物の中で使うための履き物。",
+      "aliases": [
+        "上靴"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うわばき",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8A%E5%B1%A5-442453"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "始業式",
+      "explanation": "新しい学期の授業を始める際に、学校などで行う式。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しぎょうしき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A7%8B%E6%A5%AD%E5%BC%8F-518043"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "終業式",
+      "explanation": "学期の授業を終える際に、学校などで行う式。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうぎょうしき",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B5%82%E6%A5%AD%E5%BC%8F-1691313"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "内申点",
+      "explanation": "内申書に記載される成績のうち、数値で表した部分。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ないしんてん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%86%85%E7%94%B3%E7%82%B9-1721324"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "推薦入試",
+      "explanation": "出身校などの推薦をもとに、入学者を選ぶ入試方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すいせんにゅうし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%8E%A8%E8%96%A6%E5%85%A5%E5%AD%A6-170809"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "共通テスト",
+      "explanation": "大学入試センターと利用大学が共同で実施する入学者選抜試験。",
+      "aliases": [
+        "大学入学共通テスト"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうつうてすと",
+        "sources": [
+          "https://www.dnc.ac.jp/kyotsu/shiken_gaiyou/shikumi_unei.html"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "模試",
+      "explanation": "本番の入試や資格試験になぞらえて行う、練習用の試験。",
+      "aliases": [
+        "模擬試験"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%A8%A1%E6%93%AC%E8%A9%A6%E9%A8%93-645242"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "模試の結果",
+        "模試を受け",
+        "模試で",
+        "模試の判定",
+        "模擬試験"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "滑り止め",
+      "explanation": "志望校に入れない場合に備え、別の学校も受験しておくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すべりどめ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%BB%91%E3%82%8A%E6%AD%A2%E3%82%81-543299"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "滑り止めに私立",
+        "滑り止めに受",
+        "滑り止めで受",
+        "滑り止めの学校",
+        "滑り止めの大学",
+        "滑り止めの高校"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "併願",
+      "explanation": "受験で、複数の学校や学部に同時に出願すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいがん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BD%B5%E9%A1%98-623869"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "専願",
+      "explanation": "受験で、特定の一校だけに願書を提出すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんがん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%98%E9%A1%98-563741"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "過去問",
+      "explanation": "入試や資格試験などで、以前に出題された問題。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かこもん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%81%8E%E5%8E%BB%E5%95%8F-461517"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "赤点",
+      "explanation": "学校の試験などで、合格や進級の基準に届かない点数。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あかてん",
+        "sources": [
+          "https://kotobank.jp/word/%E8%B5%A4%E7%82%B9-422733"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "補習",
+      "explanation": "学習内容を補うため、通常の授業以外に行う授業。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほしゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A3%9C%E7%BF%92-170764"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "帰宅部",
+      "explanation": "学校の部活動に入っていない生徒を指す俗な呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "きたくぶ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B8%B0%E5%AE%85%E9%83%A8-677401"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "卒業アルバム",
+      "explanation": "卒業の記念に、在学中の写真などをまとめて作る冊子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そつぎょうあるばむ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%92%E6%A5%AD%E3%81%82%E3%82%8B%E3%81%B0%E3%82%80-554611"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "卒業アルバム",
+        "卒アルの写真",
+        "卒アルを見",
+        "卒アルの撮影",
+        "卒アルに載"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "学ラン",
+      "explanation": "襟が立った詰め襟の学生服を指す、くだけた呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "がくらん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AD%A6%E3%82%89%E3%82%93-460864"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -3,7 +3,15 @@ import TelopperCore
 
 struct HomeView: View {
     @EnvironmentObject private var history: HistoryStore
-    @ScaledMetric(relativeTo: .body) private var rankingWordWidth: CGFloat = 92
+    @EnvironmentObject private var preferences: RecordingPreferences
+    @AppStorage("voiceTutorialIntroduced") private var voiceTutorialIntroduced = false
+    @State private var showingTutorial = false
+    @Environment(\.scenePhase) private var scenePhase
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    // The individual card modifiers observe frames; the dashboard does not rebuild at 20 Hz.
+    @State private var waterMotion = HomeWaterMotion()
+    @State private var homeVisible = false
+
     @AppStorage("wordDiscoveryOnboarded") private var wordDiscoveryOnboarded = false
     @State private var showingWordOnboarding = false
     @State private var showingConsent = false
@@ -15,315 +23,315 @@ struct HomeView: View {
     @State private var previewPage: PreviewPage?
 
     var body: some View {
-        NavigationStack {
-            ScrollView {
-                VStack(alignment: .leading, spacing: 24) {
-                    Text("テロッパー")
-                        .font(TVTheme.displayFont(32, relativeTo: .largeTitle))
-                        .rotationEffect(.degrees(-2))
-                    if history.ignoredFileCount > 0 || history.errorMessage != nil {
-                        Text("一部の履歴を確認できません。ランキングと図鑑は読み込めた会話から集計しています。")
-                            .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink)
-                        Button("履歴を再読み込み") { history.reload() }
-                    }
-                    if history.sessions.isEmpty {
-                        firstConversation
-                    } else {
-                        if !history.wordRanking.isEmpty { ranking }
-                    }
-                    collectionLinks
-                    if !history.sessions.isEmpty { stamp }
-
-                }
-                .padding(22)
-                .frame(maxWidth: 680)
-                .frame(maxWidth: .infinity)
-            }
-            .background(PopBackdrop())
-            .safeAreaInset(edge: .bottom, spacing: 0) {
-                Button { showingOptions = true } label: {
-                    Label("収録スタート", systemImage: "mic.fill")
-                }
-                .buttonStyle(PrimaryButtonStyle())
-                .padding(.horizontal, 22).padding(.top, 14).padding(.bottom, 10)
-                .frame(maxWidth: .infinity)
-                .background(TVTheme.background)
-            }
-            .toolbar {
-                ToolbarItemGroup(placement: .topBarTrailing) {
-                    NavigationLink { HistoryView() } label: {
-                        Label("履歴", systemImage: "clock.arrow.circlepath")
-                    }
-                    NavigationLink { AboutView() } label: {
-                        Label("設定と使い方", systemImage: "gearshape")
-                    }
-                }
-            }
-            .sheet(isPresented: $showingWordOnboarding, onDismiss: { wordDiscoveryOnboarded = true }) {
-                NavigationStack {
-                    WordDiscoveryPreferencesView(onboarding: true) { wordDiscoveryOnboarded = true }
-                }
-            }
-            .sheet(isPresented: $showingConsent, onDismiss: {
-                if consentCompleted {
-                    consentCompleted = false
-                    recording = RecordingLaunch(isDemo: false)
-                }
-            }) {
-                ConsentView {
-                    consentCompleted = true
-                    showingConsent = false
-                }
-            }
-            .sheet(isPresented: $showingOptions, onDismiss: {
-                if startAfterOptions {
-                    startAfterOptions = false
-                    showingConsent = true
-                }
-            }) {
-                RecordingOptionsView {
-                    startAfterOptions = true
-                    showingOptions = false
-                }
-            }
-            .sheet(item: $previewPage) { page in
-                NavigationStack {
-                    previewDestination(page)
-                        .safeAreaInset(edge: .top) { if page != .suggestion && page != .plus { sampleBanner } }
-                        .toolbar {
-                            ToolbarItem(placement: .confirmationAction) {
-                                Button("閉じる") { previewPage = nil }
-                            }
+        VStack(spacing: 0) {
+            NavigationStack {
+                GeometryReader { geometry in
+                    ViewThatFits(in: .vertical) {
+                        dashboard(compact: geometry.size.height < 650)
+                            .fixedSize(horizontal: false, vertical: true)
+                        ScrollView {
+                            dashboard(compact: true)
+                                .environment(\.waterFloatSwipesEnabled, false)
                         }
+                    }
+                    .frame(width: geometry.size.width, height: geometry.size.height, alignment: .top)
                 }
-            }
-            .fullScreenCover(item: $recording) { launch in
-                StudioView(style: .variety, isDemo: launch.isDemo, recoveredDraft: launch.recoveredDraft)
-            }
-            .safeAreaInset(edge: .top) {
-                #if DEBUG
-                if ProcessInfo.processInfo.arguments.contains("-TELOPPER_HOME_DATA") { sampleBanner }
-                #endif
-            }
-            .onAppear { history.reload() }
-            .task {
-                if !checkedForDraft {
-                    checkedForDraft = true
-                    if let draft = history.recoverDraft() {
-                        recording = RecordingLaunch(isDemo: false, recoveredDraft: draft)
-                        return
+                .background(PopBackdrop())
+                .onAppear { homeVisible = true }
+                .onDisappear { homeVisible = false }
+                .safeAreaInset(edge: .bottom, spacing: 0) {
+                    Button { preferences.beginSession(); showingOptions = true } label: {
+                        Label("収録スタート", systemImage: "mic.fill")
+                    }
+                    .buttonStyle(PrimaryButtonStyle())
+                    .padding(.horizontal, 22).padding(.top, 14).padding(.bottom, 10)
+                    .frame(maxWidth: .infinity)
+                    .background(TVTheme.background)
+                }
+                .toolbar {
+                    ToolbarItemGroup(placement: .topBarTrailing) {
+                        NavigationLink { HistoryView() } label: {
+                            Label("履歴", systemImage: "clock.arrow.circlepath")
+                        }
+                        NavigationLink { AboutView() } label: {
+                            Label("設定と使い方", systemImage: "gearshape")
+                        }
                     }
                 }
-                if !wordDiscoveryOnboarded && !ProcessInfo.processInfo.arguments.contains("-SCREENSHOT_MODE") {
-                    showingWordOnboarding = true
+                .sheet(isPresented: $showingTutorial, onDismiss: { voiceTutorialIntroduced = true }) {
+                    VoiceTutorialView()
                 }
-                #if DEBUG
-                let arguments = ProcessInfo.processInfo.arguments
-                if arguments.contains("-SCREENSHOT_MODE") {
-                    if arguments.contains("-TELOPPER_RECOVERY") {
-                        recording = RecordingLaunch(isDemo: false, recoveredDraft: RecordingDraft(
-                            session: PreviewFixtures.sessions[0], knownTerms: [], challenge: nil))
-                    } else if arguments.contains("-TELOPPER_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_ROUND") {
-                        recording = RecordingLaunch(isDemo: true)
-                    } else if arguments.contains("-TELOPPER_CONSENT") {
+                .sheet(isPresented: $showingWordOnboarding, onDismiss: {
+                    wordDiscoveryOnboarded = true
+                    if !voiceTutorialIntroduced { showingTutorial = true }
+                }) {
+                    NavigationStack {
+                        WordDiscoveryPreferencesView(onboarding: true) { wordDiscoveryOnboarded = true }
+                    }
+                }
+                .sheet(isPresented: $showingConsent, onDismiss: {
+                    if consentCompleted {
+                        consentCompleted = false
+                        recording = RecordingLaunch(isDemo: false)
+                    }
+                }) {
+                    ConsentView {
+                        consentCompleted = true
+                        showingConsent = false
+                    }
+                }
+                .sheet(isPresented: $showingOptions, onDismiss: {
+                    if startAfterOptions {
+                        startAfterOptions = false
                         showingConsent = true
-                    } else if arguments.contains("-TELOPPER_OPTIONS") {
-                        showingOptions = true
-                    } else if arguments.contains("-TELOPPER_SUGGESTION") {
-                        previewPage = .suggestion
-                    } else if arguments.contains("-TELOPPER_PLUS_PREVIEW") {
-                        previewPage = .plus
-                    } else if arguments.contains("-TELOPPER_DISCOVERY_SETTINGS") {
-                        previewPage = .discoverySettings
-                    } else if arguments.contains("-TELOPPER_WORD_CONTEXT") {
-                        previewPage = .wordContext
-                    } else if arguments.contains("-TELOPPER_HISTORY_MANAGER") {
-                        previewPage = .historyManager
-                    } else if arguments.contains("-TELOPPER_SCENES") {
-                        previewPage = .scenes
-                    } else if arguments.contains("-TELOPPER_PERIOD_RECAP") {
-                        previewPage = .periodRecap
-                    } else if arguments.contains("-TELOPPER_RESULTS") {
-                        previewPage = .results
-                    } else if arguments.contains("-TELOPPER_ENCYCLOPEDIA") {
-                        previewPage = .encyclopedia
-                    } else if arguments.contains("-TELOPPER_WORD_DETAIL") {
-                        previewPage = .wordDetail
-                    } else if arguments.contains("-TELOPPER_SESSION_WORDS") {
-                        previewPage = .sessionWords
-                    } else if arguments.contains("-TELOPPER_SESSION_DETAIL") {
-                        previewPage = .sessionDetail
+                    }
+                }) {
+                    RecordingOptionsView {
+                        startAfterOptions = true
+                        showingOptions = false
                     }
                 }
-                #endif
+                .sheet(item: $previewPage) { page in
+                    NavigationStack {
+                        previewDestination(page)
+                            .safeAreaInset(edge: .top) { if page != .suggestion && page != .plus { sampleBanner } }
+                            .toolbar {
+                                ToolbarItem(placement: .confirmationAction) {
+                                    Button("閉じる") { previewPage = nil }
+                                }
+                            }
+                    }
+                }
+                .fullScreenCover(item: $recording, onDismiss: { preferences.endSession() }) { launch in
+                    StudioView(style: .variety, isDemo: launch.isDemo, recoveredDraft: launch.recoveredDraft)
+                }
+                .safeAreaInset(edge: .top) {
+                    #if DEBUG
+                    if ProcessInfo.processInfo.arguments.contains("-TELOPPER_HOME_DATA") || ProcessInfo.processInfo.arguments.contains("-TELOPPER_EMPTY_HOME") { sampleBanner }
+                    #endif
+                }
+                .onAppear { history.reload() }
+                .task {
+                    if !checkedForDraft {
+                        checkedForDraft = true
+                        if let draft = history.recoverDraft() {
+                            recording = RecordingLaunch(isDemo: false, recoveredDraft: draft)
+                            return
+                        }
+                    }
+                    if !wordDiscoveryOnboarded && !ProcessInfo.processInfo.arguments.contains("-SCREENSHOT_MODE") {
+                        showingWordOnboarding = true
+                    } else if !voiceTutorialIntroduced && !ProcessInfo.processInfo.arguments.contains("-SCREENSHOT_MODE") {
+                        showingTutorial = true
+                    }
+                    #if DEBUG
+                    let arguments = ProcessInfo.processInfo.arguments
+                    if arguments.contains("-SCREENSHOT_MODE") {
+                        if arguments.contains("-TELOPPER_TUTORIAL") {
+                            showingTutorial = true
+                        } else if arguments.contains("-TELOPPER_RECOVERY") {
+                            recording = RecordingLaunch(isDemo: false, recoveredDraft: RecordingDraft(
+                                session: PreviewFixtures.sessions[0], knownTerms: [], challenge: nil))
+                        } else if arguments.contains("-TELOPPER_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_DEMO") || arguments.contains("-TELOPPER_CHALLENGE_ROUND") {
+                            recording = RecordingLaunch(isDemo: true)
+                        } else if arguments.contains("-TELOPPER_CONSENT") {
+                            showingConsent = true
+                        } else if arguments.contains("-TELOPPER_OPTIONS") {
+                            showingOptions = true
+                        } else if arguments.contains("-TELOPPER_SUGGESTION") {
+                            previewPage = .suggestion
+                        } else if arguments.contains("-TELOPPER_PLUS_PREVIEW") {
+                            previewPage = .plus
+                        } else if arguments.contains("-TELOPPER_DISCOVERY_SETTINGS") {
+                            previewPage = .discoverySettings
+                        } else if arguments.contains("-TELOPPER_WORD_CONTEXT") {
+                            previewPage = .wordContext
+                        } else if arguments.contains("-TELOPPER_HISTORY_MANAGER") {
+                            previewPage = .historyManager
+                        } else if arguments.contains("-TELOPPER_SCENES") {
+                            previewPage = .scenes
+                        } else if arguments.contains("-TELOPPER_PERIOD_RECAP") {
+                            previewPage = .periodRecap
+                        } else if arguments.contains("-TELOPPER_RESULTS") {
+                            previewPage = .results
+                        } else if arguments.contains("-TELOPPER_ENCYCLOPEDIA") {
+                            previewPage = .encyclopedia
+                        } else if arguments.contains("-TELOPPER_WORD_DETAIL") {
+                            previewPage = .wordDetail
+                        } else if arguments.contains("-TELOPPER_SESSION_WORDS") {
+                            previewPage = .sessionWords
+                        } else if arguments.contains("-TELOPPER_SESSION_DETAIL") {
+                            previewPage = .sessionDetail
+                        }
+                    }
+                    #endif
+                }
             }
+            .foregroundStyle(TVTheme.ink)
+            TestAdBar()
         }
-        .foregroundStyle(TVTheme.ink)
+        .background(TVTheme.panel)
+        .onChange(of: waterMotionEnabled, initial: true) { _, enabled in
+            waterMotion.setActive(enabled)
+        }
+        .onDisappear { waterMotion.setActive(false) }
     }
 
-    private var firstConversation: some View {
-        VStack(alignment: .leading, spacing: 24) {
-            Text("いつもの会話を、どうぞ。")
-                .font(TVTheme.displayFont(24, relativeTo: .title2))
-                .fixedSize(horizontal: false, vertical: true)
-            VStack(alignment: .leading, spacing: 0) {
-                Text("※ サウナ")
-                    .font(TVTheme.displayFont(25, relativeTo: .title2))
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(14).background(TVTheme.lime)
-                Text("高温の室内で体を温める温浴の一種。")
-                    .font(TVTheme.font(16).weight(.bold))
+    private var waterMotionEnabled: Bool {
+        homeVisible && scenePhase == .active && !reduceMotion && recording == nil &&
+        !showingOptions && !showingConsent && !showingWordOnboarding && !showingTutorial && previewPage == nil
+    }
+
+    private func dashboard(compact: Bool) -> some View {
+        VStack(alignment: .leading, spacing: compact ? 10 : 14) {
+            HStack(alignment: .center, spacing: 12) {
+                Image("HomeWordmark")
+                    .resizable().scaledToFit()
+                    .frame(maxWidth: compact ? 208 : 238)
+                    .accessibilityLabel("テロッパー")
+                    .accessibilityAddTraits(.isHeader)
+                    .layoutPriority(1)
+                Text(history.persona.map { "あなたは\n\($0.title)" } ?? "あなたは\nどんな人？")
+                    .font(TVTheme.font(compact ? 12 : 13).weight(.bold))
                     .fixedSize(horizontal: false, vertical: true)
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .padding(14).background(TVTheme.panel)
+                    .frame(maxWidth: .infinity, alignment: .trailing)
             }
-            .clipShape(RoundedRectangle(cornerRadius: 12))
-            .overlay(RoundedRectangle(cornerRadius: 12).stroke(TVTheme.ink, lineWidth: 3))
-            Text("週末はサウナに行こうよ。")
-                .font(TVTheme.displayFont(24, relativeTo: .title2))
-                .foregroundStyle(.white)
+            .frame(minHeight: compact ? 52 : 60)
+            if history.ignoredFileCount > 0 || history.errorMessage != nil {
+                Button("一部の履歴を確認できません · 再読み込み") { history.reload() }
+                    .font(TVTheme.font(12)).foregroundStyle(TVTheme.pink).frame(minHeight: 44)
+            }
+            vocabularyCard(compact: compact)
+                .waterFloat(waterMotion, layer: 0)
+            ranking(compact: compact)
+            HStack(spacing: 10) {
+                NavigationLink { WordEncyclopediaView() } label: {
+                    collectionLabel("ことば図鑑", illustration: "word_book")
+                }.waterFloat(waterMotion, layer: 3)
+                NavigationLink { ConversationSceneEncyclopediaView() } label: {
+                    collectionLabel("会話図鑑", illustration: "conversation_book")
+                }.waterFloat(waterMotion, layer: 4)
+            }.buttonStyle(CardPressStyle())
+            dailyWordCard(compact: compact)
+                .waterFloat(waterMotion, layer: 5)
+        }
+        .padding(.horizontal, 18).padding(.vertical, compact ? 10 : 14)
+        .frame(maxWidth: 680).frame(maxWidth: .infinity)
+    }
+
+    private func vocabularyCard(compact: Bool) -> some View {
+        let encyclopedia = history.encyclopedia
+        let current = VocabularyStamp(usedCount: encyclopedia.usedCount, totalCount: encyclopedia.totalCount)
+        let goal = [3, 10, 30, 50, 100, 250, 500, 1_000, 2_500, 5_000, 10_000].first { $0 > encyclopedia.usedCount } ?? max(1, encyclopedia.usedCount)
+        return HomeSurface {
+            HStack(spacing: 12) {
+                TVIllustration(current.illustrationName).frame(width: compact ? 54 : 64, height: compact ? 54 : 64)
+                VStack(alignment: .leading, spacing: 5) {
+                    HStack {
+                        Text("語彙力").font(TVTheme.font(13).weight(.bold))
+                        Spacer()
+                        Text("\(encyclopedia.usedCount)語を発見")
+                            .font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
+                    }
+                    Text(current.title).font(TVTheme.displayFont(compact ? 18 : 20, relativeTo: .headline))
+                        .fixedSize(horizontal: false, vertical: true)
+                    ProgressView(value: Double(encyclopedia.usedCount), total: Double(goal)).tint(TVTheme.pink)
+                        .accessibilityLabel("小目標\(goal)語のうち\(encyclopedia.usedCount)語")
+                    Text("\(goal)語まであと\(max(0, goal - encyclopedia.usedCount))語")
+                        .font(TVTheme.font(10, relativeTo: .caption)).foregroundStyle(TVTheme.secondary)
+                }
+            }
+        }
+    }
+
+
+    private var dailyWord: GlossaryTerm? {
+        // A small familiar-word pool makes the invitation useful in everyday conversation.
+        // Rotate by local calendar day, preferring words the user has yet to collect.
+        let pool = ["一期一会", "余韻", "試行錯誤", "十人十色", "温故知新", "一石二鳥", "臨機応変",
+                    "好奇心", "サウナ", "コスパ", "水入らず", "手持ち無沙汰", "行き当たりばったり", "肩の荷が下りる"]
+        let entries = history.encyclopedia.entries
+        let familiar = pool.compactMap { name in entries.first { $0.term.term == name } }
+        let unused = familiar.filter { !$0.isUsed }
+        let choices = unused.isEmpty ? familiar : unused
+        guard !choices.isEmpty else { return nil }
+        let day = Calendar.current.ordinality(of: .day, in: .era, for: Date()) ?? 0
+        return choices[day % choices.count].term
+    }
+
+    @ViewBuilder
+    private func dailyWordCard(compact: Bool) -> some View {
+        if let word = dailyWord {
+            NavigationLink { WordDetailView(term: word) } label: {
+                VStack(alignment: .leading, spacing: compact ? 4 : 6) {
+                    HStack {
+                        Text("今日のひとこと").font(TVTheme.font(11).weight(.bold))
+                        Spacer()
+                        Image(systemName: "arrow.up.right").font(.caption.weight(.bold))
+                    }.foregroundStyle(TVTheme.secondary)
+                    Text(word.term)
+                        .font(TVTheme.displayFont(compact ? 18 : 20, relativeTo: .headline))
+                    Text(word.explanation).font(TVTheme.font(12))
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                .padding(compact ? 12 : 14)
                 .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(16).background(TVTheme.ink, in: RoundedRectangle(cornerRadius: 12))
-            Text("字幕とテロップの表示例")
+                .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 18))
+                .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink.opacity(0.1)))
+                .contentShape(RoundedRectangle(cornerRadius: 18))
+            }.buttonStyle(CardPressStyle())
+        }
+    }
+
+    private func ranking(compact: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Text("使う言葉TOP3").font(TVTheme.displayFont(16, relativeTo: .headline))
+            HStack(alignment: .top, spacing: 8) {
+                ForEach(0..<3, id: \.self) { index in
+                    if index < history.wordRanking.count {
+                        let word = history.wordRanking[index]
+                        NavigationLink { WordDetailView(term: word.term) } label: {
+                            rankingTile(index: index, word: word, compact: compact)
+                        }.buttonStyle(CardPressStyle())
+                            .waterFloat(waterMotion, layer: Double(index + 1))
+                    } else {
+                        rankingTile(index: index, word: nil, compact: compact)
+                            .waterFloat(waterMotion, layer: Double(index + 1))
+                    }
+                }
+            }
+        }
+    }
+
+    private func rankingTile(index: Int, word: WordFrequency?, compact: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 5) {
+            Text("\(index + 1)")
+                .font(TVTheme.number(12).weight(.bold))
+                .frame(width: 24, height: 24).background(TVTheme.lime, in: Circle())
+            Text(word?.term.term ?? "−")
+                .font(TVTheme.displayFont(compact ? 15 : 17, relativeTo: .headline))
+                .lineLimit(2).minimumScaleFactor(0.8)
+                .frame(maxWidth: .infinity, minHeight: compact ? 23 : 26, alignment: .leading)
+            Text(word.map { "\($0.count)回" } ?? "−")
                 .font(TVTheme.font(11)).foregroundStyle(TVTheme.secondary)
         }
-        .padding(.vertical, 14)
-        .accessibilityElement(children: .combine)
-    }
-
-    private var collectionLinks: some View {
-        ViewThatFits(in: .horizontal) {
-            HStack(spacing: 16) { collectionDestinations }
-            VStack(alignment: .leading, spacing: 8) { collectionDestinations }
-        }
-        .font(TVTheme.font(15).weight(.bold))
-    }
-
-    @ViewBuilder private var collectionDestinations: some View {
-        NavigationLink { WordEncyclopediaView() } label: {
-            collectionLabel("ことば図鑑", illustration: "word_book")
-        }
-        NavigationLink { ConversationSceneEncyclopediaView() } label: {
-            collectionLabel("会話図鑑", illustration: "conversation_book")
-        }
-    }
-
-    private func collectionLabel(_ title: String, illustration: String) -> some View {
-        HStack(spacing: 8) {
-            TVIllustration(illustration).frame(width: 42, height: 56)
-            Text(title).fixedSize(horizontal: false, vertical: true)
-        }
-        .frame(maxWidth: .infinity, minHeight: 56)
-        .contentShape(Rectangle())
-    }
-
-    private var ranking: some View {
-        let maximum = history.wordRanking.first?.count ?? 0
-        return VStack(alignment: .leading, spacing: 12) {
-            sectionHeading("よく出ることば TOP10")
-            TVPanel {
-                VStack(spacing: 0) {
-                    ForEach(0..<history.wordRanking.count, id: \.self) { index in
-                        if index < history.wordRanking.count {
-                            let word = history.wordRanking[index]
-                            NavigationLink { WordDetailView(term: word.term) } label: {
-                                rankingRow(index: index, word: word, maximum: maximum)
-                            }
-                            .buttonStyle(.plain)
-                        } else {
-                            rankingRow(index: index, word: nil, maximum: maximum)
-                        }
-                        if index < history.wordRanking.count - 1 { Divider().overlay(TVTheme.ink.opacity(0.08)) }
-                    }
-                }
-            }
-        }
-    }
-
-    private func rankingRow(index: Int, word: WordFrequency?, maximum: Int) -> some View {
-        let rank = Text("\(index + 1)")
-            .font(TVTheme.number(15, relativeTo: .headline).weight(.bold))
-            .frame(width: 32, height: 32)
-            .background(index < 3 ? TVTheme.lime : TVTheme.background, in: Circle())
-        let term = Text(word?.term.term ?? "-")
-            .font(TVTheme.font(15).weight(.bold))
-            .fixedSize(horizontal: false, vertical: true)
-        let count = Text(word.map { "\($0.count)回" } ?? "-")
-        let countColumn = Text("\(maximum)回")
-            .hidden()
-            .overlay(alignment: .trailing) { count }
-            .font(TVTheme.font(12).monospacedDigit())
-            .foregroundStyle(TVTheme.secondary)
-            .fixedSize()
-        let fraction = CGFloat(word?.count ?? 0) / CGFloat(max(1, maximum))
-        return ViewThatFits(in: .horizontal) {
-            HStack(spacing: 10) {
-                rank
-                term.frame(width: rankingWordWidth, alignment: .leading)
-                rankingBar(fraction: fraction).frame(minWidth: 44)
-                countColumn
-            }
-            VStack(alignment: .leading, spacing: 6) {
-                HStack(spacing: 10) {
-                    rank
-                    term.frame(maxWidth: .infinity, alignment: .leading)
-                    countColumn
-                }
-                if word != nil {
-                    rankingBar(fraction: fraction).padding(.leading, 42)
-                }
-            }
-        }
-        .padding(.vertical, 10)
-        .contentShape(Rectangle())
-        .accessibilityElement(children: .combine)
+        .padding(11).frame(maxWidth: .infinity, alignment: .leading)
+        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 18))
+        .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink.opacity(0.1)))
+        .contentShape(RoundedRectangle(cornerRadius: 18))
+        .accessibilityElement(children: .ignore)
         .accessibilityLabel(word.map { "\(index + 1)位、\($0.term.term)、\($0.count)回" } ?? "\(index + 1)位、データなし")
     }
 
-    private func rankingBar(fraction: CGFloat) -> some View {
-        GeometryReader { geometry in
-            Capsule().fill(TVTheme.background)
-                .overlay(alignment: .leading) {
-                    Capsule().fill(TVTheme.pink)
-                        .frame(width: geometry.size.width * fraction)
-                }
+    private func collectionLabel(_ title: String, illustration: String) -> some View {
+        HStack(spacing: 7) {
+            TVIllustration(illustration).frame(width: 30, height: 42)
+            Text(title).font(TVTheme.font(14).weight(.bold)).lineLimit(1).minimumScaleFactor(0.8)
         }
-        .frame(height: 10)
-        .opacity(fraction > 0 ? 1 : 0)
-        .accessibilityHidden(true)
-    }
-
-    private var stamp: some View {
-        let encyclopedia = history.encyclopedia
-        let current = VocabularyStamp(usedCount: encyclopedia.usedCount, totalCount: encyclopedia.totalCount)
-        return VStack(alignment: .leading, spacing: 12) {
-            sectionHeading("語彙力スタンプ")
-            NavigationLink { WordEncyclopediaView() } label: {
-                TVPanel {
-                    VStack(alignment: .leading, spacing: 16) {
-                        HStack(spacing: 10) {
-                            TVIllustration(current.illustrationName).frame(width: 80, height: 80)
-                            Text(current.title)
-                                .font(TVTheme.displayFont(23, relativeTo: .title2))
-                                .fixedSize(horizontal: false, vertical: true)
-                        }
-                        Text("ことば図鑑 \(encyclopedia.completionPercentage)% · \(encyclopedia.usedCount) / \(encyclopedia.totalCount)語")
-                            .font(TVTheme.font(13).weight(.bold))
-                        ProgressView(value: encyclopedia.completionFraction).tint(TVTheme.pink)
-                        Label("ことば図鑑を見る", systemImage: "arrow.up.right")
-                            .font(TVTheme.font(13).weight(.bold))
-                    }
-                    .frame(maxWidth: .infinity, alignment: .leading)
-                    .contentShape(Rectangle())
-                }
-            }
-            .buttonStyle(.plain)
-        }
-    }
-
-    private func sectionHeading(_ title: String) -> some View {
-        Text(title)
-            .font(TVTheme.displayFont(17, relativeTo: .headline))
+        .padding(10).frame(maxWidth: .infinity, minHeight: 62)
+        .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 18))
+        .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink.opacity(0.1)))
+        .contentShape(RoundedRectangle(cornerRadius: 18))
     }
 
     private var sampleBanner: some View {
@@ -371,4 +379,14 @@ private struct RecordingLaunch: Identifiable {
 private enum PreviewPage: String, Identifiable {
     case encyclopedia, wordDetail, sessionWords, sessionDetail, suggestion, scenes, periodRecap, results, discoverySettings, wordContext, historyManager, plus
     var id: String { rawValue }
+}
+
+private struct HomeSurface<Content: View>: View {
+    @ViewBuilder let content: () -> Content
+    var body: some View {
+        content().padding(14).frame(maxWidth: .infinity, alignment: .leading)
+            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 22))
+            .overlay(RoundedRectangle(cornerRadius: 22).stroke(TVTheme.ink.opacity(0.1)))
+            .contentShape(RoundedRectangle(cornerRadius: 22))
+    }
 }

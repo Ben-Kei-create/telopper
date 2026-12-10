@@ -1,0 +1,43 @@
+{
+  "screens": [
+    {
+      "file": "01-home.png",
+      "args": [
+        "-TELOPPER_HOME_DATA"
+      ],
+      "sha256": "37651733e73154263ff680aa80fb1561bb8d11750acdeac4980d25ce99b7c58f"
+    },
+    {
+      "file": "02-empty-home.png",
+      "args": [
+        "-TELOPPER_EMPTY_HOME"
+      ],
+      "sha256": "03c5c744db91dde376c3b04d8a50a9c2dc3066c80afb651a03c7e773d910604f"
+    },
+    {
+      "file": "03-dictionary.png",
+      "args": [
+        "-TELOPPER_ENCYCLOPEDIA"
+      ],
+      "sha256": "effb75abe6ba720d7969ce15ce715cb3ddb07931888d1e68c9bd03c29aa635bc"
+    },
+    {
+      "file": "05-home-largest.png",
+      "args": [
+        "-TELOPPER_HOME_DATA"
+      ],
+      "sha256": "b2adbf6754f3e1eb9492c0bb1e66f6aca42457c4c0767b8d5fd82ce0aef69de4"
+    },
+    {
+      "file": "04-home-small.png",
+      "args": [
+        "-TELOPPER_HOME_DATA"
+      ],
+      "sha256": "5498b0816582cd71e8bf94b53c292c8fad5d7fd0068747f5207280bc929c4c2d"
+    }
+  ],
+  "sampleData": "PreviewFixtures only, never persisted",
+  "video": "bubbles-home.mp4",
+  "nativeScreenshots": true,
+  "imagesModified": false
+}

@@ -67,7 +67,7 @@ struct ConversationSceneEncyclopediaView: View {
                             .contentShape(Rectangle())
                         }
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(CardPressStyle())
                     .accessibilityElement(children: .combine)
                 }
                 if page.count > 1 {
@@ -128,7 +128,7 @@ private struct ConversationSceneSessionsView: View {
                             .contentShape(Rectangle())
                         }
                     }
-                    .buttonStyle(.plain)
+                    .buttonStyle(CardPressStyle())
                     .accessibilityElement(children: .combine)
                 }
                 if page.count > 1 {

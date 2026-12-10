@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-025-idioms",
+  "entries": [
+    {
+      "term": "役不足",
+      "explanation": "能力に対して役目が軽く、物足りないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やくぶそく",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BD%B9%E4%B8%8D%E8%B6%B3-647972"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "気が置けない",
+      "explanation": "気を遣わず、心を開いて付き合えること。",
+      "aliases": [
+        "気の置けない",
+        "気がおけない",
+        "気のおけない"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きがおけない",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B0%97%E3%81%8C%E7%BD%AE%E3%81%91%E3%81%AA%E3%81%84-471844"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy",
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二つ返事",
+      "explanation": "ためらいなく、気持ちよく承知すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふたつへんじ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%8C%E3%81%A4%E8%BF%94%E4%BA%8B-618794"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "二つ返事で",
+        "二つ返辞で"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "太鼓判",
+      "explanation": "実力や品質などが確かだと、請け合うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいこばん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A4%AA%E9%BC%93%E5%88%A4-557001"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "太鼓判を押す",
+        "太鼓判を押された",
+        "太鼓判を押して",
+        "太鼓判を押した"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "檄を飛ばす",
+      "explanation": "主張を広めて同意を求めること。激励にも使う。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げきをとばす",
+        "sources": [
+          "https://kotobank.jp/word/%E6%AA%84%E3%82%92%E9%A3%9B%E3%81%B0%E3%81%99-489640"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "ideas",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "檄を飛ばした",
+        "檄を飛ばして",
+        "檄を飛ばされ"
+      ]
+    },
+    {
+      "term": "敷居が高い",
+      "explanation": "本来は、不義理などがあり相手を訪ねにくいこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しきいがたかい",
+        "sources": [
+          "https://kotobank.jp/word/%E6%95%B7%E5%B1%85%E3%81%8C%E9%AB%98%E3%81%84-517593"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "敷居が高く",
+        "敷居の高い"
+      ]
+    },
+    {
+      "term": "鯖を読む",
+      "explanation": "数や年齢などを、都合よく違えて伝えること。",
+      "aliases": [
+        "サバを読む",
+        "さばを読む"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さばをよむ",
+        "sources": [
+          "https://kotobank.jp/word/%E9%AF%96%E3%82%92%E8%AA%AD%E3%82%80-511586"
+        ],
+        "dictionarySource": "Claude提供候補の語義と読みを辞書で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "鯖を読んだ",
+        "鯖を読んで",
+        "サバを読んで",
+        "鯖読んで",
+        "サバ読んで",
+        "鯖読む"
+      ],
+      "excludedFromChallenge": true
+    }
+  ]
+}

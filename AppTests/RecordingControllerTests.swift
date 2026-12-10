@@ -6,6 +6,24 @@ import XCTest
 
 @MainActor
 final class RecordingControllerTests: XCTestCase {
+    func testVoiceTutorialUsesRecognizedSpeechWithNoDraftOrHistoryWrite() async {
+        let speech = SpeechStub()
+        let controller = RecordingController(speech: speech)
+        var progress = VoiceTutorialProgress()
+        controller.start(style: .variety, catalog: VoiceTutorialProgress.catalog) { _ in false }
+        await waitForStart(controller)
+        speech.onUpdate?("週末は楽しい。", false)
+        progress.receive(controller.activeTelops)
+        XCTAssertFalse(progress.isComplete)
+        speech.onUpdate?(VoiceTutorialProgress.sample, false)
+        progress.receive(controller.activeTelops)
+        XCTAssertTrue(progress.isComplete)
+        XCTAssertEqual(Set(progress.cards.map(\.term)), VoiceTutorialProgress.targetIDs)
+        controller.stop()
+        XCTAssertFalse(controller.saved)
+        XCTAssertEqual(controller.state, .finished)
+    }
+
     func testRecordingKeepsTheStartingVocabularySnapshotAndDemoClearsIt() async {
         let speech = SpeechStub()
         let controller = RecordingController(speech: speech)

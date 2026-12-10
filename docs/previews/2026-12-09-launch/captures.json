@@ -1,0 +1,24 @@
+{
+  "device": "iPhone 18 Pro Max simulator",
+  "frames": [
+    {
+      "file": "frame-04.png",
+      "frame": 4,
+      "sha256": "41a00d3bd1d3ba38be06812ee0a84cfd797957e252d3eef9027b55cc9226b0fe"
+    },
+    {
+      "file": "frame-12.png",
+      "frame": 12,
+      "sha256": "66061ac0546885c9c7fff9328641029279b5ebb78f88354bbd6c8cab34ec1736"
+    },
+    {
+      "file": "frame-26.png",
+      "frame": 26,
+      "sha256": "949037c25b44699caa6590dc578d9be2388d1a8cc41ad10dabcabc8f3d76c59f"
+    }
+  ],
+  "video": "telopper-launch.mp4",
+  "nativeScreenshots": true,
+  "imagesModified": false,
+  "note": "Frame freeze launch arguments for stills. Video runs the actual 2.2-second sequence into HomeView with labeled sample history."
+}

@@ -1,0 +1,2139 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-024-daily-07",
+  "entries": [
+    {
+      "term": "冬休み",
+      "explanation": "学校などで、冬の時期に設けられるまとまった休み。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふゆやすみ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フライドポテト",
+      "explanation": "切ったじゃがいもを油で揚げた食べ物。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらいどぽてと",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フライパン",
+      "explanation": "食材を焼いたり炒めたりする、平たく浅い鍋。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふらいぱん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "振込",
+      "explanation": "銀行などを通して、指定した口座へお金を送ること。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふりこみ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フリーター",
+      "explanation": "アルバイトなどを主な仕事として生活している人の呼称。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふりーたー",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フリーダイヤル",
+      "explanation": "通話料金を着信する側が負担する電話サービスの商品名。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふりーだいやる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "故郷",
+      "explanation": "自分が生まれたり育ったりして、なじみを感じる土地。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふるさと",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不老不死",
+      "explanation": "年を取らず、いつまでも死なないこと。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふろうふし",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "風呂場",
+      "explanation": "入浴のために、浴槽や洗い場などを設けた場所。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふろば",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フロントガラス",
+      "explanation": "車などの前方にある、風をよけるための透明な窓。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふろんとがらす",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "部下",
+      "explanation": "職場などで、自分の指示や監督を受けて働く立場の人。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶか",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "豚に真珠",
+      "explanation": "価値の分からない相手には、貴重なものも役立たないたとえ。",
+      "conversationTags": [
+        "expertise",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶたにしんじゅ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ぶっちゃけ",
+      "explanation": "遠慮や建前を抜きにして、率直に話すときの俗語。",
+      "conversationTags": [
+        "humor"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ぶっちゃけ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文化祭",
+      "explanation": "学校などで、学習や文化活動の成果を発表して楽しむ行事。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんかさい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "文武両道",
+      "explanation": "学問と武道、転じて勉強と運動の両方に優れること。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶんぶりょうどう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "プラスアルファ",
+      "explanation": "基準となる数量や内容に、さらに少し加えること。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぷらすあるふぁ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平身低頭",
+      "explanation": "深く頭を下げること。ひたすら謝ったり頼んだりする様子。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいしんていとう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "平日",
+      "explanation": "日曜や祝日などを除いた、通常の活動をする日。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へいじつ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "偏差値",
+      "explanation": "集団の中で、ある値が平均からどの程度離れているかを表す指標。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんさち",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "返答",
+      "explanation": "質問や呼び掛けなどに、答えを返すこと。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんとう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "返品",
+      "explanation": "購入した品物を、販売した店などへ返すこと。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんぴん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベッドタウン",
+      "explanation": "都市へ通勤・通学する人が多く暮らす、郊外の住宅地域。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べっどたうん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ベビーカー",
+      "explanation": "乳幼児を乗せて、大人が押して移動する車。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べびーかー",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ペットボトル",
+      "explanation": "PETという樹脂で作られた、飲料などを入れる容器。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺっとぼとる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ペーパードライバー",
+      "explanation": "運転免許はあるが、普段ほとんど運転しない人。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぺーぱーどらいばー",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "保育園",
+      "explanation": "保護者に代わり、乳幼児などを保育する施設の呼称。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほいくえん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "放課後",
+      "explanation": "学校で、その日の授業が終わった後の時間。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほうかご",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "保険証",
+      "explanation": "保険に加入していることなどを示す証明書の呼び方。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほけんしょう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ホッチキス",
+      "explanation": "針金の針を使い、紙をまとめてとじる器具の呼称。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほっちきす",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "歩道",
+      "explanation": "歩行者が通るため、車道と分けて設けられた道。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほどう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "骨が折れる",
+      "explanation": "手間や努力が必要で、苦労すること。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほねがおれる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "骨が折れる仕事",
+        "骨が折れる作業",
+        "なかなか骨が折れる"
+      ]
+    },
+    {
+      "term": "本垢",
+      "explanation": "普段の活動の中心として使う、SNSのアカウント。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ほんあか",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本気度",
+      "explanation": "どれほど真剣に取り組んでいるかという程度。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんきど",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本心",
+      "explanation": "表面の言葉や態度の奥にある、本当の気持ち。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんしん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本音",
+      "explanation": "遠慮や建前を取り除いた、本当の気持ちや考え。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんね",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本音と建前",
+      "explanation": "本当の気持ちと、立場や周囲に配慮した表向きの考え。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんねとたてまえ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本番",
+      "explanation": "練習などを終え、実際に行う演技・試合・収録など。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんばん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本屋",
+      "explanation": "さまざまな本や雑誌などを、店頭などで販売する店。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんや",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本領発揮",
+      "explanation": "本来持っている実力や特長を、十分に表すこと。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんりょうはっき",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホームページ",
+      "explanation": "サイトの入口のページ。日常ではサイト全体を指すこともある。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほーむぺーじ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ぼっち",
+      "explanation": "一人でいることや、その人を指す俗語。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ぼっち",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "凡人",
+      "explanation": "特別に抜きんでた才能などがない、普通の人という言い方。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼんじん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ボーナス",
+      "explanation": "通常の給与とは別に、一定の時期などに支給される賞与。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼーなす",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイカー",
+      "explanation": "個人が所有し、自分のために使う自動車。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいかー",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "迷子",
+      "explanation": "道や同行者が分からなくなり、行き先を失った人。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいご",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイペース",
+      "explanation": "周囲に左右されず、自分に合った進め方をすること。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいぺーす",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイホーム",
+      "explanation": "自分や家族が暮らす、持ち家を指す言葉。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいほーむ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前髪",
+      "explanation": "額のあたりに垂らしたり整えたりする、頭の前側の髪。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まえがみ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マグカップ",
+      "explanation": "取っ手が付いた、比較的大きく深い飲み物用のカップ。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まぐかっぷ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "負けず嫌い",
+      "explanation": "人に負けることを嫌い、勝とうとする気持ちが強いこと。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まけずぎらい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "孫",
+      "explanation": "自分の子供から生まれた子供。二世代下に当たる人。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まご",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マスコミ",
+      "explanation": "新聞・放送などを通じ、多くの人へ情報を伝えることやその機関。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ますこみ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "睫毛",
+      "explanation": "まぶたの縁に生え、目を守る役割などを持つ毛。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まつげ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マブダチ",
+      "explanation": "特に親しい友達を指す、くだけた言い方。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "まぶだち",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真夜中",
+      "explanation": "夜の十二時ごろや、夜が深くなった時間帯。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まよなか",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "満員",
+      "explanation": "定員や、その場所に入れる人数に達していること。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんいん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "満員電車",
+      "explanation": "多くの乗客が乗り、車内がいっぱいになった電車。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんいんでんしゃ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "漫画",
+      "explanation": "絵とせりふなどを組み合わせ、物語や内容を表す表現や作品。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんが",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マンション",
+      "explanation": "日本では、比較的規模の大きな共同住宅を指す呼称。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんしょん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "満足感",
+      "explanation": "望みや必要が満たされたときの、納得や喜びの気持ち。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんぞくかん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "満腹",
+      "explanation": "食事などで、お腹がいっぱいになっていること。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まんぷく",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見返り",
+      "explanation": "相手に与えたものや働きなどに対し、返ってくる利益や報い。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みかえり",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミシン",
+      "explanation": "針と糸を機械で動かし、布などを縫う道具。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みしん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミスる",
+      "explanation": "間違えたり失敗したりすることを表す、くだけた動詞。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "みする",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水に流す",
+      "explanation": "過去のいざこざを不問にし、関係をやり直すこと。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずにながす",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見た目",
+      "explanation": "外から目で見て分かる、人や物などの姿や様子。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みため",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "道順",
+      "explanation": "目的地へ向かう際に、どの道をどの順に通るかということ。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みちじゅん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "三日坊主",
+      "explanation": "始めたことが長続きせず、すぐやめてしまうこと。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みっかぼうず",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "未読",
+      "explanation": "メッセージや文章などを、まだ読んでいないこと。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みどく",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "身分証",
+      "explanation": "名前や生年月日などを通じ、本人であることを示す証明書。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みぶんしょう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "見本",
+      "explanation": "全体の特徴や仕上がりを示すため、例として提示するもの。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みほん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "見間違い",
+      "explanation": "見たものを、別のものだと思い込むこと。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みまちがい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "耳が痛い",
+      "explanation": "自分の弱点を指摘され、聞くのがつらいこと。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みみがいたい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "耳が痛い話",
+        "耳が痛い指摘",
+        "指摘されると耳が痛い",
+        "耳が痛いけど"
+      ]
+    },
+    {
+      "term": "無為無策",
+      "explanation": "必要な対策を取らず、何もしないこと。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むいむさく",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無課金",
+      "explanation": "ゲームやサービスで、追加のお金を支払わずに利用すること。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "むかきん",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "昔話",
+      "explanation": "昔から伝えられてきた物語。過去の経験を語る話もいう。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むかしばなし",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "胸を張る",
+      "explanation": "自信や誇りを持ち、堂々とした態度を取ること。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むねをはる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無病息災",
+      "explanation": "病気をせず、健康で無事に過ごすこと。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むびょうそくさい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無理難題",
+      "explanation": "実現が難しく、無理のある要求や課題。",
+      "conversationTags": [
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むりなんだい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "無料",
+      "explanation": "利用や購入などで、料金を支払う必要がないこと。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むりょう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メールアドレス",
+      "explanation": "電子メールを届ける相手を指定する、文字列の宛先。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [
+        "メアド"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めあど",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "姪",
+      "explanation": "自分の兄弟や姉妹の子供のうち、女性である人。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めい",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名刺",
+      "explanation": "名前や所属、連絡先などを記し、挨拶の際などに渡す小さな札。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいし",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名所",
+      "explanation": "景色や歴史などで、よく知られている場所。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいしょ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "名物",
+      "explanation": "その土地などならではのものとして、よく知られている品や行事。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいぶつ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "迷惑メール",
+      "explanation": "受信者が望んでいない、宣伝などの電子メール。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めいわくめーる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目から鱗",
+      "explanation": "きっかけを得て、それまで分からなかったことが急に分かること。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めからうろこ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目が点になる",
+      "explanation": "意外なことに驚き、あっけに取られる様子。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めがてんになる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目がない",
+      "explanation": "あるものがとても好きで、冷静でいられないこと。",
+      "conversationTags": [
+        "empathy",
+        "analysis"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めがない",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "に目がない"
+      ]
+    },
+    {
+      "term": "眼鏡",
+      "explanation": "目の前にレンズを置き、見え方を補うなどする道具。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めがね",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目覚まし",
+      "explanation": "決めた時刻に音などを出し、起きるのを助ける時計や機能。",
+      "conversationTags": [
+        "relaxation"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めざまし",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メシテロ",
+      "explanation": "食べ物の画像などで、見る人の食欲を強く刺激する俗語。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "めしてろ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目印",
+      "explanation": "場所や物を見分けやすくするための、手掛かり。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めじるし",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メニュー",
+      "explanation": "飲食店の品書き。選べる機能や内容の一覧もいう。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めにゅー",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "メモる",
+      "explanation": "忘れないように、簡単に書き留めること。",
+      "conversationTags": [
+        "empathy"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "めもる",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "免許証",
+      "explanation": "一定の行為などを許可されていることを示す証明書。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんきょしょう",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "面倒見",
+      "explanation": "人の世話をしたり、気を配ったりすること。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんどうみ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "申し込み",
+      "explanation": "サービスの利用や参加などを、相手に正式に頼むこと。",
+      "conversationTags": [
+        "planning"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もうしこみ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猛暑",
+      "explanation": "夏などに、耐えがたいほど厳しく感じられる暑さ。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もうしょ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "毛布",
+      "explanation": "体を覆って暖かくする、厚手の寝具。",
+      "conversationTags": [
+        "curiosity"
+      ],
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もうふ",
+        "sources": [
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+        ],
+        "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
+      },
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

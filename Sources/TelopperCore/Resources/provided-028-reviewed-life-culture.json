@@ -1,0 +1,749 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-028-reviewed-life-culture",
+  "entries": [
+    {
+      "term": "根回し",
+      "explanation": "物事を円滑に進めるため、関係者に先に話を通すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねまわし",
+        "sources": [
+          "https://www.iibc-global.org/toeic/support/englishupgrader/business/how_7.html"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "関係者に根回し",
+        "会議の根回し",
+        "事前に根回し",
+        "社内で根回し",
+        "各部長に根回し"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "落とし所",
+      "explanation": "話し合いで、双方が納得して決着できる地点。",
+      "aliases": [
+        "落し所"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おとしどころ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%90%BD%E3%81%97%E6%89%80-453432"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正念場",
+      "explanation": "実力や真価が問われる、非常に大切な局面。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうねんば",
+        "sources": [
+          "https://kotobank.jp/word/%E6%AD%A3%E5%BF%B5%E5%A0%B4-532892"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "下馬評",
+      "explanation": "関係者ではない人たちがする、予想や評判。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げばひょう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8B%E9%A6%AC%E8%A9%95-490926"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金字塔",
+      "explanation": "後の世まで長く残る、特に優れた業績のたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんじとう",
+        "sources": [
+          "https://kotobank.jp/word/%E9%87%91%E5%AD%97%E5%A1%94-481226"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "金字塔を打ち立て",
+        "金字塔を築",
+        "金字塔となる",
+        "金字塔と呼ばれ",
+        "映画史の金字塔"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "赤の他人",
+      "explanation": "血縁や特別な関係のない、全くの他人のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あかのたにん",
+        "sources": [
+          "https://kotobank.jp/word/%E8%B5%A4%E3%81%AE%E4%BB%96%E4%BA%BA-422767"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一張羅",
+      "explanation": "とっておきの上等な服。また、替えのない一着。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いっちょうら",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%80%E5%BC%B5%E7%BE%85-434403"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "験担ぎ",
+      "explanation": "よい結果を願い、縁起によい行動や物を選ぶこと。",
+      "aliases": [
+        "ゲン担ぎ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんかつぎ",
+        "sources": [
+          "https://kotobank.jp/word/%E9%A8%93%E6%8B%85%E3%81%8E-491570"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "厄年",
+      "explanation": "災難が多いとされ、身を慎む風習のある年齢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やくどし",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8E%84%E5%B9%B4-143538"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "仏滅",
+      "explanation": "六曜の一つで、万事に凶とされてきた日。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶつめつ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BB%8F%E6%BB%85-866001"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "今日は仏滅",
+        "仏滅の日",
+        "大安と仏滅",
+        "仏滅に結婚",
+        "仏滅の結婚式"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "大安",
+      "explanation": "六曜の一つで、何事にも吉とされてきた日。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいあん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A4%A7%E5%AE%89-316093"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "友引",
+      "explanation": "六曜の一つで、勝負の決着がつかないとされる日。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ともびき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8F%8B%E5%BC%95-343473"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "還暦",
+      "explanation": "干支が一巡する満六十歳を迎えたことを祝う節目。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんれき",
+        "sources": [
+          "https://kotobank.jp/word/%E9%82%84%E6%9A%A6-49781"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "喜寿",
+      "explanation": "七十七歳の長寿を祝うこと。また、その年齢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きじゅ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%96%9C%E5%AF%BF-50424"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "米寿",
+      "explanation": "八十八歳の長寿を祝うこと。また、その年齢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "べいじゅ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B1%B3%E5%AF%BF-128945"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白寿",
+      "explanation": "九十九歳の長寿を祝うこと。また、その年齢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はくじゅ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%99%BD%E5%AF%BF-600231"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "古希",
+      "explanation": "七十歳の長寿を祝うこと。また、その年齢。",
+      "aliases": [
+        "古稀"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8F%A4%E5%B8%8C-63624"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "金星",
+      "explanation": "相撲で平幕が横綱に勝つこと。転じて大きな手柄。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんぼし",
+        "sources": [
+          "https://www.jlogos.com/d001/704987810.html"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "金星を挙げ",
+        "金星をあげ",
+        "金星を獲得",
+        "横綱から金星",
+        "金星の勝利",
+        "大金星"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "二枚目",
+      "explanation": "歌舞伎の美男役に由来する、容姿のよい男性の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にまいめ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%8C%E6%9E%9A%E7%9B%AE-162216"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "二枚目俳優",
+        "二枚目の俳優",
+        "二枚目の役",
+        "二枚目役",
+        "二枚目な人"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "三枚目",
+      "explanation": "歌舞伎の道化役に由来する、人を笑わせる役回り。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さんまいめ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%89%E6%9E%9A%E7%9B%AE-71495"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "三枚目の役",
+        "三枚目のキャラ",
+        "三枚目役",
+        "三枚目俳優",
+        "三枚目な人"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "幕の内弁当",
+      "explanation": "白いご飯に、いろいろなおかずを添えた弁当。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まくのうちべんとう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B9%95%E3%81%AE%E5%86%85%E5%BC%81%E5%BD%93-633729"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鏡開き",
+      "explanation": "正月に供えた鏡餅を下げ、割って食べる行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かがみびらき",
+        "sources": [
+          "https://kotobank.jp/word/%E9%8F%A1%E9%96%8B%E3%81%8D-43403"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "鏡餅の鏡開き",
+        "鏡開きで餅",
+        "鏡開きのお餅",
+        "正月の鏡開き",
+        "鏡開きに餅"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "五月晴れ",
+      "explanation": "梅雨の合間の晴れ。また、五月の爽やかな晴天。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さつきばれ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%94%E6%9C%88%E6%99%B4%E3%82%8C-69155"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "花冷え",
+      "explanation": "桜の花が咲くころに訪れる、一時的な冷え込み。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はなびえ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%8A%B1%E5%86%B7%E3%81%88-603689"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暑さ寒さも彼岸まで",
+      "explanation": "厳しい暑さや寒さも、彼岸ごろには和らぐということ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あつささむさもひがんまで",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9A%91%E3%81%95%E5%AF%92%E3%81%95%E3%82%82%E5%BD%BC%E5%B2%B8%E3%81%BE%E3%81%A7-425482"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "辛党",
+      "explanation": "本来は、甘いものより酒を好む人を指す言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からとう",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BE%9B%E5%85%9A-467552"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "relaxation"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "甘党と辛党",
+        "甘党か辛党",
+        "酒好きの辛党",
+        "お酒は辛党"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "炎上",
+      "explanation": "ネット上の発言などに、批判が大量に集まること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えんじょう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%82%8E%E4%B8%8A-447739"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "ネットで炎上",
+        "SNSで炎上",
+        "投稿が炎上",
+        "発言が炎上",
+        "コメントが炎上",
+        "動画が炎上",
+        "ネット炎上"
+      ],
+      "requiresContext": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "陽キャ",
+      "explanation": "明るく社交的な人を指して使われる、くだけた呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ようきゃ",
+        "sources": [
+          "https://www.town.kamikawa.hyogo.jp/kanzaki-hp/0000002817.html"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "陰キャ",
+      "explanation": "内向的で目立たない人を指して使われる俗な呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "いんきゃ",
+        "sources": [
+          "https://www.town.kamikawa.hyogo.jp/kanzaki-hp/0000002817.html"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "中二病",
+      "explanation": "特別な自分を演出する言動の俗称。医学上の病名ではない。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "ちゅうにびょう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%AD%E4%BA%8C%E7%97%85-689483"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。"
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "親ガチャ",
+      "explanation": "選べない家庭環境を、くじの当たり外れに例える俗語。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang",
+          "trending"
+        ],
+        "era": "reiwa",
+        "reading": "おやがちゃ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A6%AA%E3%81%8C%E3%81%A1%E3%82%83-3204068"
+        ],
+        "dictionarySource": "Claude公開候補の保留分を出典で再確認し、テロッパーで独自の短文に編集。",
+        "trendYears": [
+          2021
+        ]
+      },
+      "conversationTags": [
+        "analysis"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    }
+  ]
+}

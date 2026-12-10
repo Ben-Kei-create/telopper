@@ -103,20 +103,45 @@ struct PrimaryButtonStyle: ButtonStyle {
 }
 
 struct PopBackdrop: View {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.scenePhase) private var scenePhase
+    @State private var start = Date()
+
+    private let bubbles: [(x: Double, diameter: Double, phase: Double, duration: Double, opacity: Double)] = [
+        (0.94, 220, 0.61, 85, 0.7), (0.03, 160, 0.30, 105, 0.6),
+        (0.65, 92, 0.03, 95, 0.6), (0.34, 64, 0.86, 115, 0.6)
+    ]
+
     var body: some View {
         GeometryReader { geometry in
-            ZStack {
-                TVTheme.background
-                Circle().fill(TVTheme.panel.opacity(0.7))
-                    .frame(width: 220, height: 220)
-                    .position(x: geometry.size.width * 0.94, y: geometry.size.height * 0.32)
-                Circle().fill(TVTheme.panel.opacity(0.6))
-                    .frame(width: 160, height: 160)
-                    .position(x: 12, y: geometry.size.height * 0.76)
+            TimelineView(.animation(minimumInterval: 1 / 30, paused: reduceMotion || scenePhase != .active)) { context in
+                let elapsed = reduceMotion ? 0 : max(0, context.date.timeIntervalSince(start))
+                ZStack {
+                    TVTheme.background
+                    ForEach(bubbles.indices, id: \.self) { index in
+                        let bubble = bubbles[index]
+                        let phase = (elapsed / bubble.duration + bubble.phase).truncatingRemainder(dividingBy: 1)
+                        Circle().fill(TVTheme.panel.opacity(bubble.opacity))
+                            .frame(width: bubble.diameter, height: bubble.diameter)
+                            .position(x: geometry.size.width * bubble.x + sin(elapsed / 6 + Double(index)) * 14,
+                                      y: (1 - phase) * (geometry.size.height + 2 * bubble.diameter) - bubble.diameter)
+                    }
+                }.frame(width: geometry.size.width, height: geometry.size.height).clipped()
             }
         }
         .ignoresSafeArea()
         .allowsHitTesting(false)
         .accessibilityHidden(true)
+    }
+}
+
+struct CardPressStyle: ButtonStyle {
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func makeBody(configuration: Configuration) -> some View {
+        configuration.label
+            .scaleEffect(configuration.isPressed && !reduceMotion ? 0.975 : 1)
+            .opacity(configuration.isPressed ? 0.83 : 1)
+            .animation(reduceMotion ? nil : .easeOut(duration: 0.12), value: configuration.isPressed)
     }
 }

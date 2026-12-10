@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "batchId": "provided-032-school-02",
+  "entries": [
+    {
+      "term": "校則",
+      "explanation": "学校生活について、学校が児童生徒などに定めた決まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうそく",
+        "sources": [
+          "https://kotobank.jp/word/%E6%A0%A1%E5%89%87-155066"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "読書感想文",
+      "explanation": "本を読んで感じたことや考えたことを、まとめた文章。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どくしょかんそうぶん",
+        "sources": [
+          "https://kotobank.jp/word/%E8%AA%AD%E6%9B%B8%E6%84%9F%E6%83%B3%E6%96%87-682095"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "夏期講習",
+      "explanation": "夏休みなどに、塾や予備校などで集中的に行う授業。",
+      "aliases": [
+        "夏季講習"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かきこうしゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%95%E3%81%BE%E3%83%BC%E3%81%99%E3%81%8F%E3%83%BC%E3%82%8B-3211365"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "冬期講習",
+      "explanation": "冬休みなどに、塾や予備校などで集中的に行う授業。",
+      "aliases": [
+        "冬季講習"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうきこうしゅう",
+        "sources": [
+          "https://kotobank.jp/jeword/%E8%AC%9B%E7%BF%92"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一夜漬け",
+      "explanation": "試験などの直前に、短時間で大急ぎに詰め込む勉強。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちやづけ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%80%E5%A4%9C%E6%BC%AC%E3%81%91-1494218"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "一夜漬けの勉強",
+        "一夜漬けで勉強",
+        "一夜漬けで試験",
+        "試験は一夜漬け",
+        "テストは一夜漬け",
+        "試験勉強を一夜漬け"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ノー勉",
+      "explanation": "試験などのための勉強を、全くしていないという俗な表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "slang"
+        ],
+        "era": "unspecified",
+        "reading": "のーべん",
+        "sources": [
+          "https://gakumado.mynavi.jp/gmd/articles/58724?page=2"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "飛び級",
+      "explanation": "優れた学力などを理由に、学年や課程を飛ばして進むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とびきゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E9%A3%9B%E7%B4%9A-3228484"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "留年",
+      "explanation": "進級や卒業をせず、同じ学年や課程にとどまること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りゅうねん",
+        "sources": [
+          "https://kotobank.jp/word/%E7%95%99%E5%B9%B4-170811"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "休学",
+      "explanation": "学校に籍を置いたまま、一定期間学業を休むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうがく",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BC%91%E5%AD%A6-476658"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "単位",
+      "explanation": "高校や大学などで、科目を履修した量を表す基準。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%98%E4%BD%8D-94852"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "単位を落と",
+        "単位が足り",
+        "単位を取",
+        "単位を修得",
+        "履修単位",
+        "卒業単位"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "ゼミ",
+      "explanation": "少人数で特定のテーマを研究し、発表や討論を行う授業。",
+      "aliases": [
+        "ゼミナール"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜみ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%9C%E3%81%BF%E3%81%AA%E3%83%BC%E3%82%8B-3157487"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オープンキャンパス",
+      "explanation": "入学希望者などに学校を公開し、見学や説明を行う催し。",
+      "aliases": [
+        "オーキャン"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おーぷんきゃんぱす",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%81%B7%E3%82%93%E3%81%8D%E3%82%84%E3%82%93%E3%81%B1%E3%81%99-3208709"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "奨学金",
+      "explanation": "学費や生活費などのために、給付や貸与を受ける資金。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうがくきん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A5%A8%E5%AD%A6%E9%87%91-530848"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "学割",
+      "explanation": "学生を対象に、交通や施設などの料金を安くする割引。",
+      "aliases": [
+        "学生割引"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "がくわり",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AD%A6%E5%89%B2-460962"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "教育実習",
+      "explanation": "教員を目指す人が、学校現場で授業などを体験する実習。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょういくじっしゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%95%99%E8%82%B2%E5%AE%9F%E7%BF%92-52397"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "PTA",
+      "explanation": "子供の教育や生活のため、保護者と教職員が協力する団体。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぴーてぃーえー",
+        "sources": [
+          "https://kotobank.jp/word/pta-3166439"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "PTAの役員",
+        "PTA活動",
+        "PTAの会費",
+        "学校のPTA",
+        "PTA総会",
+        "PTAに入",
+        "PTAを退会"
+      ],
+      "requiresContext": true
+    },
+    {
+      "term": "登校班",
+      "explanation": "近所の子供などが、まとまって学校へ通うための班。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうこうはん",
+        "sources": [
+          "https://www.kawachinagano.ed.jp/kagasho/img/file65.pdf"
+        ],
+        "dictionarySource": "Claude提供ファイルを既存辞書と照合し、新規語を公開辞書・公的資料・専門資料で確認して短文に編集。"
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

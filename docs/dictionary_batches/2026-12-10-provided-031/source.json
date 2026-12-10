@@ -1,0 +1,918 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-childcare-001",
+  "producer": "Claude",
+  "scope": "子育て（乳幼児の育児・園生活・行事・親の制度・しつけ）",
+  "candidates": [
+    {
+      "term": "夜泣き",
+      "reading": "よなき",
+      "explanation": "赤ちゃんが夜中に目を覚まし、泣き続けること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "最近夜泣きがひどくて寝不足"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%A4%9C%E6%B3%A3%E3%81%8D",
+          "supports": "読み「よなき」、語義「赤ん坊が夜中に泣くこと」、空腹やおむつの汚れなどが原因として多い（デジタル大辞泉・日本大百科全書ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "人見知り",
+      "reading": "ひとみしり",
+      "explanation": "知らない人を見て、恥ずかしがったり嫌がること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "一般語"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "うちの子、人見知りが始まった"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E4%BA%BA%E8%A6%8B%E7%9F%A5%E3%82%8A",
+          "supports": "読み「ひとみしり」、語義と、乳児では生後6か月頃から現れ発達の目安とされる旨（デジタル大辞泉・日本大百科全書・ブリタニカ）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "大人の性格を言う場合にも使う。確認したページは2026-10-22（UTC）取得の保存版"
+    },
+    {
+      "term": "離乳食",
+      "reading": "りにゅうしょく",
+      "explanation": "母乳やミルクから普通の食事へ移る時期の食べ物",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "食"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "今日から離乳食を始めた"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E9%9B%A2%E4%B9%B3%E9%A3%9F",
+          "supports": "読み「りにゅうしょく」、語義「乳汁から普通食へ移る時期に乳児に与える食べ物」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "反抗期",
+      "reading": "はんこうき",
+      "explanation": "親や大人の言うことに、強く逆らう成長の時期",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "中学生の息子が反抗期で"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%8F%8D%E6%8A%97%E6%9C%9F",
+          "supports": "読み「はんこうき」、語義と第一反抗期（幼児期）・第二反抗期（思春期）の区分（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "正常な発達現象とされる。確認したページは2026-10-27（UTC）取得の保存版"
+    },
+    {
+      "term": "七五三",
+      "reading": "しちごさん",
+      "explanation": "三・五・七歳の子供の成長を祝う、十一月の行事",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "行事",
+        "文化"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "七五三の写真を撮りに行く"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E4%B8%83%E4%BA%94%E4%B8%89",
+          "supports": "読み「しちごさん」、語義「男子3・5歳、女子3・7歳の11月15日に祝う行事」と由来（デジタル大辞泉・日本大百科全書ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "確認したページは2026-12-04（UTC）取得の保存版"
+    },
+    {
+      "term": "お宮参り",
+      "reading": "おみやまいり",
+      "explanation": "赤ちゃんが生まれて初めて、氏神様に参る行事",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "行事",
+        "文化"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "来週お宮参りに行く予定"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E3%81%8A%E5%AE%AE%E5%8F%82%E3%82%8A",
+          "supports": "読み「おみやまいり」、語義と、伝統的に男児は生後31日目・女児は32日目とされる旨（妊娠・子育て用語辞典・日本文化いろは事典）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "保存版の取得日は不明と表示された"
+    },
+    {
+      "term": "学童保育",
+      "reading": "がくどうほいく",
+      "explanation": "放課後に保護者が不在の小学生を預かる仕組み",
+      "aliases": [
+        "学童"
+      ],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "放課後は学童保育に行ってる"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%AD%A6%E7%AB%A5%E4%BF%9D%E8%82%B2",
+          "supports": "読み「がくどうほいく」、語義と別名「放課後児童クラブ」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "別名「学童」は確認済みページでは未確認。確認したページは2026-10-28（UTC）取得の保存版"
+    }
+  ],
+  "unverified": [
+    {
+      "term": "お食い初め",
+      "reading": "おくいぞめ",
+      "explanation": "生後百日頃、子が食べ物に困らぬよう願う儀式",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "行事",
+        "文化"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "百日目にお食い初めをした"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。コトバンクの取得に失敗したため保留"
+    },
+    {
+      "term": "慣らし保育",
+      "reading": "ならしほいく",
+      "explanation": "入園直後に、短い時間から園に慣らす保育",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "来週から慣らし保育が始まる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "保活",
+      "reading": "ほかつ",
+      "explanation": "子供を保育園に入れるために、親がする活動",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "保活で見学に回ってる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "待機児童",
+      "reading": "たいきじどう",
+      "explanation": "保育所に申し込んでも、入れずに待つ子供",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "社会"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "待機児童が多い地域だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "イヤイヤ期",
+      "reading": "いやいやき",
+      "explanation": "何にでも「いや」と言う、二歳前後の時期",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "今まさにイヤイヤ期なの"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "寝かしつけ",
+      "reading": "ねかしつけ",
+      "explanation": "子供を、眠りにつくまで寝かせること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "寝かしつけに一時間かかった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "添い寝",
+      "reading": "そいね",
+      "explanation": "子供などの横に、寄り添って寝ること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "毎晩添い寝してる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "抱っこ紐",
+      "reading": "だっこひも",
+      "explanation": "赤ちゃんを体の前などに固定する、肩掛けの道具",
+      "aliases": [
+        "抱っこひも"
+      ],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "抱っこ紐で買い物に行く"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "授乳",
+      "reading": "じゅにゅう",
+      "explanation": "赤ちゃんに、母乳やミルクを飲ませること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "夜中の授乳がつらい"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "粉ミルク",
+      "reading": "こなみるく",
+      "explanation": "お湯で溶かして作る、乳児用の粉の乳",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "粉ミルクをまとめ買いした"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "哺乳瓶",
+      "reading": "ほにゅうびん",
+      "explanation": "赤ちゃんにミルクを飲ませるための瓶",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "哺乳瓶を消毒する"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "沐浴",
+      "reading": "もくよく",
+      "explanation": "生まれて間もない赤ちゃんを、お湯で洗うこと",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "沐浴はパパの担当だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "寝返り",
+      "reading": "ねがえり",
+      "explanation": "寝たまま、体の向きを自分で変えること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "一般語"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "昨日初めて寝返りした"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "ハイハイ",
+      "reading": "はいはい",
+      "explanation": "赤ちゃんが、手と膝をついて進むこと",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "ハイハイし",
+        "ハイハイを始め",
+        "ハイハイが"
+      ],
+      "positiveExamples": [
+        "ハイハイが上手になってきた"
+      ],
+      "negativeExamples": [
+        "はいはい、分かったよ"
+      ],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。返事の「はいはい」と区別が必須"
+    },
+    {
+      "term": "つかまり立ち",
+      "reading": "つかまりだち",
+      "explanation": "赤ちゃんが、物につかまって立ち上がること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ソファでつかまり立ちした"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "喃語",
+      "reading": "なんご",
+      "explanation": "言葉を話す前の、赤ちゃんの意味のない声",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "喃語がたくさん出てきた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "乳歯",
+      "reading": "にゅうし",
+      "explanation": "生後半年頃から生え、後に抜け替わる歯",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "初めての乳歯が抜けた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "母子手帳",
+      "reading": "ぼしてちょう",
+      "explanation": "妊娠中から子の成長までを記録する手帳",
+      "aliases": [
+        "母子健康手帳"
+      ],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "健診に母子手帳を持っていく"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "乳幼児健診",
+      "reading": "にゅうようじけんしん",
+      "explanation": "乳幼児の発育を、決まった時期に確かめる健診",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "一歳半の乳幼児健診に行く"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "里帰り出産",
+      "reading": "さとがえりしゅっさん",
+      "explanation": "実家に戻り、その近くの病院で出産すること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "里帰り出産する予定です"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "育休",
+      "reading": "いくきゅう",
+      "explanation": "子育てのために、仕事を一定期間休むこと",
+      "aliases": [
+        "育児休業"
+      ],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "仕事・職場"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "夫が育休を取ってくれた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "産休",
+      "reading": "さんきゅう",
+      "explanation": "出産の前と後の一定期間、仕事を休むこと",
+      "aliases": [
+        "産前産後休業"
+      ],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "仕事・職場"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "産休に入",
+        "産休中",
+        "産休明け"
+      ],
+      "positiveExamples": [
+        "来月から産休に入ります"
+      ],
+      "negativeExamples": [
+        "さんきゅー、助かった"
+      ],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。「サンキュー」と区別が必須"
+    },
+    {
+      "term": "ワンオペ育児",
+      "reading": "わんおぺいくじ",
+      "explanation": "一人で家事と育児をほぼすべて担う状態",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "社会"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "平日はワンオペ育児だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "ママ友",
+      "reading": "ままとも",
+      "explanation": "子供を通じて知り合った、母親同士の友人",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ママ友とランチに行く"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "お下がり",
+      "reading": "おさがり",
+      "explanation": "兄や姉などが使っていた物を、譲り受けること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "服はほとんどお下がりだ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "読み聞かせ",
+      "reading": "よみきかせ",
+      "explanation": "子供に、本を声に出して読んであげること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "寝る前に絵本の読み聞かせ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "お遊戯会",
+      "reading": "おゆうぎかい",
+      "explanation": "園児が歌や劇などを、保護者に披露する行事",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "行事"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お遊戯会で木の役をやった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "習い事",
+      "reading": "ならいごと",
+      "explanation": "学校とは別に、技能や趣味を習うこと",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "習い事を三つもしてる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "英才教育",
+      "reading": "えいさいきょういく",
+      "explanation": "才能を伸ばすため、早くから特別に教えること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "小さい頃から英才教育を受けた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "お受験",
+      "reading": "おじゅけん",
+      "explanation": "幼稚園や小学校の、入学試験に挑むこと",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "受験"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お受験のために塾に通う"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "思春期",
+      "reading": "ししゅんき",
+      "explanation": "体が大人へと変わり、心も揺れやすい時期",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "学校"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "思春期の娘との接し方が難しい"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "お小遣い",
+      "reading": "おこづかい",
+      "explanation": "子供などが自由に使える、もらったお金",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お小遣いは月千円だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "過保護",
+      "reading": "かほご",
+      "explanation": "必要以上に、子供を大事に守りすぎること",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ちょっと過保護じゃない？"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "チャイルドシート",
+      "reading": "ちゃいるどしーと",
+      "explanation": "車に取り付ける、子供用の安全な座席",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "交通"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "チャイルドシートを付け替える"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "ベビーカー",
+      "reading": "べびーかー",
+      "explanation": "赤ちゃんを乗せて、押して歩くための車",
+      "aliases": [],
+      "category": "子育て",
+      "tags": [
+        "育児",
+        "和製英語"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ベビーカーで散歩する"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。和製英語とされるが未確認"
+    },
+    {
+      "term": "トイトレ",
+      "reading": "といとれ",
+      "explanation": "おむつを外し、トイレで用を足す練習",
+      "aliases": [
+        "トイレトレーニング"
+      ],
+      "category": "子育て",
+      "tags": [
+        "育児"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "トイトレがなかなか進まない"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    }
+  ]
+}

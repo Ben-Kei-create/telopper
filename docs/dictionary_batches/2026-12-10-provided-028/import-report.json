@@ -1,0 +1,165 @@
+{
+  "originBatch": "claude-life-culture-001",
+  "inputCount": 31,
+  "counts": {
+    "added": 31,
+    "held": 0
+  },
+  "entries": [
+    {
+      "term": "根回し",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "落とし所",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "正念場",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "下馬評",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "金字塔",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "赤の他人",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "一張羅",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "験担ぎ",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "厄年",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "仏滅",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "大安",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "友引",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "還暦",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "喜寿",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "米寿",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "白寿",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "古希",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "金星",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "二枚目",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "三枚目",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "幕の内弁当",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "鏡開き",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "五月晴れ",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "花冷え",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "暑さ寒さも彼岸まで",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "辛党",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "炎上",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "陽キャ",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "陰キャ",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "中二病",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    },
+    {
+      "term": "親ガチャ",
+      "status": "added",
+      "pack": "provided-028-reviewed-life-culture"
+    }
+  ]
+}

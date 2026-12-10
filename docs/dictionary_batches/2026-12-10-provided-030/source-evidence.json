@@ -1,0 +1,417 @@
+{
+  "checkedAt": "2026-12-10",
+  "method": "提供元の保存版・確認日の記載を根拠にせず、新規50語を別途確認。解説は独自編集。",
+  "entries": [
+    {
+      "term": "礼金",
+      "sources": [
+        "https://kotobank.jp/word/%E7%A4%BC%E9%87%91-660923"
+      ],
+      "adoptedMeaning": "家や部屋を借りる際、謝礼として貸主に払う一時金。",
+      "requiresContext": true
+    },
+    {
+      "term": "印鑑証明",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8D%B0%E9%91%91%E8%A8%BC%E6%98%8E-32806"
+      ],
+      "adoptedMeaning": "印影が登録済みの印鑑と同じだと公的に証明すること。",
+      "requiresContext": false
+    },
+    {
+      "term": "内祝い",
+      "sources": [
+        "https://kotobank.jp/word/%E5%86%85%E7%A5%9D%E3%81%84-1508180"
+      ],
+      "adoptedMeaning": "自分の家の祝い事に際して、親しい人へ贈る品など。",
+      "requiresContext": false
+    },
+    {
+      "term": "熨斗",
+      "sources": [
+        "https://kotobank.jp/word/%E7%86%A8%E6%96%97-112174"
+      ],
+      "adoptedMeaning": "祝いの贈り物に添える、のし鮑に由来する飾り。",
+      "requiresContext": true
+    },
+    {
+      "term": "結露",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B5%90%E9%9C%B2-490796"
+      ],
+      "adoptedMeaning": "冷えた物の表面などで、水蒸気が水滴になる現象。",
+      "requiresContext": false
+    },
+    {
+      "term": "内見",
+      "sources": [
+        "https://kotobank.jp/word/%E5%86%85%E8%A6%8B-587053"
+      ],
+      "adoptedMeaning": "契約の検討などのため、建物や部屋の中を見学すること。",
+      "requiresContext": true
+    },
+    {
+      "term": "間取り",
+      "sources": [
+        "https://kotobank.jp/word/%E9%96%93%E5%8F%96%E3%82%8A-136896"
+      ],
+      "adoptedMeaning": "住まいなどにある、各部屋の位置や配置のこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "更新料",
+      "sources": [
+        "https://kotobank.jp/word/%E6%9B%B4%E6%96%B0%E6%96%99-495914"
+      ],
+      "adoptedMeaning": "賃貸などの契約を更新する際、貸主に払う金銭。",
+      "requiresContext": false
+    },
+    {
+      "term": "共益費",
+      "sources": [
+        "https://kotobank.jp/word/%E5%85%B1%E7%9B%8A%E8%B2%BB-477765"
+      ],
+      "adoptedMeaning": "建物の廊下や照明など、共用部分を維持する費用。",
+      "requiresContext": false
+    },
+    {
+      "term": "仲介手数料",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BB%B2%E4%BB%8B%E6%89%8B%E6%95%B0%E6%96%99-774989"
+      ],
+      "adoptedMeaning": "売買や賃貸の契約を仲立ちした業者へ支払う報酬。",
+      "requiresContext": false
+    },
+    {
+      "term": "連帯保証人",
+      "sources": [
+        "https://kotobank.jp/word/%E9%80%A3%E5%B8%AF%E4%BF%9D%E8%A8%BC%E4%BA%BA-662216"
+      ],
+      "adoptedMeaning": "主な債務者と連帯して、返済などの義務を負う保証人。",
+      "requiresContext": false
+    },
+    {
+      "term": "角部屋",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A7%92%E9%83%A8%E5%B1%8B-3257583"
+      ],
+      "adoptedMeaning": "集合住宅などで、各階の角に位置している部屋。",
+      "requiresContext": false
+    },
+    {
+      "term": "マイナンバー",
+      "sources": [
+        "https://www.digital.go.jp/policies/mynumber/explanation"
+      ],
+      "adoptedMeaning": "日本国内で住民票を持つ人に割り当てられる十二桁の番号。",
+      "requiresContext": false
+    },
+    {
+      "term": "戸籍謄本",
+      "sources": [
+        "https://kotobank.jp/word/%E6%88%B8%E7%B1%8D%E8%AC%84%E6%9C%AC-186687"
+      ],
+      "adoptedMeaning": "一つの戸籍に記載された、全員分の内容を写した証明書。",
+      "requiresContext": false
+    },
+    {
+      "term": "実印",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AE%9F%E5%8D%B0-73941"
+      ],
+      "adoptedMeaning": "市区町村に届け出て、印鑑登録をしてある印鑑。",
+      "requiresContext": false
+    },
+    {
+      "term": "認印",
+      "sources": [
+        "https://kotobank.jp/word/%E8%AA%8D%E5%8D%B0-139023"
+      ],
+      "adoptedMeaning": "実印以外の普段使いの印鑑や、承認のしるしに押す印。",
+      "requiresContext": false
+    },
+    {
+      "term": "粗大ごみ",
+      "sources": [
+        "https://kotobank.jp/word/%E7%B2%97%E5%A4%A7%E5%A1%B5-554529"
+      ],
+      "adoptedMeaning": "家具など、普通のごみとは別に扱われる大型のごみ。",
+      "requiresContext": false
+    },
+    {
+      "term": "資源ごみ",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B3%87%E6%BA%90%E5%A1%B5-518461"
+      ],
+      "adoptedMeaning": "缶や瓶、古紙など、資源として再利用できるごみ。",
+      "requiresContext": false
+    },
+    {
+      "term": "燃えるごみ",
+      "sources": [
+        "https://www.city.shinjuku.lg.jp/seikatsu/file09_01_00002.html"
+      ],
+      "adoptedMeaning": "自治体の分別で、焼却して処理する区分のごみ。",
+      "requiresContext": false
+    },
+    {
+      "term": "時短",
+      "sources": [
+        "https://kotobank.jp/word/%E6%99%82%E7%9F%AD-179238"
+      ],
+      "adoptedMeaning": "仕事や家事などにかかる時間を、短くすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "名もなき家事",
+      "sources": [
+        "https://team-kaji-ikuji.metro.tokyo.lg.jp/couple/20230310-1/"
+      ],
+      "adoptedMeaning": "日々の暮らしに必要な、目立ちにくい細かな家事。",
+      "requiresContext": false
+    },
+    {
+      "term": "柔軟剤",
+      "sources": [
+        "https://www.kao.com/jp/innovation/research-development/network/softener-base-design/"
+      ],
+      "adoptedMeaning": "洗濯物の繊維を滑らかにし、柔らかく仕上げる剤。",
+      "requiresContext": false
+    },
+    {
+      "term": "重曹",
+      "sources": [
+        "https://kotobank.jp/word/%E9%87%8D%E6%9B%B9-77125"
+      ],
+      "adoptedMeaning": "炭酸水素ナトリウムの通称。掃除や食品の加工にも使う。",
+      "requiresContext": false
+    },
+    {
+      "term": "断捨離",
+      "sources": [
+        "https://crd.ndl.go.jp/reference/entry/index.php?id=1000204026&page=ref_view"
+      ],
+      "adoptedMeaning": "不要な物を断ち、捨て、物への執着から離れる生活術。",
+      "requiresContext": false
+    },
+    {
+      "term": "買い置き",
+      "sources": [
+        "https://kotobank.jp/word/%E8%B2%B7%E7%BD%AE%E3%81%8D-456810"
+      ],
+      "adoptedMeaning": "後で使えるように、品物を買って蓄えておくこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "まとめ買い",
+      "sources": [
+        "https://kotobank.jp/word/%E7%BA%8F%E3%82%81%E8%B2%B7%E3%81%84-635285"
+      ],
+      "adoptedMeaning": "食料や日用品などを、一度にたくさん買うこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "見切り品",
+      "sources": [
+        "https://kotobank.jp/word/%E8%A6%8B%E5%88%87%E3%82%8A%E5%93%81-637393"
+      ],
+      "adoptedMeaning": "売れ残りなどのため、値段を大きく下げて売る商品。",
+      "requiresContext": false
+    },
+    {
+      "term": "ポイ活",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%BD%E3%81%84%E6%B4%BB-2335804"
+      ],
+      "adoptedMeaning": "買い物などでポイントを効率よく貯め、活用すること。",
+      "requiresContext": false
+    },
+    {
+      "term": "エコバッグ",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%BE%E3%81%84%E3%81%B0%E3%81%A4%E3%81%90-633048"
+      ],
+      "adoptedMeaning": "買った品物を入れるため、店へ持参して使う袋。",
+      "requiresContext": false
+    },
+    {
+      "term": "キャッシュレス",
+      "sources": [
+        "https://kotobank.jp/word/%E3%81%8D%E3%82%84%E3%81%A4%E3%81%97%E3%82%86%E3%82%8C%E3%81%99-3209742"
+      ],
+      "adoptedMeaning": "現金を直接使わず、カードなどで支払いや受取をすること。",
+      "requiresContext": false
+    },
+    {
+      "term": "固定費",
+      "sources": [
+        "https://kotobank.jp/word/%E5%9B%BA%E5%AE%9A%E8%B2%BB%E7%94%A8-502764"
+      ],
+      "adoptedMeaning": "活動量などの増減によらず、一定してかかる費用。",
+      "requiresContext": false
+    },
+    {
+      "term": "へそくり",
+      "sources": [
+        "https://kotobank.jp/word/%25E3%2581%25B8%25E3%2581%259D%25E3%2581%258F%25E3%2582%258A-867825"
+      ],
+      "adoptedMeaning": "家計とは別に、家族に内緒で貯めるなどした私的なお金。",
+      "requiresContext": false
+    },
+    {
+      "term": "医療費控除",
+      "sources": [
+        "https://kotobank.jp/word/%E5%8C%BB%E7%99%82%E8%B2%BB%E6%8E%A7%E9%99%A4-32478"
+      ],
+      "adoptedMeaning": "支払った医療費が一定額を超えた場合の所得控除。",
+      "requiresContext": false
+    },
+    {
+      "term": "お中元",
+      "sources": [
+        "https://kotobank.jp/word/%E4%B8%AD%E5%85%83-97155"
+      ],
+      "adoptedMeaning": "夏の時期に、世話になった人へ品物を贈る習慣やその品。",
+      "requiresContext": false
+    },
+    {
+      "term": "お歳暮",
+      "sources": [
+        "https://kotobank.jp/word/%E6%AD%B3%E6%9A%AE-86468"
+      ],
+      "adoptedMeaning": "一年の終わりに、世話になった人へ贈る品物や習慣。",
+      "requiresContext": false
+    },
+    {
+      "term": "寸志",
+      "sources": [
+        "https://kotobank.jp/word/%E5%AF%B8%E5%BF%97-544266"
+      ],
+      "adoptedMeaning": "ささやかな贈り物や気持ちを、自分からへりくだっていう語。",
+      "requiresContext": false
+    },
+    {
+      "term": "心付け",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BF%83%E4%BB%98%E3%81%91-500656"
+      ],
+      "adoptedMeaning": "世話になった人に、感謝を表して渡す金銭や品物。",
+      "requiresContext": false
+    },
+    {
+      "term": "香典",
+      "sources": [
+        "https://kotobank.jp/word/%E9%A6%99%E5%85%B8-62819"
+      ],
+      "adoptedMeaning": "葬儀などで、香や花に代えて故人に供える金品。",
+      "requiresContext": false
+    },
+    {
+      "term": "水引",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B0%B4%E5%BC%95-138668"
+      ],
+      "adoptedMeaning": "贈り物の包みや祝儀袋などに掛ける、紙製の飾りひも。",
+      "requiresContext": true
+    },
+    {
+      "term": "回覧板",
+      "sources": [
+        "https://kotobank.jp/word/%E5%9B%9E%E8%A6%A7%E6%9D%BF-458680"
+      ],
+      "adoptedMeaning": "地域などで連絡文書を順番に回して読むための板。",
+      "requiresContext": false
+    },
+    {
+      "term": "町内会",
+      "sources": [
+        "https://kotobank.jp/word/%E7%94%BA%E5%86%85%E4%BC%9A-98123"
+      ],
+      "adoptedMeaning": "地域の住民が、親睦や共同活動のために作る自治組織。",
+      "requiresContext": false
+    },
+    {
+      "term": "再配達",
+      "sources": [
+        "https://www.post.japanpost.jp/receive/"
+      ],
+      "adoptedMeaning": "不在などで届けられなかった荷物を、もう一度配ること。",
+      "requiresContext": false
+    },
+    {
+      "term": "湯たんぽ",
+      "sources": [
+        "https://kotobank.jp/word/%E6%B9%AF%E3%81%9F%E3%82%93%E3%81%BD-1213381"
+      ],
+      "adoptedMeaning": "容器に入れたお湯の熱で、寝床などを温める道具。",
+      "requiresContext": false
+    },
+    {
+      "term": "床暖房",
+      "sources": [
+        "https://kotobank.jp/word/%E5%BA%8A%E6%9A%96%E6%88%BF-162469"
+      ],
+      "adoptedMeaning": "床の下などに熱源を置き、床面から室内を暖める設備。",
+      "requiresContext": false
+    },
+    {
+      "term": "追い焚き",
+      "sources": [
+        "https://kotobank.jp/word/%E8%BF%BD%E7%82%8A%E3%81%8D-448495"
+      ],
+      "adoptedMeaning": "冷めた風呂のお湯を、もう一度温め直すこと。",
+      "requiresContext": false
+    },
+    {
+      "term": "二世帯住宅",
+      "sources": [
+        "https://kotobank.jp/word/2%E4%B8%96%E5%B8%AF%E4%BD%8F%E5%AE%85-160140"
+      ],
+      "adoptedMeaning": "親と子など、二つの世帯が暮らせるように設計した住宅。",
+      "requiresContext": false
+    },
+    {
+      "term": "持ち家",
+      "sources": [
+        "https://kotobank.jp/word/%E6%8C%81%E5%AE%B6-645691"
+      ],
+      "adoptedMeaning": "人から借りているものではなく、自分が所有する家。",
+      "requiresContext": false
+    },
+    {
+      "term": "住宅ローン",
+      "sources": [
+        "https://kotobank.jp/word/%E4%BD%8F%E5%AE%85%E3%82%8D%E3%83%BC%E3%82%93-3155612"
+      ],
+      "adoptedMeaning": "住宅の購入や建築、改良などのために受ける融資。",
+      "requiresContext": false
+    },
+    {
+      "term": "頭金",
+      "sources": [
+        "https://www.caa.go.jp/policies/policy/food_labeling/meeting_materials/assets/representation_cms214_211109_09.pdf"
+      ],
+      "adoptedMeaning": "分割払いなどの最初に、代金の一部として払うまとまった金。",
+      "requiresContext": true
+    },
+    {
+      "term": "固定資産税",
+      "sources": [
+        "https://kotobank.jp/word/%E5%9B%BA%E5%AE%9A%E8%B3%87%E7%94%A3%E7%A8%8E-65406"
+      ],
+      "adoptedMeaning": "土地や家屋、償却資産の所有者に課される地方税。",
+      "requiresContext": false
+    }
+  ],
+  "corrections": [
+    "マイナンバーの対象は国民に限定せず、日本国内で住民票を持つ人とした。",
+    "角部屋の日照・窓の多さを保証しない。",
+    "共益費の別名に、広い用途を持つ管理費を無条件で付けない。",
+    "水引は贈答の句で検出し、植物のミズヒキと区別。",
+    "熨斗は贈答の文脈とし、のしをつけて返すという比喩を除外。",
+    "追い焚きには追加の飯を炊く「追い炊き」を別名にしない。",
+    "ごみ分類は自治体による区分であり、具体的な品物の出し方を全国一律に断定しない。",
+    "医療費控除は所得控除とし、必ず還付されるとは説明しない。",
+    "頭金は一般的な分割払いや住宅等の文脈に限定し、携帯業界の別用法へ誤って表示しない。"
+  ]
+}

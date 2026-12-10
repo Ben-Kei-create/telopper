@@ -1,0 +1,432 @@
+{
+  "batchId": "claude-life-002",
+  "inputCount": 70,
+  "counts": {
+    "duplicate": 20,
+    "added": 50
+  },
+  "held": 0,
+  "excluded": 0,
+  "entries": [
+    {
+      "term": "敷金",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "敷金"
+    },
+    {
+      "term": "礼金",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "住民票",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "住民票"
+    },
+    {
+      "term": "印鑑証明",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "確定申告",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "確定申告"
+    },
+    {
+      "term": "内祝い",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "熨斗",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "結露",
+      "section": "candidates",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "衣替え",
+      "section": "candidates",
+      "status": "duplicate",
+      "canonical": "衣替え"
+    },
+    {
+      "term": "内見",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "間取り",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "更新料",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "共益費",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "仲介手数料",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "原状回復",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "原状回復"
+    },
+    {
+      "term": "連帯保証人",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "角部屋",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "転入届",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "転入届"
+    },
+    {
+      "term": "転出届",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "転出届"
+    },
+    {
+      "term": "マイナンバー",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "戸籍謄本",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "実印",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "認印",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "粗大ごみ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "資源ごみ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "燃えるごみ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "作り置き",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "作り置き"
+    },
+    {
+      "term": "時短",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "名もなき家事",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "部屋干し",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "部屋干し"
+    },
+    {
+      "term": "柔軟剤",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "重曹",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "クエン酸",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "クエン酸"
+    },
+    {
+      "term": "断捨離",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "買い置き",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-01"
+    },
+    {
+      "term": "まとめ買い",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "見切り品",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "賞味期限",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "賞味期限"
+    },
+    {
+      "term": "消費期限",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "消費期限"
+    },
+    {
+      "term": "ポイ活",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "エコバッグ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "セルフレジ",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "セルフレジ"
+    },
+    {
+      "term": "キャッシュレス",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "サブスク",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "サブスク"
+    },
+    {
+      "term": "光熱費",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "光熱費"
+    },
+    {
+      "term": "固定費",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "家計簿",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "家計簿"
+    },
+    {
+      "term": "へそくり",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "ふるさと納税",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ふるさと納税"
+    },
+    {
+      "term": "医療費控除",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "お中元",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "お歳暮",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "寸志",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "心付け",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "ご祝儀",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "ご祝儀"
+    },
+    {
+      "term": "香典",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "水引",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "回覧板",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "町内会",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "お裾分け",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "おすそ分け"
+    },
+    {
+      "term": "置き配",
+      "section": "unverified",
+      "status": "duplicate",
+      "canonical": "置き配"
+    },
+    {
+      "term": "再配達",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "湯たんぽ",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "床暖房",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "追い焚き",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "二世帯住宅",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "持ち家",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "住宅ローン",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "頭金",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    },
+    {
+      "term": "固定資産税",
+      "section": "unverified",
+      "status": "added",
+      "pack": "provided-030-life-02"
+    }
+  ]
+}

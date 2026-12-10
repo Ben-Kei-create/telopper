@@ -1,0 +1,175 @@
+{
+  "originBatch": "claude-idioms-001",
+  "inputCount": 33,
+  "counts": {
+    "added": 33,
+    "held": 0
+  },
+  "entries": [
+    {
+      "term": "鬼に金棒",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "揚げ足を取る",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "一目置く",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "二の足を踏む",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "二の舞",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "白羽の矢が立つ",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "お茶を濁す",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "さじを投げる",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "根掘り葉掘り",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "埒が明かない",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "けりをつける",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "青天の霹靂",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "蛇足",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "矛盾",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "漁夫の利",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "呉越同舟",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "破天荒",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "なし崩し",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "世間ずれ",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "煮詰まる",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "流れに棹さす",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "御の字",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "手前味噌",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "内弁慶",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "判官贔屓",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "天狗になる",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "ピンからキリまで",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "折り紙付き",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "玄人はだし",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "目くじらを立てる",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "腹を割って話す",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "鶴の一声",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    },
+    {
+      "term": "縁の下の力持ち",
+      "status": "added",
+      "pack": "provided-027-reviewed-idioms"
+    }
+  ]
+}

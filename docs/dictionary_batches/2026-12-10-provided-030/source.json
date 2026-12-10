@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "batchId": "claude-life-002",
+  "producer": "Claude",
+  "scope": "暮らし（住まい・役所の手続き・家事・買い物・お金・贈答・近所付き合い）",
+  "candidates": [
+    {
+      "term": "敷金",
+      "reading": "しききん",
+      "explanation": "部屋を借りる時に預け、退去時に精算されるお金",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "敷金はいくら戻ってくるかな"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E6%95%B7%E9%87%91",
+          "supports": "読み「しききん」、語義「賃料などの債務の担保として借主が貸主に預ける金銭、終了時に返還」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "礼金",
+      "reading": "れいきん",
+      "explanation": "部屋を借りる時に謝礼として払う、戻らないお金",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "礼金ゼロの物件を探してる"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E7%A4%BC%E9%87%91",
+          "supports": "読み「れいきん」、語義「部屋を借りる際に謝礼名目で家主に払う一時金、返還されない」（デジタル大辞泉・不動産用語辞典）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "地域によって慣習が異なる。確認したページは2026-11-10（UTC）取得の保存版"
+    },
+    {
+      "term": "住民票",
+      "reading": "じゅうみんひょう",
+      "explanation": "住所や世帯などを記録した、市区町村の公簿",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "役所で住民票を取ってきた"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E4%BD%8F%E6%B0%91%E7%A5%A8",
+          "supports": "読み「じゅうみんひょう」、語義「住民基本台帳法に基づき市区町村が作る住民の公簿」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "印鑑証明",
+      "reading": "いんかんしょうめい",
+      "explanation": "押した印が登録済みの印鑑だと役所が証明すること",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "車を買うのに印鑑証明がいるって"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%8D%B0%E9%91%91%E8%A8%BC%E6%98%8E",
+          "supports": "読み「いんかんしょうめい」、語義「印影が届け出た印鑑と同一だと公的機関が証明すること・その書類」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "確定申告",
+      "reading": "かくていしんこく",
+      "explanation": "一年の所得と税額を、税務署に申告する手続き",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "お金",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "副業の分も確定申告しないと"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E7%A2%BA%E5%AE%9A%E7%94%B3%E5%91%8A",
+          "supports": "読み「かくていしんこく」、語義「期間終了後に納税者が所得と税額を税務署へ申告し確定させる手続き」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "term": "内祝い",
+      "reading": "うちいわい",
+      "explanation": "身内の慶事の際に、お世話になった人へ贈る品",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "出産の内祝いを選んでる"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E5%86%85%E7%A5%9D%E3%81%84",
+          "supports": "読み「うちいわい」、本来「身内だけで行う祝い事」、現在は慶事の際の贈り物や返礼の意（精選版日本国語大辞典・日本大百科全書）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "ページの見出しは「内祝」。確認したページは2026-11-23（UTC）取得の保存版"
+    },
+    {
+      "term": "熨斗",
+      "reading": "のし",
+      "explanation": "贈り物に添える飾り。のし鮑に由来",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答",
+        "文化"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "熨斗紙",
+        "熨斗をつけ",
+        "のしをつけ"
+      ],
+      "positiveExamples": [
+        "お歳暮に熨斗をつけてください"
+      ],
+      "negativeExamples": [
+        "アイロンでのばしておく"
+      ],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E7%86%A8%E6%96%97",
+          "supports": "読み「のし」、語義「祝儀の進物に添える折り紙の飾り」と「のし鮑」の略に由来（デジタル大辞泉・改訂新版世界大百科事典）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "「のしをつけて返す」という皮肉の言い回しもある。確認したページは2026-12-07（UTC）取得の保存版"
+    },
+    {
+      "term": "結露",
+      "reading": "けつろ",
+      "explanation": "冷えた窓などに、空気中の水分が水滴になる現象",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "冬は窓の結露がひどい"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E7%B5%90%E9%9C%B2",
+          "supports": "読み「けつろ」、語義「冷えた物体の表面に水蒸気が凝縮して水滴が付く現象」（デジタル大辞泉ほか）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "カビの原因になる。確認したページは2026-10-29（UTC）取得の保存版"
+    },
+    {
+      "term": "衣替え",
+      "reading": "ころもがえ",
+      "explanation": "季節に合わせて、衣服を入れ替えること",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし",
+        "季節"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "週末に衣替えしなきゃ"
+      ],
+      "negativeExamples": [],
+      "sources": [
+        {
+          "url": "https://kotobank.jp/word/%E8%A1%A3%E6%9B%BF%E3%81%88",
+          "supports": "読み「ころもがえ」、語義「季節に応じて衣服を着替えること」、現在は一般に6月1日と10月1日（デジタル大辞泉・精選版日本国語大辞典）",
+          "checkedAt": "2026-12-10"
+        }
+      ],
+      "notes": "確認したページは2026-12-02（UTC）取得の保存版"
+    }
+  ],
+  "unverified": [
+    {
+      "term": "内見",
+      "reading": "ないけん",
+      "explanation": "契約する前に、部屋の中を見に行くこと",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "土曜に部屋の内見に行く"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "間取り",
+      "reading": "まどり",
+      "explanation": "部屋の数や配置など、住まいの区切り方",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "この間取り、使いやすそう"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "更新料",
+      "reading": "こうしんりょう",
+      "explanation": "賃貸契約を更新するときに、払うお金",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "来月は更新料がかかる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "共益費",
+      "reading": "きょうえきひ",
+      "explanation": "廊下や照明など、共用部分の維持にかかる費用",
+      "aliases": [
+        "管理費"
+      ],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "家賃とは別に共益費がかかる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。管理費と同じ意味で使われることが多い"
+    },
+    {
+      "term": "仲介手数料",
+      "reading": "ちゅうかいてすうりょう",
+      "explanation": "物件を紹介した不動産会社に、払う報酬",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "仲介手数料が家賃一か月分だった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "原状回復",
+      "reading": "げんじょうかいふく",
+      "explanation": "退去時に、部屋を借りた時の状態に戻すこと",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "原状回復の費用が心配だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "連帯保証人",
+      "reading": "れんたいほしょうにん",
+      "explanation": "借主と同じ責任で、支払いを保証する人",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "部屋を借りるのに連帯保証人がいる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "角部屋",
+      "reading": "かどべや",
+      "explanation": "建物の端にあり、窓が多いことが多い部屋",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "角部屋だから日当たりがいい"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "転入届",
+      "reading": "てんにゅうとどけ",
+      "explanation": "引っ越し先の役所に出す、住所の届け出",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "二週間以内に転入届を出す"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "転出届",
+      "reading": "てんしゅつとどけ",
+      "explanation": "引っ越す前に、元の役所に出す届け出",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "引っ越す前に転出届を出した"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "マイナンバー",
+      "reading": "まいなんばー",
+      "explanation": "国民一人ひとりに割り振られた十二桁の番号",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "マイナンバーカードを作った"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "戸籍謄本",
+      "reading": "こせきとうほん",
+      "explanation": "戸籍に載っている全員分を写した証明書",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "パスポート申請に戸籍謄本がいる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "実印",
+      "reading": "じついん",
+      "explanation": "役所に登録した、重要な契約に使う印鑑",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "家の契約には実印が必要だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "認印",
+      "reading": "みとめいん",
+      "explanation": "荷物の受け取りなど、日常で使う普段の印鑑",
+      "aliases": [],
+      "category": "役所・手続き",
+      "tags": [
+        "暮らし",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "認印でいいので押してください"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "粗大ごみ",
+      "reading": "そだいごみ",
+      "explanation": "家具など、普通のごみに出せない大きなごみ",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "古いソファを粗大ごみに出す"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "資源ごみ",
+      "reading": "しげんごみ",
+      "explanation": "缶や瓶、古紙など、再利用できるごみ",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "今日は資源ごみの日だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "燃えるごみ",
+      "reading": "もえるごみ",
+      "explanation": "生ごみや紙くずなど、焼却処分するごみ",
+      "aliases": [
+        "可燃ごみ"
+      ],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "燃えるごみは火曜と金曜"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "作り置き",
+      "reading": "つくりおき",
+      "explanation": "料理をまとめて作り、保存しておくこと",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし",
+        "食"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "日曜に一週間分の作り置きをする"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "時短",
+      "reading": "じたん",
+      "explanation": "家事や仕事で、かかる時間を短くする工夫",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": true,
+      "contextPhrases": [
+        "時短レシピ",
+        "時短家事",
+        "時短勤務",
+        "時短テク"
+      ],
+      "positiveExamples": [
+        "この時短レシピ便利だよ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "名もなき家事",
+      "reading": "なもなきかじ",
+      "explanation": "名前はないのに、地味に手間がかかる家事",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ごみ袋の補充も名もなき家事だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "部屋干し",
+      "reading": "へやぼし",
+      "explanation": "洗濯物を室内に干して乾かすこと",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "雨だから今日は部屋干しだ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "柔軟剤",
+      "reading": "じゅうなんざい",
+      "explanation": "洗濯物を、ふんわりやわらかく仕上げる液剤",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "柔軟剤のいい香りがする"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "重曹",
+      "reading": "じゅうそう",
+      "explanation": "掃除や料理にも使われる、炭酸水素ナトリウム",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "コンロの油汚れは重曹で落とす"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "クエン酸",
+      "reading": "くえんさん",
+      "explanation": "水あか落としなどの掃除にも使われる酸",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ポットの水あかをクエン酸で取る"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "断捨離",
+      "reading": "だんしゃり",
+      "explanation": "不要な物を手放し、物への執着を減らすこと",
+      "aliases": [],
+      "category": "家事",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "引っ越し前に断捨離した"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "買い置き",
+      "reading": "かいおき",
+      "explanation": "必要な品を、前もって買っておくこと",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "トイレットペーパーの買い置きある？"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "まとめ買い",
+      "reading": "まとめがい",
+      "explanation": "一度に、たくさんの量をまとめて買うこと",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "週末にまとめ買いする"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "見切り品",
+      "reading": "みきりひん",
+      "explanation": "期限が近いなどの理由で、値下げされた商品",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "夜のスーパーで見切り品を狙う"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "賞味期限",
+      "reading": "しょうみきげん",
+      "explanation": "品質が保たれ、おいしく食べられる期限の目安",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし",
+        "食"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "賞味期限が昨日までだった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "消費期限",
+      "reading": "しょうひきげん",
+      "explanation": "安全に食べられる期限。過ぎたら避けたい",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし",
+        "食"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お弁当の消費期限を確認して"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "ポイ活",
+      "reading": "ぽいかつ",
+      "explanation": "ポイントを効率よく貯めて、活用すること",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "最近ポイ活にはまってる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "エコバッグ",
+      "reading": "えこばっぐ",
+      "explanation": "買い物で使う、繰り返し使える袋",
+      "aliases": [
+        "マイバッグ"
+      ],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "エコバッグ忘れた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "セルフレジ",
+      "reading": "せるふれじ",
+      "explanation": "客が自分で会計を済ませる方式のレジ",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "セルフレジの方が空いてる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "キャッシュレス",
+      "reading": "きゃっしゅれす",
+      "explanation": "現金を使わずに、支払いを済ませること",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "最近はほぼキャッシュレスだ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "サブスク",
+      "reading": "さぶすく",
+      "explanation": "定額料金で、継続的に使い続ける仕組み",
+      "aliases": [
+        "サブスクリプション"
+      ],
+      "category": "買い物",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "サブスクを整理しよう"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "光熱費",
+      "reading": "こうねつひ",
+      "explanation": "電気・ガス・水道などにかかる費用",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "冬は光熱費が高くなる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "固定費",
+      "reading": "こていひ",
+      "explanation": "家賃や通信費など、毎月決まってかかる費用",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "まず固定費を見直そう"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "家計簿",
+      "reading": "かけいぼ",
+      "explanation": "家庭の収入と支出を記録する帳簿",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "アプリで家計簿をつけてる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "へそくり",
+      "reading": "へそくり",
+      "explanation": "家族に内緒で、こっそり貯めたお金",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "母のへそくりが見つかった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "ふるさと納税",
+      "reading": "ふるさとのうぜい",
+      "explanation": "応援したい自治体に寄付し、税の控除を受ける制度",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "ふるさと納税でお米をもらった"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "医療費控除",
+      "reading": "いりょうひこうじょ",
+      "explanation": "年間の医療費が多いとき、税が軽くなる仕組み",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金",
+        "手続き"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "医療費控除の領収書をためておく"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "お中元",
+      "reading": "おちゅうげん",
+      "explanation": "夏に、お世話になった人へ贈る品物",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お中元にビールを贈った"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること。コトバンクの取得に失敗したため保留"
+    },
+    {
+      "term": "お歳暮",
+      "reading": "おせいぼ",
+      "explanation": "年末に、お世話になった人へ贈る品物",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お歳暮の手配をしなきゃ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "寸志",
+      "reading": "すんし",
+      "explanation": "心ばかりの贈り物を、へりくだって言う語",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "寸志ですがお受け取りください"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "心付け",
+      "reading": "こころづけ",
+      "explanation": "お礼として渡す、ちょっとしたお金",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "旅館で心付けを渡すべき？"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "ご祝儀",
+      "reading": "ごしゅうぎ",
+      "explanation": "お祝いの気持ちを込めて、贈るお金",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "結婚式のご祝儀はいくら？"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "香典",
+      "reading": "こうでん",
+      "explanation": "お葬式で、故人の霊前に供えるお金",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "香典の相場を調べた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "水引",
+      "reading": "みずひき",
+      "explanation": "祝儀袋などに掛ける、紙製の飾りひも",
+      "aliases": [],
+      "category": "冠婚葬祭",
+      "tags": [
+        "暮らし",
+        "贈答",
+        "文化"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "結び切りの水引を選ぶ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "回覧板",
+      "reading": "かいらんばん",
+      "explanation": "町内で順番に回して読む、連絡用の板",
+      "aliases": [],
+      "category": "地域・近所",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "回覧板を隣に回しておいて"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "町内会",
+      "reading": "ちょうないかい",
+      "explanation": "地域の住民で作る、自治のための集まり",
+      "aliases": [],
+      "category": "地域・近所",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "町内会の掃除当番だ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "お裾分け",
+      "reading": "おすそわけ",
+      "explanation": "もらった物の一部を、ほかの人にも分けること",
+      "aliases": [],
+      "category": "地域・近所",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "実家の野菜をお裾分けします"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "置き配",
+      "reading": "おきはい",
+      "explanation": "玄関先などに、荷物を置いて配達すること",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "置き配にしておいた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "再配達",
+      "reading": "さいはいたつ",
+      "explanation": "不在で受け取れなかった荷物を、配り直すこと",
+      "aliases": [],
+      "category": "買い物",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "再配達を頼まなきゃ"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "湯たんぽ",
+      "reading": "ゆたんぽ",
+      "explanation": "お湯を入れて、布団などを温める道具",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "湯たんぽがないと眠れない"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "床暖房",
+      "reading": "ゆかだんぼう",
+      "explanation": "床を温めて、部屋全体を暖める仕組み",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "床暖房がある家に住みたい"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "追い焚き",
+      "reading": "おいだき",
+      "explanation": "冷めた風呂の湯を、もう一度温めること",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "お風呂を追い焚きしておいて"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "二世帯住宅",
+      "reading": "にせたいじゅうたく",
+      "explanation": "親と子の二つの世帯が、一緒に住める家",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "実家を二世帯住宅に建て替える"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "持ち家",
+      "reading": "もちいえ",
+      "explanation": "借家ではなく、自分で所有している家",
+      "aliases": [],
+      "category": "住まい",
+      "tags": [
+        "暮らし",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "持ち家か賃貸か迷う"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "住宅ローン",
+      "reading": "じゅうたくろーん",
+      "explanation": "家を買うために、金融機関から借りるお金",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金",
+        "住まい"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "住宅ローンがあと二十年残ってる"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "頭金",
+      "reading": "あたまきん",
+      "explanation": "分割払いの最初に、まとめて払うお金",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "頭金を貯めてから家を買う"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    },
+    {
+      "term": "固定資産税",
+      "reading": "こていしさんぜい",
+      "explanation": "土地や建物の持ち主に、毎年かかる税金",
+      "aliases": [],
+      "category": "お金・税金",
+      "tags": [
+        "暮らし",
+        "お金"
+      ],
+      "trendYears": [],
+      "requiresContext": false,
+      "contextPhrases": [],
+      "positiveExamples": [
+        "固定資産税の通知が届いた"
+      ],
+      "negativeExamples": [],
+      "sources": [],
+      "notes": "出典未確認。採用前に辞書で語義と読みを確認すること"
+    }
+  ]
+}
