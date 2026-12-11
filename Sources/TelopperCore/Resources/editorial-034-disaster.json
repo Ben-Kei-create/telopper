@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-034-disaster",
+  "entries": [
+    {
+      "term": "避難所",
+      "explanation": "災害で自宅にいられない人が、一時的に生活する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひなんじょ",
+        "sources": [
+          "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
+          "https://www.bousai.go.jp/taisaku/hinanbasyo.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "避難場所",
+      "explanation": "災害の危険から身を守るため、まず逃げ込む場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひなんばしょ",
+        "sources": [
+          "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
+          "https://www.bousai.go.jp/taisaku/hinanbasyo.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "指定緊急避難場所",
+      "explanation": "災害の種類ごとに、市町村が緊急の逃げ先として指定する場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "していきんきゅうひなんばしょ",
+        "sources": [
+          "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
+          "https://www.bousai.go.jp/taisaku/hinanbasyo.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "指定避難所",
+      "explanation": "自宅に戻れない被災者が滞在できるよう、市町村が指定する施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "していひなんじょ",
+        "sources": [
+          "https://www.gsi.go.jp/bousaichiri/hinanbasho.html",
+          "https://www.bousai.go.jp/taisaku/hinanbasyo.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "避難指示",
+      "explanation": "危険な場所からの避難を求める、警戒レベル四の情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひなんしじ",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "高齢者等避難",
+      "explanation": "避難に時間がかかる人などに、早めの避難を求める情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうれいしゃとうひなん",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緊急安全確保",
+      "explanation": "災害が起きたか切迫し、身の安全を直ちに確保する段階の情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんきゅうあんぜんかくほ",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "警戒レベル",
+      "explanation": "大雨などの危険と取るべき行動を、五段階で示す目安。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいかいれべる",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "避難勧告",
+      "explanation": "かつて市町村が避難を促した情報。現在は避難指示に一本化。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひなんかんこく",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/pdf/hinan_guideline.pdf",
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "垂直避難",
+      "explanation": "浸水などから身を守るため、建物の上の階へ移動すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すいちょくひなん",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "在宅避難",
+      "explanation": "災害の危険を避けられる自宅で、避難生活を送ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざいたくひなん",
+        "sources": [
+          "https://www.bousai.go.jp/taisaku/hinanjo/index.html",
+          "https://www.bousai.metro.tokyo.lg.jp/1028036/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "広域避難",
+      "explanation": "地元で安全を確保できないとき、市区町村の外へ避難すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こういきひなん",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自主避難",
+      "explanation": "行政の避難情報を待たず、危険を感じた人が自ら避難すること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じしゅひなん",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "防災行政無線",
+      "explanation": "自治体が災害情報などを住民へ伝えるために使う無線。",
+      "aliases": [
+        "防災無線"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうさいぎょうせいむせん",
+        "sources": [
+          "https://www.fdma.go.jp/mission/prepare/transmission/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "浸水想定区域",
+      "explanation": "川の氾濫などにより、水につかると想定される範囲。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんすいそうていくいき",
+        "sources": [
+          "https://www.mlit.go.jp/river/bousai/main/saigai/tisiki/syozaiti/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "洪水警報",
+      "explanation": "河川の増水で大きな被害のおそれがある際に出された旧警報。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうずいけいほう",
+        "sources": [
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/pdf/hinan_guideline.pdf",
+          "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html",
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "土砂災害警戒情報",
+      "explanation": "土砂災害の危険の高まりを知らせていた、旧制度の情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どしゃさいがいけいかいじょうほう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/doshakeikai.html",
+          "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "津波警報",
+      "explanation": "大きな被害が出るおそれのある津波を予想したときの警報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つなみけいほう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/jishin/joho/tsunamiinfo.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緊急地震速報",
+      "explanation": "地震の初期の揺れを検知し、強い揺れの到達を知らせる情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きんきゅうじしんそくほう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/jishin/eew/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非常持ち出し袋",
+      "explanation": "避難するときすぐに持ち出せるよう、必要な物をまとめた袋。",
+      "aliases": [
+        "非常用持ち出し袋"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひじょうもちだしぶくろ",
+        "sources": [
+          "https://www.bousai.go.jp/taisaku/hinanjo/index.html",
+          "https://www.bousai.metro.tokyo.lg.jp/1028036/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "非常食",
+      "explanation": "災害などでふだんの食事が取れないときに備えておく食料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひじょうしょく",
+        "sources": [
+          "https://www.maff.go.jp/j/zyukyu/foodstock/chapter02.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "携帯トイレ",
+      "explanation": "水が使えないときなどに、袋や凝固剤などで排せつできる製品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいたいといれ",
+        "sources": [
+          "https://www.bousai.go.jp/taisaku/hinanjo/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "断水",
+      "explanation": "災害や工事などで、水道から水が出なくなること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だんすい",
+        "sources": [
+          "https://www.mlit.go.jp/mizukokudo/watersupply/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "給水車",
+      "explanation": "断水した地域などへ、タンクに入れた水を運ぶ車。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅうすいしゃ",
+        "sources": [
+          "https://www.mlit.go.jp/mizukokudo/watersupply/index.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "災害用伝言ダイヤル",
+      "explanation": "災害時に音声で安否を残したり聞いたりできる電話サービス。",
+      "aliases": [
+        "災害伝言ダイヤル"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいがいようでんごんだいやる",
+        "sources": [
+          "https://www.ntt-east.co.jp/saigai/voice171/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "罹災証明書",
+      "explanation": "災害による住まいの被害の程度を、市町村が証明する書類。",
+      "aliases": [
+        "り災証明書"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りさいしょうめいしょ",
+        "sources": [
+          "https://www.bousai.go.jp/taisaku/unyou.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "レベル3氾濫警報",
+      "explanation": "川の水位が上がり、氾濫の危険が高まったときに出る警報。",
+      "aliases": [
+        "レベル三氾濫警報"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れべるさんはんらんけいほう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html",
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レベル4氾濫危険警報",
+      "explanation": "川があふれる危険が特に高まったときに出る警報。",
+      "aliases": [
+        "レベル四氾濫危険警報"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れべるよんはんらんきけんけいほう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html",
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レベル4土砂災害危険警報",
+      "explanation": "大雨で崖崩れなどの危険が特に高まったときに出る警報。",
+      "aliases": [
+        "レベル四土砂災害危険警報"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "れべるよんどしゃさいがいきけんけいほう",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html",
+          "https://www.bousai.go.jp/oukyu/hinanjouhou/r3_hinanjouhou_guideline/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "土砂キキクル",
+      "explanation": "土砂災害の危険度を、地図上に五段階で色分けする情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "どしゃききくる",
+        "sources": [
+          "https://www.jma.go.jp/jma/kishou/know/bosai/doshakeikai.html",
+          "https://www.jma.go.jp/jma/kishou/know/bosai/warning_kind.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

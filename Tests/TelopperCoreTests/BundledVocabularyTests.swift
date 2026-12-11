@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 8422)
-        XCTAssertEqual(catalog.terms.count, 8604)
+        XCTAssertEqual(words.count, 8501)
+        XCTAssertEqual(catalog.terms.count, 8683)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -31,6 +31,23 @@ final class BundledVocabularyTests: XCTestCase {
         for id in ["熱中症", "BMI", "二重瞼"] {
             XCTAssertTrue(catalog.terms.first { $0.id == id }?.excludedFromChallenge == true, id)
         }
+    }
+
+    func testDisasterAndDeliveryWordsMatchTheirSpecificForms() {
+        let catalog = GlossaryCatalog()
+        let alert = "レベル４土砂災害危険警報が出た。指定緊急避難場所と指定避難所を確認した。"
+        let alerts = Set(catalog.candidates(in: alert).map(\.id))
+        XCTAssertTrue(alerts.isSuperset(of: ["レベル4土砂災害危険警報", "指定緊急避難場所", "指定避難所"]))
+        XCTAssertTrue(alerts.isDisjoint(with: ["避難所", "避難場所", "土砂災害警戒情報"]))
+
+        let delivery = "不在連絡票にある荷物の保管期限を見た。配達の時間帯指定をして、元払いで送った。"
+        let deliveryIDs = Set(catalog.candidates(in: delivery).map(\.id))
+        XCTAssertTrue(deliveryIDs.isSuperset(of: ["不在票", "保管期限", "時間帯指定", "発払い"]))
+        let other = "資料の保管期限を確認した。店内放送に時間帯指定を使う。"
+        XCTAssertTrue(Set(catalog.candidates(in: other).map(\.id)).isDisjoint(with: ["保管期限", "時間帯指定"]))
+
+        let authentication = "２段階認証を使う。別のサービスでは２要素認証を設定した。"
+        XCTAssertTrue(Set(catalog.candidates(in: authentication).map(\.id)).isSuperset(of: ["二段階認証", "二要素認証"]))
     }
 
     func testImportedDailyWordsKeepAliasesAndLiteralMeaningsSeparate() {

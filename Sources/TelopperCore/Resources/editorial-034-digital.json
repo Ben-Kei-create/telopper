@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-034-digital",
+  "entries": [
+    {
+      "term": "二段階認証",
+      "explanation": "ログイン時などに、二つの段階を経て利用者を確認する方式。",
+      "aliases": [
+        "2段階認証"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にだんかいにんしょう",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "二要素認証",
+      "explanation": "知識と所持品など、異なる二種類の要素で利用者を確かめる方式。",
+      "aliases": [
+        "2要素認証"
+      ],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にようそにんしょう",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "多要素認証",
+      "explanation": "異なる種類の確認を二つ以上組み合わせ、利用者を確かめる方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "たようそにんしょう",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "SMS認証",
+      "explanation": "携帯電話にＳＭＳで届くコードなどで、利用者を確かめる方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "えすえむえすにんしょう",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "認証コード",
+      "explanation": "ログインや手続きで、本人の操作か確かめるために使う番号など。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "にんしょうこーど",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "ワンタイムパスワード",
+      "explanation": "同じ値を繰り返し使えず、一回の認証にだけ使えるパスワード。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "わんたいむぱすわーど",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "パスキー",
+      "explanation": "端末の指紋や暗証番号などで、サービスにサインインする仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱすきー",
+        "sources": [
+          "https://fidoalliance.org/passkeys/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ]
+    },
+    {
+      "term": "生体認証",
+      "explanation": "指紋や顔など、人の体の特徴を使って本人か確かめる方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "せいたいにんしょう",
+        "sources": [
+          "https://pages.nist.gov/800-63-4/sp800-63b.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "本人確認",
+      "explanation": "申し込んだ人が、名乗った本人であることを確かめる手続き。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほんにんかくにん",
+        "sources": [
+          "https://www.digital.go.jp/policies/mynumber/pros-and-safety"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電子証明書",
+      "explanation": "電子手続きで、利用者の身元や署名の確認に使われる証明書。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんししょうめいしょ",
+        "sources": [
+          "https://www.jpki.go.jp/",
+          "https://www.kojinbango-card.go.jp/card/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "電子署名",
+      "explanation": "電子文書の作成者や、内容が変わっていないことを示す仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "でんししょめい",
+        "sources": [
+          "https://www.digital.go.jp/policies/digitalsign"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マイナポータル",
+      "explanation": "行政の情報確認や手続きができる、国のオンライン窓口。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいなぽーたる",
+        "sources": [
+          "https://services.digital.go.jp/mynaportal"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ]
+    },
+    {
+      "term": "マイナ免許証",
+      "explanation": "運転免許情報がＩＣチップに記録されたマイナンバーカード。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まいなめんきょしょう",
+        "sources": [
+          "https://www.digital.go.jp/policies/mynumber/drivers-license"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "署名用電子証明書",
+      "explanation": "電子申請などで、作成した人の本人性を確かめる電子証明書。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しょめいようでんししょうめいしょ",
+        "sources": [
+          "https://www.jpki.go.jp/",
+          "https://www.kojinbango-card.go.jp/card/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "利用者証明用電子証明書",
+      "explanation": "行政サービスへのログイン時などに、本人を確かめる電子証明書。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "りようしゃしょうめいようでんししょうめいしょ",
+        "sources": [
+          "https://www.jpki.go.jp/",
+          "https://www.kojinbango-card.go.jp/card/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "コンビニ交付",
+      "explanation": "店の端末を使い、住民票の写しなどを受け取るサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんびにこうふ",
+        "sources": [
+          "https://www.lg-waps.go.jp/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オンライン申請",
+      "explanation": "インターネットで申請書などを提出し、手続きを申し込むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おんらいんしんせい",
+        "sources": [
+          "https://services.digital.go.jp/mynaportal",
+          "https://www.digital.go.jp/policies/mynumber/pros-and-safety"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "公的個人認証",
+      "explanation": "電子証明書を用いて、ネット上で本人を確認する公的な仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "specialist",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "こうてきこじんにんしょう",
+        "sources": [
+          "https://www.jpki.go.jp/",
+          "https://www.kojinbango-card.go.jp/card/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コード決済",
+      "explanation": "スマホなどでＱＲコードやバーコードを使い、代金を支払う方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こーどけっさい",
+        "sources": [
+          "https://paymentsjapan.or.jp/publications/research/code-payment/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "QRコード",
+      "explanation": "文字などの情報を、格子模様にして読み取れる二次元コード。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゅーあーるこーど",
+        "sources": [
+          "https://www.qrcode.com/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "contextPhrases": [
+        "ＱＲコードを読",
+        "二次元バーコードのＱＲコード"
+      ]
+    },
+    {
+      "term": "タッチ決済",
+      "explanation": "カードやスマートフォンを読み取り機にかざして支払う方式。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たっちけっさい",
+        "sources": [
+          "https://www.visa.co.jp/pay-with-visa/featured-technologies/contactless.html"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "電子マネー",
+      "explanation": "現金の代わりに、カードや端末で支払いに使う電子的な価値。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "でんしまねー",
+        "sources": [
+          "https://paymentsjapan.or.jp/cashless_subsidy/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オートチャージ",
+      "explanation": "カードなどの残高が少なくなったとき、自動で入金する仕組み。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おーとちゃーじ",
+        "sources": [
+          "https://www.jreast.co.jp/card/function/autocharge/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ]
+    },
+    {
+      "term": "キャッシュレス決済",
+      "explanation": "クレジットカードや電子マネーなど、現金を使わない支払い。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きゃっしゅれすけっさい",
+        "sources": [
+          "https://paymentsjapan.or.jp/cashless_subsidy/"
+        ]
+      },
+      "conversationTags": [
+        "expertise",
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

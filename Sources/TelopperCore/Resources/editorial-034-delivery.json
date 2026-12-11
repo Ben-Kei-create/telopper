@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-034-delivery",
+  "entries": [
+    {
+      "term": "宅配ボックス",
+      "explanation": "荷物を預け入れ、対面せずに受け取れる鍵付きの箱。",
+      "aliases": [
+        "宅配ロッカー"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たくはいぼっくす",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "営業所受け取り",
+      "explanation": "配達先で待たず、運送会社の営業所で荷物を受け取る方法。",
+      "aliases": [
+        "営業所受取"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えいぎょうしょうけとり",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "郵便局留め",
+      "explanation": "指定した郵便局に荷物などを留め、窓口で受け取る方法。",
+      "aliases": [
+        "郵便局留"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうびんきょくどめ",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/option/shisho/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コンビニ受け取り",
+      "explanation": "指定したコンビニの店頭で、荷物を受け取る方法。",
+      "aliases": [
+        "コンビニ受取"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんびにうけとり",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "配送状況",
+      "explanation": "荷物がどこまで届いたかや、配達済みかを示す情報。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいそうじょうきょう",
+        "sources": [
+          "https://trackings.post.japanpost.jp/services/srv/search/input"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "追跡番号",
+      "explanation": "荷物や郵便物の配達状況を、検索するときに使う番号。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ついせきばんごう",
+        "sources": [
+          "https://trackings.post.japanpost.jp/services/srv/search/input"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "荷物のお問い合わせ番号",
+        "郵便のお問い合わせ番号"
+      ]
+    },
+    {
+      "term": "送り状",
+      "explanation": "送り先や差出人を記入し、荷物に付ける配送用の伝票。",
+      "aliases": [
+        "発送伝票"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おくりじょう",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/preparations/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "発払い",
+      "explanation": "荷物を送るとき、差出人が先に運賃を支払うこと。",
+      "aliases": [
+        "元払い",
+        "元払",
+        "発払"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はつばらい",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-pack/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "着払い",
+      "explanation": "荷物を受け取る側が、その荷物の運賃を支払うこと。",
+      "aliases": [
+        "着払"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちゃくばらい",
+        "sources": [
+          "https://www.post.japanpost.jp/send/domestic/charge/useful/cash-on-delivery/",
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-pack/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "代引き",
+      "explanation": "荷物を受け取る際に商品代金などを支払う、代金引換の略。",
+      "aliases": [
+        "代金引換",
+        "代金引き換え",
+        "代金引換え"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だいびき",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/option/daibiki/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クール便",
+      "explanation": "冷蔵や冷凍の温度を保ちながら、品物を運ぶ配送サービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くーるびん",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/services/cool/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "チルドゆうパック",
+      "explanation": "冷蔵の温度帯を保って荷物を運ぶ、日本郵便の配送サービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ちるどゆうぱっく",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-pack/chilled/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ポスト投函",
+      "explanation": "手紙などを郵便ポストや受取人の郵便受けに入れること。",
+      "aliases": [
+        "ポストに投函"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽすととうかん",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-packet/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "対面受け取り",
+      "explanation": "配達員から直接手渡しで荷物を受け取ること。",
+      "aliases": [
+        "対面受取"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいめんうけとり",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "保管期限",
+      "explanation": "受け取られていない荷物を、配送業者が預かっておく期限。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほかんきげん",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "荷物の保管期限",
+        "配達物の保管期限",
+        "不在票の保管期限",
+        "郵便局での保管期限",
+        "宅配便の保管期限"
+      ]
+    },
+    {
+      "term": "返送",
+      "explanation": "受け取った品や書類などを、送り主のもとに送り返すこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "へんそう",
+        "sources": [
+          "https://trackings.post.japanpost.jp/services/srv/search/input"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "時間帯指定",
+      "explanation": "荷物を受け取る希望の時間帯を、あらかじめ伝えること。",
+      "aliases": [
+        "配達時間帯指定"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じかんたいしてい",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-pack/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "配達時間帯指定",
+        "配達の時間帯指定",
+        "配送の時間帯指定",
+        "荷物の時間帯指定",
+        "時間帯指定で配達"
+      ]
+    },
+    {
+      "term": "梱包",
+      "explanation": "荷物を運ぶ前に、品物が傷まないよう箱などに包むこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんぽう",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/preparations/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "緩衝材",
+      "explanation": "荷物の隙間を埋め、揺れや衝撃を和らげる包装材料。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かんしょうざい",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/preparations/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "割れ物",
+      "explanation": "ガラス製品など、衝撃を受けると割れやすい品物。",
+      "aliases": [
+        "割れもの"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "われもの",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/preparations/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "レターパック",
+      "explanation": "専用の封筒を使い、全国同じ料金で送れる日本郵便のサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れたーぱっく",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/mail/letterpack/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ゆうメール",
+      "explanation": "冊子やＣＤなどの品物を送るための、日本郵便のサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうめーる",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-mail/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "ゆうパケット",
+      "explanation": "小さな荷物を送り、主に郵便受けで届ける日本郵便のサービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうぱけっと",
+        "sources": [
+          "https://www.post.japanpost.jp/service/send/domestic/delivery/yu-packet/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ]
+    },
+    {
+      "term": "宅急便コンパクト",
+      "explanation": "専用の箱で小さな荷物を運ぶ、ヤマト運輸の宅配サービス。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たっきゅうびんこんぱくと",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/services/compact/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "集荷",
+      "explanation": "運送会社などが、指定の場所へ配送する荷物を取りに来ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうか",
+        "sources": [
+          "https://www.kuronekoyamato.co.jp/ytc/customer/send/preparations/"
+        ]
+      },
+      "conversationTags": [
+        "planning"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

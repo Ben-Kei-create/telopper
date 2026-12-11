@@ -1985,7 +1985,9 @@
       "conversationTags": [
         "planning"
       ],
-      "aliases": [],
+      "aliases": [
+        "不在連絡票"
+      ],
       "metadata": {
         "category": "everyday",
         "tags": [
@@ -1994,7 +1996,8 @@
         "era": "unspecified",
         "reading": "ふざいひょう",
         "sources": [
-          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv"
+          "https://github.com/Ben-Kei-create/telopper/blob/main/docs/dictionary_batches/2026-12-10-provided-024/edited-entries.tsv",
+          "https://www.kuronekoyamato.co.jp/ytc/customer/redelivery/members/"
         ],
         "dictionarySource": "ユーザー提供の日常会話リストを基に、テロッパーが独自の短い解説を編集。外部辞書の引用ではない。"
       },
