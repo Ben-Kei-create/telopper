@@ -214,9 +214,44 @@ struct HomeView: View {
             }.buttonStyle(CardPressStyle())
             dailyWordCard(compact: compact)
                 .waterFloat(waterMotion, layer: 5)
+            vocabularyQuizCard
         }
         .padding(.horizontal, 18).padding(.vertical, compact ? 10 : 14)
         .frame(maxWidth: 680).frame(maxWidth: .infinity)
+    }
+
+    private var vocabularyQuizCard: some View {
+        NavigationLink {
+            VocabularyQuizView()
+        } label: {
+            HStack(spacing: 12) {
+                Image(systemName: "text.book.closed")
+                    .font(.system(size: 16, weight: .bold))
+                    .frame(width: 34, height: 34)
+                    .background(TVTheme.lime, in: Circle())
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("語彙力診断テスト")
+                        .font(TVTheme.displayFont(16, relativeTo: .headline))
+                    Text("全\(VocabularyQuiz.questionCount)問・3択")
+                        .font(TVTheme.font(11, relativeTo: .caption))
+                        .foregroundStyle(TVTheme.secondary)
+                }
+                .fixedSize(horizontal: false, vertical: true)
+                Spacer(minLength: 4)
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.bold))
+                    .accessibilityHidden(true)
+            }
+            .foregroundStyle(TVTheme.ink)
+            .padding(.horizontal, 14)
+            .padding(.vertical, 9)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 18))
+            .overlay(RoundedRectangle(cornerRadius: 18).stroke(TVTheme.ink.opacity(0.14)))
+            .contentShape(RoundedRectangle(cornerRadius: 18))
+        }
+        .buttonStyle(CardPressStyle())
     }
 
     private func vocabularyCard(compact: Bool) -> some View {
