@@ -7,6 +7,7 @@ struct WordEncyclopediaView: View {
     var knownTermsAtStart: Set<String>? = nil
     @EnvironmentObject private var history: HistoryStore
     @Environment(\.dynamicTypeSize) private var dynamicTypeSize
+    @ScaledMetric(relativeTo: .title2) private var readingOverlap: CGFloat = 6
     @AppStorage("wordBirthDecade") private var birthDecade = 0
     @State private var randomSeed = UInt64.random(in: 0...UInt64.max)
     @State private var trendYear: Int?
@@ -345,7 +346,7 @@ struct WordEncyclopediaView: View {
                         .accessibilityLabel(entry.isUsed ? "\(entry.useCount)件の会話で使用" : "未使用")
                 }
             }
-            VStack(alignment: .leading, spacing: 3) {
+            VStack(alignment: .leading, spacing: -readingOverlap) {
                 if let reading = cardReading(for: entry.term) {
                     Text(reading)
                         .font(TVTheme.font(11, relativeTo: .caption))
