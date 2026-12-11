@@ -1,0 +1,560 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-035-dining",
+  "entries": [
+    {
+      "term": "先付け",
+      "explanation": "日本料理のコースで、最初のほうに出される小さな一品。",
+      "aliases": [
+        "先付"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さきづけ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%85%88%E4%BB%98%E3%81%91-273619"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "八寸",
+      "explanation": "懐石料理などで、季節の食材を盛り合わせて出す一皿。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はっすん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%85%AB%E5%AF%B8-602691"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "懐石の八寸",
+        "八寸の盛り合わせ",
+        "会席の八寸",
+        "八寸に盛る"
+      ]
+    },
+    {
+      "term": "箸休め",
+      "explanation": "料理の途中で、口の中をさっぱりさせるなどの小さな一品。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はしやすめ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%AE%B8%E4%BC%91%E3%82%81-601171"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小鉢",
+      "explanation": "小ぶりな鉢。また、小ぶりな鉢に盛った副菜のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こばち",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B0%8F%E9%89%A2-503714"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "取り皿",
+      "explanation": "大皿などから、一人分の料理を取り分けるための皿。",
+      "aliases": [
+        "取皿"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりざら",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合い盛り",
+      "explanation": "種類の違う料理や食材を、一皿に一緒に盛ること。",
+      "aliases": [
+        "相盛り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいもり",
+        "sources": [
+          "https://kotobank.jp/word/%E5%90%88%E3%81%84%E7%9B%9B%E3%82%8A-3134661"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "あいがけ",
+      "explanation": "ご飯などに、異なる二種類以上のソースなどをかけること。",
+      "aliases": [
+        "合いがけ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あいがけ",
+        "sources": [
+          "https://www.kurashiru.com/recipe_cards/2b850918-934d-4a6c-a35d-dedaf5094192"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "特盛り",
+      "explanation": "一般に、大盛りよりさらに量を多く盛った一人前。",
+      "aliases": [
+        "特盛"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とくもり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "替え玉",
+      "explanation": "先に出たラーメンの汁に足すため、追加で頼む麺。",
+      "aliases": [
+        "替玉"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かえだま",
+        "sources": [
+          "https://ichiran.com/menu/2026/07/post-47.html",
+          "https://kotobank.jp/word/%E6%9B%BF%E3%81%88%E7%8E%89-1494460"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "ラーメンの替え玉",
+        "ラーメンの替玉",
+        "麺の替え玉",
+        "麺の替玉",
+        "替え玉を注文",
+        "替え玉を頼",
+        "替玉を注文",
+        "替玉を頼"
+      ]
+    },
+    {
+      "term": "追い飯",
+      "explanation": "麺などを食べたあと、残った汁やたれに足すご飯。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おいめし",
+        "sources": [
+          "https://ja.wikipedia.org/wiki/%E5%8F%B0%E6%B9%BE%E3%81%BE%E3%81%9C%E3%81%9D%E3%81%B0"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "かけうどん",
+      "explanation": "うどんに温かいつゆをかけ、麺と汁を味わう料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かけうどん",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8B%E3%81%91%E3%81%86%E3%81%A9%E3%82%93-1288666"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "かけそば",
+      "explanation": "そばに温かいつゆをかけ、麺と汁を味わう料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かけそば",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ざるそば",
+      "explanation": "ざるに盛った冷たいそばを、別添えのつゆにつけて食べる料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざるそば",
+        "sources": [
+          "https://kotobank.jp/word/%E7%AC%8A%E8%95%8E%E9%BA%A6-512500"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "もりそば",
+      "explanation": "水で締めたそばを皿などに盛り、つゆを別に添える料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もりそば",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9B%9B%E3%82%8A%E8%95%8E%E9%BA%A6-646877"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "つけ麺",
+      "explanation": "麺と汁を別々に盛り、麺を汁につけながら食べる料理。",
+      "aliases": [
+        "つけめん"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つけめん",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A4%E3%81%91%E9%BA%BA-1495544"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "あつもり",
+      "explanation": "つけ麺などで、麺を温めた状態で出す注文の仕方。",
+      "aliases": [
+        "熱盛り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あつもり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "つけ麺のあつもり",
+        "つけ麺はあつもり",
+        "麺はあつもり",
+        "あつもりのつけ麺",
+        "つけ麺は熱盛り"
+      ]
+    },
+    {
+      "term": "蕎麦湯",
+      "explanation": "そばをゆでたあとに残る湯。つゆに足して飲むこともある。",
+      "aliases": [
+        "そば湯"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そばゆ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%95%8E%E9%BA%A6%E6%B9%AF-555088"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "そば猪口",
+      "explanation": "冷たいそばなどのつけ汁を入れる、口の広い小さな器。",
+      "aliases": [
+        "蕎麦猪口"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そばちょこ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%9D%E3%81%B0%E7%8C%AA%E5%8F%A3-1356885"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薬味",
+      "explanation": "ねぎやしょうがなど、料理に香りや辛みを添える食材。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やくみ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%96%AC%E5%91%B3-143558"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "つゆだく",
+      "explanation": "牛丼などで、煮汁をふだんより多くかけた盛り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つゆだく",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "席料",
+      "explanation": "飲食店などで、席を使うためにかかる料金。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せきりょう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B8%AD%E6%96%99-547517"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "アラカルト",
+      "explanation": "飲食店で、食べたい料理を一品ずつ自由に注文する形式。",
+      "aliases": [
+        "ア・ラ・カルト"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あらかると",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "ビュッフェ",
+      "explanation": "並べた料理から、客が好きな品を自分で取って食べる形式。",
+      "aliases": [
+        "ブッフェ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びゅっふぇ",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ]
+    },
+    {
+      "term": "バイキング",
+      "explanation": "客が並んだ料理を好きなだけ選んで食べられる、食べ放題の形式。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばいきんぐ",
+        "sources": [
+          "https://www.imperialhotel.co.jp/tokyo/restaurant/sal",
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "relaxation",
+        "curiosity"
+      ],
+      "requiresContext": true,
+      "contextPhrases": [
+        "朝食バイキング",
+        "ホテルのバイキング",
+        "ランチバイキング",
+        "食べ放題のバイキング",
+        "バイキングで食べ"
+      ]
+    }
+  ]
+}

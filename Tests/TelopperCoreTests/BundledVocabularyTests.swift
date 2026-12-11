@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 8501)
-        XCTAssertEqual(catalog.terms.count, 8683)
+        XCTAssertEqual(words.count, 8582)
+        XCTAssertEqual(catalog.terms.count, 8764)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -48,6 +48,18 @@ final class BundledVocabularyTests: XCTestCase {
 
         let authentication = "２段階認証を使う。別のサービスでは２要素認証を設定した。"
         XCTAssertTrue(Set(catalog.candidates(in: authentication).map(\.id)).isSuperset(of: ["二段階認証", "二要素認証"]))
+    }
+
+    func testCookingWordsMatchFoodMeaningsAndSpokenVariants() {
+        let catalog = GlossaryCatalog()
+        let cookingTerms: Set<String> = ["霜降り", "水切り", "面取り", "替え玉", "バイキング"]
+        let unrelated = "霜降り肉を焼く。川で石の水切りをする。木材の面取りをする。替え玉受験のニュース。遊園地のバイキングに乗る。せいろそばを食べた。"
+        let unrelatedIDs = Set(catalog.candidates(in: unrelated).map(\.id))
+        XCTAssertTrue(unrelatedIDs.isDisjoint(with: cookingTerms.union(["蒸籠"])))
+
+        let captions = "魚の霜降りをして、豆腐の水切りをする。大根の面取りも済ませた。ラーメンの替玉を頼む。朝食バイキングに行く。せいろで蒸す。"
+        let words = Set(catalog.candidates(in: captions).map(\.id))
+        XCTAssertTrue(words.isSuperset(of: cookingTerms.union(["蒸籠"])))
     }
 
     func testImportedDailyWordsKeepAliasesAndLiteralMeaningsSeparate() {

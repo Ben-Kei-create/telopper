@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-035-kitchen",
+  "entries": [
+    {
+      "term": "落とし蓋",
+      "explanation": "煮物の材料に直接のせ、煮汁を行き渡らせる小さなふた。",
+      "aliases": [
+        "落としぶた"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おとしぶた",
+        "sources": [
+          "https://kotobank.jp/word/%E8%90%BD%E3%81%A8%E3%81%97%E8%93%8B-807599"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "差し水",
+      "explanation": "ゆで汁の沸騰を一時的に弱めるために加える水。",
+      "aliases": [
+        "さし水"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さしみず",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B7%AE%E3%81%97%E6%B0%B4-1494964"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "あく取り",
+      "explanation": "煮立てた汁の表面に浮いた、泡などをすくい取ること。",
+      "aliases": [
+        "灰汁取り",
+        "アク取り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくとり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蒸らし",
+      "explanation": "加熱後などに食材をしばらく置き、蒸気や水分をなじませること。",
+      "aliases": [
+        "蒸らす"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むらし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "粗熱",
+      "explanation": "加熱調理の直後に残る、手で触れないほどの熱さ。",
+      "aliases": [
+        "あら熱"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あらねつ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B2%97%E7%86%B1-428001"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "余熱",
+      "explanation": "火を止めた後も、食材や器具などに残っている熱。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よねつ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BD%99%E7%86%B1-654727"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "予熱",
+      "explanation": "使用する前に、オーブンなどの機器を温めておくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よねつ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%88%E7%86%B1-654726"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ひと煮立ち",
+      "explanation": "煮汁などを、一度だけさっと沸騰させること。",
+      "aliases": [
+        "一煮立ち"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひとにたち",
+        "sources": [
+          "https://www.kurashiru.com/search?query=%E4%B8%80%E7%85%AE%E7%AB%8B%E3%81%A1"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮切り",
+      "explanation": "酒やみりんを加熱し、アルコール分を飛ばすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にきり",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E5%88%87%E3%82%8A-591197"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮含める",
+      "explanation": "弱い火でゆっくり煮て、煮汁の味を食材にしみ込ませること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にふくめる",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E5%90%AB%E3%82%81%E3%82%8B-592616"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮転がし",
+      "explanation": "少量の煮汁で食材を転がし、味をからめながら煮る料理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にころがし",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E8%BB%A2%E3%81%8C%E3%81%97-591508"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮崩れ",
+      "explanation": "食材を煮たときに、角が取れるなどして形が崩れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にくずれ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E5%B4%A9%E3%82%8C-591304"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮汁",
+      "explanation": "食材を煮るときに使う汁。また、煮たあとに残る汁。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にじる",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E6%B1%81-591875"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "煮こごり",
+      "explanation": "魚や肉などの煮汁が冷え、ゼラチンで固まったもの。",
+      "aliases": [
+        "煮凝り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にこごり",
+        "sources": [
+          "https://kotobank.jp/word/%E7%85%AE%E3%81%93%E3%81%94%E3%82%8A-1573335"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "裏ごし",
+      "explanation": "加熱した食材などを網に押し通し、なめらかにすること。",
+      "aliases": [
+        "裏漉し"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うらごし",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "油切り",
+      "explanation": "揚げ物の余分な油を落とすこと。また、そのための網や器。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あぶらきり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B2%B9%E5%88%87%E3%82%8A-807542"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二度揚げ",
+      "explanation": "いったん油から出した食材を、同じ調理でもう一度揚げること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にどあげ",
+        "sources": [
+          "https://delishkitchen.tv/recipes/333186331884650909"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "とろみ",
+      "explanation": "汁などに粘りがあって、ゆっくりと流れる状態。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とろみ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A8%E3%82%8D%E3%81%BF-106987"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen"
+    },
+    {
+      "term": "だま",
+      "explanation": "粉を液体などと混ぜたときに、混ざりきらずに残った塊。",
+      "aliases": [
+        "ダマ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だま",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A0%E3%81%BE-562663"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "requiresContext": true,
+      "contextPhrases": [
+        "小麦粉のだま",
+        "小麦粉のダマ",
+        "粉のだま",
+        "粉がだま",
+        "粉がダマ",
+        "だまにならないように混ぜ",
+        "ダマにならないように混ぜ"
+      ]
+    },
+    {
+      "term": "一番だし",
+      "explanation": "昆布やかつお節などから、最初に取っただし。",
+      "aliases": [
+        "一番出汁"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちばんだし",
+        "sources": [
+          "https://www.yamaki.co.jp/katsuobushi-plus/special/katsuobushidaihyakka/dashi/#awase-dashi"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "二番だし",
+      "explanation": "だしを取った昆布やかつお節などを使い、もう一度取るだし。",
+      "aliases": [
+        "二番出汁"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "にばんだし",
+        "sources": [
+          "https://www.yamaki.co.jp/katsuobushi-plus/special/katsuobushidaihyakka/dashi/#awase-dashi"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合わせだし",
+      "explanation": "昆布とかつお節など、二種類以上の材料を合わせて取るだし。",
+      "aliases": [
+        "合わせ出汁"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あわせだし",
+        "sources": [
+          "https://www.yamaki.co.jp/katsuobushi-plus/special/katsuobushidaihyakka/dashi/#awase-dashi"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "だしパック",
+      "explanation": "砕いた魚や昆布などを袋に入れ、そのまま煮出せる製品。",
+      "aliases": [
+        "出汁パック"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "だしぱっく",
+        "sources": [
+          "https://www.yamaki.co.jp/katsuobushi-plus/special/katsuobushidaihyakka/dashi/#easy"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen"
+    },
+    {
+      "term": "顆粒だし",
+      "explanation": "だしを粒状に加工し、水などに溶いて使えるようにした製品。",
+      "aliases": [
+        "顆粒出汁"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かりゅうだし",
+        "sources": [
+          "https://delishkitchen.tv/recipes/362436140797527134"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "割り下",
+      "explanation": "すき焼きなどに使う、しょうゆや砂糖などを合わせた調味液。",
+      "aliases": [
+        "割下"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わりした",
+        "sources": [
+          "https://kotobank.jp/word/%E5%89%B2%E3%82%8A%E4%B8%8B-1496549"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "菜箸",
+      "explanation": "加熱中の食材を返したり、料理を取り分けたりする長い箸。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいばし",
+        "sources": [
+          "https://kotobank.jp/word/%E8%8F%9C%E7%AE%B8-508312"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "計量スプーン",
+      "explanation": "調味料などを、大さじ・小さじの容量で量るためのさじ。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けいりょうすぷーん",
+        "sources": [
+          "https://ja.wikipedia.org/wiki/%E8%A8%88%E9%87%8F%E3%82%B9%E3%83%97%E3%83%BC%E3%83%B3"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

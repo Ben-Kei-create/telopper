@@ -1,6 +1,6 @@
 # テロッパー辞書の編集・提案方針
 
-更新日 2026-12-11。登録データは8,870件、アプリで表示・照合する見出しは8,683語。 [最新の追加語](dictionary_batches/2026-12-11-editorial-034/README.md)・[5,000件到達時の照合結果](dictionary_batches/2026-12-07-provided-013/README.md)
+更新日 2026-12-11。登録データは8,951件、アプリで表示・照合する見出しは8,764語。 [最新の追加語](dictionary_batches/2026-12-11-editorial-035/README.md)・[5,000件到達時の照合結果](dictionary_batches/2026-12-07-provided-013/README.md)
 
 ## 掲載するデータ
 

@@ -1322,10 +1322,11 @@
     },
     {
       "term": "蒸籠",
-      "explanation": "食材の下から蒸気を通して温める、丸い蒸し器。",
+      "explanation": "底から蒸気を通して食材を蒸す、丸形や四角形の器。",
       "aliases": [
         "蒸篭",
-        "セイロ"
+        "セイロ",
+        "せいろ"
       ],
       "metadata": {
         "category": "lifestyle",
@@ -1336,13 +1337,18 @@
         "reading": "せいろ",
         "sources": [
           "https://www.aozora.gr.jp/cards/001383/files/56867_58205.html",
-          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html"
+          "https://www.aozora.gr.jp/cards/000279/files/1704_6917.html",
+          "https://kotobank.jp/word/%E8%92%B8%E7%B1%A0-546734"
         ]
       },
       "conversationTags": [
         "curiosity"
       ],
-      "matchesWholeKanjiWord": true
+      "matchesWholeKanjiWord": true,
+      "excludedSuffixes": [
+        "そば",
+        "蕎麦"
+      ]
     },
     {
       "term": "土瓶",

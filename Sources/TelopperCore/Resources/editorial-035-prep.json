@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-035-prep",
+  "entries": [
+    {
+      "term": "下処理",
+      "explanation": "本調理の前に、汚れや不要な部分を取り除く準備。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "したしょり",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/vege_prepare/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "食材の下処理",
+        "魚の下処理",
+        "肉の下処理",
+        "エビの下処理",
+        "えびの下処理",
+        "下処理した野菜",
+        "下処理した魚"
+      ]
+    },
+    {
+      "term": "下味",
+      "explanation": "本格的に調理する前に、食材につけておく味。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "したあじ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8B%E5%91%B3-520266"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "下味冷凍",
+      "explanation": "味を付けた状態の食材を、調理する前に冷凍しておくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "したあじれいとう",
+        "sources": [
+          "https://www.nichireifoods.co.jp/media/26686/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "下ゆで",
+      "explanation": "本調理を始める前に、食材をあらかじめゆでること。",
+      "aliases": [
+        "下茹で"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "したゆで",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8B%E8%8C%B9%E3%81%A7-520661"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湯通し",
+      "explanation": "本調理の前などに、食材を熱い湯に短い間くぐらせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆどおし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B9%AF%E9%80%9A%E3%81%97-652008"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true,
+      "excludedPrefixes": [
+        "織物を",
+        "生地を",
+        "反物を",
+        "布を",
+        "布の"
+      ]
+    },
+    {
+      "term": "油通し",
+      "explanation": "炒める前などに食材を油にさっと通し、軽く火を入れること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あぶらどおし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B2%B9%E9%80%9A%E3%81%97-426610"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霜降り",
+      "explanation": "魚などを熱湯にくぐらせ、表面だけに軽く火を入れる下処理。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しもふり",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9C%9C%E9%99%8D%E3%82%8A-524266"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "魚の霜降り",
+        "魚に霜降り",
+        "切り身を霜降り",
+        "霜降りにした魚",
+        "魚を霜降り",
+        "魚の霜降り処理"
+      ]
+    },
+    {
+      "term": "あく抜き",
+      "explanation": "水にさらすなどして、食材の苦みやえぐみを和らげる下処理。",
+      "aliases": [
+        "灰汁抜き",
+        "アク抜き"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくぬき",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "湯むき",
+      "explanation": "食材を熱湯に浸すなどして、薄い皮をむきやすくする下処理。",
+      "aliases": [
+        "湯剥き"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆむき",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B9%AF%E5%89%A5%E3%81%8D-1496445"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "塩もみ",
+      "explanation": "野菜に塩をまぶしてもみ、水分を抜いたりしんなりさせること。",
+      "aliases": [
+        "塩揉み"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しおもみ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A1%A9%E6%8F%89%E3%81%BF-516986"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "水切り",
+      "explanation": "洗った野菜や豆腐などから、表面や中の余分な水を除くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みずきり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B0%B4%E5%88%87%E3%82%8A-637872"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "豆腐の水切り",
+        "野菜を水切り",
+        "豆腐を水切り",
+        "ざるで水切り",
+        "水切りヨーグルト",
+        "水切りした野菜"
+      ]
+    },
+    {
+      "term": "塩抜き",
+      "explanation": "塩漬けにした食材を水に浸すなどし、含まれる塩を減らすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しおぬき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A1%A9%E6%8A%9C%E3%81%8D-516917"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "面取り",
+      "explanation": "切った野菜などの角を薄く削り、加熱しても崩れにくくすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "めんとり",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9D%A2%E5%8F%96%E3%82%8A-644677"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "大根の面取り",
+        "大根を面取り",
+        "野菜の面取り",
+        "野菜を面取り",
+        "煮物の面取り",
+        "じゃがいもを面取り",
+        "ジャガイモを面取り"
+      ]
+    },
+    {
+      "term": "隠し包丁",
+      "explanation": "目立たない切れ目を入れ、火や味が通りやすくすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かくしぼうちょう",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9A%A0%E3%81%97%E5%8C%85%E4%B8%81-460293"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "筋切り",
+      "explanation": "肉の筋に切れ目を入れ、加熱したときの反りを抑えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すじきり",
+        "sources": [
+          "https://delishkitchen.tv/recipes/208346702120223124"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "肉の筋切り",
+        "豚肉を筋切り",
+        "豚肉の筋切り",
+        "とんかつの筋切り",
+        "ステーキの筋切り"
+      ]
+    },
+    {
+      "term": "ささがき",
+      "explanation": "ごぼうなどを削り、笹の葉のような薄片にする切り方。",
+      "aliases": [
+        "笹がき"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ささがき",
+        "sources": [
+          "https://kotobank.jp/word/%E7%AC%B9%E6%8E%BB%E3%81%8D-510115"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen"
+    },
+    {
+      "term": "そぎ切り",
+      "explanation": "包丁を寝かせて斜めに入れ、食材を広い薄片に切る方法。",
+      "aliases": [
+        "削ぎ切り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そぎぎり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "輪切り",
+      "explanation": "細長い食材を横に切り、丸い断面にそろえる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BC%AA%E5%88%87%E3%82%8A-664863"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "半月切り",
+      "explanation": "縦に半分にした食材を横に切り、半円の形にそろえる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はんげつぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%8A%E6%9C%88%E5%88%87%E3%82%8A-682313"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "いちょう切り",
+      "explanation": "丸い断面を四等分して、いちょうの葉に似た形に切る方法。",
+      "aliases": [
+        "銀杏切り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちょうぎり",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/vege_cut/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "短冊切り",
+      "explanation": "板状にした食材から、細長い長方形の薄片を作る切り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たんざくぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9F%AD%E5%86%8A%E5%88%87%E3%82%8A-563988"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "拍子木切り",
+      "explanation": "食材を、断面が四角い細長い棒状にそろえる切り方。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひょうしぎぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E6%8B%8D%E5%AD%90%E6%9C%A8%E5%88%87%E3%82%8A-368853"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "さいの目切り",
+      "explanation": "食材を、さいころに似た小さな立方体にそろえる切り方。",
+      "aliases": [
+        "賽の目切り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいのめぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E8%B3%BD%E3%81%AE%E7%9B%AE%E5%88%87%E3%82%8A-1494926"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "くし切り",
+      "explanation": "丸い食材を中心から放射状に切り、くし形に分ける方法。",
+      "aliases": [
+        "くし形切り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くしぎり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "乱切り",
+      "explanation": "食材の向きを変えながら、大きさをそろえて不規則に切る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らんぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B9%B1%E5%88%87%E3%82%8A-656671"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "みじん切り",
+      "explanation": "食材を縦横に刻み、粒が小さくなるように切る方法。",
+      "aliases": [
+        "微塵切り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みじんぎり",
+        "sources": [
+          "https://www.edrdg.org/jmdict/j_jmdict.html"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "千切り",
+      "explanation": "食材を、糸のように細長い形にそろえて切る方法。",
+      "aliases": [
+        "せん切り"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%83%E5%88%87%E3%82%8A-549633"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "小口切り",
+      "explanation": "ねぎなどの細い食材を、端から薄い輪に切る方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こぐちぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B0%8F%E5%8F%A3%E5%88%87%E3%82%8A-499626"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "白髪ねぎ",
+      "explanation": "ねぎの白い部分を糸のように細く切った薬味。",
+      "aliases": [
+        "白髪ネギ"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しらがねぎ",
+        "sources": [
+          "https://www.kikkoman.co.jp/homecook/basic/vege_cut/"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蛇腹切り",
+      "explanation": "きゅうりなどの表裏から、斜めに細かい切れ目を入れる方法。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゃばらぎり",
+        "sources": [
+          "https://kotobank.jp/word/%E8%9B%87%E8%85%B9%E5%88%87%E3%82%8A-667713"
+        ]
+      },
+      "conversationTags": [
+        "planning",
+        "curiosity"
+      ],
+      "settingTag": "kitchen",
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
