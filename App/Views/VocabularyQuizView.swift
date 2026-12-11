@@ -2,15 +2,19 @@ import SwiftUI
 import TelopperCore
 
 struct VocabularyQuizView: View {
+    let onComplete: (String) -> Void
+    @Environment(\.scenePhase) private var scenePhase
     @State private var quiz = VocabularyQuiz()
+    @State private var questionStartedAt: TimeInterval?
+    @State private var activeAnswerTime: TimeInterval = 0
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 if let question = quiz.currentQuestion {
                     questionContent(question)
-                } else {
-                    results
+                } else if let result = quiz.result {
+                    results(result)
                 }
             }
             .padding(22)
@@ -22,6 +26,9 @@ struct VocabularyQuizView: View {
         .navigationBarTitleDisplayMode(.inline)
         .foregroundStyle(TVTheme.ink)
         .background(PopBackdrop())
+        .onAppear { updateAnswerClock(running: scenePhase == .active) }
+        .onChange(of: scenePhase) { _, phase in updateAnswerClock(running: phase == .active) }
+        .onDisappear { updateAnswerClock(running: false) }
     }
 
     @ViewBuilder
@@ -52,6 +59,7 @@ struct VocabularyQuizView: View {
         if quiz.selectedAnswer != nil {
             Button(quiz.currentIndex + 1 == quiz.questions.count ? "結果を見る" : "次の問題") {
                 quiz.advance()
+                beginQuestion()
             }
             .buttonStyle(PrimaryButtonStyle())
         }
@@ -63,7 +71,9 @@ struct VocabularyQuizView: View {
         let isCorrect = revealed && choice == correctAnswer
         let isWrong = selected && !isCorrect
         return Button {
-            quiz.select(choice)
+            updateAnswerClock(running: false)
+            quiz.select(choice, elapsed: activeAnswerTime)
+            if let result = quiz.result { onComplete(result.title) }
         } label: {
             HStack(spacing: 10) {
                 Text(choice)
@@ -89,34 +99,60 @@ struct VocabularyQuizView: View {
         .accessibilityValue(isCorrect ? "正解" : isWrong ? "不正解" : "")
     }
 
-    private var results: some View {
-        Group {
-            TVPanel {
-                Text("\(quiz.questions.count)問中\(quiz.correctCount)問正解")
+    @ViewBuilder
+    private func results(_ result: VocabularyQuiz.Result) -> some View {
+        TVPanel {
+            VStack(alignment: .leading, spacing: 10) {
+                Text(result.title)
                     .font(TVTheme.displayFont(28, relativeTo: .title))
                     .fixedSize(horizontal: false, vertical: true)
                     .accessibilityAddTraits(.isHeader)
-            }
-
-            ForEach(quiz.answers.indices, id: \.self) { index in
-                let term = quiz.questions[index].term
-                let isCorrect = quiz.answers[index] == term.explanation
-                VStack(alignment: .leading, spacing: 6) {
-                    Label(term.term, systemImage: isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
-                        .font(TVTheme.displayFont(17, relativeTo: .headline))
-                        .foregroundStyle(isCorrect ? TVTheme.cyan : TVTheme.pink)
-                        .accessibilityLabel("\(term.term)、\(isCorrect ? "正解" : "不正解")")
-                    Text(term.explanation)
-                        .font(TVTheme.font(15))
+                VStack(spacing: 6) {
+                    LabeledContent("正答率", value: "\(result.accuracyPercent)%（\(result.correctCount)/\(result.questionCount)問）")
+                    LabeledContent("回答時間", value: TVTheme.duration(result.answerTime.rounded(.up)))
+                    LabeledContent("最長連続正解", value: "\(result.longestStreak)問")
                 }
-                .fixedSize(horizontal: false, vertical: true)
-                .padding(14)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 16))
+                .font(TVTheme.font(15))
             }
+        }
 
-            Button("もう一度") { quiz = VocabularyQuiz() }
-                .buttonStyle(PrimaryButtonStyle())
+        Button("もう一度") {
+            quiz = VocabularyQuiz()
+            beginQuestion()
+        }
+        .buttonStyle(PrimaryButtonStyle())
+
+        ForEach(quiz.answers.indices, id: \.self) { index in
+            let term = quiz.questions[index].term
+            let isCorrect = quiz.answers[index] == term.explanation
+            VStack(alignment: .leading, spacing: 6) {
+                Label(term.term, systemImage: isCorrect ? "checkmark.circle.fill" : "xmark.circle.fill")
+                    .font(TVTheme.displayFont(17, relativeTo: .headline))
+                    .foregroundStyle(isCorrect ? TVTheme.cyan : TVTheme.pink)
+                    .accessibilityLabel("\(term.term)、\(isCorrect ? "正解" : "不正解")")
+                Text(term.explanation)
+                    .font(TVTheme.font(15))
+            }
+            .fixedSize(horizontal: false, vertical: true)
+            .padding(14)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .background(TVTheme.panel, in: RoundedRectangle(cornerRadius: 16))
+        }
+    }
+
+    private func beginQuestion() {
+        questionStartedAt = nil
+        activeAnswerTime = 0
+        updateAnswerClock(running: scenePhase == .active)
+    }
+
+    private func updateAnswerClock(running: Bool) {
+        let now = ProcessInfo.processInfo.systemUptime
+        if running, quiz.currentQuestion != nil, quiz.selectedAnswer == nil {
+            if questionStartedAt == nil { questionStartedAt = now }
+        } else if let startedAt = questionStartedAt {
+            activeAnswerTime += now - startedAt
+            questionStartedAt = nil
         }
     }
 }

@@ -4,6 +4,7 @@ import TelopperCore
 struct HomeView: View {
     @EnvironmentObject private var history: HistoryStore
     @EnvironmentObject private var preferences: RecordingPreferences
+    @AppStorage("vocabularyQuizTitle") private var vocabularyQuizTitle = ""
     @AppStorage("voiceTutorialIntroduced") private var voiceTutorialIntroduced = false
     @State private var showingTutorial = false
     @Environment(\.scenePhase) private var scenePhase
@@ -191,8 +192,9 @@ struct HomeView: View {
                     .accessibilityLabel("テロッパー")
                     .accessibilityAddTraits(.isHeader)
                     .layoutPriority(1)
-                Text(history.persona.map { "あなたは\n\($0.title)" } ?? "あなたは\nどんな人？")
+                Text(homeTitle)
                     .font(TVTheme.font(compact ? 12 : 13).weight(.bold))
+                    .multilineTextAlignment(.trailing)
                     .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity, alignment: .trailing)
             }
@@ -220,9 +222,14 @@ struct HomeView: View {
         .frame(maxWidth: 680).frame(maxWidth: .infinity)
     }
 
+    private var homeTitle: String {
+        if !vocabularyQuizTitle.isEmpty { return vocabularyQuizTitle }
+        return history.persona.map { "あなたは\n\($0.title)" } ?? "あなたは\nどんな人？"
+    }
+
     private var vocabularyQuizCard: some View {
         NavigationLink {
-            VocabularyQuizView()
+            VocabularyQuizView { vocabularyQuizTitle = $0 }
         } label: {
             HStack(spacing: 12) {
                 Image(systemName: "text.book.closed")
