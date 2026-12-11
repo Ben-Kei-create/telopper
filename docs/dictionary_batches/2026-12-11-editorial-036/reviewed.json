@@ -1,0 +1,1304 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036",
+  "producer": "Codex",
+  "count": 178,
+  "packs": [
+    {
+      "name": "editorial-036-horror-01",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-02",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-03",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-04",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-05",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-06",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-07",
+      "count": 25
+    },
+    {
+      "name": "editorial-036-horror-08",
+      "count": 3
+    }
+  ],
+  "sourceReview": "公開辞書・出版社・博物館等の掲載内容または検索結果で照合。解説は独自に短く執筆。",
+  "entries": [
+    {
+      "term": "ホラー",
+      "sourceTitle": "horror(英語)の日本語訳、読み方は - コトバンク 英和辞典",
+      "url": "https://kotobank.jp/ejword/horror",
+      "reading": "ほらー",
+      "explanation": "恐怖や不安を感じさせることを主題にした作品のジャンル。"
+    },
+    {
+      "term": "ホラー映画",
+      "sourceTitle": "恐怖映画(きょうふえいが)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%81%90%E6%80%96%E6%98%A0%E7%94%BB-1301698",
+      "reading": "ほらーえいが",
+      "explanation": "怪異や脅威を描き、観客に恐怖を感じさせる映画。"
+    },
+    {
+      "term": "ホラー小説",
+      "sourceTitle": "ホラー小説(ホラーしょうせつ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%BB%E3%82%89%E3%83%BC%E5%B0%8F%E8%AA%AC-161935",
+      "reading": "ほらーしょうせつ",
+      "explanation": "怪異や不安な出来事を通して、恐怖を描く小説。"
+    },
+    {
+      "term": "ホラーゲーム",
+      "sourceTitle": "統合報告書2025",
+      "url": "https://www.capcom.co.jp/ir/data/pdf/annual/2025/annual_2025_dev_03.pdf#page=1",
+      "reading": "ほらーげーむ",
+      "explanation": "不気味な状況や脅威を体験する、恐怖を主題にしたゲーム。"
+    },
+    {
+      "term": "オカルトホラー",
+      "sourceTitle": "Web河出・ホラーの扉／オカルトホラー解説",
+      "url": "https://web.kawade.co.jp/tameshiyomi/76105/",
+      "reading": "おかるとほらー",
+      "explanation": "悪霊や呪いなど、超自然的な題材を扱うホラー作品。"
+    },
+    {
+      "term": "心霊ホラー",
+      "sourceTitle": "Web河出・ホラーの扉／心霊ホラー解説",
+      "url": "https://web.kawade.co.jp/tameshiyomi/76105/",
+      "reading": "しんれいほらー",
+      "explanation": "幽霊や霊にまつわる出来事を中心に描くホラー作品。"
+    },
+    {
+      "term": "サイコスリラー",
+      "sourceTitle": "サイコスリラーって英語でなんて言うの？ - DMM英会話なんてuKnow?",
+      "url": "https://eikaiwa.dmm.com/uknow/questions/115353/",
+      "reading": "さいこすりらー",
+      "explanation": "登場人物の心理や認識の揺らぎで、緊張や不安を生む作品。"
+    },
+    {
+      "term": "スリラー",
+      "sourceTitle": "スリラー(すりらー)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%99%E3%82%8A%E3%82%89%E3%83%BC-3156817",
+      "reading": "すりらー",
+      "explanation": "危機や謎をめぐる緊張で、はらはらさせる作品のジャンル。"
+    },
+    {
+      "term": "ゴシックホラー",
+      "sourceTitle": "ゴシックホラーとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%94%E3%81%97%E3%81%A4%E3%81%8F%E3%81%BB%E3%82%89%E3%83%BC-671292",
+      "reading": "ごしっくほらー",
+      "explanation": "古城や古い屋敷などを舞台に、怪異や陰鬱さを描くホラー。"
+    },
+    {
+      "term": "コズミックホラー",
+      "sourceTitle": "いあいあ　くとぅるふ！ – よいくらげ",
+      "url": "https://media.kyoto-seika.ac.jp/yoikurage/2024/12/03/%E3%81%84%E3%81%82%E3%81%84%E3%81%82%E3%80%80%E3%81%8F%E3%81%A8%E3%81%85%E3%82%8B%E3%81%B5%EF%BC%81/",
+      "reading": "こずみっくほらー",
+      "explanation": "人の理解を超える存在や宇宙への恐怖を描くホラー。"
+    },
+    {
+      "term": "フォークホラー",
+      "sourceTitle": "Where to begin with folk horror | BFI",
+      "url": "https://www.bfi.org.uk/features/where-begin-with-folk-horror",
+      "reading": "ふぉーくほらー",
+      "explanation": "土地の伝承や習俗、閉じた共同体などを題材にするホラー。"
+    },
+    {
+      "term": "クリーチャー",
+      "sourceTitle": "クリーチャーとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%8F%E3%82%8A%E3%83%BC%E3%81%A1%E3%82%84%E3%83%BC-485956",
+      "reading": "くりーちゃー",
+      "explanation": "作品などに登場する、異形の生物や想像上の存在。"
+    },
+    {
+      "term": "怪獣映画",
+      "sourceTitle": "怪獣映画(かいじゅうえいが)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%80%AA%E7%8D%A3%E6%98%A0%E7%94%BB-1286313",
+      "reading": "かいじゅうえいが",
+      "explanation": "巨大な怪獣と人間社会との遭遇や対立などを描く映画。"
+    },
+    {
+      "term": "ゾンビ",
+      "sourceTitle": "ゾンビとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%9E%E3%82%93%E3%81%B3-3213495",
+      "reading": "ぞんび",
+      "explanation": "死後に動き出す存在として、伝承や作品に描かれるもの。"
+    },
+    {
+      "term": "透明人間",
+      "sourceTitle": "透明人間(トウメイニンゲン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%80%8F%E6%98%8E%E4%BA%BA%E9%96%93-724684",
+      "reading": "とうめいにんげん",
+      "explanation": "姿が見えなくなった人間として、物語に登場する存在。"
+    },
+    {
+      "term": "人造人間",
+      "sourceTitle": "人造人間(ジンゾウニンゲン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BA%BA%E9%80%A0%E4%BA%BA%E9%96%93-82148",
+      "reading": "じんぞうにんげん",
+      "explanation": "人の手で作られた人間や人間に似た存在という創作上の概念。"
+    },
+    {
+      "term": "マッドサイエンティスト",
+      "sourceTitle": "マッドサイエンティストとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%BE%E3%81%A4%E3%81%A9%E3%81%95%E3%81%84%E3%81%88%E3%82%93%E3%81%A6%E3%81%84%E3%81%99%E3%81%A8-676125",
+      "reading": "まっどさいえんてぃすと",
+      "explanation": "危険な研究などに没頭する科学者として描かれる登場人物。"
+    },
+    {
+      "term": "サバイバルホラー",
+      "sourceTitle": "『バイオハザード RE:ベロニカ』、2027年に発売決定！～ シリーズ人気作のリメイクにより、IP価値の更なる向上を図る ～ | プレスリリース | 株式会社カプコン",
+      "url": "https://www.capcom.co.jp/ir/news/html/260608.html",
+      "reading": "さばいばるほらー",
+      "explanation": "脅威から逃れ、生き延びることを中心にしたホラーゲーム。"
+    },
+    {
+      "term": "心霊写真",
+      "sourceTitle": "心霊現象(シンレイゲンショウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%83%E9%9C%8A%E7%8F%BE%E8%B1%A1-82770",
+      "reading": "しんれいしゃしん",
+      "explanation": "霊の姿などが写ったとされ、心霊の話題になる写真。"
+    },
+    {
+      "term": "心霊映像",
+      "sourceTitle": "心霊現象(シンレイゲンショウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%83%E9%9C%8A%E7%8F%BE%E8%B1%A1-82770",
+      "reading": "しんれいえいぞう",
+      "explanation": "霊や怪現象が映ったとされ、心霊の話題になる映像。"
+    },
+    {
+      "term": "幽霊",
+      "sourceTitle": "幽霊(ユウレイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%B9%BD%E9%9C%8A-144922",
+      "reading": "ゆうれい",
+      "explanation": "死者の霊が姿を現したものとして、伝承などで語られる存在。"
+    },
+    {
+      "term": "幽霊屋敷",
+      "sourceTitle": "幽霊屋敷(ユウレイヤシキ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%B9%BD%E9%9C%8A%E5%B1%8B%E6%95%B7-687690",
+      "reading": "ゆうれいやしき",
+      "explanation": "幽霊が出るといわれる屋敷や、それを題材にした場所。"
+    },
+    {
+      "term": "お化け屋敷",
+      "sourceTitle": "世界最大級のお化け屋敷「戦慄迷宮」に、現実と恐怖が交錯する新体験が登場！ゴーグル装着型心霊ツアー・MR戦慄迷宮12月18日（土）より開催 | 富士急行株式会社のプレスリリース",
+      "url": "https://prtimes.jp/main/html/rd/p/000002135.000001110.html",
+      "reading": "おばけやしき",
+      "explanation": "お化けなどの仕掛けで、客を怖がらせる遊戯施設。"
+    },
+    {
+      "term": "お化け",
+      "sourceTitle": "コトバンク・化け物",
+      "url": "https://kotobank.jp/word/%E5%8C%96%E3%81%91%E7%89%A9-113963",
+      "reading": "おばけ",
+      "explanation": "人や動物などが変化した怪しい存在という、伝承上の呼び名。"
+    },
+    {
+      "term": "亡霊",
+      "sourceTitle": "亡霊(ボウレイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BA%A1%E9%9C%8A-628751",
+      "reading": "ぼうれい",
+      "explanation": "亡くなった人の霊として、物語などに現れる存在。"
+    },
+    {
+      "term": "怨霊",
+      "sourceTitle": "怨霊(オンリョウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%80%A8%E9%9C%8A-42048",
+      "reading": "おんりょう",
+      "explanation": "恨みを抱き、災いをもたらすと信じられてきた死者の霊。"
+    },
+    {
+      "term": "守護霊",
+      "sourceTitle": "守護霊(シュゴレイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%AE%88%E8%AD%B7%E9%9C%8A-170968",
+      "reading": "しゅごれい",
+      "explanation": "特定の人を守る存在として、信仰などで語られる霊。"
+    },
+    {
+      "term": "背後霊",
+      "sourceTitle": "背後霊(ハイゴレイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%83%8C%E5%BE%8C%E9%9C%8A-598729",
+      "reading": "はいごれい",
+      "explanation": "人の背後についている存在として、心霊の話で語られる霊。"
+    },
+    {
+      "term": "悪霊",
+      "sourceTitle": "悪霊(アクリョウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%82%AA%E9%9C%8A-24820",
+      "reading": "あくりょう",
+      "explanation": "人に害や災いを及ぼすと信じられてきた霊の呼び名。"
+    },
+    {
+      "term": "霊魂",
+      "sourceTitle": "コトバンク・霊魂",
+      "url": "https://kotobank.jp/word/%E9%9C%8A%E9%AD%82-151260",
+      "reading": "れいこん",
+      "explanation": "肉体とは別に存在すると考えられてきた、精神的なもの。"
+    },
+    {
+      "term": "霊媒",
+      "sourceTitle": "霊媒(レイバイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%9C%8A%E5%AA%92-151347",
+      "reading": "れいばい",
+      "explanation": "霊と人の間を取り持つとされる、人や働きのこと。"
+    },
+    {
+      "term": "口寄せ",
+      "sourceTitle": "口寄せ(クチヨセ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8F%A3%E5%AF%84%E3%81%9B-55507",
+      "reading": "くちよせ",
+      "explanation": "霊などを招き、その言葉を伝えるとされる宗教的な行為。"
+    },
+    {
+      "term": "イタコ",
+      "sourceTitle": "いたこ(イタコ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%84%E3%81%9F%E3%81%93-432932",
+      "reading": "いたこ",
+      "explanation": "東北地方などで、口寄せなどを行ってきた民間の宗教者。"
+    },
+    {
+      "term": "交霊会",
+      "sourceTitle": "交霊会(こうれいかい)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BA%A4%E9%9C%8A%E4%BC%9A-63416",
+      "reading": "こうれいかい",
+      "explanation": "霊との交流を試みる目的で開かれる、心霊主義の集まり。"
+    },
+    {
+      "term": "自動書記",
+      "sourceTitle": "自動書記(じどうしょき)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%87%AA%E5%8B%95%E6%9B%B8%E8%A8%98-74412",
+      "reading": "じどうしょき",
+      "explanation": "意識的な意図によらず、文字などを書くとされる現象や技法。"
+    },
+    {
+      "term": "こっくりさん",
+      "sourceTitle": "狐狗狸様(こっくりさん)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%8B%90%E7%8B%97%E7%8B%B8%E6%A7%98-2039041",
+      "reading": "こっくりさん",
+      "explanation": "霊などに質問すると答えが示される、とされる占い遊び。"
+    },
+    {
+      "term": "ポルターガイスト",
+      "sourceTitle": "ポルターガイストとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%BD%E3%82%8B%E3%81%9F%E3%83%BC%E3%81%8C%E3%81%84%E3%81%99%E3%81%A8-3181252",
+      "reading": "ぽるたーがいすと",
+      "explanation": "物音や物の移動などが、霊の働きと結び付けられる現象。"
+    },
+    {
+      "term": "ラップ現象",
+      "sourceTitle": "するという心の働きで、どうして涙という物質が生まれるのか。考えても生まれない創造は、ど",
+      "url": "https://psi-science.org/kokoro/psij/backnomber/pdf/matome/psij-409-414.pdf#page=63",
+      "reading": "らっぷげんしょう",
+      "explanation": "原因の分からない音が、心霊の働きとして語られる現象。"
+    },
+    {
+      "term": "念動力",
+      "sourceTitle": "念動(ネンドウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%B5%E5%8B%95-111712",
+      "reading": "ねんどうりょく",
+      "explanation": "触れずに物を動かせるとされる、超能力の一種。"
+    },
+    {
+      "term": "念写",
+      "sourceTitle": "念写(ネンシャ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%B5%E5%86%99-111675",
+      "reading": "ねんしゃ",
+      "explanation": "思い浮かべた像を写真などに写せるとする、超能力の概念。"
+    },
+    {
+      "term": "透視",
+      "sourceTitle": "透視(トウシ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%80%8F%E8%A6%96-103593",
+      "reading": "とうし",
+      "explanation": "遮られて見えないものを、見通せるとする超能力の概念。"
+    },
+    {
+      "term": "千里眼",
+      "sourceTitle": "千里眼(センリガン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8D%83%E9%87%8C%E7%9C%BC-89006",
+      "reading": "せんりがん",
+      "explanation": "遠くの出来事まで見通せるとされる、伝説的な能力。"
+    },
+    {
+      "term": "予知",
+      "sourceTitle": "予知(ヨチ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BA%88%E7%9F%A5-146283",
+      "reading": "よち",
+      "explanation": "まだ起きていない出来事を、あらかじめ知ること。"
+    },
+    {
+      "term": "予知夢",
+      "sourceTitle": "予知夢(ヨチム)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BA%88%E7%9F%A5%E5%A4%A2-745382",
+      "reading": "よちむ",
+      "explanation": "後で起きる出来事を、先に知らせたと受け取られる夢。"
+    },
+    {
+      "term": "正夢",
+      "sourceTitle": "正夢(マサユメ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%AD%A3%E5%A4%A2-546442",
+      "reading": "まさゆめ",
+      "explanation": "夢で見た出来事が、後に現実になったとされる夢。"
+    },
+    {
+      "term": "テレパシー",
+      "sourceTitle": "テレパシーとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%83%BC-3159986",
+      "reading": "てれぱしー",
+      "explanation": "感覚や言葉を介さず、心が伝わるとする超能力の概念。"
+    },
+    {
+      "term": "夢枕",
+      "sourceTitle": "夢枕(ユメマクラ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%A4%A2%E6%9E%95-652352",
+      "reading": "ゆめまくら",
+      "explanation": "夢の中で、神仏や死者などが現れるとされる枕元。"
+    },
+    {
+      "term": "明晰夢",
+      "sourceTitle": "明晰夢(メイセキム)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%98%8E%E6%99%B0%E5%A4%A2-395414",
+      "reading": "めいせきむ",
+      "explanation": "眠りながら、自分が夢を見ていると自覚している夢。"
+    },
+    {
+      "term": "ドッペルゲンガー",
+      "sourceTitle": "ドッペルゲンガーとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%A9%E3%81%A4%E3%81%BA%E3%82%8B%E3%81%92%E3%82%93%E3%81%8C%E3%83%BC-3189632",
+      "reading": "どっぺるげんがー",
+      "explanation": "自分と同じ姿の存在を見るという、伝承や物語の題材。"
+    },
+    {
+      "term": "空耳",
+      "sourceTitle": "空耳(ソラミミ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%A9%BA%E8%80%B3-555486",
+      "reading": "そらみみ",
+      "explanation": "実際にはない音や言葉が、聞こえたように感じること。"
+    },
+    {
+      "term": "集団心理",
+      "sourceTitle": "集団心理(シュウダンシンリ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%9B%86%E5%9B%A3%E5%BF%83%E7%90%86-1691321",
+      "reading": "しゅうだんしんり",
+      "explanation": "人が集団の中で示す、感情や判断の傾向のこと。"
+    },
+    {
+      "term": "恐怖心",
+      "sourceTitle": "恐怖心(きょうふしん)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%81%90%E6%80%96%E5%BF%83-2029528",
+      "reading": "きょうふしん",
+      "explanation": "危険や脅威などを感じたときに生じる、恐れる気持ち。"
+    },
+    {
+      "term": "身震い",
+      "sourceTitle": "身震い(ミブルイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%BA%AB%E9%9C%87%E3%81%84-639532",
+      "reading": "みぶるい",
+      "explanation": "寒さや恐怖、強い感情などで、体が震えること。"
+    },
+    {
+      "term": "総毛立つ",
+      "sourceTitle": "総毛立つ(ソウケダツ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%B7%8F%E6%AF%9B%E7%AB%8B%E3%81%A4-552132",
+      "reading": "そうけだつ",
+      "explanation": "恐怖や驚きなどで、全身の毛が立つように感じること。"
+    },
+    {
+      "term": "身の毛もよだつ",
+      "sourceTitle": "身の毛がよだつ(ミノケガヨダツ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%BA%AB%E3%81%AE%E6%AF%9B%E3%81%8C%E3%82%88%E3%81%A0%E3%81%A4-639368",
+      "reading": "みのけもよだつ",
+      "explanation": "全身の毛が逆立つような、強い恐ろしさを表す言い方。"
+    },
+    {
+      "term": "背筋が凍る",
+      "sourceTitle": "背筋が寒くなる(セスジガサムクナル)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%83%8C%E7%AD%8B%E3%81%8C%E5%AF%92%E3%81%8F%E3%81%AA%E3%82%8B-547704",
+      "reading": "せすじがこおる",
+      "explanation": "強い恐怖で、背中が冷たくなるように感じることのたとえ。"
+    },
+    {
+      "term": "肝を冷やす",
+      "sourceTitle": "肝を冷やす(キモヲヒヤス)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%82%9D%E3%82%92%E5%86%B7%E3%82%84%E3%81%99-475875",
+      "reading": "きもをひやす",
+      "explanation": "危ない場面などで、ひやりとして強く驚くこと。"
+    },
+    {
+      "term": "肝を潰す",
+      "sourceTitle": "肝を潰す(キモヲツブス)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%82%9D%E3%82%92%E6%BD%B0%E3%81%99-475873",
+      "reading": "きもをつぶす",
+      "explanation": "思いがけないことに、非常に驚いたり恐れたりすること。"
+    },
+    {
+      "term": "固唾をのむ",
+      "sourceTitle": "固唾(カタズ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%9B%BA%E5%94%BE-463470",
+      "reading": "かたずをのむ",
+      "explanation": "物事の成り行きを、緊張してじっと見守ること。"
+    },
+    {
+      "term": "不気味",
+      "sourceTitle": "不気味(ブキミ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%8D%E6%B0%97%E5%91%B3-616992",
+      "reading": "ぶきみ",
+      "explanation": "正体や理由が分からず、何となく怖く感じられる様子。"
+    },
+    {
+      "term": "薄気味悪い",
+      "sourceTitle": "薄気味悪い(ウスキミワルイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%96%84%E6%B0%97%E5%91%B3%E6%82%AA%E3%81%84-439809",
+      "reading": "うすきみわるい",
+      "explanation": "はっきりした理由がなくても、何となく怖く不快な様子。"
+    },
+    {
+      "term": "禍々しい",
+      "sourceTitle": "禍禍しい(マガマガシイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405",
+      "reading": "まがまがしい",
+      "explanation": "悪いことが起こりそうで、不吉に感じられる様子。"
+    },
+    {
+      "term": "おどろおどろしい",
+      "sourceTitle": "おどろおどろしい(オドロオドロシイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%8A%E3%81%A9%E3%82%8D%E3%81%8A%E3%81%A9%E3%82%8D%E3%81%97%E3%81%84-221207",
+      "reading": "おどろおどろしい",
+      "explanation": "不気味で大げさな雰囲気があり、恐ろしく感じられる様子。"
+    },
+    {
+      "term": "得体が知れない",
+      "sourceTitle": "得体(エタイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BE%97%E4%BD%93-445048",
+      "reading": "えたいがしれない",
+      "explanation": "正体や本当の様子が分からず、不安を感じること。"
+    },
+    {
+      "term": "怖いもの見たさ",
+      "sourceTitle": "怖いもの見たさ(コワイモノミタサ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%80%96%E3%81%84%E3%82%82%E3%81%AE%E8%A6%8B%E3%81%9F%E3%81%95-505699",
+      "reading": "こわいものみたさ",
+      "explanation": "怖いと思いながらも、かえって見たくなる気持ち。"
+    },
+    {
+      "term": "怖じ気づく",
+      "sourceTitle": "怖じ気づくを中国語で言うと - コトバンク 日中辞典",
+      "url": "https://kotobank.jp/jazhword/%E6%80%96%E3%81%98%E6%B0%97%E3%81%A5%E3%81%8F",
+      "reading": "おじけづく",
+      "explanation": "恐れや不安にとらわれ、行動する勇気をなくすこと。"
+    },
+    {
+      "term": "怪談師",
+      "sourceTitle": "怪談師養成講座｜作家養成塾 文想",
+      "url": "https://www.bunsou.jp/kaidan/",
+      "reading": "かいだんし",
+      "explanation": "怖い話や不思議な体験談を、人に語って聞かせる人。"
+    },
+    {
+      "term": "怪談会",
+      "sourceTitle": "コトバンク・百物語／怪談を語り合う会",
+      "url": "https://kotobank.jp/word/%E7%99%BE%E7%89%A9%E8%AA%9E-612803",
+      "reading": "かいだんかい",
+      "explanation": "怪談を語ったり聞いたりするために、人が集まる催し。"
+    },
+    {
+      "term": "怪談朗読",
+      "sourceTitle": "友だちに聞かせて怖がらせたい怪談 | SHOSHO | 石川県立図書館",
+      "url": "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1000001335257",
+      "reading": "かいだんろうどく",
+      "explanation": "書かれた怪談を、声に出して読んで聞かせること。"
+    },
+    {
+      "term": "実話怪談",
+      "sourceTitle": "実話怪談倶楽部 - フジテレビ",
+      "url": "https://www.fujitv.co.jp/b_hp/JituwaKwaidan/index.html",
+      "reading": "じつわかいだん",
+      "explanation": "実際の体験や証言をもとにしたものとして語られる怪談。"
+    },
+    {
+      "term": "百物語",
+      "sourceTitle": "百物語(ヒャクモノガタリ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%99%BE%E7%89%A9%E8%AA%9E-612803",
+      "reading": "ひゃくものがたり",
+      "explanation": "怪談などを順に語り合う遊びや、その形式の話の集まり。"
+    },
+    {
+      "term": "四谷怪談",
+      "sourceTitle": "東海道四谷怪談(トウカイドウヨツヤカイダン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%9D%B1%E6%B5%B7%E9%81%93%E5%9B%9B%E8%B0%B7%E6%80%AA%E8%AB%87-103199",
+      "reading": "よつやかいだん",
+      "explanation": "お岩の怨霊などを描く怪談。歌舞伎の題材としても知られる。"
+    },
+    {
+      "term": "皿屋敷",
+      "sourceTitle": "皿屋敷(サラヤシキ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%9A%BF%E5%B1%8B%E6%95%B7-512364",
+      "reading": "さらやしき",
+      "explanation": "お菊が皿を数える話として知られる、日本の怪談の一つ。"
+    },
+    {
+      "term": "牡丹灯籠",
+      "sourceTitle": "牡丹灯籠(ボタンドウロウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%89%A1%E4%B8%B9%E7%81%AF%E7%B1%A0-630428",
+      "reading": "ぼたんどうろう",
+      "explanation": "死者との恋をめぐる怪談として知られる、落語などの題材。"
+    },
+    {
+      "term": "雨月物語",
+      "sourceTitle": "雨月物語(ウゲツモノガタリ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%9B%A8%E6%9C%88%E7%89%A9%E8%AA%9E-34410",
+      "reading": "うげつものがたり",
+      "explanation": "上田秋成が著した、怪異を題材にした江戸時代の短編小説集。"
+    },
+    {
+      "term": "耳なし芳一",
+      "sourceTitle": "耳なし芳一(みみなし ほういち)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%80%B3%E3%81%AA%E3%81%97%E8%8A%B3%E4%B8%80-1113400",
+      "reading": "みみなしほういち",
+      "explanation": "亡霊に琵琶を聞かせる盲目の琵琶法師をめぐる怪談。"
+    },
+    {
+      "term": "雪女",
+      "sourceTitle": "雪女(ユキオンナ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%9B%AA%E5%A5%B3-145001",
+      "reading": "ゆきおんな",
+      "explanation": "雪の降る夜などに現れる女性の姿で語られる、伝承上の存在。"
+    },
+    {
+      "term": "ろくろ首",
+      "sourceTitle": "轆轤首(ロクロクビ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%BD%86%E8%BD%A4%E9%A6%96-663507",
+      "reading": "ろくろくび",
+      "explanation": "夜に首が長く伸びるなどと語られる、伝承上の妖怪。"
+    },
+    {
+      "term": "のっぺらぼう",
+      "sourceTitle": "のっぺらぼう(ノッペラボウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%AE%E3%81%A4%E3%81%BA%E3%82%89%E3%81%BC%E3%81%86-3215720",
+      "reading": "のっぺらぼう",
+      "explanation": "顔に目や鼻や口がない姿として語られる、伝承上の妖怪。"
+    },
+    {
+      "term": "一つ目小僧",
+      "sourceTitle": "一つ目小僧(ヒトツメコゾウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%80%E3%81%A4%E7%9B%AE%E5%B0%8F%E5%83%A7-120357",
+      "reading": "ひとつめこぞう",
+      "explanation": "顔の中央に目が一つある、小僧姿の妖怪として語られる存在。"
+    },
+    {
+      "term": "ぬらりひょん",
+      "sourceTitle": "ぬらりひょんの孫とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%AC%E3%82%89%E3%82%8A%E3%81%B2%E3%82%88%E3%82%93%E3%81%AE%E5%AD%AB-755394",
+      "reading": "ぬらりひょん",
+      "explanation": "老人のような姿などで描かれる、日本の妖怪の一つ。"
+    },
+    {
+      "term": "ぬりかべ",
+      "sourceTitle": "塗壁(ヌリカベ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%A1%97%E5%A3%81-594341",
+      "reading": "ぬりかべ",
+      "explanation": "夜道で壁のように行く手を遮る、と語られる妖怪。"
+    },
+    {
+      "term": "一反木綿",
+      "sourceTitle": "一反木綿とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%80%E5%8F%8D%E6%9C%A8%E7%B6%BF-1694499",
+      "reading": "いったんもめん",
+      "explanation": "布のような姿で空を飛ぶ、と鹿児島などで語られる妖怪。"
+    },
+    {
+      "term": "からかさお化け",
+      "sourceTitle": "水木しげる記念館・家に棲む妖怪たち／傘化け",
+      "url": "https://mizuki.sakaiminato.net/road/road_pages/yokai_home/",
+      "reading": "からかさおばけ",
+      "explanation": "古い傘が化けた姿として、絵や物語などに描かれる妖怪。"
+    },
+    {
+      "term": "座敷童子",
+      "sourceTitle": "座敷童子(ざしきわらし)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BA%A7%E6%95%B7%E7%AB%A5%E5%AD%90-837716",
+      "reading": "ざしきわらし",
+      "explanation": "家に住みつき幸運をもたらす、と東北などで語られる妖怪。"
+    },
+    {
+      "term": "化け猫",
+      "sourceTitle": "化け猫(バケネコ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8C%96%E3%81%91%E7%8C%AB-600672",
+      "reading": "ばけねこ",
+      "explanation": "猫が不思議な力を持ち、人などに化けるとされる妖怪。"
+    },
+    {
+      "term": "猫又",
+      "sourceTitle": "猫又とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%8C%AB%E5%8F%88-1698566",
+      "reading": "ねこまた",
+      "explanation": "年を経た猫が変じ、尾が分かれるなどと語られる妖怪。"
+    },
+    {
+      "term": "狐火",
+      "sourceTitle": "狐火(キツネビ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%8B%90%E7%81%AB-51118",
+      "reading": "きつねび",
+      "explanation": "夜に野山などで見える、狐の仕業とされた怪しい光。"
+    },
+    {
+      "term": "鬼火",
+      "sourceTitle": "鬼火(オニビ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%AC%BC%E7%81%AB-40864",
+      "reading": "おにび",
+      "explanation": "夜に墓地や野原などに現れる、と伝えられる怪しい火。"
+    },
+    {
+      "term": "青行灯",
+      "sourceTitle": "青行灯とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%9D%92%E8%A1%8C%E7%81%AF-1694108",
+      "reading": "あおあんどん",
+      "explanation": "百物語などと結び付けて語られ、妖怪画にも描かれる存在。"
+    },
+    {
+      "term": "百鬼夜行",
+      "sourceTitle": "百鬼夜行(ヒャッキヤコウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%99%BE%E9%AC%BC%E5%A4%9C%E8%A1%8C-612861",
+      "reading": "ひゃっきやぎょう",
+      "explanation": "さまざまな妖怪が、夜に群れをなして進むという伝承。"
+    },
+    {
+      "term": "丑三つ時",
+      "sourceTitle": "丑三つ時(ウシミツドキ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%91%E4%B8%89%E3%81%A4%E6%99%82-680858",
+      "reading": "うしみつどき",
+      "explanation": "昔の時刻の呼び名で、現在の午前二時ごろに当たる時間帯。"
+    },
+    {
+      "term": "異界",
+      "sourceTitle": "異界(いかい)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%95%B0%E7%95%8C-201564",
+      "reading": "いかい",
+      "explanation": "日常の世界とは別の、神や霊などの世界として想像される場所。"
+    },
+    {
+      "term": "前世",
+      "sourceTitle": "前世(ゼンセ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%89%8D%E4%B8%96-509348",
+      "reading": "ぜんせ",
+      "explanation": "輪廻の考え方で、今の生より前に生きた世のこと。"
+    },
+    {
+      "term": "来世",
+      "sourceTitle": "来世(ライセ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%9D%A5%E4%B8%96-146730",
+      "reading": "らいせ",
+      "explanation": "輪廻などの考え方で、死後に生まれ変わる次の世。"
+    },
+    {
+      "term": "成仏",
+      "sourceTitle": "成仏(ジョウブツ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%88%90%E4%BB%8F-79801",
+      "reading": "じょうぶつ",
+      "explanation": "仏になること。また、死者が迷いから離れるとする仏教の語。"
+    },
+    {
+      "term": "呪物",
+      "sourceTitle": "呪物(ジュブツ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%91%AA%E7%89%A9-78175",
+      "reading": "じゅぶつ",
+      "explanation": "特別な霊力などが宿ると信じられ、信仰の対象になる物。"
+    },
+    {
+      "term": "いわくつき",
+      "sourceTitle": "曰付(いわくつき)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%9B%B0%E4%BB%98-2009268",
+      "reading": "いわくつき",
+      "explanation": "人に知られていない、込み入った事情や由来があること。"
+    },
+    {
+      "term": "供養",
+      "sourceTitle": "供養(クヨウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BE%9B%E9%A4%8A-56127",
+      "reading": "くよう",
+      "explanation": "仏や死者などに供え物をし、敬い弔うなどの仏教的な行い。"
+    },
+    {
+      "term": "慰霊",
+      "sourceTitle": "慰霊(イレイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%85%B0%E9%9C%8A-436570",
+      "reading": "いれい",
+      "explanation": "亡くなった人の霊を、なぐさめるために行うこと。"
+    },
+    {
+      "term": "厄払い",
+      "sourceTitle": "厄払い(ヤクハライ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8E%84%E6%89%95%E3%81%84-647962",
+      "reading": "やくばらい",
+      "explanation": "災いを避けることを願い、神仏に祈るなどする習俗。"
+    },
+    {
+      "term": "結界",
+      "sourceTitle": "結界(ケッカイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%B5%90%E7%95%8C-59537",
+      "reading": "けっかい",
+      "explanation": "宗教上の目的などで、内と外を分けて定める境や区域。"
+    },
+    {
+      "term": "護符",
+      "sourceTitle": "護符(ゴフ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%AD%B7%E7%AC%A6-65882",
+      "reading": "ごふ",
+      "explanation": "神仏の加護を願って身につけたり置いたりする、お守りの札。"
+    },
+    {
+      "term": "魔除け",
+      "sourceTitle": "魔除け(マヨケ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%AD%94%E9%99%A4%E3%81%91-635914",
+      "reading": "まよけ",
+      "explanation": "災いや悪いものを避けることを願う、物や習わし。"
+    },
+    {
+      "term": "厄除け",
+      "sourceTitle": "厄除け(ヤクヨケ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8E%84%E9%99%A4%E3%81%91-648030",
+      "reading": "やくよけ",
+      "explanation": "災難を避けることを願う、祈願やお守りなどの習わし。"
+    },
+    {
+      "term": "盛り塩",
+      "sourceTitle": "盛り塩を中国語で言うと - コトバンク 日中辞典",
+      "url": "https://kotobank.jp/jazhword/%E7%9B%9B%E3%82%8A%E5%A1%A9",
+      "reading": "もりじお",
+      "explanation": "清めや縁起のために、器などへ塩を盛って置く習わし。"
+    },
+    {
+      "term": "清めの塩",
+      "sourceTitle": "清めの塩(キヨメノシオ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%B8%85%E3%82%81%E3%81%AE%E5%A1%A9-479965",
+      "reading": "きよめのしお",
+      "explanation": "けがれなどを清めると考えられ、儀礼で用いられる塩。"
+    },
+    {
+      "term": "破魔矢",
+      "sourceTitle": "破魔矢(ハマヤ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%A0%B4%E9%AD%94%E7%9F%A2-170855",
+      "reading": "はまや",
+      "explanation": "魔を払う願いを込め、正月などに授けられる飾りの矢。"
+    },
+    {
+      "term": "注連縄",
+      "sourceTitle": "注連縄(シメナワ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%B3%A8%E9%80%A3%E7%B8%84-75311",
+      "reading": "しめなわ",
+      "explanation": "神聖な場所などを区切り、示すために張られる縄。"
+    },
+    {
+      "term": "鳥居",
+      "sourceTitle": "鳥居(トリイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%B3%A5%E5%B1%85-106336",
+      "reading": "とりい",
+      "explanation": "神社の入り口などに立ち、神域との境を示す門。"
+    },
+    {
+      "term": "神域",
+      "sourceTitle": "神域(シンイキ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%A5%9E%E5%9F%9F-536635",
+      "reading": "しんいき",
+      "explanation": "神社の境内など、神聖な場所として扱われる区域。"
+    },
+    {
+      "term": "忌み言葉",
+      "sourceTitle": "忌み詞(イミコトバ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%8C%E3%81%BF%E8%A9%9E-3227313",
+      "reading": "いみことば",
+      "explanation": "縁起や習俗上の理由から、特定の場で避けられる言葉。"
+    },
+    {
+      "term": "忌日",
+      "sourceTitle": "忌日(キニチ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%8C%E6%97%A5-51232",
+      "reading": "きじつ",
+      "explanation": "亡くなった日に当たる日。また、死後の供養を行う日。"
+    },
+    {
+      "term": "弔い",
+      "sourceTitle": "弔い(トムライ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BC%94%E3%81%84-584685",
+      "reading": "とむらい",
+      "explanation": "人の死を悲しみ、葬儀や供養などで故人をしのぶこと。"
+    },
+    {
+      "term": "墓参り",
+      "sourceTitle": "墓参り(ハカマイリ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%A2%93%E5%8F%82%E3%82%8A-599861",
+      "reading": "はかまいり",
+      "explanation": "墓を訪ね、亡くなった人をしのび手を合わせること。"
+    },
+    {
+      "term": "卒塔婆",
+      "sourceTitle": "卒塔婆(ソトバ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8D%92%E5%A1%94%E5%A9%86-554839",
+      "reading": "そとば",
+      "explanation": "仏塔に由来し、供養のため墓などに立てる板状のもの。"
+    },
+    {
+      "term": "迎え火",
+      "sourceTitle": "迎え火(ムカエビ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%BF%8E%E3%81%88%E7%81%AB-140245",
+      "reading": "むかえび",
+      "explanation": "盆の初めに、先祖の霊を迎えるしるしとしてたく火。"
+    },
+    {
+      "term": "送り火",
+      "sourceTitle": "送り火(オクリビ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%80%81%E3%82%8A%E7%81%AB-40116",
+      "reading": "おくりび",
+      "explanation": "盆の終わりなどに、先祖の霊を送るしるしとしてたく火。"
+    },
+    {
+      "term": "精霊流し",
+      "sourceTitle": "精霊流し(ショウリョウナガシ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%B2%BE%E9%9C%8A%E6%B5%81%E3%81%97-533704",
+      "reading": "しょうりょうながし",
+      "explanation": "盆に先祖の霊を送るため、灯籠や舟などを流す行事。"
+    },
+    {
+      "term": "肝試し",
+      "sourceTitle": "肝試し(キモダメシ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%82%9D%E8%A9%A6%E3%81%97-475896",
+      "reading": "きもだめし",
+      "explanation": "怖い場所などへ行き、度胸を試す遊びや催し。"
+    },
+    {
+      "term": "廃屋",
+      "sourceTitle": "廃屋(ハイオク)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BB%83%E5%B1%8B-598467",
+      "reading": "はいおく",
+      "explanation": "人が住まなくなり、荒れたり使われなくなったりした家。"
+    },
+    {
+      "term": "廃校",
+      "sourceTitle": "廃校(ハイコウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BB%83%E6%A0%A1-598706",
+      "reading": "はいこう",
+      "explanation": "学校を廃止すること。また、使われなくなった学校。"
+    },
+    {
+      "term": "開かずの間",
+      "sourceTitle": "開かずの間(アカズノマ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%96%8B%E3%81%8B%E3%81%9A%E3%81%AE%E9%96%93-422660",
+      "reading": "あかずのま",
+      "explanation": "普段は開けない部屋や、開けるのを禁じられたとされる部屋。"
+    },
+    {
+      "term": "合わせ鏡",
+      "sourceTitle": "合鏡(あわせかがみ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%90%88%E3%82%8F%E3%81%9B%E9%8F%A1-3139905",
+      "reading": "あわせかがみ",
+      "explanation": "鏡同士を向かい合わせ、映り込みが重なるようにすること。"
+    },
+    {
+      "term": "市松人形",
+      "sourceTitle": "市松人形(イチマツニンギョウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%B8%82%E6%9D%BE%E4%BA%BA%E5%BD%A2-433697",
+      "reading": "いちまつにんぎょう",
+      "explanation": "子供の姿を写し、着せ替えなどができる日本人形の一種。"
+    },
+    {
+      "term": "ビスクドール",
+      "sourceTitle": "ビスクドールとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%B3%E3%81%99%E3%81%8F%E3%81%A9%E3%83%BC%E3%82%8B-610170",
+      "reading": "びすくどーる",
+      "explanation": "釉薬をかけない磁器を、頭部などに用いた西洋の人形。"
+    },
+    {
+      "term": "生き人形",
+      "sourceTitle": "生き人形(イキニンギョウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%94%9F%E3%81%8D%E4%BA%BA%E5%BD%A2-431289",
+      "reading": "いきにんぎょう",
+      "explanation": "本物の人のように精巧に作り、見世物などにした人形。"
+    },
+    {
+      "term": "蝋人形",
+      "sourceTitle": "蝋人形(ロウニンギョウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%9D%8B%E4%BA%BA%E5%BD%A2-662831",
+      "reading": "ろうにんぎょう",
+      "explanation": "蝋を材料に、人物の姿などを写して作った人形。"
+    },
+    {
+      "term": "七不思議",
+      "sourceTitle": "七不思議(ナナフシギ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%83%E4%B8%8D%E6%80%9D%E8%AD%B0-108317",
+      "reading": "ななふしぎ",
+      "explanation": "ある場所などに伝わる、七つの不思議な話や現象。"
+    },
+    {
+      "term": "トイレの花子さん",
+      "sourceTitle": "トイレの花子さんとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%A8%E3%81%84%E3%82%8C%E3%81%AE%E8%8A%B1%E5%AD%90%E3%81%95%E3%82%93-754562",
+      "reading": "といれのはなこさん",
+      "explanation": "学校のトイレに現れる少女として語られる、都市伝説の存在。"
+    },
+    {
+      "term": "人面犬",
+      "sourceTitle": "学研ミステリー百科プラス『こわ～いウワサ話と都市伝説』 ｜ 学研出版サイト",
+      "url": "https://hon.gakken.jp/book/1020416200",
+      "reading": "じんめんけん",
+      "explanation": "人の顔をした犬がいる、と語られて広まった都市伝説。"
+    },
+    {
+      "term": "きさらぎ駅",
+      "sourceTitle": "遠州鉄道・きさらぎ駅",
+      "url": "https://train.entetsu.co.jp//kisaragieki",
+      "reading": "きさらぎえき",
+      "explanation": "ネットの怪談で、現実にない駅へ着いた体験として語られる話。"
+    },
+    {
+      "term": "リミナルスペース",
+      "sourceTitle": "リミナルスペース - ウィクショナリー日本語版",
+      "url": "https://ja.wiktionary.org/wiki/%E3%83%AA%E3%83%9F%E3%83%8A%E3%83%AB%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9",
+      "reading": "りみなるすぺーす",
+      "explanation": "無人の通路など、日常的なのに不気味に感じる空間の表現。"
+    },
+    {
+      "term": "バックルーム",
+      "sourceTitle": "Steam・Escape the Backrooms／ネット都市伝説",
+      "url": "https://store.steampowered.com/app/1943950/EscapetheBackrooms/?l=japanese",
+      "reading": "ばっくるーむ",
+      "explanation": "出口のない部屋などへ迷い込む、とネットで語られる創作怪談。"
+    },
+    {
+      "term": "現代怪談",
+      "sourceTitle": "怪談(カイダン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%80%AA%E8%AB%87-457938",
+      "reading": "げんだいかいだん",
+      "explanation": "現代の暮らしや場所、体験談などを題材にした怪談。"
+    },
+    {
+      "term": "真偽不明",
+      "sourceTitle": "unconfirmedinformation(英語)の日本語訳、読み方は - コトバンク 英和辞典",
+      "url": "https://kotobank.jp/ejword/unconfirmed%20information",
+      "reading": "しんぎふめい",
+      "explanation": "ある情報が本当かどうか、確かめられていないこと。"
+    },
+    {
+      "term": "体験談",
+      "sourceTitle": "経験談(けいけんだん)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%B5%8C%E9%A8%93%E8%AB%87-2033530",
+      "reading": "たいけんだん",
+      "explanation": "自分が実際に経験した出来事として、人に話す内容。"
+    },
+    {
+      "term": "目撃証言",
+      "sourceTitle": "目撃証言(もくげきしょうげん)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%9B%AE%E6%92%83%E8%A8%BC%E8%A8%80-2099872",
+      "reading": "もくげきしょうげん",
+      "explanation": "出来事を直接見た人が、その内容について述べること。"
+    },
+    {
+      "term": "どんでん返し",
+      "sourceTitle": "どんでん返し(ドンデンガエシ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%A9%E3%82%93%E3%81%A7%E3%82%93%E8%BF%94%E3%81%97-586766",
+      "reading": "どんでんがえし",
+      "explanation": "物語などの終盤で、それまでの見方や状況が大きく変わること。"
+    },
+    {
+      "term": "後味が悪い",
+      "sourceTitle": "後味(アトアジ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BE%8C%E5%91%B3-425833",
+      "reading": "あとあじがわるい",
+      "explanation": "物事が終わった後にも、不快な気持ちが残ること。"
+    },
+    {
+      "term": "語り口",
+      "sourceTitle": "語り口(カタリクチ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%AA%9E%E3%82%8A%E5%8F%A3-463805",
+      "reading": "かたりくち",
+      "explanation": "話を語るときの、言葉遣いや調子、進め方の特徴。"
+    },
+    {
+      "term": "語り部",
+      "sourceTitle": "語り部(かたりべ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%AA%9E%E3%82%8A%E9%83%A8-825206",
+      "reading": "かたりべ",
+      "explanation": "昔話や経験、伝承などを、人に語って伝える役目の人。"
+    },
+    {
+      "term": "語り手",
+      "sourceTitle": "語り手(カタリテ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%AA%9E%E3%82%8A%E6%89%8B-463810",
+      "reading": "かたりて",
+      "explanation": "話や物語を語る人。また、作品の中で物語を語る立場。"
+    },
+    {
+      "term": "聞き手",
+      "sourceTitle": "コトバンク・聞方／聞き手の語義",
+      "url": "https://kotobank.jp/word/%E8%81%9E%E6%96%B9-472661",
+      "reading": "ききて",
+      "explanation": "話や音楽などを聞く側の人。また、話を聞き出す役の人。"
+    },
+    {
+      "term": "話芸",
+      "sourceTitle": "話芸(ワゲイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%A9%B1%E8%8A%B8-664939",
+      "reading": "わげい",
+      "explanation": "落語や講談など、話す技術で人を楽しませる芸。"
+    },
+    {
+      "term": "口承",
+      "sourceTitle": "口承(コウショウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8F%A3%E6%89%BF-495664",
+      "reading": "こうしょう",
+      "explanation": "文字に書かず、口で話すことによって伝えていくこと。"
+    },
+    {
+      "term": "口伝",
+      "sourceTitle": "口伝(クデン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%8F%A3%E4%BC%9D-55629",
+      "reading": "くでん",
+      "explanation": "教えや技術などを、文字ではなく口頭で伝えること。"
+    },
+    {
+      "term": "民間伝承",
+      "sourceTitle": "民間伝承(ミンカンデンショウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%B0%91%E9%96%93%E4%BC%9D%E6%89%BF-140012",
+      "reading": "みんかんでんしょう",
+      "explanation": "人々の間で受け継がれてきた、昔話や習俗など。"
+    },
+    {
+      "term": "民俗学",
+      "sourceTitle": "民俗学(ミンゾクガク)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%B0%91%E4%BF%97%E5%AD%A6-140105",
+      "reading": "みんぞくがく",
+      "explanation": "暮らしや習俗、伝承などから、人々の文化を研究する学問。"
+    },
+    {
+      "term": "座談会",
+      "sourceTitle": "座談会(ザダンカイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BA%A7%E8%AB%87%E4%BC%9A-510871",
+      "reading": "ざだんかい",
+      "explanation": "複数の人が集まり、ある話題について意見や経験を語り合う会。"
+    },
+    {
+      "term": "対談",
+      "sourceTitle": "対談(タイダン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%AF%BE%E8%AB%87-557756",
+      "reading": "たいだん",
+      "explanation": "二人が、ある話題について向かい合って話し合うこと。"
+    },
+    {
+      "term": "鼎談",
+      "sourceTitle": "鼎談(テイダン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%BC%8E%E8%AB%87-574523",
+      "reading": "ていだん",
+      "explanation": "三人が集まり、ある話題について話し合うこと。"
+    },
+    {
+      "term": "車座",
+      "sourceTitle": "車座(クルマザ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%BB%8A%E5%BA%A7-486525",
+      "reading": "くるまざ",
+      "explanation": "輪になり、中央を囲むように人が座ること。"
+    },
+    {
+      "term": "聞き書き",
+      "sourceTitle": "喜茂別町・聞き書きとは",
+      "url": "https://www.town.kimobetsu.hokkaido.jp/common/img/content/content_20220304_163702.pdf#page=2",
+      "reading": "ききがき",
+      "explanation": "人から聞いた話を、書き留めて記録にすること。"
+    },
+    {
+      "term": "採話",
+      "sourceTitle": "マダガ スカルの民話 II",
+      "url": "https://www.mg.emb-japan.go.jp/files/000327393.pdf#page=18",
+      "reading": "さいわ",
+      "explanation": "伝承や昔話などを、人から聞いて集めること。"
+    },
+    {
+      "term": "遠野物語",
+      "sourceTitle": "遠野物語(トオノモノガタリ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%81%A0%E9%87%8E%E7%89%A9%E8%AA%9E-581925",
+      "reading": "とおのものがたり",
+      "explanation": "柳田国男が、岩手県遠野の伝承などをまとめた著作。"
+    },
+    {
+      "term": "今昔物語集",
+      "sourceTitle": "今昔物語集(コンジャクモノガタリシュウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%BB%8A%E6%98%94%E7%89%A9%E8%AA%9E%E9%9B%86-67264",
+      "reading": "こんじゃくものがたりしゅう",
+      "explanation": "インド・中国・日本の話を集めた、平安時代末期の説話集。"
+    },
+    {
+      "term": "怪談噺",
+      "sourceTitle": "怪談噺(かいだんばなし)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%80%AA%E8%AB%87%E5%99%BA-225327",
+      "reading": "かいだんばなし",
+      "explanation": "幽霊や怪異を題材に、人を怖がらせる落語などの噺。"
+    },
+    {
+      "term": "狐憑き",
+      "sourceTitle": "狐憑き(きつねつき)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%8B%90%E6%86%91%E3%81%8D-241776",
+      "reading": "きつねつき",
+      "explanation": "狐が人に取りついた状態として、かつて信じられたもの。"
+    },
+    {
+      "term": "憑き物",
+      "sourceTitle": "憑き物(ツキモノ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%86%91%E3%81%8D%E7%89%A9-571255",
+      "reading": "つきもの",
+      "explanation": "人に取りついて影響を与えると信じられてきた霊など。"
+    },
+    {
+      "term": "悪魔",
+      "sourceTitle": "悪魔(アクマ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%82%AA%E9%AD%94-24769",
+      "reading": "あくま",
+      "explanation": "人を悪へ誘い害を及ぼすとされる、宗教や物語上の存在。"
+    },
+    {
+      "term": "不吉",
+      "sourceTitle": "不吉(フキツ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%8D%E5%90%89-616943",
+      "reading": "ふきつ",
+      "explanation": "悪いことが起こりそうだと感じられること。また、その様子。"
+    },
+    {
+      "term": "胸騒ぎ",
+      "sourceTitle": "胸騒ぎ(ムナサワギ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E8%83%B8%E9%A8%92%E3%81%8E-642071",
+      "reading": "むなさわぎ",
+      "explanation": "よくないことが起こりそうで、気持ちが落ち着かないこと。"
+    },
+    {
+      "term": "忌まわしい",
+      "sourceTitle": "忌まわしい(イマワシイ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%BF%8C%E3%81%BE%E3%82%8F%E3%81%97%E3%81%84-435927",
+      "reading": "いまわしい",
+      "explanation": "嫌って避けたいほど、不快だったり不吉だったりする様子。"
+    },
+    {
+      "term": "不穏",
+      "sourceTitle": "不穏(フオン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E4%B8%8D%E7%A9%8F-616614",
+      "reading": "ふおん",
+      "explanation": "落ち着きがなく、何か悪いことが起こりそうな様子。"
+    },
+    {
+      "term": "ホワイトノイズ",
+      "sourceTitle": "ホワイトノイズとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%BB%E3%82%8F%E3%81%84%E3%81%A8%E3%81%AE%E3%81%84%E3%81%9A-134911",
+      "reading": "ほわいとのいず",
+      "explanation": "広い周波数帯で、ほぼ均等な強さを持つ雑音。"
+    },
+    {
+      "term": "暗視カメラ",
+      "sourceTitle": "暗視(アンシ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E6%9A%97%E8%A6%96-429245",
+      "reading": "あんしかめら",
+      "explanation": "暗い場所でも、赤外線などを利用して撮影するカメラ。"
+    },
+    {
+      "term": "音響効果",
+      "sourceTitle": "音響効果(オンキョウコウカ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%9F%B3%E9%9F%BF%E5%8A%B9%E6%9E%9C-455726",
+      "reading": "おんきょうこうか",
+      "explanation": "音を加えて、場面の雰囲気や出来事を伝える演出。"
+    },
+    {
+      "term": "パレイドリア",
+      "sourceTitle": "パレイドリアとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%B1%E3%82%8C%E3%81%84%E3%81%A9%E3%82%8A%E3%81%82-1197258",
+      "reading": "ぱれいどりあ",
+      "explanation": "模様や形などを、顔や見慣れたものとして捉える現象。"
+    },
+    {
+      "term": "シミュラクラ現象",
+      "sourceTitle": "シミュラクラ現象(シミュラクラゲンショウ)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%97%E3%81%BF%E3%82%86%E3%82%89%E3%81%8F%E3%82%89%E7%8F%BE%E8%B1%A1-2095205",
+      "reading": "しみゅらくらげんしょう",
+      "explanation": "三つの点の配置などを、人の顔のように感じる現象。"
+    },
+    {
+      "term": "疑似科学",
+      "sourceTitle": "疑似科学(ギジカガク)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E7%96%91%E4%BC%BC%E7%A7%91%E5%AD%A6-473484",
+      "reading": "ぎじかがく",
+      "explanation": "科学らしく見せながら、科学的な裏付けなどが乏しい主張。"
+    },
+    {
+      "term": "未確認生物",
+      "sourceTitle": "UMA一覧（120体） | 未確認生物研究所",
+      "url": "https://uma.earth/uma/",
+      "reading": "みかくにんせいぶつ",
+      "explanation": "目撃談などはあるが、存在が確認されていないとされる生物。"
+    },
+    {
+      "term": "UFO",
+      "sourceTitle": "UFO(ユーエフオー)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/ufo-3174156",
+      "reading": "ゆーふぉー",
+      "explanation": "何であるかを確認できていない飛行物体。宇宙船とは限らない。"
+    },
+    {
+      "term": "宇宙人",
+      "sourceTitle": "宇宙人(ウチュウジン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E5%AE%87%E5%AE%99%E4%BA%BA-440654",
+      "reading": "うちゅうじん",
+      "explanation": "地球以外の天体に住む知的な生物として、想像される存在。"
+    },
+    {
+      "term": "ミステリーサークル",
+      "sourceTitle": "ミステリーサークルとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%BF%E3%81%99%E3%81%A6%E3%82%8A%E3%83%BC%E3%81%95%E3%83%BC%E3%81%8F%E3%82%8B-897280",
+      "reading": "みすてりーさーくる",
+      "explanation": "畑の作物などが倒れ、円や幾何学模様になったもの。"
+    },
+    {
+      "term": "オーパーツ",
+      "sourceTitle": "オーパーツとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%81%B1%E3%83%BC%E3%81%A4-677033",
+      "reading": "おーぱーつ",
+      "explanation": "発見地や時代にそぐわない、と語られる遺物の呼び名。"
+    },
+    {
+      "term": "バミューダトライアングル",
+      "sourceTitle": "バーミューダトライアングルとは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E3%81%B0%E3%83%BC%E3%81%BF%E3%82%86%E3%83%BC%E3%81%A0%E3%81%A8%E3%82%89%E3%81%84%E3%81%82%E3%82%93%E3%81%90%E3%82%8B-598239",
+      "reading": "ばみゅーだとらいあんぐる",
+      "explanation": "船や航空機の失踪伝説で知られる、北大西洋の一海域。"
+    },
+    {
+      "term": "陰謀論",
+      "sourceTitle": "陰謀論(インボウロン)とは？ 意味や使い方 - コトバンク",
+      "url": "https://kotobank.jp/word/%E9%99%B0%E8%AC%80%E8%AB%96-674426",
+      "reading": "いんぼうろん",
+      "explanation": "出来事の背後に、集団の秘密の企てがあるとする説明の仕方。"
+    }
+  ],
+  "skipped": {
+    "既視感": "既存のデジャブと同義",
+    "交霊術": "既存の降霊術と同義",
+    "お祓い": "既存の祓いと同義",
+    "鳥肌が立つ": "既存の鳥肌と同じ現象",
+    "宗教ホラー": "今回は独立した語義の照合を保留",
+    "創作怪談": "出典の語義照合を保留",
+    "化け狐": "出典の語義照合を保留",
+    "禁足地": "出典の語義照合を保留",
+    "隠し部屋": "今回の恐怖分野の追加から除外",
+    "目撃談": "既存の目撃証言に近く今回は除外",
+    "怪奇趣味": "語義の確認を保留",
+    "超古代文明": "裏付けのある語義の整理を保留",
+    "コマ送り": "今回の恐怖分野の追加から除外"
+  }
+}

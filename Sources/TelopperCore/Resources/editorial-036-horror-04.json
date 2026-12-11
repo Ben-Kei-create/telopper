@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-04",
+  "entries": [
+    {
+      "term": "耳なし芳一",
+      "explanation": "亡霊に琵琶を聞かせる盲目の琵琶法師をめぐる怪談。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みみなしほういち",
+        "sources": [
+          "https://kotobank.jp/word/%E8%80%B3%E3%81%AA%E3%81%97%E8%8A%B3%E4%B8%80-1113400"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雪女",
+      "explanation": "雪の降る夜などに現れる女性の姿で語られる、伝承上の存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆきおんな",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9B%AA%E5%A5%B3-145001"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ろくろ首",
+      "explanation": "夜に首が長く伸びるなどと語られる、伝承上の妖怪。",
+      "aliases": [
+        "轆轤首"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろくろくび",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BD%86%E8%BD%A4%E9%A6%96-663507"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "のっぺらぼう",
+      "explanation": "顔に目や鼻や口がない姿として語られる、伝承上の妖怪。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "のっぺらぼう",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%AE%E3%81%A4%E3%81%BA%E3%82%89%E3%81%BC%E3%81%86-3215720"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一つ目小僧",
+      "explanation": "顔の中央に目が一つある、小僧姿の妖怪として語られる存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひとつめこぞう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%80%E3%81%A4%E7%9B%AE%E5%B0%8F%E5%83%A7-120357"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ぬらりひょん",
+      "explanation": "老人のような姿などで描かれる、日本の妖怪の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬらりひょん",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%AC%E3%82%89%E3%82%8A%E3%81%B2%E3%82%88%E3%82%93%E3%81%AE%E5%AD%AB-755394"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ぬりかべ",
+      "explanation": "夜道で壁のように行く手を遮る、と語られる妖怪。",
+      "aliases": [
+        "塗壁"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぬりかべ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A1%97%E5%A3%81-594341"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "一反木綿",
+      "explanation": "布のような姿で空を飛ぶ、と鹿児島などで語られる妖怪。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いったんもめん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%80%E5%8F%8D%E6%9C%A8%E7%B6%BF-1694499"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "からかさお化け",
+      "explanation": "古い傘が化けた姿として、絵や物語などに描かれる妖怪。",
+      "aliases": [
+        "唐傘お化け"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "からかさおばけ",
+        "sources": [
+          "https://mizuki.sakaiminato.net/road/road_pages/yokai_home/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "座敷童子",
+      "explanation": "家に住みつき幸運をもたらす、と東北などで語られる妖怪。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざしきわらし",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BA%A7%E6%95%B7%E7%AB%A5%E5%AD%90-837716"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "化け猫",
+      "explanation": "猫が不思議な力を持ち、人などに化けるとされる妖怪。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばけねこ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8C%96%E3%81%91%E7%8C%AB-600672"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "猫又",
+      "explanation": "年を経た猫が変じ、尾が分かれるなどと語られる妖怪。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねこまた",
+        "sources": [
+          "https://kotobank.jp/word/%E7%8C%AB%E5%8F%88-1698566"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狐火",
+      "explanation": "夜に野山などで見える、狐の仕業とされた怪しい光。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きつねび",
+        "sources": [
+          "https://kotobank.jp/word/%E7%8B%90%E7%81%AB-51118"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鬼火",
+      "explanation": "夜に墓地や野原などに現れる、と伝えられる怪しい火。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おにび",
+        "sources": [
+          "https://kotobank.jp/word/%E9%AC%BC%E7%81%AB-40864"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "青行灯",
+      "explanation": "百物語などと結び付けて語られ、妖怪画にも描かれる存在。",
+      "aliases": [
+        "青行燈"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あおあんどん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9D%92%E8%A1%8C%E7%81%AF-1694108"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "百鬼夜行",
+      "explanation": "さまざまな妖怪が、夜に群れをなして進むという伝承。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひゃっきやぎょう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%99%BE%E9%AC%BC%E5%A4%9C%E8%A1%8C-612861"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "丑三つ時",
+      "explanation": "昔の時刻の呼び名で、現在の午前二時ごろに当たる時間帯。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うしみつどき",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%91%E4%B8%89%E3%81%A4%E6%99%82-680858"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "異界",
+      "explanation": "日常の世界とは別の、神や霊などの世界として想像される場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いかい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%95%B0%E7%95%8C-201564"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "前世",
+      "explanation": "輪廻の考え方で、今の生より前に生きた世のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぜんせ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%89%8D%E4%B8%96-509348"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "来世",
+      "explanation": "輪廻などの考え方で、死後に生まれ変わる次の世。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らいせ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9D%A5%E4%B8%96-146730"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "成仏",
+      "explanation": "仏になること。また、死者が迷いから離れるとする仏教の語。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じょうぶつ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%88%90%E4%BB%8F-79801"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "呪物",
+      "explanation": "特別な霊力などが宿ると信じられ、信仰の対象になる物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じゅぶつ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%91%AA%E7%89%A9-78175"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "いわくつき",
+      "explanation": "人に知られていない、込み入った事情や由来があること。",
+      "aliases": [
+        "曰く付き"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いわくつき",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9B%B0%E4%BB%98-2009268"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "供養",
+      "explanation": "仏や死者などに供え物をし、敬い弔うなどの仏教的な行い。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くよう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BE%9B%E9%A4%8A-56127"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "慰霊",
+      "explanation": "亡くなった人の霊を、なぐさめるために行うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いれい",
+        "sources": [
+          "https://kotobank.jp/word/%E6%85%B0%E9%9C%8A-436570"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

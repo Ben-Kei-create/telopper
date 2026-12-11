@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-05",
+  "entries": [
+    {
+      "term": "厄払い",
+      "explanation": "災いを避けることを願い、神仏に祈るなどする習俗。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やくばらい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8E%84%E6%89%95%E3%81%84-647962"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "結界",
+      "explanation": "宗教上の目的などで、内と外を分けて定める境や区域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "けっかい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B5%90%E7%95%8C-59537"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "護符",
+      "explanation": "神仏の加護を願って身につけたり置いたりする、お守りの札。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごふ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%AD%B7%E7%AC%A6-65882"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "魔除け",
+      "explanation": "災いや悪いものを避けることを願う、物や習わし。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まよけ",
+        "sources": [
+          "https://kotobank.jp/word/%E9%AD%94%E9%99%A4%E3%81%91-635914"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "厄除け",
+      "explanation": "災難を避けることを願う、祈願やお守りなどの習わし。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "やくよけ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8E%84%E9%99%A4%E3%81%91-648030"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "盛り塩",
+      "explanation": "清めや縁起のために、器などへ塩を盛って置く習わし。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もりじお",
+        "sources": [
+          "https://kotobank.jp/jazhword/%E7%9B%9B%E3%82%8A%E5%A1%A9"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "清めの塩",
+      "explanation": "けがれなどを清めると考えられ、儀礼で用いられる塩。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きよめのしお",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B8%85%E3%82%81%E3%81%AE%E5%A1%A9-479965"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "破魔矢",
+      "explanation": "魔を払う願いを込め、正月などに授けられる飾りの矢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はまや",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A0%B4%E9%AD%94%E7%9F%A2-170855"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "注連縄",
+      "explanation": "神聖な場所などを区切り、示すために張られる縄。",
+      "aliases": [
+        "しめ縄"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しめなわ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B3%A8%E9%80%A3%E7%B8%84-75311"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鳥居",
+      "explanation": "神社の入り口などに立ち、神域との境を示す門。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とりい",
+        "sources": [
+          "https://kotobank.jp/word/%E9%B3%A5%E5%B1%85-106336"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "神域",
+      "explanation": "神社の境内など、神聖な場所として扱われる区域。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんいき",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A5%9E%E5%9F%9F-536635"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "忌み言葉",
+      "explanation": "縁起や習俗上の理由から、特定の場で避けられる言葉。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いみことば",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%8C%E3%81%BF%E8%A9%9E-3227313"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "忌日",
+      "explanation": "亡くなった日に当たる日。また、死後の供養を行う日。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きじつ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%8C%E6%97%A5-51232"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "弔い",
+      "explanation": "人の死を悲しみ、葬儀や供養などで故人をしのぶこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とむらい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BC%94%E3%81%84-584685"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "墓参り",
+      "explanation": "墓を訪ね、亡くなった人をしのび手を合わせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はかまいり",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A2%93%E5%8F%82%E3%82%8A-599861"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "卒塔婆",
+      "explanation": "仏塔に由来し、供養のため墓などに立てる板状のもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そとば",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%92%E5%A1%94%E5%A9%86-554839"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "迎え火",
+      "explanation": "盆の初めに、先祖の霊を迎えるしるしとしてたく火。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むかえび",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BF%8E%E3%81%88%E7%81%AB-140245"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "送り火",
+      "explanation": "盆の終わりなどに、先祖の霊を送るしるしとしてたく火。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おくりび",
+        "sources": [
+          "https://kotobank.jp/word/%E9%80%81%E3%82%8A%E7%81%AB-40116"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "精霊流し",
+      "explanation": "盆に先祖の霊を送るため、灯籠や舟などを流す行事。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しょうりょうながし",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B2%BE%E9%9C%8A%E6%B5%81%E3%81%97-533704"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "肝試し",
+      "explanation": "怖い場所などへ行き、度胸を試す遊びや催し。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きもだめし",
+        "sources": [
+          "https://kotobank.jp/word/%E8%82%9D%E8%A9%A6%E3%81%97-475896"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "廃屋",
+      "explanation": "人が住まなくなり、荒れたり使われなくなったりした家。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいおく",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BB%83%E5%B1%8B-598467"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "廃校",
+      "explanation": "学校を廃止すること。また、使われなくなった学校。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいこう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BB%83%E6%A0%A1-598706"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "開かずの間",
+      "explanation": "普段は開けない部屋や、開けるのを禁じられたとされる部屋。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あかずのま",
+        "sources": [
+          "https://kotobank.jp/word/%E9%96%8B%E3%81%8B%E3%81%9A%E3%81%AE%E9%96%93-422660"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "合わせ鏡",
+      "explanation": "鏡同士を向かい合わせ、映り込みが重なるようにすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あわせかがみ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%90%88%E3%82%8F%E3%81%9B%E9%8F%A1-3139905"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "市松人形",
+      "explanation": "子供の姿を写し、着せ替えなどができる日本人形の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いちまつにんぎょう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B8%82%E6%9D%BE%E4%BA%BA%E5%BD%A2-433697"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

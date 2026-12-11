@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-10",
-  "count": 8951,
+  "asOf": "2026-12-11",
+  "count": 9129,
   "terms": [
     {
       "term": "サウナ",
@@ -39544,6 +39544,736 @@
     },
     {
       "term": "バイキング",
+      "aliases": []
+    },
+    {
+      "term": "ホラー",
+      "aliases": []
+    },
+    {
+      "term": "ホラー映画",
+      "aliases": []
+    },
+    {
+      "term": "ホラー小説",
+      "aliases": []
+    },
+    {
+      "term": "ホラーゲーム",
+      "aliases": []
+    },
+    {
+      "term": "オカルトホラー",
+      "aliases": []
+    },
+    {
+      "term": "心霊ホラー",
+      "aliases": []
+    },
+    {
+      "term": "サイコスリラー",
+      "aliases": []
+    },
+    {
+      "term": "スリラー",
+      "aliases": []
+    },
+    {
+      "term": "ゴシックホラー",
+      "aliases": []
+    },
+    {
+      "term": "コズミックホラー",
+      "aliases": []
+    },
+    {
+      "term": "フォークホラー",
+      "aliases": []
+    },
+    {
+      "term": "クリーチャー",
+      "aliases": []
+    },
+    {
+      "term": "怪獣映画",
+      "aliases": []
+    },
+    {
+      "term": "ゾンビ",
+      "aliases": []
+    },
+    {
+      "term": "透明人間",
+      "aliases": []
+    },
+    {
+      "term": "人造人間",
+      "aliases": []
+    },
+    {
+      "term": "マッドサイエンティスト",
+      "aliases": []
+    },
+    {
+      "term": "サバイバルホラー",
+      "aliases": []
+    },
+    {
+      "term": "心霊写真",
+      "aliases": []
+    },
+    {
+      "term": "心霊映像",
+      "aliases": []
+    },
+    {
+      "term": "幽霊",
+      "aliases": []
+    },
+    {
+      "term": "幽霊屋敷",
+      "aliases": []
+    },
+    {
+      "term": "お化け屋敷",
+      "aliases": []
+    },
+    {
+      "term": "お化け",
+      "aliases": []
+    },
+    {
+      "term": "亡霊",
+      "aliases": []
+    },
+    {
+      "term": "怨霊",
+      "aliases": []
+    },
+    {
+      "term": "守護霊",
+      "aliases": []
+    },
+    {
+      "term": "背後霊",
+      "aliases": []
+    },
+    {
+      "term": "悪霊",
+      "aliases": []
+    },
+    {
+      "term": "霊魂",
+      "aliases": []
+    },
+    {
+      "term": "霊媒",
+      "aliases": []
+    },
+    {
+      "term": "口寄せ",
+      "aliases": []
+    },
+    {
+      "term": "イタコ",
+      "aliases": []
+    },
+    {
+      "term": "交霊会",
+      "aliases": []
+    },
+    {
+      "term": "自動書記",
+      "aliases": []
+    },
+    {
+      "term": "こっくりさん",
+      "aliases": []
+    },
+    {
+      "term": "ポルターガイスト",
+      "aliases": []
+    },
+    {
+      "term": "ラップ現象",
+      "aliases": []
+    },
+    {
+      "term": "念動力",
+      "aliases": []
+    },
+    {
+      "term": "念写",
+      "aliases": []
+    },
+    {
+      "term": "透視",
+      "aliases": []
+    },
+    {
+      "term": "千里眼",
+      "aliases": []
+    },
+    {
+      "term": "予知",
+      "aliases": []
+    },
+    {
+      "term": "予知夢",
+      "aliases": []
+    },
+    {
+      "term": "正夢",
+      "aliases": []
+    },
+    {
+      "term": "テレパシー",
+      "aliases": []
+    },
+    {
+      "term": "夢枕",
+      "aliases": []
+    },
+    {
+      "term": "明晰夢",
+      "aliases": []
+    },
+    {
+      "term": "ドッペルゲンガー",
+      "aliases": []
+    },
+    {
+      "term": "空耳",
+      "aliases": []
+    },
+    {
+      "term": "集団心理",
+      "aliases": []
+    },
+    {
+      "term": "恐怖心",
+      "aliases": []
+    },
+    {
+      "term": "身震い",
+      "aliases": []
+    },
+    {
+      "term": "総毛立つ",
+      "aliases": []
+    },
+    {
+      "term": "身の毛もよだつ",
+      "aliases": []
+    },
+    {
+      "term": "背筋が凍る",
+      "aliases": []
+    },
+    {
+      "term": "肝を冷やす",
+      "aliases": []
+    },
+    {
+      "term": "肝を潰す",
+      "aliases": []
+    },
+    {
+      "term": "固唾をのむ",
+      "aliases": []
+    },
+    {
+      "term": "不気味",
+      "aliases": []
+    },
+    {
+      "term": "薄気味悪い",
+      "aliases": []
+    },
+    {
+      "term": "禍々しい",
+      "aliases": [
+        "禍禍しい"
+      ]
+    },
+    {
+      "term": "おどろおどろしい",
+      "aliases": []
+    },
+    {
+      "term": "得体が知れない",
+      "aliases": []
+    },
+    {
+      "term": "怖いもの見たさ",
+      "aliases": []
+    },
+    {
+      "term": "怖じ気づく",
+      "aliases": []
+    },
+    {
+      "term": "怪談師",
+      "aliases": []
+    },
+    {
+      "term": "怪談会",
+      "aliases": []
+    },
+    {
+      "term": "怪談朗読",
+      "aliases": []
+    },
+    {
+      "term": "実話怪談",
+      "aliases": []
+    },
+    {
+      "term": "百物語",
+      "aliases": []
+    },
+    {
+      "term": "四谷怪談",
+      "aliases": []
+    },
+    {
+      "term": "皿屋敷",
+      "aliases": []
+    },
+    {
+      "term": "牡丹灯籠",
+      "aliases": []
+    },
+    {
+      "term": "雨月物語",
+      "aliases": []
+    },
+    {
+      "term": "耳なし芳一",
+      "aliases": []
+    },
+    {
+      "term": "雪女",
+      "aliases": []
+    },
+    {
+      "term": "ろくろ首",
+      "aliases": [
+        "轆轤首"
+      ]
+    },
+    {
+      "term": "のっぺらぼう",
+      "aliases": []
+    },
+    {
+      "term": "一つ目小僧",
+      "aliases": []
+    },
+    {
+      "term": "ぬらりひょん",
+      "aliases": []
+    },
+    {
+      "term": "ぬりかべ",
+      "aliases": [
+        "塗壁"
+      ]
+    },
+    {
+      "term": "一反木綿",
+      "aliases": []
+    },
+    {
+      "term": "からかさお化け",
+      "aliases": [
+        "唐傘お化け"
+      ]
+    },
+    {
+      "term": "座敷童子",
+      "aliases": []
+    },
+    {
+      "term": "化け猫",
+      "aliases": []
+    },
+    {
+      "term": "猫又",
+      "aliases": []
+    },
+    {
+      "term": "狐火",
+      "aliases": []
+    },
+    {
+      "term": "鬼火",
+      "aliases": []
+    },
+    {
+      "term": "青行灯",
+      "aliases": [
+        "青行燈"
+      ]
+    },
+    {
+      "term": "百鬼夜行",
+      "aliases": []
+    },
+    {
+      "term": "丑三つ時",
+      "aliases": []
+    },
+    {
+      "term": "異界",
+      "aliases": []
+    },
+    {
+      "term": "前世",
+      "aliases": []
+    },
+    {
+      "term": "来世",
+      "aliases": []
+    },
+    {
+      "term": "成仏",
+      "aliases": []
+    },
+    {
+      "term": "呪物",
+      "aliases": []
+    },
+    {
+      "term": "いわくつき",
+      "aliases": [
+        "曰く付き"
+      ]
+    },
+    {
+      "term": "供養",
+      "aliases": []
+    },
+    {
+      "term": "慰霊",
+      "aliases": []
+    },
+    {
+      "term": "厄払い",
+      "aliases": []
+    },
+    {
+      "term": "結界",
+      "aliases": []
+    },
+    {
+      "term": "護符",
+      "aliases": []
+    },
+    {
+      "term": "魔除け",
+      "aliases": []
+    },
+    {
+      "term": "厄除け",
+      "aliases": []
+    },
+    {
+      "term": "盛り塩",
+      "aliases": []
+    },
+    {
+      "term": "清めの塩",
+      "aliases": []
+    },
+    {
+      "term": "破魔矢",
+      "aliases": []
+    },
+    {
+      "term": "注連縄",
+      "aliases": [
+        "しめ縄"
+      ]
+    },
+    {
+      "term": "鳥居",
+      "aliases": []
+    },
+    {
+      "term": "神域",
+      "aliases": []
+    },
+    {
+      "term": "忌み言葉",
+      "aliases": []
+    },
+    {
+      "term": "忌日",
+      "aliases": []
+    },
+    {
+      "term": "弔い",
+      "aliases": []
+    },
+    {
+      "term": "墓参り",
+      "aliases": []
+    },
+    {
+      "term": "卒塔婆",
+      "aliases": []
+    },
+    {
+      "term": "迎え火",
+      "aliases": []
+    },
+    {
+      "term": "送り火",
+      "aliases": []
+    },
+    {
+      "term": "精霊流し",
+      "aliases": []
+    },
+    {
+      "term": "肝試し",
+      "aliases": []
+    },
+    {
+      "term": "廃屋",
+      "aliases": []
+    },
+    {
+      "term": "廃校",
+      "aliases": []
+    },
+    {
+      "term": "開かずの間",
+      "aliases": []
+    },
+    {
+      "term": "合わせ鏡",
+      "aliases": []
+    },
+    {
+      "term": "市松人形",
+      "aliases": []
+    },
+    {
+      "term": "ビスクドール",
+      "aliases": []
+    },
+    {
+      "term": "生き人形",
+      "aliases": []
+    },
+    {
+      "term": "蝋人形",
+      "aliases": [
+        "ろう人形"
+      ]
+    },
+    {
+      "term": "七不思議",
+      "aliases": []
+    },
+    {
+      "term": "トイレの花子さん",
+      "aliases": []
+    },
+    {
+      "term": "人面犬",
+      "aliases": []
+    },
+    {
+      "term": "きさらぎ駅",
+      "aliases": []
+    },
+    {
+      "term": "リミナルスペース",
+      "aliases": []
+    },
+    {
+      "term": "バックルーム",
+      "aliases": []
+    },
+    {
+      "term": "現代怪談",
+      "aliases": []
+    },
+    {
+      "term": "真偽不明",
+      "aliases": []
+    },
+    {
+      "term": "体験談",
+      "aliases": []
+    },
+    {
+      "term": "目撃証言",
+      "aliases": []
+    },
+    {
+      "term": "どんでん返し",
+      "aliases": []
+    },
+    {
+      "term": "後味が悪い",
+      "aliases": []
+    },
+    {
+      "term": "語り口",
+      "aliases": []
+    },
+    {
+      "term": "語り部",
+      "aliases": []
+    },
+    {
+      "term": "語り手",
+      "aliases": []
+    },
+    {
+      "term": "聞き手",
+      "aliases": []
+    },
+    {
+      "term": "話芸",
+      "aliases": []
+    },
+    {
+      "term": "口承",
+      "aliases": []
+    },
+    {
+      "term": "口伝",
+      "aliases": []
+    },
+    {
+      "term": "民間伝承",
+      "aliases": []
+    },
+    {
+      "term": "民俗学",
+      "aliases": []
+    },
+    {
+      "term": "座談会",
+      "aliases": []
+    },
+    {
+      "term": "対談",
+      "aliases": []
+    },
+    {
+      "term": "鼎談",
+      "aliases": []
+    },
+    {
+      "term": "車座",
+      "aliases": []
+    },
+    {
+      "term": "聞き書き",
+      "aliases": []
+    },
+    {
+      "term": "採話",
+      "aliases": []
+    },
+    {
+      "term": "遠野物語",
+      "aliases": []
+    },
+    {
+      "term": "今昔物語集",
+      "aliases": []
+    },
+    {
+      "term": "怪談噺",
+      "aliases": []
+    },
+    {
+      "term": "狐憑き",
+      "aliases": []
+    },
+    {
+      "term": "憑き物",
+      "aliases": []
+    },
+    {
+      "term": "悪魔",
+      "aliases": []
+    },
+    {
+      "term": "不吉",
+      "aliases": []
+    },
+    {
+      "term": "胸騒ぎ",
+      "aliases": []
+    },
+    {
+      "term": "忌まわしい",
+      "aliases": []
+    },
+    {
+      "term": "不穏",
+      "aliases": []
+    },
+    {
+      "term": "ホワイトノイズ",
+      "aliases": []
+    },
+    {
+      "term": "暗視カメラ",
+      "aliases": []
+    },
+    {
+      "term": "音響効果",
+      "aliases": []
+    },
+    {
+      "term": "パレイドリア",
+      "aliases": []
+    },
+    {
+      "term": "シミュラクラ現象",
+      "aliases": []
+    },
+    {
+      "term": "疑似科学",
+      "aliases": []
+    },
+    {
+      "term": "未確認生物",
+      "aliases": []
+    },
+    {
+      "term": "UFO",
+      "aliases": []
+    },
+    {
+      "term": "宇宙人",
+      "aliases": []
+    },
+    {
+      "term": "ミステリーサークル",
+      "aliases": []
+    },
+    {
+      "term": "オーパーツ",
+      "aliases": []
+    },
+    {
+      "term": "バミューダトライアングル",
+      "aliases": [
+        "バーミューダトライアングル"
+      ]
+    },
+    {
+      "term": "陰謀論",
       "aliases": []
     }
   ]

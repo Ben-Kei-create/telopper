@@ -5,8 +5,8 @@ final class BundledVocabularyTests: XCTestCase {
     func testPublishedPacksReachTheActualDictionaryAndEncyclopedia() {
         let words = GlossaryCatalog.bundledVocabulary
         let catalog = GlossaryCatalog()
-        XCTAssertEqual(words.count, 8582)
-        XCTAssertEqual(catalog.terms.count, 8764)
+        XCTAssertEqual(words.count, 8760)
+        XCTAssertEqual(catalog.terms.count, 8942)
         XCTAssertEqual(WordEncyclopedia(sessions: []).totalCount, catalog.terms.count)
         for term in words {
             XCTAssertFalse(term.metadata?.reading.isEmpty ?? true, term.id)
@@ -17,6 +17,24 @@ final class BundledVocabularyTests: XCTestCase {
         for term in catalog.terms where bundledIDs.contains(term.id) {
             let example = term.requiresContext == true ? term.contextPhrases!.first! : "「\(term.term)」の話をした。"
             XCTAssertTrue(catalog.candidates(in: example).contains { $0.id == term.id }, term.id)
+        }
+    }
+
+    func testHorrorWordsKeepOrdinaryAndMedicalMeaningsSeparate() {
+        let catalog = GlossaryCatalog()
+        let cases: [(String, String, String)] = [
+            ("透視", "超能力の透視でカードを当てる。", "病院で胃の透視検査を受ける。"),
+            ("バックルーム", "バックルームの都市伝説が怖い。", "商品の在庫はバックルームにある。"),
+            ("亡霊", "怪談に出てくる亡霊の話をする。", "過去の体制の亡霊がよみがえる。"),
+            ("肝を潰す", "予想外で肝を潰した。", "料理で魚の肝を潰す。"),
+            ("肝を冷やす", "事故になりそうで肝を冷やした。", "魚の肝を冷やす。")
+        ]
+        for (term, positive, negative) in cases {
+            XCTAssertTrue(catalog.candidates(in: positive).contains { $0.term == term }, positive)
+            XCTAssertFalse(catalog.candidates(in: negative).contains { $0.term == term }, negative)
+        }
+        for term in ["座談会", "百物語", "心霊写真", "幽霊", "フォークホラー", "きさらぎ駅"] {
+            XCTAssertTrue(catalog.candidates(in: "今日は「\(term)」の話をする。").contains { $0.term == term }, term)
         }
     }
 

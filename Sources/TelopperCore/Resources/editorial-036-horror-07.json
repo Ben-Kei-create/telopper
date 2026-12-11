@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-07",
+  "entries": [
+    {
+      "term": "対談",
+      "explanation": "二人が、ある話題について向かい合って話し合うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいだん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AF%BE%E8%AB%87-557756"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "鼎談",
+      "explanation": "三人が集まり、ある話題について話し合うこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ていだん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%BC%8E%E8%AB%87-574523"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "車座",
+      "explanation": "輪になり、中央を囲むように人が座ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くるまざ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BB%8A%E5%BA%A7-486525"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聞き書き",
+      "explanation": "人から聞いた話を、書き留めて記録にすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ききがき",
+        "sources": [
+          "https://www.town.kimobetsu.hokkaido.jp/common/img/content/content_20220304_163702.pdf#page=2"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "採話",
+      "explanation": "伝承や昔話などを、人から聞いて集めること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいわ",
+        "sources": [
+          "https://www.mg.emb-japan.go.jp/files/000327393.pdf#page=18"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "遠野物語",
+      "explanation": "柳田国男が、岩手県遠野の伝承などをまとめた著作。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とおのものがたり",
+        "sources": [
+          "https://kotobank.jp/word/%E9%81%A0%E9%87%8E%E7%89%A9%E8%AA%9E-581925"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "今昔物語集",
+      "explanation": "インド・中国・日本の話を集めた、平安時代末期の説話集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こんじゃくものがたりしゅう",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BB%8A%E6%98%94%E7%89%A9%E8%AA%9E%E9%9B%86-67264"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怪談噺",
+      "explanation": "幽霊や怪異を題材に、人を怖がらせる落語などの噺。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいだんばなし",
+        "sources": [
+          "https://kotobank.jp/word/%E6%80%AA%E8%AB%87%E5%99%BA-225327"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "狐憑き",
+      "explanation": "狐が人に取りついた状態として、かつて信じられたもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きつねつき",
+        "sources": [
+          "https://kotobank.jp/word/%E7%8B%90%E6%86%91%E3%81%8D-241776"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "憑き物",
+      "explanation": "人に取りついて影響を与えると信じられてきた霊など。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "つきもの",
+        "sources": [
+          "https://kotobank.jp/word/%E6%86%91%E3%81%8D%E7%89%A9-571255"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "悪魔",
+      "explanation": "人を悪へ誘い害を及ぼすとされる、宗教や物語上の存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくま",
+        "sources": [
+          "https://kotobank.jp/word/%E6%82%AA%E9%AD%94-24769"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "不吉",
+      "explanation": "悪いことが起こりそうだと感じられること。また、その様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふきつ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8D%E5%90%89-616943"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "胸騒ぎ",
+      "explanation": "よくないことが起こりそうで、気持ちが落ち着かないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "むなさわぎ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%83%B8%E9%A8%92%E3%81%8E-642071"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "忌まわしい",
+      "explanation": "嫌って避けたいほど、不快だったり不吉だったりする様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いまわしい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%8C%E3%81%BE%E3%82%8F%E3%81%97%E3%81%84-435927"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "不穏",
+      "explanation": "落ち着きがなく、何か悪いことが起こりそうな様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふおん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8D%E7%A9%8F-616614"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホワイトノイズ",
+      "explanation": "広い周波数帯で、ほぼ均等な強さを持つ雑音。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ほわいとのいず",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BB%E3%82%8F%E3%81%84%E3%81%A8%E3%81%AE%E3%81%84%E3%81%9A-134911"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "暗視カメラ",
+      "explanation": "暗い場所でも、赤外線などを利用して撮影するカメラ。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "あんしかめら",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9A%97%E8%A6%96-429245"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "音響効果",
+      "explanation": "音を加えて、場面の雰囲気や出来事を伝える演出。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "おんきょうこうか",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9F%B3%E9%9F%BF%E5%8A%B9%E6%9E%9C-455726"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "パレイドリア",
+      "explanation": "模様や形などを、顔や見慣れたものとして捉える現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぱれいどりあ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%B1%E3%82%8C%E3%81%84%E3%81%A9%E3%82%8A%E3%81%82-1197258"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "シミュラクラ現象",
+      "explanation": "三つの点の配置などを、人の顔のように感じる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しみゅらくらげんしょう",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%97%E3%81%BF%E3%82%86%E3%82%89%E3%81%8F%E3%82%89%E7%8F%BE%E8%B1%A1-2095205"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "疑似科学",
+      "explanation": "科学らしく見せながら、科学的な裏付けなどが乏しい主張。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "ぎじかがく",
+        "sources": [
+          "https://kotobank.jp/word/%E7%96%91%E4%BC%BC%E7%A7%91%E5%AD%A6-473484"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "未確認生物",
+      "explanation": "目撃談などはあるが、存在が確認されていないとされる生物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みかくにんせいぶつ",
+        "sources": [
+          "https://uma.earth/uma/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "UFO",
+      "explanation": "何であるかを確認できていない飛行物体。宇宙船とは限らない。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆーふぉー",
+        "sources": [
+          "https://kotobank.jp/word/ufo-3174156"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "宇宙人",
+      "explanation": "地球以外の天体に住む知的な生物として、想像される存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うちゅうじん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AE%87%E5%AE%99%E4%BA%BA-440654"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ミステリーサークル",
+      "explanation": "畑の作物などが倒れ、円や幾何学模様になったもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みすてりーさーくる",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BF%E3%81%99%E3%81%A6%E3%82%8A%E3%83%BC%E3%81%95%E3%83%BC%E3%81%8F%E3%82%8B-897280"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

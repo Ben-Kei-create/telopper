@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-01",
+  "entries": [
+    {
+      "term": "ホラー",
+      "explanation": "恐怖や不安を感じさせることを主題にした作品のジャンル。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほらー",
+        "sources": [
+          "https://kotobank.jp/ejword/horror"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホラー映画",
+      "explanation": "怪異や脅威を描き、観客に恐怖を感じさせる映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほらーえいが",
+        "sources": [
+          "https://kotobank.jp/word/%E6%81%90%E6%80%96%E6%98%A0%E7%94%BB-1301698"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホラー小説",
+      "explanation": "怪異や不安な出来事を通して、恐怖を描く小説。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほらーしょうせつ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BB%E3%82%89%E3%83%BC%E5%B0%8F%E8%AA%AC-161935"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ホラーゲーム",
+      "explanation": "不気味な状況や脅威を体験する、恐怖を主題にしたゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ほらーげーむ",
+        "sources": [
+          "https://www.capcom.co.jp/ir/data/pdf/annual/2025/annual_2025_dev_03.pdf#page=1"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "オカルトホラー",
+      "explanation": "悪霊や呪いなど、超自然的な題材を扱うホラー作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おかるとほらー",
+        "sources": [
+          "https://web.kawade.co.jp/tameshiyomi/76105/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心霊ホラー",
+      "explanation": "幽霊や霊にまつわる出来事を中心に描くホラー作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんれいほらー",
+        "sources": [
+          "https://web.kawade.co.jp/tameshiyomi/76105/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サイコスリラー",
+      "explanation": "登場人物の心理や認識の揺らぎで、緊張や不安を生む作品。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さいこすりらー",
+        "sources": [
+          "https://eikaiwa.dmm.com/uknow/questions/115353/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "スリラー",
+      "explanation": "危機や謎をめぐる緊張で、はらはらさせる作品のジャンル。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "すりらー",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%99%E3%82%8A%E3%82%89%E3%83%BC-3156817"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゴシックホラー",
+      "explanation": "古城や古い屋敷などを舞台に、怪異や陰鬱さを描くホラー。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ごしっくほらー",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%94%E3%81%97%E3%81%A4%E3%81%8F%E3%81%BB%E3%82%89%E3%83%BC-671292"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "コズミックホラー",
+      "explanation": "人の理解を超える存在や宇宙への恐怖を描くホラー。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こずみっくほらー",
+        "sources": [
+          "https://media.kyoto-seika.ac.jp/yoikurage/2024/12/03/%E3%81%84%E3%81%82%E3%81%84%E3%81%82%E3%80%80%E3%81%8F%E3%81%A8%E3%81%85%E3%82%8B%E3%81%B5%EF%BC%81/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "フォークホラー",
+      "explanation": "土地の伝承や習俗、閉じた共同体などを題材にするホラー。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ふぉーくほらー",
+        "sources": [
+          "https://www.bfi.org.uk/features/where-begin-with-folk-horror"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "クリーチャー",
+      "explanation": "作品などに登場する、異形の生物や想像上の存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くりーちゃー",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8F%E3%82%8A%E3%83%BC%E3%81%A1%E3%82%84%E3%83%BC-485956"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怪獣映画",
+      "explanation": "巨大な怪獣と人間社会との遭遇や対立などを描く映画。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいじゅうえいが",
+        "sources": [
+          "https://kotobank.jp/word/%E6%80%AA%E7%8D%A3%E6%98%A0%E7%94%BB-1286313"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ゾンビ",
+      "explanation": "死後に動き出す存在として、伝承や作品に描かれるもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぞんび",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%9E%E3%82%93%E3%81%B3-3213495"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "透明人間",
+      "explanation": "姿が見えなくなった人間として、物語に登場する存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうめいにんげん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%80%8F%E6%98%8E%E4%BA%BA%E9%96%93-724684"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人造人間",
+      "explanation": "人の手で作られた人間や人間に似た存在という創作上の概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じんぞうにんげん",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%BA%E9%80%A0%E4%BA%BA%E9%96%93-82148"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "マッドサイエンティスト",
+      "explanation": "危険な研究などに没頭する科学者として描かれる登場人物。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まっどさいえんてぃすと",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BE%E3%81%A4%E3%81%A9%E3%81%95%E3%81%84%E3%81%88%E3%82%93%E3%81%A6%E3%81%84%E3%81%99%E3%81%A8-676125"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "サバイバルホラー",
+      "explanation": "脅威から逃れ、生き延びることを中心にしたホラーゲーム。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さばいばるほらー",
+        "sources": [
+          "https://www.capcom.co.jp/ir/news/html/260608.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心霊写真",
+      "explanation": "霊の姿などが写ったとされ、心霊の話題になる写真。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんれいしゃしん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%83%E9%9C%8A%E7%8F%BE%E8%B1%A1-82770"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "心霊映像",
+      "explanation": "霊や怪現象が映ったとされ、心霊の話題になる映像。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんれいえいぞう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%83%E9%9C%8A%E7%8F%BE%E8%B1%A1-82770"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "幽霊",
+      "explanation": "死者の霊が姿を現したものとして、伝承などで語られる存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうれい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B9%BD%E9%9C%8A-144922"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "幽霊屋敷",
+      "explanation": "幽霊が出るといわれる屋敷や、それを題材にした場所。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆうれいやしき",
+        "sources": [
+          "https://kotobank.jp/word/%E5%B9%BD%E9%9C%8A%E5%B1%8B%E6%95%B7-687690"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お化け屋敷",
+      "explanation": "お化けなどの仕掛けで、客を怖がらせる遊戯施設。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おばけやしき",
+        "sources": [
+          "https://prtimes.jp/main/html/rd/p/000002135.000001110.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "お化け",
+      "explanation": "人や動物などが変化した怪しい存在という、伝承上の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おばけ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8C%96%E3%81%91%E7%89%A9-113963"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "亡霊",
+      "explanation": "亡くなった人の霊として、物語などに現れる存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼうれい",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%A1%E9%9C%8A-628751"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "亡霊が現れた",
+        "亡霊の姿を見た",
+        "幽霊や亡霊の話",
+        "怪談に出てくる亡霊"
+      ],
+      "excludedFromChallenge": true
+    }
+  ]
+}

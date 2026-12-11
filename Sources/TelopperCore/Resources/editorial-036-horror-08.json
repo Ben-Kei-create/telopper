@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-08",
+  "entries": [
+    {
+      "term": "オーパーツ",
+      "explanation": "発見地や時代にそぐわない、と語られる遺物の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おーぱーつ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8A%E3%83%BC%E3%81%B1%E3%83%BC%E3%81%A4-677033"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "バミューダトライアングル",
+      "explanation": "船や航空機の失踪伝説で知られる、北大西洋の一海域。",
+      "aliases": [
+        "バーミューダトライアングル"
+      ],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばみゅーだとらいあんぐる",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%B0%E3%83%BC%E3%81%BF%E3%82%86%E3%83%BC%E3%81%A0%E3%81%A8%E3%82%89%E3%81%84%E3%81%82%E3%82%93%E3%81%90%E3%82%8B-598239"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "陰謀論",
+      "explanation": "出来事の背後に、集団の秘密の企てがあるとする説明の仕方。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いんぼうろん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%99%B0%E8%AC%80%E8%AB%96-674426"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

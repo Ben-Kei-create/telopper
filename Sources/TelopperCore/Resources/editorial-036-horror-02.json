@@ -1,0 +1,546 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-02",
+  "entries": [
+    {
+      "term": "怨霊",
+      "explanation": "恨みを抱き、災いをもたらすと信じられてきた死者の霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おんりょう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%80%A8%E9%9C%8A-42048"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "守護霊",
+      "explanation": "特定の人を守る存在として、信仰などで語られる霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しゅごれい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%AE%88%E8%AD%B7%E9%9C%8A-170968"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "背後霊",
+      "explanation": "人の背後についている存在として、心霊の話で語られる霊。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "はいごれい",
+        "sources": [
+          "https://kotobank.jp/word/%E8%83%8C%E5%BE%8C%E9%9C%8A-598729"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "悪霊",
+      "explanation": "人に害や災いを及ぼすと信じられてきた霊の呼び名。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あくりょう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%82%AA%E9%9C%8A-24820"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "excludedFromChallenge": true
+    },
+    {
+      "term": "霊魂",
+      "explanation": "肉体とは別に存在すると考えられてきた、精神的なもの。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいこん",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9C%8A%E9%AD%82-151260"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "霊媒",
+      "explanation": "霊と人の間を取り持つとされる、人や働きのこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "れいばい",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9C%8A%E5%AA%92-151347"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "口寄せ",
+      "explanation": "霊などを招き、その言葉を伝えるとされる宗教的な行為。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くちよせ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8F%A3%E5%AF%84%E3%81%9B-55507"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "イタコ",
+      "explanation": "東北地方などで、口寄せなどを行ってきた民間の宗教者。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いたこ",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%84%E3%81%9F%E3%81%93-432932"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "交霊会",
+      "explanation": "霊との交流を試みる目的で開かれる、心霊主義の集まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうれいかい",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%A4%E9%9C%8A%E4%BC%9A-63416"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "自動書記",
+      "explanation": "意識的な意図によらず、文字などを書くとされる現象や技法。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じどうしょき",
+        "sources": [
+          "https://kotobank.jp/word/%E8%87%AA%E5%8B%95%E6%9B%B8%E8%A8%98-74412"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "こっくりさん",
+      "explanation": "霊などに質問すると答えが示される、とされる占い遊び。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こっくりさん",
+        "sources": [
+          "https://kotobank.jp/word/%E7%8B%90%E7%8B%97%E7%8B%B8%E6%A7%98-2039041"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ポルターガイスト",
+      "explanation": "物音や物の移動などが、霊の働きと結び付けられる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぽるたーがいすと",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%BD%E3%82%8B%E3%81%9F%E3%83%BC%E3%81%8C%E3%81%84%E3%81%99%E3%81%A8-3181252"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ラップ現象",
+      "explanation": "原因の分からない音が、心霊の働きとして語られる現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "らっぷげんしょう",
+        "sources": [
+          "https://psi-science.org/kokoro/psij/backnomber/pdf/matome/psij-409-414.pdf#page=63"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "念動力",
+      "explanation": "触れずに物を動かせるとされる、超能力の一種。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねんどうりょく",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%B5%E5%8B%95-111712"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "念写",
+      "explanation": "思い浮かべた像を写真などに写せるとする、超能力の概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ねんしゃ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BF%B5%E5%86%99-111675"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "透視",
+      "explanation": "遮られて見えないものを、見通せるとする超能力の概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "とうし",
+        "sources": [
+          "https://kotobank.jp/word/%E9%80%8F%E8%A6%96-103593"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "超能力の透視",
+        "透視能力で当てる",
+        "透視で見えない物を当てる",
+        "透視ができる超能力者"
+      ]
+    },
+    {
+      "term": "千里眼",
+      "explanation": "遠くの出来事まで見通せるとされる、伝説的な能力。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せんりがん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8D%83%E9%87%8C%E7%9C%BC-89006"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "予知",
+      "explanation": "まだ起きていない出来事を、あらかじめ知ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よち",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%88%E7%9F%A5-146283"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "予知夢",
+      "explanation": "後で起きる出来事を、先に知らせたと受け取られる夢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よちむ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%BA%88%E7%9F%A5%E5%A4%A2-745382"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "正夢",
+      "explanation": "夢で見た出来事が、後に現実になったとされる夢。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まさゆめ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%AD%A3%E5%A4%A2-546442"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "テレパシー",
+      "explanation": "感覚や言葉を介さず、心が伝わるとする超能力の概念。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "てれぱしー",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A6%E3%82%8C%E3%81%B1%E3%81%97%E3%83%BC-3159986"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "夢枕",
+      "explanation": "夢の中で、神仏や死者などが現れるとされる枕元。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ゆめまくら",
+        "sources": [
+          "https://kotobank.jp/word/%E5%A4%A2%E6%9E%95-652352"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "夢枕に立つ",
+        "夢枕に現れる",
+        "夢枕に立った"
+      ]
+    },
+    {
+      "term": "明晰夢",
+      "explanation": "眠りながら、自分が夢を見ていると自覚している夢。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "めいせきむ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%98%8E%E6%99%B0%E5%A4%A2-395414"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "ドッペルゲンガー",
+      "explanation": "自分と同じ姿の存在を見るという、伝承や物語の題材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どっぺるげんがー",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A9%E3%81%A4%E3%81%BA%E3%82%8B%E3%81%92%E3%82%93%E3%81%8C%E3%83%BC-3189632"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "空耳",
+      "explanation": "実際にはない音や言葉が、聞こえたように感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そらみみ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A9%BA%E8%80%B3-555486"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

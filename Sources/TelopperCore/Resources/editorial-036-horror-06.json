@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-06",
+  "entries": [
+    {
+      "term": "ビスクドール",
+      "explanation": "釉薬をかけない磁器を、頭部などに用いた西洋の人形。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "びすくどーる",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%B3%E3%81%99%E3%81%8F%E3%81%A9%E3%83%BC%E3%82%8B-610170"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "生き人形",
+      "explanation": "本物の人のように精巧に作り、見世物などにした人形。",
+      "aliases": [],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "いきにんぎょう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%94%9F%E3%81%8D%E4%BA%BA%E5%BD%A2-431289"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "蝋人形",
+      "explanation": "蝋を材料に、人物の姿などを写して作った人形。",
+      "aliases": [
+        "ろう人形"
+      ],
+      "metadata": {
+        "category": "lifestyle",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ろうにんぎょう",
+        "sources": [
+          "https://kotobank.jp/word/%E8%9D%8B%E4%BA%BA%E5%BD%A2-662831"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "七不思議",
+      "explanation": "ある場所などに伝わる、七つの不思議な話や現象。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ななふしぎ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%83%E4%B8%8D%E6%80%9D%E8%AD%B0-108317"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "トイレの花子さん",
+      "explanation": "学校のトイレに現れる少女として語られる、都市伝説の存在。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "といれのはなこさん",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A8%E3%81%84%E3%82%8C%E3%81%AE%E8%8A%B1%E5%AD%90%E3%81%95%E3%82%93-754562"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "人面犬",
+      "explanation": "人の顔をした犬がいる、と語られて広まった都市伝説。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じんめんけん",
+        "sources": [
+          "https://hon.gakken.jp/book/1020416200"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "きさらぎ駅",
+      "explanation": "ネットの怪談で、現実にない駅へ着いた体験として語られる話。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きさらぎえき",
+        "sources": [
+          "https://train.entetsu.co.jp//kisaragieki"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "リミナルスペース",
+      "explanation": "無人の通路など、日常的なのに不気味に感じる空間の表現。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "りみなるすぺーす",
+        "sources": [
+          "https://ja.wiktionary.org/wiki/%E3%83%AA%E3%83%9F%E3%83%8A%E3%83%AB%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "不気味なリミナルスペース",
+        "無人のリミナルスペース",
+        "ホラーのリミナルスペース"
+      ]
+    },
+    {
+      "term": "バックルーム",
+      "explanation": "出口のない部屋などへ迷い込む、とネットで語られる創作怪談。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ばっくるーむ",
+        "sources": [
+          "https://store.steampowered.com/app/1943950/EscapetheBackrooms/?l=japanese"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "バックルームの都市伝説",
+        "ホラーのバックルーム",
+        "バックルームの怪談",
+        "バックルームに迷い込む"
+      ]
+    },
+    {
+      "term": "現代怪談",
+      "explanation": "現代の暮らしや場所、体験談などを題材にした怪談。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "げんだいかいだん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%80%AA%E8%AB%87-457938"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "真偽不明",
+      "explanation": "ある情報が本当かどうか、確かめられていないこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "しんぎふめい",
+        "sources": [
+          "https://kotobank.jp/ejword/unconfirmed%20information"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "体験談",
+      "explanation": "自分が実際に経験した出来事として、人に話す内容。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "たいけんだん",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B5%8C%E9%A8%93%E8%AB%87-2033530"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "目撃証言",
+      "explanation": "出来事を直接見た人が、その内容について述べること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "もくげきしょうげん",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9B%AE%E6%92%83%E8%A8%BC%E8%A8%80-2099872"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "どんでん返し",
+      "explanation": "物語などの終盤で、それまでの見方や状況が大きく変わること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "どんでんがえし",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%A9%E3%82%93%E3%81%A7%E3%82%93%E8%BF%94%E3%81%97-586766"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "後味が悪い",
+      "explanation": "物事が終わった後にも、不快な気持ちが残ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "あとあじがわるい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%8C%E5%91%B3-425833"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "後味の悪い"
+      ]
+    },
+    {
+      "term": "語り口",
+      "explanation": "話を語るときの、言葉遣いや調子、進め方の特徴。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたりくち",
+        "sources": [
+          "https://kotobank.jp/word/%E8%AA%9E%E3%82%8A%E5%8F%A3-463805"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語り部",
+      "explanation": "昔話や経験、伝承などを、人に語って伝える役目の人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたりべ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%AA%9E%E3%82%8A%E9%83%A8-825206"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "語り手",
+      "explanation": "話や物語を語る人。また、作品の中で物語を語る立場。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたりて",
+        "sources": [
+          "https://kotobank.jp/word/%E8%AA%9E%E3%82%8A%E6%89%8B-463810"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "聞き手",
+      "explanation": "話や音楽などを聞く側の人。また、話を聞き出す役の人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ききて",
+        "sources": [
+          "https://kotobank.jp/word/%E8%81%9E%E6%96%B9-472661"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "話芸",
+      "explanation": "落語や講談など、話す技術で人を楽しませる芸。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "わげい",
+        "sources": [
+          "https://kotobank.jp/word/%E8%A9%B1%E8%8A%B8-664939"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "口承",
+      "explanation": "文字に書かず、口で話すことによって伝えていくこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こうしょう",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8F%A3%E6%89%BF-495664"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "口伝",
+      "explanation": "教えや技術などを、文字ではなく口頭で伝えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "くでん",
+        "sources": [
+          "https://kotobank.jp/word/%E5%8F%A3%E4%BC%9D-55629"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "民間伝承",
+      "explanation": "人々の間で受け継がれてきた、昔話や習俗など。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みんかんでんしょう",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B0%91%E9%96%93%E4%BC%9D%E6%89%BF-140012"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "民俗学",
+      "explanation": "暮らしや習俗、伝承などから、人々の文化を研究する学問。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みんぞくがく",
+        "sources": [
+          "https://kotobank.jp/word/%E6%B0%91%E4%BF%97%E5%AD%A6-140105"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "座談会",
+      "explanation": "複数の人が集まり、ある話題について意見や経験を語り合う会。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ざだんかい",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BA%A7%E8%AB%87%E4%BC%9A-510871"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "batchId": "editorial-036-horror-03",
+  "entries": [
+    {
+      "term": "集団心理",
+      "explanation": "人が集団の中で示す、感情や判断の傾向のこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "nature",
+        "tags": [
+          "technical"
+        ],
+        "era": "unspecified",
+        "reading": "しゅうだんしんり",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9B%86%E5%9B%A3%E5%BF%83%E7%90%86-1691321"
+        ]
+      },
+      "conversationTags": [
+        "analysis",
+        "curiosity"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "恐怖心",
+      "explanation": "危険や脅威などを感じたときに生じる、恐れる気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きょうふしん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%81%90%E6%80%96%E5%BF%83-2029528"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "身震い",
+      "explanation": "寒さや恐怖、強い感情などで、体が震えること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みぶるい",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BA%AB%E9%9C%87%E3%81%84-639532"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "総毛立つ",
+      "explanation": "恐怖や驚きなどで、全身の毛が立つように感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "そうけだつ",
+        "sources": [
+          "https://kotobank.jp/word/%E7%B7%8F%E6%AF%9B%E7%AB%8B%E3%81%A4-552132"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "総毛立った",
+        "総毛立つような"
+      ]
+    },
+    {
+      "term": "身の毛もよだつ",
+      "explanation": "全身の毛が逆立つような、強い恐ろしさを表す言い方。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "みのけもよだつ",
+        "sources": [
+          "https://kotobank.jp/word/%E8%BA%AB%E3%81%AE%E6%AF%9B%E3%81%8C%E3%82%88%E3%81%A0%E3%81%A4-639368"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "身の毛もよだった",
+        "身の毛がよだつ"
+      ]
+    },
+    {
+      "term": "背筋が凍る",
+      "explanation": "強い恐怖で、背中が冷たくなるように感じることのたとえ。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "せすじがこおる",
+        "sources": [
+          "https://kotobank.jp/word/%E8%83%8C%E7%AD%8B%E3%81%8C%E5%AF%92%E3%81%8F%E3%81%AA%E3%82%8B-547704"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "背筋が凍った",
+        "背筋が凍りつく"
+      ]
+    },
+    {
+      "term": "肝を冷やす",
+      "explanation": "危ない場面などで、ひやりとして強く驚くこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きもをひやす",
+        "sources": [
+          "https://kotobank.jp/word/%E8%82%9D%E3%82%92%E5%86%B7%E3%82%84%E3%81%99-475875"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "危なくて肝を冷やす",
+        "肝を冷やす思い",
+        "肝を冷やした"
+      ]
+    },
+    {
+      "term": "肝を潰す",
+      "explanation": "思いがけないことに、非常に驚いたり恐れたりすること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "きもをつぶす",
+        "sources": [
+          "https://kotobank.jp/word/%E8%82%9D%E3%82%92%E6%BD%B0%E3%81%99-475873"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "requiresContext": true,
+      "contextPhrases": [
+        "驚いて肝を潰す",
+        "肝を潰すほど驚く",
+        "肝を潰した"
+      ]
+    },
+    {
+      "term": "固唾をのむ",
+      "explanation": "物事の成り行きを、緊張してじっと見守ること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かたずをのむ",
+        "sources": [
+          "https://kotobank.jp/word/%E5%9B%BA%E5%94%BE-463470"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "固唾を呑む",
+        "固唾をのんだ",
+        "固唾を呑んだ"
+      ]
+    },
+    {
+      "term": "不気味",
+      "explanation": "正体や理由が分からず、何となく怖く感じられる様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぶきみ",
+        "sources": [
+          "https://kotobank.jp/word/%E4%B8%8D%E6%B0%97%E5%91%B3-616992"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "薄気味悪い",
+      "explanation": "はっきりした理由がなくても、何となく怖く不快な様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うすきみわるい",
+        "sources": [
+          "https://kotobank.jp/word/%E8%96%84%E6%B0%97%E5%91%B3%E6%82%AA%E3%81%84-439809"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "禍々しい",
+      "explanation": "悪いことが起こりそうで、不吉に感じられる様子。",
+      "aliases": [
+        "禍禍しい"
+      ],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "まがまがしい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%A6%8D%E7%A6%8D%E3%81%97%E3%81%84-633405"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "おどろおどろしい",
+      "explanation": "不気味で大げさな雰囲気があり、恐ろしく感じられる様子。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おどろおどろしい",
+        "sources": [
+          "https://kotobank.jp/word/%E3%81%8A%E3%81%A9%E3%82%8D%E3%81%8A%E3%81%A9%E3%82%8D%E3%81%97%E3%81%84-221207"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "得体が知れない",
+      "explanation": "正体や本当の様子が分からず、不安を感じること。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "えたいがしれない",
+        "sources": [
+          "https://kotobank.jp/word/%E5%BE%97%E4%BD%93-445048"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "得体の知れない"
+      ]
+    },
+    {
+      "term": "怖いもの見たさ",
+      "explanation": "怖いと思いながらも、かえって見たくなる気持ち。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "こわいものみたさ",
+        "sources": [
+          "https://kotobank.jp/word/%E6%80%96%E3%81%84%E3%82%82%E3%81%AE%E8%A6%8B%E3%81%9F%E3%81%95-505699"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怖じ気づく",
+      "explanation": "恐れや不安にとらわれ、行動する勇気をなくすこと。",
+      "aliases": [],
+      "metadata": {
+        "category": "everyday",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "おじけづく",
+        "sources": [
+          "https://kotobank.jp/jazhword/%E6%80%96%E3%81%98%E6%B0%97%E3%81%A5%E3%81%8F"
+        ]
+      },
+      "conversationTags": [
+        "empathy"
+      ],
+      "matchesWholeKanjiWord": true,
+      "contextPhrases": [
+        "怖じ気づいた",
+        "おじけづいた"
+      ]
+    },
+    {
+      "term": "怪談師",
+      "explanation": "怖い話や不思議な体験談を、人に語って聞かせる人。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいだんし",
+        "sources": [
+          "https://www.bunsou.jp/kaidan/"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怪談会",
+      "explanation": "怪談を語ったり聞いたりするために、人が集まる催し。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいだんかい",
+        "sources": [
+          "https://kotobank.jp/word/%E7%99%BE%E7%89%A9%E8%AA%9E-612803"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "怪談朗読",
+      "explanation": "書かれた怪談を、声に出して読んで聞かせること。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "かいだんろうどく",
+        "sources": [
+          "https://www.library.pref.ishikawa.lg.jp/shosho/detail/bib/1000001335257"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "実話怪談",
+      "explanation": "実際の体験や証言をもとにしたものとして語られる怪談。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "じつわかいだん",
+        "sources": [
+          "https://www.fujitv.co.jp/b_hp/JituwaKwaidan/index.html"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "百物語",
+      "explanation": "怪談などを順に語り合う遊びや、その形式の話の集まり。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ひゃくものがたり",
+        "sources": [
+          "https://kotobank.jp/word/%E7%99%BE%E7%89%A9%E8%AA%9E-612803"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "四谷怪談",
+      "explanation": "お岩の怨霊などを描く怪談。歌舞伎の題材としても知られる。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "よつやかいだん",
+        "sources": [
+          "https://kotobank.jp/word/%E6%9D%B1%E6%B5%B7%E9%81%93%E5%9B%9B%E8%B0%B7%E6%80%AA%E8%AB%87-103199"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "皿屋敷",
+      "explanation": "お菊が皿を数える話として知られる、日本の怪談の一つ。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "さらやしき",
+        "sources": [
+          "https://kotobank.jp/word/%E7%9A%BF%E5%B1%8B%E6%95%B7-512364"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "牡丹灯籠",
+      "explanation": "死者との恋をめぐる怪談として知られる、落語などの題材。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "ぼたんどうろう",
+        "sources": [
+          "https://kotobank.jp/word/%E7%89%A1%E4%B8%B9%E7%81%AF%E7%B1%A0-630428"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    },
+    {
+      "term": "雨月物語",
+      "explanation": "上田秋成が著した、怪異を題材にした江戸時代の短編小説集。",
+      "aliases": [],
+      "metadata": {
+        "category": "culture",
+        "tags": [
+          "standard"
+        ],
+        "era": "unspecified",
+        "reading": "うげつものがたり",
+        "sources": [
+          "https://kotobank.jp/word/%E9%9B%A8%E6%9C%88%E7%89%A9%E8%AA%9E-34410"
+        ]
+      },
+      "conversationTags": [
+        "curiosity",
+        "expertise"
+      ],
+      "matchesWholeKanjiWord": true
+    }
+  ]
+}
